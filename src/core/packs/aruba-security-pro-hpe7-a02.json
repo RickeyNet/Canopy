@@ -1,0 +1,259 @@
+{
+  "id": "aruba-security-pro-hpe7-a02",
+  "name": "HPE Aruba Networking Certified Professional - Network Security",
+  "vendor": "HPE Aruba Networking",
+  "level": "professional",
+  "examCode": "HPE7-A02",
+  "blueprintVersion": "2024.11",
+  "scoreScale": 100,
+  "passingScore": 67,
+  "officialUrl": "https://certification-learning.hpe.com/tr/datacard/exam/HPE7-A02",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "note": "Pass the current exam before it expires.",
+    "policyUrl": "https://certification-learning.hpe.com/tr/technical-certifications/keep-current",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HPE Aruba Networking training: Implementing Network Security, Rev. 24.41",
+      "kind": "course",
+      "url": "https://certification-learning.hpe.com/tr/TrainingCalendar?excludePartners=false&CourseId=0001210365"
+    },
+    {
+      "name": "HPE Press study guide: HPE Aruba Networking Certified Network Security Professional, Second Edition Study Guide",
+      "kind": "book",
+      "url": "https://hpepress.hpe.com/product/HPE+Aruba+Networking+Certified+Network+Security+Professional+Second+Edition+Official+Certification+Study+Guide+HPE7-A02-Hardcover-20207"
+    },
+    {
+      "name": "HPE Press practice tests",
+      "kind": "practice-exam",
+      "url": "https://hpepress.hpe.com/catalog/Practice+Tests-169"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Protect and Defend: Define security terminology",
+      "weight": 26
+    },
+    {
+      "id": "2",
+      "name": "Protect and Defend: Device hardening",
+      "weight": 6
+    },
+    {
+      "id": "3",
+      "name": "Protect and Defend: Secure WLAN",
+      "weight": 12
+    },
+    {
+      "id": "4",
+      "name": "Protect and Defend: Secure wired AOS-CX",
+      "weight": 19
+    },
+    {
+      "id": "5",
+      "name": "Protect and Defend: Secure the WAN",
+      "weight": 5
+    },
+    {
+      "id": "6",
+      "name": "Protect and Defend: Endpoint classification",
+      "weight": 8
+    },
+    {
+      "id": "7",
+      "name": "Analyze: Threat detection",
+      "weight": 9
+    },
+    {
+      "id": "8",
+      "name": "Analyze: Troubleshooting",
+      "weight": 6
+    },
+    {
+      "id": "9",
+      "name": "Analyze: Endpoint classification",
+      "weight": 8
+    },
+    {
+      "id": "10",
+      "name": "Investigate: Forensics",
+      "weight": 1
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe PKI dependencies"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Mitigate threats by using CPDI to identify traffic flows and apply tags and CPPM to take actions based on tags"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Explain the methods and benefits of profiling"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Explain how Aruba solutions apply to different security vectors"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Explain Zero Trust Security with Aruba solutions"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Explain WIPS and WIDS, as well as describe the Aruba 9x00 Series"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Describe log types and levels and use the CPPM ingress event engine to integrate with 3rd party logging solutions"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Explain dynamic segmentation, including its benefits and use cases"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Explain VPN deployment types and IPsec concepts such as protocols, algorithms, certificate-based authentication with IKE, and reauth intervals"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Set up secure authentication and authorization of network infrastructure managers (with a focus on advanced topics such as TACACS+ authorization and multi-factor auth )"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Secure L2 and L3 protocols, as well as other network protocols such as SFTP"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Deploy AAA for WLANs with ClearPass Policy Manager (CPPM)"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Define and apply advanced firewall policies (appRF, PEF, WIPS, WebCC, UTM)"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Set up integration between the Aruba infrastructure and CPPM, allowing CPPM to take action in response to events"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Configure rogue AP detection and mitigation"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Deploy AAA for wired devices with CPPM"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Configure 802.1x Authentication for AP"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Deploy dynamic segmentation"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Deploy certificate-based authentication for users and devices"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Set up integration between the Aruba infrastructure and CPPM, allowing CPPM to take action in response to events"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Understand that Aruba SD-Branch automates VPN deployment for the WAN"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Design and deploy remote VPN with VIA"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Deploy and apply endpoint classification to the device"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Define endpoint classification methodology using active and passive methods"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Define, deploy, and integrate ClearPass and CPDI"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Investigate Central alerts"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Interpret packet captures"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Recommend action based on the analysis of the Central alerts"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "Evaluate endpoint posture"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Deploy and analyze Network Analytic Engine (NAE) scripts for monitoring and correlation"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "Perform packet capture on Aruba infrastructure locally and using Central"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Analyze endpoint classification data to identify risk"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Analyze endpoint classification data on CPDI"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Explain CPDI capabilities for showing network conversations on supported Aruba devices"
+    }
+  ]
+}

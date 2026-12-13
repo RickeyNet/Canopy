@@ -1,0 +1,240 @@
+{
+  "id": "dataplus-da0-002",
+  "name": "CompTIA Data+",
+  "vendor": "CompTIA",
+  "level": "associate",
+  "examCode": "DA0-002",
+  "blueprintVersion": "2",
+  "scoreScale": 900,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/355f5f90b73211ef9599a6f347fbf652",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 20,
+    "note": "Earn 20 CEUs in the three years, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer Data+", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion Data+ practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "Data Concepts and Environments", "weight": 20},
+    {"id": "2", "name": "Data Acquisition and Preparation", "weight": 22},
+    {"id": "3", "name": "Data Analysis", "weight": 24},
+    {"id": "4", "name": "Visualization and Reporting", "weight": 20},
+    {"id": "5", "name": "Data Governance", "weight": 14}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Explain data concepts.",
+      "details": [
+        "Database types: Relational; Non-relational",
+        "File extensions: .csv; .xlsx; .json; .txt; .jpg; .dat",
+        "Data structures: Structured [Table [Fact table, Dimensional table [Slowly changing dimension], Bridge table], Schema]; Semi-structured [JavaScript Object Notation (JSON) [Nested structures]]; Unstructured",
+        "Data types: String [char, varchar, nvarchar]; Null values; Spatial; Boolean; Numeric [Integer, Decimal, Float]; Datetime [Timestamp]; Large objects [Binary large object (BLOB), Character large object (CLOB)]; Globally Unique Identifier (GUID)/ Universally Unique Identifier (UUID)"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Identify types of data sources.",
+      "details": [
+        "Databases",
+        "Application programming interfaces (APIs)",
+        "Web scraping",
+        "Files",
+        "Logs",
+        "Data repositories: Data lakes; Data lakehouses; Data marts; Data silos"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Identify infrastructure concepts.",
+      "details": [
+        "Cloud providers: Amazon Web Services (AWS); Azure; Google",
+        "Cloud and on-premises infrastructure: Private; Public; Hybrid",
+        "Storage types: Object; File; Local; Shared; Block",
+        "Containerization"
+      ]
+    },
+    {
+      "id": "1.4", "domainId": "1",
+      "text": "Identify common data analysis tools.",
+      "details": [
+        "Coding environments: Integrated development environment (IDE) [RStudio, Visual Studio (VS) Code]; Text editor; Notebooks",
+        "Business intelligence software: Tableau; Power BI; Looker",
+        "Packages/libraries: Anaconda; pandas; tidyverse",
+        "Programming languages: SAS; Python; R; Scala",
+        "Database management system (DBMS): Structured Query Language (SQL) Server Management Studio; MySQL Workbench; Compass; DBeaver; Toad; Azure Data Studio"
+      ]
+    },
+    {
+      "id": "1.5", "domainId": "1",
+      "text": "Identify artificial intelligence (AI) concepts.",
+      "details": [
+        "Generative AI: Large language model (LLM)",
+        "Foundational models",
+        "Deep learning",
+        "Natural language processing (NLP)",
+        "Robotic process automation (RPA): Automated reporting"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Given a scenario, use data acquisition methods.",
+      "details": [
+        "Data integration",
+        "Querying: Join; Concatenate; Filter; Union; Grouping; Aggregate; Nested queries",
+        "Basic query optimization: Indexing; Parameterization; Subsets; Temporary tables",
+        "Extract, transform, load (ETL)/ extract, load, transform (ELT)",
+        "Data collection: Surveying; Sampling"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Given a scenario, perform data exploration to identify possible inconsistencies with a data set.",
+      "details": [
+        "Missing values",
+        "Duplication",
+        "Redundancy",
+        "Outliers",
+        "Completeness",
+        "Validation"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Given a scenario, perform appropriate data transformation and cleansing techniques.",
+      "details": [
+        "String manipulation: Regular expressions (RegEx)",
+        "Conversion",
+        "Clustering: Binning",
+        "Augmentation",
+        "Exploding",
+        "Scaling",
+        "Standardization",
+        "Imputation",
+        "Parsing",
+        "Merging",
+        "Appending",
+        "Derived variables: Calculated fields",
+        "Deletion"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Given a set of requirements, determine the appropriate communication approach for data analysis.",
+      "details": [
+        "Mock-up",
+        "Accessibility",
+        "Technical vs. non-technical audience",
+        "Level of detail",
+        "Internal vs. external",
+        "User persona type: C-suite vs. individual contributor",
+        "Sensitive vs. non-sensitive",
+        "Key performance indicators (KPIs)"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Given a scenario, select the appropriate statistical method or function.",
+      "details": [
+        "Basic statistical methods: Prescriptive; Descriptive; Predictive; Inferential",
+        "Functions and measures: Mathematical [Measures of central tendency, Measures of dispersion]; Logical; Date; String"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Given a scenario, troubleshoot basic issues using the appropriate tool or method.",
+      "details": [
+        "Issues: Connectivity-related; User-reported; Basic SQL code; Corrupted data",
+        "Tools and methods: Enable logging; Validate data source; Consult vendor communities/ online resources"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Given a scenario, use the appropriate visual elements.",
+      "details": [
+        "Types: Charts; Maps; Pivot tables; Infographics",
+        "Design elements: Labels; Legends; Branding; Color schemes"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Given a scenario, use the appropriate delivery or consumption method.",
+      "details": [
+        "Executive summary",
+        "Self-service portal",
+        "Dashboards: Static; Dynamic; Frequency [Recurring, Ad hoc]",
+        "Data versioning techniques: Snapshot; Real-time"
+      ]
+    },
+    {
+      "id": "4.3", "domainId": "4",
+      "text": "Given a scenario, troubleshoot issues using report validation techniques.",
+      "details": [
+        "Issues: Excessive load time; Slow refresh rate; Large data size; Filter not working correctly; Stale data; Corrupt data",
+        "Techniques: Data filtering; Review [Code, Calc, Peer]; Source validation; Data structure changes; Monitoring alerts"
+      ]
+    },
+    {
+      "id": "5.1", "domainId": "5",
+      "text": "Explain data management concepts.",
+      "details": [
+        "Integration",
+        "Documentation: Data flow diagram; Data explainability report; Data dictionary; Hierarchy structure; Data lineage",
+        "Source of truth",
+        "Data versioning: Snapshots; Refresh intervals",
+        "Metadata"
+      ]
+    },
+    {
+      "id": "5.2", "domainId": "5",
+      "text": "Summarize concepts related to data compliance.",
+      "details": [
+        "Retention",
+        "General Data Protection Regulation (GDPR)",
+        "Jurisdictional requirements",
+        "Replication",
+        "Storage",
+        "Data ethics",
+        "Payment Card Industry Data Security Standard (PCI DSS)",
+        "Audit",
+        "Classification",
+        "Incident reporting: Data breach; Security"
+      ]
+    },
+    {
+      "id": "5.3", "domainId": "5",
+      "text": "Compare and contrast data privacy and protection practices.",
+      "details": [
+        "Role-based access control",
+        "Encryption: In transit; At rest",
+        "Data usage",
+        "Data sharing",
+        "National Institute Standards and Technology (NIST)",
+        "Personal identifiable information (PII)",
+        "Personal health information (PHI)",
+        "Anonymization",
+        "Masking"
+      ]
+    },
+    {
+      "id": "5.4", "domainId": "5",
+      "text": "Compare and contrast data quality assurance practices.",
+      "details": [
+        "Requirement testing",
+        "Stress test",
+        "User acceptance test (UAT)",
+        "Source control",
+        "Unit test",
+        "Data health check: Data drifts",
+        "Automated data quality monitoring",
+        "Data profiling: Quality metrics",
+        "International Organization for Standardization (ISO)"
+      ]
+    }
+  ]
+}

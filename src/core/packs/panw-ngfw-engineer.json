@@ -1,0 +1,206 @@
+{
+  "id": "panw-ngfw-engineer",
+  "name": "Palo Alto Networks Next-Generation Firewall Engineer",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "NGFW Engineer",
+  "blueprintVersion": "2025.11",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/ngfw-engineer-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "renewedBy": [
+      "panw-netsec-architect"
+    ],
+    "note": "Retake the exam in the 6 months before it expires, or pass a higher-level cert in the same track while it is active.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: NGFW Engineer learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: NGFW Engineer",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "PAN-OS Networking Configuration",
+      "weight": 40
+    },
+    {
+      "id": "2",
+      "name": "PAN-OS Device Setting Configuration",
+      "weight": 40
+    },
+    {
+      "id": "3",
+      "name": "Integration and Automation",
+      "weight": 20
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Configure interface",
+      "details": [
+        "Layer 2",
+        "Layer 3",
+        "Virtual wire",
+        "Tunnel interfaces",
+        "Aggregate Ethernet (AE)",
+        "Management"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Configure zones"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Configure high availability (HA)",
+      "details": [
+        "Active/active",
+        "Active/passive",
+        "Link and path monitoring"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Configure routing",
+      "details": [
+        "Dynamic routing protocols",
+        "Redistribution and policies",
+        "Route monitoring",
+        "Advanced Routing Engine"
+      ]
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Configure GlobalProtect",
+      "details": [
+        "Portals",
+        "Gateways",
+        "Authentication",
+        "Split tunneling"
+      ]
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Configure tunnels",
+      "details": [
+        "IPSec",
+        "Quantum-resistant cryptography",
+        "Generic Routing Encapsulation (GRE)"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Implement authentication roles, profiles, and sequences"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure virtual systems (VSYS)",
+      "details": [
+        "Interfaces and zones",
+        "Virtual routers",
+        "Logical routers",
+        "Inter-VSYS routing and security"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Configure logging",
+      "details": [
+        "Strata Logging Service",
+        "Log forwarding",
+        "Log collectors and log collector groups"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Implement PAN-OS software updates"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Configure certificates",
+      "details": [
+        "PKI integration",
+        "Authentication",
+        "SLS/TLS profiles",
+        "Decryption (e.g., subordinate CA, forward trust/untrust)",
+        "Certificate profiles"
+      ]
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Configure on-premises and Cloud Identity Engine User-ID",
+      "details": [
+        "Group mapping and directory sync",
+        "User-to-IP mapping and user context",
+        "Redistribution and segments"
+      ]
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Configure web proxy on PAN-OS"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Install the selected deployment option",
+      "details": [
+        "PA-Series",
+        "VM-Series",
+        "CN-Series",
+        "Cloud NGFW",
+        "AI Runtime Security"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Use APIs to automate deployment"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Manage third-party services to deploy NGFWs (e.g., Kubernetes, hypervisors, CSPs, Terraform, Ansible)"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Use on-premises centralized management",
+      "details": [
+        "Panorama",
+        "Templates and device groups",
+        "Pre- and post-ruleset"
+      ]
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Build Application Command Center (ACC) dashboards and custom reports"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "panw-xsoar-engineer",
+  "name": "Palo Alto Networks XSOAR Engineer",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "XSOAR Engineer",
+  "blueprintVersion": "2025.08",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/xsoar-engineer-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "renewedBy": [
+      "panw-secops-architect"
+    ],
+    "note": "Retake the exam in the 6 months before it expires, or pass a higher-level cert in the same track while it is active.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: XSOAR Engineer learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: XSOAR Engineer",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Planning, Installation, and Maintenance",
+      "weight": 14
+    },
+    {
+      "id": "2",
+      "name": "Use Case Planning and Development",
+      "weight": 22
+    },
+    {
+      "id": "3",
+      "name": "Playbook Development",
+      "weight": 30
+    },
+    {
+      "id": "4",
+      "name": "Incident Interactions and Reporting",
+      "weight": 16
+    },
+    {
+      "id": "5",
+      "name": "Threat Intelligence Management",
+      "weight": 18
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Demonstrate knowledge of planning and configuring system authentication and authorization"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Explain the process of planning and deploying engines"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Explain the process of planning and managing a dev/prod deployment"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Demonstrate knowledge of managing Marketplace pack installations and version updates"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Identify and describe configuration and troubleshooting integration instances"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Explain the process of maintaining and troubleshooting the system"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Demonstrate understanding of incident and indicator lifecycles"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Explain field and layout configuration"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Demonstrate understanding of classifier and mapper configuration"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Identify and describe incident creation methods"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Identify and describe incident preprocessing and postprocessing functions"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Demonstrate knowledge of incident type playbooks, layouts, and SLAs"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Explain list configuration and management"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Explain playbook task input and output configuration and results"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Explain the process of referencing and manipulating context data to manage automation workflow"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Identify and describe the various playbook task types"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Demonstrate understanding of sub-playbook (inputs, outputs, looping) configuration"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Explain the process of applying filters and transformers to manipulate data in playbook tasks"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Explain the process of applying playbook debugger in development and troubleshooting"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Identify and describe built-ins, commands, and scripts"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Explain the process of creating and applying automation scripts"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Explain job creation and management"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Explain incident states and actions"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Demonstrate understanding of War Room activities"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Explain incident relationships"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Demonstrate understanding of dashboard and report configuration"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Identify and describe threat intelligence features"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Explain indicator creation methods"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Explain the process of indicator configuration"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Explain indicator relationships"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Demonstrate knowledge of indicator enrichment and source reliability"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Explain threat intel sharing with external security services"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Demonstrate understanding of indicator exclusions list configuration and management"
+    }
+  ]
+}

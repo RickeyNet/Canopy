@@ -1,0 +1,192 @@
+{
+  "kind": "course",
+  "id": "fcc-javascript-v9",
+  "name": "freeCodeCamp: JavaScript Certification",
+  "platform": "freeCodeCamp",
+  "skills": [
+    "javascript"
+  ],
+  "officialUrl": "https://www.freecodecamp.org/learn/javascript-v9/",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "JavaScript",
+      "weight": 50
+    },
+    {
+      "id": "2",
+      "name": "JavaScript Certification Exam",
+      "weight": 50
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Variables and Strings"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Booleans and Numbers"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Arrays"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Objects"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Loops"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "JavaScript Fundamentals Review"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Higher Order Functions and Callbacks"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "DOM Manipulation and Events"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "JavaScript and Accessibility"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Debugging"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Basic Regex"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Build a Markdown to HTML Converter"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Form Validation"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Dates"
+    },
+    {
+      "id": "1.16",
+      "domainId": "1",
+      "text": "Audio and Video Events"
+    },
+    {
+      "id": "1.17",
+      "domainId": "1",
+      "text": "Build a Drum Machine"
+    },
+    {
+      "id": "1.18",
+      "domainId": "1",
+      "text": "Maps and Sets"
+    },
+    {
+      "id": "1.19",
+      "domainId": "1",
+      "text": "Build a Voting System"
+    },
+    {
+      "id": "1.20",
+      "domainId": "1",
+      "text": "localStorage and CRUD Operations"
+    },
+    {
+      "id": "1.21",
+      "domainId": "1",
+      "text": "Classes"
+    },
+    {
+      "id": "1.22",
+      "domainId": "1",
+      "text": "Build a Bank Account Management Program"
+    },
+    {
+      "id": "1.23",
+      "domainId": "1",
+      "text": "Recursion"
+    },
+    {
+      "id": "1.24",
+      "domainId": "1",
+      "text": "Data Structures"
+    },
+    {
+      "id": "1.25",
+      "domainId": "1",
+      "text": "Algorithms"
+    },
+    {
+      "id": "1.26",
+      "domainId": "1",
+      "text": "Graphs and Trees"
+    },
+    {
+      "id": "1.27",
+      "domainId": "1",
+      "text": "Dynamic Programming"
+    },
+    {
+      "id": "1.28",
+      "domainId": "1",
+      "text": "Functional Programming"
+    },
+    {
+      "id": "1.29",
+      "domainId": "1",
+      "text": "Asynchronous JavaScript"
+    },
+    {
+      "id": "1.30",
+      "domainId": "1",
+      "text": "Build a Weather App"
+    },
+    {
+      "id": "1.31",
+      "domainId": "1",
+      "text": "JavaScript Review"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "JavaScript Certification Exam"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "freeCodeCamp JavaScript Certification",
+      "kind": "course",
+      "url": "https://www.freecodecamp.org/learn/javascript-v9/"
+    }
+  ]
+}

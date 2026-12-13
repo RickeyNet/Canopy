@@ -1,0 +1,1373 @@
+{
+  "id": "htb-cape",
+  "name": "HTB Certified Active Directory Pentesting Expert",
+  "vendor": "Hack The Box",
+  "level": "professional",
+  "examCode": "CAPE",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-active-directory-pentesting-expert",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-active-directory-pentesting-expert",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Active Directory Penetration Tester job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/active-directory-penetration-tester"
+    },
+    {
+      "name": "HTB Labs: Pro Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/pro-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Active Directory Enumeration & Attacks",
+      "weight": 7
+    },
+    {
+      "id": "2",
+      "name": "Active Directory LDAP",
+      "weight": 7
+    },
+    {
+      "id": "3",
+      "name": "Active Directory PowerView",
+      "weight": 7
+    },
+    {
+      "id": "4",
+      "name": "Active Directory BloodHound",
+      "weight": 7
+    },
+    {
+      "id": "5",
+      "name": "Windows Lateral Movement",
+      "weight": 7
+    },
+    {
+      "id": "6",
+      "name": "Using CrackMapExec",
+      "weight": 7
+    },
+    {
+      "id": "7",
+      "name": "Kerberos Attacks",
+      "weight": 7
+    },
+    {
+      "id": "8",
+      "name": "DACL Attacks I",
+      "weight": 7
+    },
+    {
+      "id": "9",
+      "name": "DACL Attacks II",
+      "weight": 7
+    },
+    {
+      "id": "10",
+      "name": "NTLM Relay Attacks",
+      "weight": 7
+    },
+    {
+      "id": "11",
+      "name": "ADCS Attacks",
+      "weight": 6
+    },
+    {
+      "id": "12",
+      "name": "Active Directory Trust Attacks",
+      "weight": 6
+    },
+    {
+      "id": "13",
+      "name": "Intro to C2 Operations with Sliver",
+      "weight": 6
+    },
+    {
+      "id": "14",
+      "name": "Introduction to Windows Evasion Techniques",
+      "weight": 6
+    },
+    {
+      "id": "15",
+      "name": "MSSQL, Exchange, and SCCM Attacks",
+      "weight": 6
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Introduction to Active Directory Enumeration & Attacks"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Tools Of The Trade"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Scenario"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "External Recon and Enumeration Principles"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Initial Enumeration of the Domain"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "LLMNR/NBT-NS Poisoning - from Linux"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "LLMNR/NBT-NS Poisoning - from Windows"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Password Spraying Overview"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Enumerating & Retrieving Password Policies"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Password Spraying - Making a Target User List"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Internal Password Spraying - from Linux"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Internal Password Spraying - from Windows"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Enumerating Security Controls"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Credentialed Enumeration - from Linux"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Credentialed Enumeration - from Windows"
+    },
+    {
+      "id": "1.16",
+      "domainId": "1",
+      "text": "Living Off the Land"
+    },
+    {
+      "id": "1.17",
+      "domainId": "1",
+      "text": "Kerberoasting - from Linux"
+    },
+    {
+      "id": "1.18",
+      "domainId": "1",
+      "text": "Kerberoasting - from Windows"
+    },
+    {
+      "id": "1.19",
+      "domainId": "1",
+      "text": "Access Control List (ACL) Abuse Primer"
+    },
+    {
+      "id": "1.20",
+      "domainId": "1",
+      "text": "ACL Enumeration"
+    },
+    {
+      "id": "1.21",
+      "domainId": "1",
+      "text": "ACL Abuse Tactics"
+    },
+    {
+      "id": "1.22",
+      "domainId": "1",
+      "text": "DCSync"
+    },
+    {
+      "id": "1.23",
+      "domainId": "1",
+      "text": "Privileged Access"
+    },
+    {
+      "id": "1.24",
+      "domainId": "1",
+      "text": "Kerberos \"Double Hop\" Problem"
+    },
+    {
+      "id": "1.25",
+      "domainId": "1",
+      "text": "Bleeding Edge Vulnerabilities"
+    },
+    {
+      "id": "1.26",
+      "domainId": "1",
+      "text": "Miscellaneous Misconfigurations"
+    },
+    {
+      "id": "1.27",
+      "domainId": "1",
+      "text": "Domain Trusts Primer"
+    },
+    {
+      "id": "1.28",
+      "domainId": "1",
+      "text": "Attacking Domain Trusts - Child -> Parent Trusts - from Windows"
+    },
+    {
+      "id": "1.29",
+      "domainId": "1",
+      "text": "Attacking Domain Trusts - Child -> Parent Trusts - from Linux"
+    },
+    {
+      "id": "1.30",
+      "domainId": "1",
+      "text": "Attacking Domain Trusts - Cross-Forest Trust Abuse - from Windows"
+    },
+    {
+      "id": "1.31",
+      "domainId": "1",
+      "text": "Attacking Domain Trusts - Cross-Forest Trust Abuse - from Linux"
+    },
+    {
+      "id": "1.32",
+      "domainId": "1",
+      "text": "Hardening Active Directory"
+    },
+    {
+      "id": "1.33",
+      "domainId": "1",
+      "text": "Additional AD Auditing Techniques"
+    },
+    {
+      "id": "1.34",
+      "domainId": "1",
+      "text": "AD Enumeration & Attacks - Skills Assessment Part I"
+    },
+    {
+      "id": "1.35",
+      "domainId": "1",
+      "text": "AD Enumeration & Attacks - Skills Assessment Part II"
+    },
+    {
+      "id": "1.36",
+      "domainId": "1",
+      "text": "Beyond this Module"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Active Directory Overview"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Why Enumerate AD?"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Rights and Privileges in AD"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Microsoft Remote Server Administration Tools (RSAT)"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "The Power of NT AUTHORITY\\SYSTEM"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "LDAP Overview"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Active Directory Search Filters"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "LDAP Search Filters"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Enumerating Active Directory with Built-in Tools"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "LDAP Anonymous Bind"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Credentialed LDAP Enumeration"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Active Directory LDAP - Skills Assessment"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "AD Enumeration Toolkit"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "PowerView/SharpView Overview & Usage"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Enumerating AD Users"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Enumerating AD Groups"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Enumerating AD Computers"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Enumerating Domain ACLs"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Enumerating Group Policy Objects (GPOs)"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Enumerating AD Trusts"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Active Directory PowerView - Skills Assessment"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "BloodHound Overview"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "BloodHound Setup and Installation"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "SharpHound - Data Collection from Windows"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "SharpHound - Data Collection from Windows (Part 2)"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "BloodHound.py - Data Collection from Linux"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Navigating the BloodHound GUI"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Nodes"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Edges"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Analyzing BloodHound Data"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Cypher Queries"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "BloodHound for BlueTeams"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Azure Enumeration"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "Azure Attacks"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Introduction to Remote Services"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Remote Desktop Service (RDP)"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Server Message Block (SMB)"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Windows Management Instrumentation (WMI)"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Windows Remote Management (WinRM)"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Distributed Component Object Model (DCOM)"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Secure Shell (SSH)"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Remote Management Tools"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Software Deployment and Remote Management Tools"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "Windows Server Update Services (WSUS)"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "General Considerations"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "Lateral Movement Prevention & Detection"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": "Skill Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "What is CrackMapExec?"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Installation & Binaries"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Targets and Protocols"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Basic SMB Reconnaissance"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Exploiting NULL/Anonymous Sessions"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Password Spraying"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Finding ASREPRoastable Accounts"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Searching for Accounts in Group Policy Objects"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Working with Modules"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "MSSQL Enumeration and Attacks"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Finding Kerberoastable Accounts"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "Spidering and Finding Juicy Information in an SMB Share"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Proxychains with CME"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "Stealing Hashes"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "Mapping and Enumeration with SMB"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "LDAP and RDP Enumeration"
+    },
+    {
+      "id": "6.17",
+      "domainId": "6",
+      "text": "Command Execution"
+    },
+    {
+      "id": "6.18",
+      "domainId": "6",
+      "text": "Finding Secrets and Using Them"
+    },
+    {
+      "id": "6.19",
+      "domainId": "6",
+      "text": "Getting Sessions in a C2 Framework"
+    },
+    {
+      "id": "6.20",
+      "domainId": "6",
+      "text": "BloodHound Integration"
+    },
+    {
+      "id": "6.21",
+      "domainId": "6",
+      "text": "Popular Modules"
+    },
+    {
+      "id": "6.22",
+      "domainId": "6",
+      "text": "Vulnerability Scan Modules"
+    },
+    {
+      "id": "6.23",
+      "domainId": "6",
+      "text": "Creating Our Own CME Module"
+    },
+    {
+      "id": "6.24",
+      "domainId": "6",
+      "text": "Additional CME Functionality"
+    },
+    {
+      "id": "6.25",
+      "domainId": "6",
+      "text": "Kerberos Authentication"
+    },
+    {
+      "id": "6.26",
+      "domainId": "6",
+      "text": "Mastering the CMEDB"
+    },
+    {
+      "id": "6.27",
+      "domainId": "6",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Kerberos Overview"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Kerberos Authentication Process"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Kerberos Attacks Overview"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "AS-REPRoasting"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "AS-REPRoasting from Linux"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Kerberoasting"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Kerberoasting from Linux"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Kerberos Delegations"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Unconstrained Delegation - Computers"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Unconstrained Delegation - Users"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "Constrained Delegation Overview & Attacking from Windows"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "Constrained Delegation from Linux"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "RBCD Overview & Attacking from Windows"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "RBCD from Linux"
+    },
+    {
+      "id": "7.15",
+      "domainId": "7",
+      "text": "Golden Ticket"
+    },
+    {
+      "id": "7.16",
+      "domainId": "7",
+      "text": "Golden Ticket from Linux"
+    },
+    {
+      "id": "7.17",
+      "domainId": "7",
+      "text": "Silver Ticket"
+    },
+    {
+      "id": "7.18",
+      "domainId": "7",
+      "text": "Silver Ticket from Linux"
+    },
+    {
+      "id": "7.19",
+      "domainId": "7",
+      "text": "Pass-the-Ticket"
+    },
+    {
+      "id": "7.20",
+      "domainId": "7",
+      "text": "Account Enumeration & Password Spraying with Kerberos"
+    },
+    {
+      "id": "7.21",
+      "domainId": "7",
+      "text": "Hardening/Mitigations"
+    },
+    {
+      "id": "7.22",
+      "domainId": "7",
+      "text": "Detection"
+    },
+    {
+      "id": "7.23",
+      "domainId": "7",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "DACLs Overview"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "DACLs Enumeration"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Targeted Kerberoasting"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "AddMembers"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "Password Abuse"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Granting Rights and Ownership"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Introduction"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Shadow Credentials"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "Logon Scripts"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "SPN Jacking"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "sAMAccountName Spoofing"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Introduction to GPOs"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "GPO Attacks"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "Detection and Mitigation Strategies for DACL Attacks"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "The NTLM Authentication Protocol"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "The NTLM Relay Attack"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "NTLM Relay over SMB Attacks"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "NTLMRelayx Use Cases"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "NTLM Cross-protocol Relay Attacks"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Farming Hashes"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Authentication Coercion"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Advanced NTLM Relay Attacks Targeting Kerberos"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Advanced NTLM Relay Attacks Targeting AD CS"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "ADCS Introduction"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "Introduction to ADCS Misconfigurations"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "ADCS Enumeration"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "ESC1"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "ESC2"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "ESC3"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Certificate Mapping"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "ESC9"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "ESC10"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "ESC6"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "ESC4"
+    },
+    {
+      "id": "11.12",
+      "domainId": "11",
+      "text": "ESC7"
+    },
+    {
+      "id": "11.13",
+      "domainId": "11",
+      "text": "ESC5"
+    },
+    {
+      "id": "11.14",
+      "domainId": "11",
+      "text": "ESC8"
+    },
+    {
+      "id": "11.15",
+      "domainId": "11",
+      "text": "ESC11"
+    },
+    {
+      "id": "11.16",
+      "domainId": "11",
+      "text": "Certifried (CVE-2022-26923)"
+    },
+    {
+      "id": "11.17",
+      "domainId": "11",
+      "text": "PKINIT"
+    },
+    {
+      "id": "11.18",
+      "domainId": "11",
+      "text": "Using BloodHound with Certipy"
+    },
+    {
+      "id": "11.19",
+      "domainId": "11",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction To Active Directory Trust Attacks"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "Enumerating Domain & Forest Trusts"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Mapping Active Directory Trusts"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Unconstrained Delegation"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Configuration Naming Context (NC)"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Abusing ADCS"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "GPO On Site Attack"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "GoldenGMSA Attack"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "DNS Trust Attack"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Abusing Foreign Groups & ACL Principals"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "ExtraSids Attack"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "Attacking Cross Forest Trusts"
+    },
+    {
+      "id": "12.13",
+      "domainId": "12",
+      "text": "Trust Account Attack"
+    },
+    {
+      "id": "12.14",
+      "domainId": "12",
+      "text": "Unconstrained Delegation Cross Forest"
+    },
+    {
+      "id": "12.15",
+      "domainId": "12",
+      "text": "SID History Injection Attack"
+    },
+    {
+      "id": "12.16",
+      "domainId": "12",
+      "text": "SID Filter Bypass (CVE-2020-0665)"
+    },
+    {
+      "id": "12.17",
+      "domainId": "12",
+      "text": "Abusing SQL Server Links"
+    },
+    {
+      "id": "12.18",
+      "domainId": "12",
+      "text": "Abusing Foreign Security Principals & ACLs"
+    },
+    {
+      "id": "12.19",
+      "domainId": "12",
+      "text": "Abusing PAM Trusts"
+    },
+    {
+      "id": "12.20",
+      "domainId": "12",
+      "text": "Trust Attack Mitigations and Detections"
+    },
+    {
+      "id": "12.21",
+      "domainId": "12",
+      "text": "Active Directory Trust Attacks - Skills Assessment"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Introduction"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Setting Up"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Implants, Beacons and more"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "Probing the Surface"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Commands and Tools Introduction"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "Privilege Escalation"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "Assumed breach"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "Domain Reconnaissance"
+    },
+    {
+      "id": "13.9",
+      "domainId": "13",
+      "text": "Pivoting"
+    },
+    {
+      "id": "13.10",
+      "domainId": "13",
+      "text": "Kerberos Exploitaton"
+    },
+    {
+      "id": "13.11",
+      "domainId": "13",
+      "text": "Impersonation"
+    },
+    {
+      "id": "13.12",
+      "domainId": "13",
+      "text": "Lateral Movement"
+    },
+    {
+      "id": "13.13",
+      "domainId": "13",
+      "text": "Kerberos Delegations"
+    },
+    {
+      "id": "13.14",
+      "domainId": "13",
+      "text": "Advancing"
+    },
+    {
+      "id": "13.15",
+      "domainId": "13",
+      "text": "DACL Exploitation"
+    },
+    {
+      "id": "13.16",
+      "domainId": "13",
+      "text": "Domain Controller Compromise"
+    },
+    {
+      "id": "13.17",
+      "domainId": "13",
+      "text": "Whole Forest Compromise"
+    },
+    {
+      "id": "13.18",
+      "domainId": "13",
+      "text": "Detection of Sliver"
+    },
+    {
+      "id": "13.19",
+      "domainId": "13",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "14.1",
+      "domainId": "14",
+      "text": "Introduction"
+    },
+    {
+      "id": "14.2",
+      "domainId": "14",
+      "text": "Microsoft Defender Antivirus"
+    },
+    {
+      "id": "14.3",
+      "domainId": "14",
+      "text": "Static Analysis"
+    },
+    {
+      "id": "14.4",
+      "domainId": "14",
+      "text": "Dynamic Analysis"
+    },
+    {
+      "id": "14.5",
+      "domainId": "14",
+      "text": "Process Injection"
+    },
+    {
+      "id": "14.6",
+      "domainId": "14",
+      "text": "Antimalware Scan Interface"
+    },
+    {
+      "id": "14.7",
+      "domainId": "14",
+      "text": "Open-Source Software"
+    },
+    {
+      "id": "14.8",
+      "domainId": "14",
+      "text": "User Account Control"
+    },
+    {
+      "id": "14.9",
+      "domainId": "14",
+      "text": "AppLocker"
+    },
+    {
+      "id": "14.10",
+      "domainId": "14",
+      "text": "LOLBAS: InstallUtil"
+    },
+    {
+      "id": "14.11",
+      "domainId": "14",
+      "text": "LOLBAS: RunDll32"
+    },
+    {
+      "id": "14.12",
+      "domainId": "14",
+      "text": "PowerShell ContrainedLanguage Mode"
+    },
+    {
+      "id": "14.13",
+      "domainId": "14",
+      "text": "Skills Assessment I"
+    },
+    {
+      "id": "14.14",
+      "domainId": "14",
+      "text": "Skills Assessment II"
+    },
+    {
+      "id": "15.1",
+      "domainId": "15",
+      "text": "Introduction to MSSQL Server"
+    },
+    {
+      "id": "15.2",
+      "domainId": "15",
+      "text": "Privilege Escalation"
+    },
+    {
+      "id": "15.3",
+      "domainId": "15",
+      "text": "Command Execution"
+    },
+    {
+      "id": "15.4",
+      "domainId": "15",
+      "text": "Lateral Movement"
+    },
+    {
+      "id": "15.5",
+      "domainId": "15",
+      "text": "Tools of the Trade"
+    },
+    {
+      "id": "15.6",
+      "domainId": "15",
+      "text": "MSSQL Defensive Considerations"
+    },
+    {
+      "id": "15.7",
+      "domainId": "15",
+      "text": "Introduction to Exchange"
+    },
+    {
+      "id": "15.8",
+      "domainId": "15",
+      "text": "Enumeration"
+    },
+    {
+      "id": "15.9",
+      "domainId": "15",
+      "text": "Vulnerabilities"
+    },
+    {
+      "id": "15.10",
+      "domainId": "15",
+      "text": "Phishing Attacks"
+    },
+    {
+      "id": "15.11",
+      "domainId": "15",
+      "text": "MS Exchange Defensive Considerations"
+    },
+    {
+      "id": "15.12",
+      "domainId": "15",
+      "text": "Introduction to SCCM"
+    },
+    {
+      "id": "15.13",
+      "domainId": "15",
+      "text": "SCCM Auditing"
+    },
+    {
+      "id": "15.14",
+      "domainId": "15",
+      "text": "Abusing SCCM"
+    },
+    {
+      "id": "15.15",
+      "domainId": "15",
+      "text": "SCCM Site Takeover I"
+    },
+    {
+      "id": "15.16",
+      "domainId": "15",
+      "text": "SCCM Site Takeover II"
+    },
+    {
+      "id": "15.17",
+      "domainId": "15",
+      "text": "SCCM Post Exploitation"
+    },
+    {
+      "id": "15.18",
+      "domainId": "15",
+      "text": "SCCM Defensive Considerations"
+    },
+    {
+      "id": "15.19",
+      "domainId": "15",
+      "text": "Skills Assessment"
+    }
+  ]
+}

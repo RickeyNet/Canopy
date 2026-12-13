@@ -1,0 +1,117 @@
+{
+  "kind": "degree",
+  "id": "wgu-mscsia",
+  "school": "Western Governors University",
+  "name": "Master of Science, Cybersecurity and Information Assurance",
+  "programCode": "MSCSIA",
+  "catalogVersion": "202610",
+  "catalogDate": "2026-06-01",
+  "totalCUs": 36,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSCSIA.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/cybersecurity-information-assurance-masters-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E123",
+      "title": "Cybersecurity Fundamentals",
+      "cus": 2,
+      "term": 1,
+      "area": "Security"
+    },
+    {
+      "code": "D482",
+      "title": "Secure Network Design",
+      "cus": 3,
+      "term": 1,
+      "area": "Network Design and Management"
+    },
+    {
+      "code": "D487",
+      "title": "Secure Software Design",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D483",
+      "title": "Security Operations",
+      "cus": 4,
+      "term": 2,
+      "area": "Hacking Countermeasures and Techniques",
+      "cert": {
+        "name": "CompTIA CySA+",
+        "packIds": [
+          "cysa-cs0-004"
+        ]
+      }
+    },
+    {
+      "code": "D485",
+      "title": "Cloud Security",
+      "cus": 4,
+      "term": 2,
+      "area": "Web and Cloud Security"
+    },
+    {
+      "code": "D484",
+      "title": "Penetration Testing",
+      "cus": 4,
+      "term": 3,
+      "area": "Web and Cloud Security",
+      "cert": {
+        "name": "CompTIA Pentest+",
+        "packIds": [
+          "pentest-pt0-003"
+        ]
+      }
+    },
+    {
+      "code": "D488",
+      "title": "Cybersecurity Architecture and Engineering",
+      "cus": 4,
+      "term": 3,
+      "area": "Secure Systems Analysis & Design",
+      "cert": {
+        "name": "CompTIA SecurityX",
+        "packIds": [
+          "securityx-cas-005"
+        ]
+      }
+    },
+    {
+      "code": "E122",
+      "title": "Human-Centric Risk in Cybersecurity",
+      "cus": 2,
+      "term": 4,
+      "area": "Security"
+    },
+    {
+      "code": "D489",
+      "title": "Cybersecurity Management",
+      "cus": 4,
+      "term": 4,
+      "area": "Secure Systems Analysis & Design",
+      "cert": {
+        "name": "ISACA CISM"
+      }
+    },
+    {
+      "code": "E121",
+      "title": "Governance, Risk, and Compliance in the Age of Artificial Intelligence",
+      "cus": 2,
+      "term": 4,
+      "area": "Security",
+      "cert": {
+        "name": "ISACA AAISM"
+      }
+    },
+    {
+      "code": "D490",
+      "title": "Cybersecurity Graduate Capstone",
+      "cus": 4,
+      "term": 5,
+      "area": "Capstone"
+    }
+  ]
+}

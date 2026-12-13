@@ -1,0 +1,77 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-job-search",
+  "name": "boot.dev: Learn How to Find a Programming Job",
+  "platform": "boot.dev",
+  "skills": [
+    "job-search"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 24
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-job-search",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn How to Find a Programming Job",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Strategy"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Projects"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "GitHub Profile"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Resume"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "LinkedIn Profile"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Applying"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Networking"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Interviewing"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Relocation"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn How to Find a Programming Job",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-job-search"
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "id": "securityx-cas-005",
+  "name": "CompTIA SecurityX",
+  "vendor": "CompTIA",
+  "level": "professional",
+  "examCode": "CAS-005",
+  "blueprintVersion": "5",
+  "scoreScale": 900,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/35cf5f02b73211efa0ca8e42e80f1a8f",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 75,
+    "note": "Earn 75 CEUs in the three years, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer SecurityX", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion SecurityX practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "Governance, Risk, and Compliance", "weight": 20},
+    {"id": "2", "name": "Security Architecture", "weight": 27},
+    {"id": "3", "name": "Security Engineering", "weight": 31},
+    {"id": "4", "name": "Security Operations", "weight": 22}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Given a set of organizational security requirements, implement the appropriate governance components.",
+      "details": [
+        "Security program documentation: Policies; Procedures; Standards; Guidelines",
+        "Security program management: Awareness and training [Phishing, Security, Social engineering, Privacy, Operational security, Situational awareness]; Communication; Reporting; Management commitment; Responsible, accountable, consulted, and informed (RACI) matrix",
+        "Governance frameworks: Control Objectives for Information and Related Technologies (COBIT); Information Technology Infrastructure Library (ITIL)",
+        "Change/configuration management: Asset management life cycle; Configuration management database (CMDB); Inventory",
+        "Governance risk and compliance (GRC) tools: Mapping; Automation; Compliance tracking; Documentation; Continuous monitoring",
+        "Data governance in staging environments: Production; Development; Testing; Quality assurance (QA); Data life cycle management"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Given a set of organizational security requirements, perform risk management activities.",
+      "details": [
+        "Impact analysis: Extreme but plausible scenarios",
+        "Risk assessment and management: Quantitative vs. qualitative analysis; Risk assessment frameworks; Appetite/tolerance; Risk prioritization; Severity impact; Remediation; Validation",
+        "Third-party risk management: Supply chain risk; Vendor risk; Subprocessor risk",
+        "Availability risk considerations: Business continuity/disaster recovery [Testing]; Backups [Connected, Disconnected]",
+        "Confidentiality risk considerations: Data leak response; Sensitive/privileged data breach; Incident response testing; Reporting; Encryption",
+        "Integrity risk considerations: Remote journaling; Hashing; Interference; Antitampering",
+        "Privacy risk considerations: Data subject rights; Data sovereignty; Biometrics",
+        "Crisis management",
+        "Breach response"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Explain how compliance affects information security strategies.",
+      "details": [
+        "Awareness of industry-specific compliance: Healthcare; Financial; Government; Utilities",
+        "Industry standards: Payment Card Industry Data Security Standard (PCI DSS); International Organization for Standardization/International Electrotechnical Commission (ISO/IEC) 27000 series; Digital Markets Act (DMA)",
+        "Security and reporting frameworks: Benchmarks; Foundational best practices; System and Organization Controls 2 (SOC 2); National Institute of Standards and Technology Cybersecurity Framework (NIST CSF); Center for Internet Security (CIS); Cloud Security Alliance (CSA)",
+        "Audits vs. assessments vs. certifications: External; Internal",
+        "Privacy regulations: General Data Protection Regulation (GDPR); California Consumer Privacy Act (CCPA); General Data Protection Law (LGPD); Children’s Online Privacy Act (COPPA)",
+        "Awareness of cross-jurisdictional compliance requirements: e-discovery; Legal holds; Due diligence; Due care; Export controls; Contractual obligations"
+      ]
+    },
+    {
+      "id": "1.4", "domainId": "1",
+      "text": "Given a scenario, perform threat-modeling activities.",
+      "details": [
+        "Actor characteristics: Motivation [Financial, Geopolitical, Activism, Notoriety, Espionage]; Resources [Time, Money]; Capabilities [Supply chain access, Vulnerability creation, Knowledge, Exploit creation]",
+        "Attack patterns",
+        "Frameworks: MITRE Adversarial Tactics, Techniques, and Common Knowledge (ATT&CK); Common Attack Pattern Enumeration and Classification (CAPEC); Cyber Kill Chain; Diamond Model of Intrusion Analysis; Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege (STRIDE); Open Worldwide Application Security Project (OWASP)",
+        "Attack surface determination: Architecture reviews; Data flows; Trust boundaries; Code reviews; User factors; Organizational change [Mergers, Acquisitions, Divestitures, Staffing changes]; Enumeration/discovery [Internally and externally facing assets, Third-party connections, Unsanctioned assets/accounts, Cloud services discovery, Public digital presence]",
+        "Methods: Abuse cases; Antipatterns; Attack trees/graphs",
+        "Modeling applicability of threats to the organization/environment: With an existing system in place [Selection of appropriate controls]; Without an existing system in place"
+      ]
+    },
+    {
+      "id": "1.5", "domainId": "1",
+      "text": "Summarize the information security challenges associated with artificial intelligence (AI) adoption.",
+      "details": [
+        "Legal and privacy implications: Potential misuse; Explainable vs. non-explainable models; Organizational policies on the use of AI; Ethical governance",
+        "Threats to the model: Prompt injection; Insecure output handling; Training data poisoning; Model denial of service (DoS); Supply chain vulnerabilities; Model theft; Model inversion",
+        "AI-enabled attacks: Insecure plug-in design; Deepfake [Digital media, Interactivity]; AI pipeline injections; Social engineering; Automated exploit generation",
+        "Risks of AI usage: Overreliance; Sensitive information disclosure [To the model, From the model]; Excessive agency of the AI",
+        "AI-enabled assistants/digital workers: Access/permissions; Guardrails; Data loss prevention (DLP); Disclosure of AI usage"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Given a scenario, analyze requirements to design resilient systems.",
+      "details": [
+        "Component placement and configuration: Firewall; Intrusion prevention system (IPS); Intrusion detection system (IDS); Vulnerability scanner; Virtual private network (VPN); Network access control (NAC); Web application firewall (WAF); Proxy; Reverse proxy; Application programming interface (API) gateway; Taps; Collectors; Content delivery network (CDN)",
+        "Availability and integrity design considerations: Load balancing; Recoverability; Interoperability; Geographical considerations; Vertical vs. horizontal scaling; Persistence vs. non-persistence"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Given a scenario, implement security in the early stages of the systems life cycle and throughout subsequent stages.",
+      "details": [
+        "Security requirements definition: Functional requirements; Non-functional requirements; Security vs. usability trade-off",
+        "Software assurance: Static application security testing (SAST); Dynamic application security testing (DAST); Interactive application security testing (IAST); Runtime application self-protection (RASP); Vulnerability analysis; Software composition analysis (SCA); Software bill of materials (SBoM); Formal methods",
+        "Continuous integration/ continuous deployment (CI/CD): Coding standards and linting; Branch protection; Continuous improvement; Testing activities [Canary, Regression, Integration, Automated test and retest, Unit]",
+        "Supply chain risk management: Software; Hardware",
+        "Hardware assurance: Certification and validation process",
+        "End-of-life (EOL) considerations"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Given a scenario, integrate appropriate controls in the design of a secure architecture.",
+      "details": [
+        "Attack surface management and reduction: Vulnerability management; Hardening; Defense-in-depth; Legacy components within an architecture",
+        "Detection and threat-hunting enablers: Centralized logging; Continuous monitoring; Alerting; Sensor placement",
+        "Information and data security design: Classification models; Data labeling; Tagging strategies",
+        "DLP: At rest; In transit; Data discovery",
+        "Hybrid infrastructures",
+        "Third-party integrations",
+        "Control effectiveness: Assessments; Scanning; Metrics"
+      ]
+    },
+    {
+      "id": "2.4", "domainId": "2",
+      "text": "Given a scenario, apply security concepts to the design of access, authentication, and authorization systems.",
+      "details": [
+        "Provisioning/deprovisioning: Credential issuance; Self-provisioning",
+        "Federation",
+        "Single sign-on (SSO)",
+        "Conditional access",
+        "Identity provider",
+        "Service provider",
+        "Attestations",
+        "Policy decision and enforcement points",
+        "Access control models: Role-based access control; Rule-based access control; Attribute-based access control (ABAC); Mandatory access control (MAC); Discretionary access control (DAC)",
+        "Logging and auditing",
+        "Public key infrastructure (PKI) architecture: Certificate extensions; Certificate types; Online Certificate Status Protocol (OCSP) stapling; Certificate authority/registration authority (CA/RA); Templates; Deployment/integration approach",
+        "Access control systems: Physical; Logical"
+      ]
+    },
+    {
+      "id": "2.5", "domainId": "2",
+      "text": "Given a scenario, securely implement cloud capabilities in an enterprise environment.",
+      "details": [
+        "Cloud access security broker (CASB): API-based; Proxy-based",
+        "Shadow IT detection",
+        "Shared responsibility model",
+        "CI/CD pipeline",
+        "Terraform",
+        "Ansible",
+        "Package monitoring",
+        "Container security",
+        "Container orchestration",
+        "Serverless: Workloads; Functions; Resources",
+        "API security: Authorization; Logging; Rate limiting",
+        "Cloud vs. customer-managed: Encryption keys; Licenses",
+        "Cloud data security considerations: Data exposure; Data leakage; Data remanence; Insecure storage resources",
+        "Cloud control strategies: Proactive; Detective; Preventative",
+        "Customer-to-cloud connectivity",
+        "Cloud service integration",
+        "Cloud service adoption"
+      ]
+    },
+    {
+      "id": "2.6", "domainId": "2",
+      "text": "Given a scenario, integrate Zero Trust concepts into system architecture design.",
+      "details": [
+        "Continuous authorization",
+        "Context-based reauthentication",
+        "Network architecture: Segmentation; Microsegmentation; VPN; Always-on VPN",
+        "API integration and validation",
+        "Asset identification, management, and attestation",
+        "Security boundaries: Data perimeters; Secure zone; System components",
+        "Deperimeterization: Secure access service edge (SASE); Software-defined wide area network (SD-WAN); Software-defined networking",
+        "Defining subject-object relationships"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Given a scenario, troubleshoot common issues with identity and access management (IAM) components in an enterprise environment.",
+      "details": [
+        "Subject access control: User; Process; Device; Service",
+        "Biometrics",
+        "Secrets management: Tokens; Certificates; Passwords; Keys; Rotation; Deletion",
+        "Conditional access: User-to-device binding; Geographic location; Time-based; Configuration",
+        "Attestation",
+        "Cloud IAM access and trust policies",
+        "Logging and monitoring",
+        "Privilege identity management",
+        "Authentication and authorization: Security Assertions Markup Language (SAML); OpenID; Multifactor authentication (MFA); SSO; Kerberos; Simultaneous authentication of equals (SAE); Privileged access management (PAM); Open Authorization (OAuth); Extensible Authentication Protocol (EAP); Identity proofing; Institute for Electrical and Electronics Engineers (IEEE) 802.1X; Federation"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Given a scenario, analyze requirements to enhance the security of endpoints and servers.",
+      "details": [
+        "Application control",
+        "Endpoint detection and response (EDR)",
+        "Event logging and monitoring",
+        "Endpoint privilege management",
+        "Attack surface monitoring and reduction",
+        "Host-based intrusion prevention system (HIPS)/host-based intrusion detection system (HIDS)",
+        "Anti-malware",
+        "SELinux",
+        "Host-based firewall",
+        "Browser isolation",
+        "Configuration management",
+        "Mobile device management (MDM) technologies",
+        "Threat-actor tactics, techniques, and procedures (TTPs): Injections; Privilege escalation; Credential dumping; Unauthorized execution; Lateral movement; Defensive evasion"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Given a scenario, troubleshoot complex network infrastructure security issues.",
+      "details": [
+        "Network misconfigurations: Configuration drift; Routing errors; Switching errors; Insecure routing; VPN/tunnel errors",
+        "IPS/IDS issues: Rule misconfigurations; Lack of rules; False positives/false negatives; Placement",
+        "Observability",
+        "Domain Name System (DNS) security: Domain Name System Security Extensions (DNSSEC); DNS poisoning; Sinkholing; Zone transfers",
+        "Email security: Domain Keys Identified Mail (DKIM); Sender Policy Framework (SPF); Domain-based Message Authentication Reporting & Conformance (DMARC); Secure/Multipurpose Internet Mail Extension (S/MIME)",
+        "Transport Layer Security (TLS) errors",
+        "Cipher mismatch",
+        "PKI issues",
+        "Issues with cryptographic implementations",
+        "DoS/distributed denial of service (DDoS)",
+        "Resource exhaustion",
+        "Network access control list (ACL) issues"
+      ]
+    },
+    {
+      "id": "3.4", "domainId": "3",
+      "text": "Given a scenario, implement hardware security technologies and techniques.",
+      "details": [
+        "Roots of trust: Trusted Platform Module (TPM); Hardware Security Module (HSM); Virtual Trusted Platform Module (vTPM)",
+        "Security coprocessors: Central processing unit (CPU) security extensions; Secure enclave",
+        "Virtual hardware",
+        "Host-based encryption",
+        "Self-encrypting drive (SED)",
+        "Secure Boot",
+        "Measured boot",
+        "Self-healing hardware",
+        "Tamper detection and countermeasures",
+        "Threat-actor TTPs: Firmware tampering; Shimming; Universal Serial Bus (USB)-based attacks; Basic input/output system/Unified Extensible Firmware Interface (BIOS/UEFI); Memory; Electromagnetic interference (EMI); Electromagnetic pulse (EMP)"
+      ]
+    },
+    {
+      "id": "3.5", "domainId": "3",
+      "text": "Given a set of requirements, secure specialized and legacy systems against threats.",
+      "details": [
+        "Operational technology (OT): Supervisory control and data acquisition (SCADA); Industrial control system (ICS); Heating ventilation and air conditioning (HVAC)/environmental",
+        "Internet of Things (IoT)",
+        "System-on-chip (SoC)",
+        "Embedded systems",
+        "Wireless technologies/ radio frequency (RF)",
+        "Security and privacy considerations: Segmentation; Monitoring; Aggregation; Hardening; Data analytics; Environmental; Regulatory; Safety",
+        "Industry-specific challenges: Utilities; Transportation; Healthcare; Manufacturing; Financial; Government/defense",
+        "Characteristics of specialized/ legacy systems: Unable to secure; Obsolete; Unsupported; Highly constrained"
+      ]
+    },
+    {
+      "id": "3.6", "domainId": "3",
+      "text": "Given a scenario, use automation to secure the enterprise.",
+      "details": [
+        "Scripting: PowerShell; Bash; Python",
+        "Cron/scheduled tasks",
+        "Event-based triggers",
+        "Infrastructure as code (IaC)",
+        "Configuration files: Yet Another Markup Language (YAML); Extensible Markup Language (XML); JavaScript Object Notation (JSON); Tom’s Obvious, Minimal Language (TOML)",
+        "Cloud APIs/software development kits (SDKs): Web hooks",
+        "Generative AI: Code assist; Documentation",
+        "Containerization",
+        "Automated patching",
+        "Auto-containment",
+        "Security orchestration, automation, and response (SOAR): Runbooks; Playbooks",
+        "Vulnerability scanning and reporting",
+        "Security Content Automation Protocol (SCAP): Open Vulnerability Assessment Language (OVAL); Extensible Configuration Checklist Description Format (XCCDF); Common Platform Enumeration (CPE); Common vulnerabilities and exposures (CVE); Common Vulnerability Scoring System (CVSS)",
+        "Workflow automation"
+      ]
+    },
+    {
+      "id": "3.7", "domainId": "3",
+      "text": "Explain the importance of advanced cryptographic concepts.",
+      "details": [
+        "Post-quantum cryptography (PQC): Post-quantum vs. Diffie-Hellman and elliptic curve cryptography (ECC); Resistance to quantum computing decryption attack; Emerging implementations",
+        "Key stretching",
+        "Key splitting",
+        "Homomorphic encryption",
+        "Forward secrecy",
+        "Hardware acceleration",
+        "Envelope encryption",
+        "Performance vs. security",
+        "Secure multiparty computation",
+        "Authenticated encryption with associated data (AEAD)",
+        "Mutual authentication"
+      ]
+    },
+    {
+      "id": "3.8", "domainId": "3",
+      "text": "Given a scenario, apply the appropriate cryptographic use case and/or technique.",
+      "details": [
+        "Use cases: Data at rest; Data in transit [Encrypted tunnels]; Data in use/processing; Secure email; Immutable databases/blockchain; Non-repudiation; Privacy applications; Legal/regulatory considerations; Resource considerations; Data sanitization; Data anonymization; Certificate-based authentication; Passwordless authentication; Software provenance; Software/code integrity; Centralized vs. decentralized key management",
+        "Techniques: Tokenization; Code signing; Cryptographic erase/obfuscation; Digital signatures; Obfuscation; Serialization; Hashing; One-time pad; Symmetric cryptography; Asymmetric cryptography; Lightweight cryptography"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Given a scenario, analyze data to enable monitoring and response activities.",
+      "details": [
+        "Security information event management (SIEM): Event parsing; Event duplication; Non-reporting devices; Retention; Event false positives/false negatives",
+        "Aggregate data analysis: Correlation; Audit log reduction; Prioritization; Trends",
+        "Behavior baselines and analytics: Network; Systems; Users; Applications/services",
+        "Incorporating diverse data sources: Third-party reports and logs; Threat intelligence feeds; Vulnerability scans; CVE details; Bounty programs; DLP data; Endpoint logs; Infrastructure device logs; Application logs; Cloud security posture management (CSPM) data",
+        "Alerting: False positives/false negatives; Alert failures; Prioritization factors [Criticality, Impact, Asset type, Residual risk, Data classification]; Malware; Vulnerabilities",
+        "Reporting and metrics: Visualization; Dashboards"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Given a scenario, analyze vulnerabilities and attacks, and recommend solutions to reduce the attack surface.",
+      "details": [
+        "Vulnerabilities and attacks: Injection; Cross-site scripting (XSS); Unsafe memory utilization; Race conditions; Cross-site request forgery; Server-side request forgery; Insecure configuration; Embedded secrets; Outdated/unpatched software and libraries; End-of-life software; Poisoning; Directory service misconfiguration; Overflows; Deprecated functions; Vulnerable third parties; Time of check, time of use (TOCTOU); Deserialization; Weak ciphers; Confused deputy; Implants",
+        "Mitigations: Input validation; Output encoding; Safe functions [Atomic functions, Memory-safe functions, Thread-safe functions]; Security design patterns; Updating/patching [Operating system (OS), Software, Hypervisor, Firmware, System images]; Least privilege; Fail secure/fail safe; Secrets management [Key rotation]; Least function/functionality; Defense-in-depth; Dependency management; Code signing; Encryption; Indexing; Allow listing"
+      ]
+    },
+    {
+      "id": "4.3", "domainId": "4",
+      "text": "Given a scenario, apply threat-hunting and threat intelligence concepts.",
+      "details": [
+        "Internal intelligence sources: Adversary emulation engagements; Internal reconnaissance; Hypothesis-based searches; Honeypots; Honeynets; User behavior analytics (UBA)",
+        "External intelligence sources: Open-source intelligence (OSINT); Dark web monitoring; Information sharing and analysis centers (ISACs); Reliability factors",
+        "Counterintelligence and operational security",
+        "Threat intelligence platforms (TIPs): Third-party vendors",
+        "Indicator of compromise (IoC) sharing: Structured Threat Information eXchange (STIX); Trusted automated exchange of indicator information (TAXII)",
+        "Rule-based languages: Sigma; Yet Another Recursive Acronym (YARA); Rita; Snort",
+        "Indicators of attack: TTPs"
+      ]
+    },
+    {
+      "id": "4.4", "domainId": "4",
+      "text": "Given a scenario, analyze data and artifacts in support of incident response activities.",
+      "details": [
+        "Malware analysis: Detonation; IoC extractions; Sandboxing; Code stylometry [Variant matching, Code similarity, Malware attribution]",
+        "Reverse engineering: Disassembly and decompilation; Binary; Byte code",
+        "Volatile/non-volatile storage analysis",
+        "Network analysis",
+        "Host analysis",
+        "Metadata analysis: Email header; Images; Audio/video; Files/filesystem",
+        "Hardware analysis: Joint test action group (JTAG)",
+        "Data recovery and extraction",
+        "Threat response",
+        "Preparedness exercises",
+        "Timeline reconstruction",
+        "Root cause analysis",
+        "Cloud workload protection platform (CWPP)",
+        "Insider threat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "kind": "degree",
+  "id": "wgu-bsaisec",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, AI Security",
+  "programCode": "BSAISEC",
+  "catalogVersion": "202701",
+  "catalogDate": "2026-09-02",
+  "totalCUs": 130,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSAISEC.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/ai-security-bachelors-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D684",
+      "title": "Introduction to Computer Science",
+      "cus": 4,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D685",
+      "title": "Practical Applications of Prompt",
+      "cus": 2,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "E010",
+      "title": "Foundations of Programming (Python)",
+      "cus": 3,
+      "term": 2,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D325",
+      "title": "Networks",
+      "cus": 4,
+      "term": 2,
+      "area": "IT Fundamentals",
+      "cert": {
+        "name": "CompTIA Network+",
+        "packIds": [
+          "netplus-n10-009"
+        ]
+      }
+    },
+    {
+      "code": "D827",
+      "title": "Fundamentals of Information Security",
+      "cus": 3,
+      "term": 2,
+      "area": "Secure Systems Analysis & Design"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 3,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "E064",
+      "title": "Mathematics for Programmers",
+      "cus": 3,
+      "term": 3,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "D333",
+      "title": "Ethics in Technology",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "E066",
+      "title": "Object Oriented Programming in Python",
+      "cus": 3,
+      "term": 3,
+      "area": "Programming"
+    },
+    {
+      "code": "C957",
+      "title": "Applied Algebra",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "E204",
+      "title": "Introduction to AI Coding Assistants",
+      "cus": 2,
+      "term": 4,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D522",
+      "title": "Python for IT Automation",
+      "cus": 3,
+      "term": 4,
+      "area": "Networking"
+    },
+    {
+      "code": "D329",
+      "title": "Network and Security - Applications",
+      "cus": 4,
+      "term": 4,
+      "area": "Network and Security",
+      "cert": {
+        "name": "CompTIA Security+",
+        "packIds": [
+          "secplus-sy0-801"
+        ]
+      }
+    },
+    {
+      "code": "E074",
+      "title": "Agile for Software Engineering",
+      "cus": 3,
+      "term": 4,
+      "area": "Programming"
+    },
+    {
+      "code": "D265",
+      "title": "Critical Thinking: Reason and Evidence",
+      "cus": 3,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "D281",
+      "title": "Linux Foundations",
+      "cus": 3,
+      "term": 5,
+      "area": "Operating Systems",
+      "cert": {
+        "name": "LPI Linux Essentials"
+      }
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 5,
+      "area": "Data Management"
+    },
+    {
+      "code": "D385",
+      "title": "Software Security and Testing",
+      "cus": 3,
+      "term": 6,
+      "area": "Software"
+    },
+    {
+      "code": "E071",
+      "title": "Applied Discrete Mathematics",
+      "cus": 3,
+      "term": 6,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "C949",
+      "title": "Data Structures and Algorithms I",
+      "cus": 4,
+      "term": 6,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D268",
+      "title": "Introduction to Communication: Connecting with Others",
+      "cus": 3,
+      "term": 6,
+      "area": "General Education"
+    },
+    {
+      "code": "E168",
+      "title": "Data Foundations for AI Security",
+      "cus": 3,
+      "term": 7,
+      "area": "Data Manipulation"
+    },
+    {
+      "code": "E171",
+      "title": "Mathematics for AI Security",
+      "cus": 4,
+      "term": 7,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E170",
+      "title": "Foundations of Artificial Intelligence",
+      "cus": 4,
+      "term": 7,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E176",
+      "title": "AI Governance, Risk, and Ethics",
+      "cus": 4,
+      "term": 7,
+      "area": "Security Policies and Standards"
+    },
+    {
+      "code": "E172",
+      "title": "Cloud AI Systems and Security",
+      "cus": 3,
+      "term": 8,
+      "area": "Web and Cloud Security",
+      "cert": {
+        "name": "AWS Certified AI Practitioner"
+      }
+    },
+    {
+      "code": "E174",
+      "title": "Machine Learning for Security Practitioners",
+      "cus": 3,
+      "term": 8,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E173",
+      "title": "Secure Software Lifecycle Management",
+      "cus": 4,
+      "term": 8,
+      "area": "Secure Systems Analysis & Design",
+      "cert": {
+        "name": "ISC2 Certified Secure Software Lifecycle Professional (CSSLP)"
+      }
+    },
+    {
+      "code": "E175",
+      "title": "Deep Learning for Security",
+      "cus": 3,
+      "term": 8,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "C683",
+      "title": "Natural Science Lab",
+      "cus": 2,
+      "term": 9,
+      "area": "General Education"
+    },
+    {
+      "code": "E177",
+      "title": "AI Systems Threat and Defense",
+      "cus": 4,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E180",
+      "title": "AI Integration and Deployment",
+      "cus": 3,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E212",
+      "title": "ML DevSecOps",
+      "cus": 4,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E178",
+      "title": "Adversarial Learning",
+      "cus": 3,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E179",
+      "title": "Model Selection, Evaluation, and Specification",
+      "cus": 3,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E169",
+      "title": "Enterprise AI Security",
+      "cus": 3,
+      "term": 10,
+      "area": "Artificial Intelligence",
+      "cert": {
+        "name": "CompTIA SecAI+"
+      }
+    },
+    {
+      "code": "E181",
+      "title": "Capstone: AI System Deployment and Security Validation",
+      "cus": 4,
+      "term": 10,
+      "area": "Capstone"
+    }
+  ]
+}

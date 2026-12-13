@@ -1,0 +1,216 @@
+{
+  "id": "sncf-300-710",
+  "name": "CCNP Security: Firewall (SNCF)",
+  "vendor": "Cisco",
+  "level": "professional",
+  "examCode": "300-710",
+  "blueprintVersion": "1.2",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/300-710-SNCF-v1.2.pdf",
+  "retrieved": "2026-12-11",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 40,
+    "renewedBy": [
+      "scor-350-701",
+      "encor-350-401",
+      "sise-300-715",
+      "ssca-300-740"
+    ],
+    "note": "Counted at the Specialist level: earn 40 CE credits, or pass a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Boson ExSim SNCF",
+      "kind": "practice-exam",
+      "url": "https://www.boson.com"
+    },
+    {
+      "name": "CBT Nuggets SNCF",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Deployment",
+      "weight": 30
+    },
+    {
+      "id": "2",
+      "name": "Configuration",
+      "weight": 30
+    },
+    {
+      "id": "3",
+      "name": "Management and Troubleshooting",
+      "weight": 25
+    },
+    {
+      "id": "4",
+      "name": "Integration",
+      "weight": 15
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Implement Secure Firewall modes",
+      "details": [
+        "Routed mode",
+        "Transparent mode"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Implement NGIPS modes",
+      "details": [
+        "Passive",
+        "Inline"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Implement high availability options",
+      "details": [
+        "Port channels",
+        "Failover",
+        "Equal-Cost Multipath (ECMP) routing",
+        "Static route tracking",
+        "Clustering"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Describe virtual appliance on-premises and cloud management"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Configure system settings in Secure Firewall Management Center"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure security policies such as access control, DNS, identity, and network analysis policy in Secure Firewall Management Center"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Configure these features using Secure Firewall Management Center",
+      "details": [
+        "Network discovery",
+        "Application detectors",
+        "Correlation",
+        "Encrypted Visibility Engine"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Configure objects using Secure Firewall Management Center",
+      "details": [
+        "Object management",
+        "Intrusion rules"
+      ]
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Configure devices using Secure Firewall Management Center",
+      "details": [
+        "Device management such as certificates, platform setting, and health policy",
+        "Network settings such as NAT, QoS, and routing",
+        "Secure access such as zero trust network access, and VPN"
+      ]
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Describe Snort within Secure Firewall Threat Defense"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Troubleshoot with Secure Firewall Management Center GUI and device CLI"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Configure dashboards and reporting in Secure Firewall Management Center"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Troubleshoot Firewall Threat Defense using tools:",
+      "details": [
+        "Packet capture procedures",
+        "Packet Tracer",
+        "Firewall engine debug",
+        "System Support Trace"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Analyze risk and standard reports such as events (connection, discovery, intrusion, malware, and unified) and network map"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Describe device management tools",
+      "details": [
+        "Cisco Security Cloud Control Firewall Management (formerly Cloud-delivered Firewall Management Center)",
+        "Secure Firewall Device Manager",
+        "Secure Firewall Management Center"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure Cisco Secure Firewall Malware Defense in Secure Firewall Management Center"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Configure Cisco Secure Endpoint integration with Secure Firewall Management Center"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Implement Threat Intelligence Director for third-party security intelligence feeds"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Describe using Cisco XDR for security investigations"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Describe Secure Firewall Management Center integration using pxGrid"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Describe Rapid Threat Containment (RTC) functionality within Secure Firewall Management Center"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Describe Cisco Security Analytics and Logging"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Describe Splunk integration and AI-driven threat intelligence"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "aruba-switching-pro-hpe7-a08",
+  "name": "HPE Aruba Networking Certified Professional - Switching",
+  "vendor": "HPE Aruba Networking",
+  "level": "professional",
+  "examCode": "HPE7-A08",
+  "blueprintVersion": "2024.10",
+  "scoreScale": 100,
+  "passingScore": 65,
+  "officialUrl": "https://certification-learning.hpe.com/tr/datacard/exam/HPE7-A08",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "note": "Pass the current exam before it expires.",
+    "policyUrl": "https://certification-learning.hpe.com/tr/technical-certifications/keep-current",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HPE Aruba Networking training: Implementing AOS-CX Switching, Rev. 24.31",
+      "kind": "course",
+      "url": "https://certification-learning.hpe.com/tr/TrainingCalendar?excludePartners=false&CourseId=0001208243"
+    },
+    {
+      "name": "HPE Press study guide: HPE Aruba Networking Certified Professional - Switching Study Guide",
+      "kind": "book",
+      "url": "https://hpepress.hpe.com/product/HPE+Aruba+Networking+Certified+Professional+-+Switching+Official+Certification+Study+Guide+HPE7-A08-Hardcover-20195"
+    },
+    {
+      "name": "HPE Press practice tests",
+      "kind": "practice-exam",
+      "url": "https://hpepress.hpe.com/catalog/Practice+Tests-169"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Create the implementation plan for the wired network solution.",
+      "weight": 18
+    },
+    {
+      "id": "2",
+      "name": "Install and configure the wired network solution.",
+      "weight": 33
+    },
+    {
+      "id": "3",
+      "name": "Troubleshoot the wired network solution.",
+      "weight": 27
+    },
+    {
+      "id": "4",
+      "name": "Manage, maintain, optimize, and monitor the wired network solution.",
+      "weight": 22
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe the HPE switching portfolio and how each product can be used to solve various customer needs."
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Given a design and/or customer requirements scenario, determine an appropriate implementation plan."
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Provision HPE Aruba Networking switches in HPE Aruba Networking Central."
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure HPE Aruba Networking switches directly via CLI"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Given an implementation plan, explain how to configure the switches physically."
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Given the implementation plan, explain how to configure Layer 2 technologies."
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Given an implementation plan, explain how to configure and validate Layer 3 interfaces, services, routing protocols, and overlays."
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Explain multicast features and configuration concepts."
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Explain HPE Aruba Networking Switch security features and configuration concepts."
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Explain QoS HPE Aruba Networking Switch features and configuration concepts."
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Explain HPE Aruba Networking solutions integration and configuration concepts."
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Given a scenario, identify a network failure (IP mismatch, VLAN mismatch, hardware configuration or failure, port configuration)."
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Determine remediation plan."
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Given a scenario, determine the cause of the performance problem (QoS issue, Configuration issue hardware and Software, end node)."
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Given a scenario, determine a strategy to implement configuration management (maintenance, auditing, backup, archiving.)"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Interpret data that represents the operational state of a network and determine the appropriate action."
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Audit and configure HPE Aruba Networking switches programmatically."
+    }
+  ]
+}

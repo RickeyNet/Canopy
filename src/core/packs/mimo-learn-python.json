@@ -1,0 +1,97 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-python",
+  "name": "Mimo: Learn Python",
+  "platform": "Mimo",
+  "skills": [
+    "python"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Python Basics"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Types & Comparisons"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Conditional Statements"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Loops"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Lists"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "List Operations"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "String Operations"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Tuples, Dictionaries, & Sets"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "List Comprehensions"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Classes"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Object-Oriented Programming"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Modules"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Errors & Exceptions"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo Learn Python",
+      "kind": "course",
+      "url": "https://mimo.org/courses/learn-python"
+    }
+  ]
+}

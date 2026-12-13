@@ -1,0 +1,20 @@
+{
+  "kind": "course",
+  "id": "test-course",
+  "name": "Test Course: Learn Testing",
+  "platform": "Custom",
+  "skills": ["python"],
+  "officialUrl": "",
+  "retrieved": "2026-12-12",
+  "domains": [
+    { "id": "1", "name": "Basics", "weight": 50 },
+    { "id": "2", "name": "Going further", "weight": 50 }
+  ],
+  "subtopics": [
+    { "id": "c1", "domainId": "1", "text": "Hello, tests" },
+    { "id": "c2", "domainId": "1", "text": "Assertions" },
+    { "id": "c3", "domainId": "1", "text": "Fixtures" },
+    { "id": "c4", "domainId": "2", "text": "Mocks" },
+    { "id": "c5", "domainId": "2", "text": "Coverage" }
+  ]
+}

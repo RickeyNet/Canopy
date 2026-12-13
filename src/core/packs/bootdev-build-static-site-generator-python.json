@@ -1,0 +1,57 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-static-site-generator-python",
+  "name": "boot.dev: Build a Static Site Generator in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 10
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-static-site-generator-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Static Site Generator in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Static Sites"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Nodes"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Inline"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Blocks"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Website"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Static Site Generator in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-static-site-generator-python"
+    }
+  ]
+}

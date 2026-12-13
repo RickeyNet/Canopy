@@ -1,0 +1,52 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-ai-agent-python",
+  "name": "boot.dev: Build an AI Agent in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 8
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-ai-agent-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build an AI Agent in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "LLMs"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Function Calling"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Agents"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build an AI Agent in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-ai-agent-python"
+    }
+  ]
+}

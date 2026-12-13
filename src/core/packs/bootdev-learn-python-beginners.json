@@ -1,0 +1,107 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-python-beginners",
+  "name": "boot.dev: Learn Python for Beginners",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 1
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-python-beginners",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Python for Beginners",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Introduction"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Variables"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Scope"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Testing and Debugging"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Computing"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Comparisons"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Loops"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Lists"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Dictionaries"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Sets"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Errors"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Type Hints"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Practice"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Quiz"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Python for Beginners",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-python-beginners"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "id": "aws-clf-c02",
+  "name": "AWS Certified Cloud Practitioner",
+  "vendor": "AWS",
+  "level": "foundational",
+  "examCode": "CLF-C02",
+  "blueprintVersion": "1.0",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://d1.awsstatic.com/training-and-certification/docs-cloud-practitioner/AWS-Certified-Cloud-Practitioner_Exam-Guide.pdf",
+  "retrieved": "2026-12-11",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aws-saa-c03"
+    ],
+    "renewedByHigher": true,
+    "note": "Pass the latest version of this exam, any Associate or Professional exam, or AWS Cloud Quest: Recertify Cloud Practitioner.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo Cloud Practitioner practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill Cloud Practitioner",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder Cloud Practitioner",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Cloud Concepts",
+      "weight": 24
+    },
+    {
+      "id": "2",
+      "name": "Security and Compliance",
+      "weight": 30
+    },
+    {
+      "id": "3",
+      "name": "Cloud Technology and Services",
+      "weight": 34
+    },
+    {
+      "id": "4",
+      "name": "Billing, Pricing, and Support",
+      "weight": 12
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Define the benefits of the AWS Cloud.",
+      "details": [
+        "Knowledge of: Value proposition of the AWS Cloud",
+        "Skills in: Understanding the economies of scale (for example, cost savings)",
+        "Skills in: Understanding the benefits of global infrastructure (for example, speed of deployment, global reach)",
+        "Skills in: Understanding the advantages of high availability, elasticity, and agility"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Identify design principles of the AWS Cloud.",
+      "details": [
+        "Knowledge of: AWS Well-Architected Framework",
+        "Skills in: Understanding the pillars of the Well-Architected Framework (for example, operational excellence, security, reliability, performance efficiency, cost optimization, sustainability)",
+        "Skills in: Identifying differences between the pillars of the Well-Architected Framework"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Understand the benefits of and strategies for migration to the AWS Cloud.",
+      "details": [
+        "Knowledge of: Cloud adoption strategies",
+        "Knowledge of: Resources to support the cloud migration journey",
+        "Skills in: Understanding the benefits of the AWS Cloud Adoption Framework (AWS CAF) (for example, reduced business risk; improved environmental, social, and governance (ESG) performance; increased revenue; increased operational efficiency)",
+        "Skills in: Identifying appropriate migration strategies (for example, database replication, use of AWS Snowball)"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Understand concepts of cloud economics.",
+      "details": [
+        "Knowledge of: Aspects of cloud economics",
+        "Knowledge of: Cost savings of moving to the cloud",
+        "Skills in: Understanding the role of fixed costs compared with variable costs",
+        "Skills in: Understanding costs that are associated with on-premises environments",
+        "Skills in: Understanding the differences between licensing strategies (for example, Bring Your Own License [BYOL] model compared with included licenses)",
+        "Skills in: Understanding the concept of rightsizing",
+        "Skills in: Identifying benefits of automation (for example, provisioning and configuration management with AWS CloudFormation)",
+        "Skills in: Identifying managed AWS services (for example, Amazon RDS, Amazon Elastic Container Service [Amazon ECS], Amazon Elastic Kubernetes Service [Amazon EKS], Amazon DynamoDB)"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Understand the AWS shared responsibility model.",
+      "details": [
+        "Knowledge of: AWS shared responsibility model",
+        "Skills in: Recognizing the components of the AWS shared responsibility model",
+        "Skills in: Describing the customer's responsibilities on AWS",
+        "Skills in: Describing AWS responsibilities",
+        "Skills in: Describing responsibilities that the customer and AWS share",
+        "Skills in: Describing how AWS responsibilities and customer responsibilities can shift, depending on the service used (for example, Amazon RDS, AWS Lambda, Amazon EC2)"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Understand AWS Cloud security, governance, and compliance concepts.",
+      "details": [
+        "Knowledge of: AWS compliance and governance concepts",
+        "Knowledge of: Benefits of cloud security (for example, encryption)",
+        "Knowledge of: Where to capture and locate logs that are associated with cloud security",
+        "Skills in: Identifying where to find AWS compliance information (for example, AWS Artifact)",
+        "Skills in: Understanding compliance needs among geographic locations or industries (for example, AWS Compliance)",
+        "Skills in: Describing how customers secure resources on AWS (for example, Amazon Inspector, AWS Security Hub, Amazon GuardDuty, AWS Shield)",
+        "Skills in: Identifying different encryption options (for example, encryption in transit, encryption at rest)",
+        "Skills in: Recognizing services that aid in governance and compliance (for example, monitoring with Amazon CloudWatch; auditing with AWS CloudTrail, AWS Audit Manager, and AWS Config; reporting with access reports)",
+        "Skills in: Recognizing compliance requirements that vary among AWS services"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Identify AWS access management capabilities.",
+      "details": [
+        "Knowledge of: Identity and access management (for example, AWS Identity and Access Management [IAM])",
+        "Knowledge of: Importance of protecting the AWS root user account",
+        "Knowledge of: Principle of least privilege",
+        "Knowledge of: AWS IAM Identity Center (AWS Single Sign-On)",
+        "Skills in: Understanding access keys, password policies, and credential storage (for example, AWS Secrets Manager, AWS Systems Manager)",
+        "Skills in: Identifying authentication methods in AWS (for example, multi-factor authentication [MFA], IAM Identity Center, cross-account IAM roles)",
+        "Skills in: Defining groups, users, custom policies, and managed policies in compliance with the principle of least privilege",
+        "Skills in: Identifying tasks that only the account root user can perform",
+        "Skills in: Understanding which methods can achieve root user protection",
+        "Skills in: Understanding the types of identity management (for example, federated)"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Identify components and resources for security.",
+      "details": [
+        "Knowledge of: Security capabilities that AWS provides",
+        "Knowledge of: Security-related documentation that AWS provides",
+        "Skills in: Describing AWS security features and services (for example, security groups, network ACLs, AWS WAF)",
+        "Skills in: Understanding that third-party security products are available from AWS Marketplace",
+        "Skills in: Identifying where AWS security information is available (for example, AWS Knowledge Center, AWS Security Center, AWS Security Blog)",
+        "Skills in: Understanding the use of AWS services for identifying security issues (for example, AWS Trusted Advisor)"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Define methods of deploying and operating in the AWS Cloud.",
+      "details": [
+        "Knowledge of: Different ways of provisioning and operating in the AWS Cloud",
+        "Knowledge of: Different ways to access AWS services",
+        "Knowledge of: Types of cloud deployment models",
+        "Knowledge of: Connectivity options",
+        "Skills in: Deciding between options such as programmatic access (for example, APIs, SDKs, CLI), the AWS Management Console, and infrastructure as code (IaC)",
+        "Skills in: Evaluating requirements to determine whether to use one-time operations or repeatable processes",
+        "Skills in: Identifying different deployment models (for example, cloud, hybrid, on-premises)",
+        "Skills in: Identifying connectivity options (for example, AWS VPN, AWS Direct Connect, public internet)"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Define the AWS global infrastructure.",
+      "details": [
+        "Knowledge of: AWS Regions, Availability Zones, and edge locations",
+        "Knowledge of: High availability",
+        "Knowledge of: Use of multiple Regions",
+        "Knowledge of: Benefits of edge locations",
+        "Knowledge of: AWS Wavelength Zones and AWS Local Zones",
+        "Skills in: Describing relationships among Regions, Availability Zones, and edge locations",
+        "Skills in: Describing how to achieve high availability by using multiple Availability Zones",
+        "Skills in: Recognizing that Availability Zones do not share single points of failure",
+        "Skills in: Describing when to use multiple Regions (for example, disaster recovery, business continuity, low latency for end users, data sovereignty)",
+        "Skills in: Describing at a high level the benefits of edge locations (for example, Amazon CloudFront, AWS Global Accelerator)"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Identify AWS compute services.",
+      "details": [
+        "Knowledge of: AWS compute services",
+        "Skills in: Recognizing the appropriate use of different EC2 instance types (for example, compute optimized, storage optimized)",
+        "Skills in: Recognizing the appropriate use of different container options (for example, Amazon ECS, Amazon EKS)",
+        "Skills in: Recognizing the appropriate use of different serverless compute options (for example, AWS Fargate, Lambda)",
+        "Skills in: Recognizing that auto scaling provides elasticity",
+        "Skills in: Identifying the purposes of load balancers"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Identify AWS database services.",
+      "details": [
+        "Knowledge of: AWS database services",
+        "Knowledge of: Database migration",
+        "Skills in: Deciding when to use EC2 hosted databases or AWS managed databases",
+        "Skills in: Identifying relational databases (for example, Amazon RDS, Amazon Aurora)",
+        "Skills in: Identifying NoSQL databases (for example, DynamoDB)",
+        "Skills in: Identifying memory-based databases",
+        "Skills in: Identifying database migration tools (for example AWS Database Migration Service [AWS DMS], AWS Schema Conversion Tool [AWS SCT])"
+      ]
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Identify AWS network services.",
+      "details": [
+        "Knowledge of: AWS network services",
+        "Skills in: Identifying the components of a VPC (for example, subnets, gateways)",
+        "Skills in: Understanding security in a VPC (for example, network ACLs, security groups)",
+        "Skills in: Understanding the purpose of Amazon Route 53",
+        "Skills in: Identifying edge services (for example, CloudFront, Global Accelerator)",
+        "Skills in: Identifying network connectivity options to AWS (for example AWS VPN, Direct Connect)"
+      ]
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Identify AWS storage services.",
+      "details": [
+        "Knowledge of: AWS storage services",
+        "Skills in: Identifying the uses for object storage",
+        "Skills in: Recognizing the differences in Amazon S3 storage classes",
+        "Skills in: Identifying block storage solutions (for example, Amazon Elastic Block Store [Amazon EBS], instance store)",
+        "Skills in: Identifying file services (for example, Amazon Elastic File System [Amazon EFS], Amazon FSx)",
+        "Skills in: Identifying cached file systems (for example, AWS Storage Gateway)",
+        "Skills in: Understanding use cases for lifecycle policies",
+        "Skills in: Understanding use cases for AWS Backup"
+      ]
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Identify AWS artificial intelligence and machine learning (AI/ML) services and analytics services.",
+      "details": [
+        "Knowledge of: AWS AI/ML services",
+        "Knowledge of: AWS analytics services",
+        "Skills in: Understanding the different AI/ML services and the tasks that they accomplish (for example, Amazon SageMaker, Amazon Lex, Amazon Kendra)",
+        "Skills in: Identifying the services for data analytics (for example, Amazon Athena, Amazon Kinesis, AWS Glue, Amazon QuickSight)"
+      ]
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Identify services from other in-scope AWS service categories.",
+      "details": [
+        "Knowledge of: Application integration services of Amazon EventBridge, Amazon Simple Notification Service (Amazon SNS), and Amazon Simple Queue Service (Amazon SQS)",
+        "Knowledge of: Business application services of Amazon Connect and Amazon Simple Email Service (Amazon SES)",
+        "Knowledge of: Customer engagement services of AWS Activate for Startups, AWS IQ, AWS Managed Services (AMS), and AWS Support",
+        "Knowledge of: Developer tool services and capabilities of AWS AppConfig, AWS Cloud9, AWS CloudShell, AWS CodeArtifact, AWS CodeBuild, AWS CodeCommit, AWS CodeDeploy, AWS CodePipeline, AWS CodeStar, and AWS X-Ray",
+        "Knowledge of: End-user computing services of Amazon AppStream 2.0, Amazon WorkSpaces, and Amazon WorkSpaces Web",
+        "Knowledge of: Frontend web and mobile services of AWS Amplify and AWS AppSync",
+        "Knowledge of: IoT services of AWS IoT Core and AWS IoT Greengrass",
+        "Skills in: Choosing the appropriate service to deliver messages and to send alerts and notifications",
+        "Skills in: Choosing the appropriate service to meet business application needs",
+        "Skills in: Choosing the appropriate service for AWS customer support",
+        "Skills in: Choosing the appropriate option for business support assistance",
+        "Skills in: Identifying the tools to develop, deploy, and troubleshoot applications",
+        "Skills in: Identifying the services that can present the output of virtual machines (VMs) on end-user machines",
+        "Skills in: Identifying the services that can create and deploy frontend and mobile services",
+        "Skills in: Identifying the services that manage IoT devices"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Compare AWS pricing models.",
+      "details": [
+        "Knowledge of: Compute purchasing options (for example, On-Demand Instances, Reserved Instances, Spot Instances, Savings Plans, Dedicated Hosts, Dedicated Instances, Capacity Reservations)",
+        "Knowledge of: Data transfer charges",
+        "Knowledge of: Storage options and tiers",
+        "Skills in: Identifying and comparing when to use various compute purchasing options",
+        "Skills in: Describing Reserved Instance flexibility",
+        "Skills in: Describing Reserved Instance behavior in AWS Organizations",
+        "Skills in: Understanding incoming data transfer costs and outgoing data transfer costs (for example, from one Region to another Region, within the same Region)",
+        "Skills in: Understanding different pricing options for various storage options and tiers"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Understand resources for billing, budget, and cost management.",
+      "details": [
+        "Knowledge of: Billing support and information",
+        "Knowledge of: Pricing information for AWS services",
+        "Knowledge of: AWS Organizations",
+        "Knowledge of: AWS cost allocation tags",
+        "Skills in: Understanding the appropriate uses and capabilities of AWS Budgets, AWS Cost Explorer, and AWS Billing Conductor",
+        "Skills in: Understanding the appropriate uses and capabilities of AWS Pricing Calculator",
+        "Skills in: Understanding AWS Organizations consolidated billing and allocation of costs",
+        "Skills in: Understanding various types of cost allocation tags and their relation to billing reports (for example, AWS Cost and Usage Report)"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Identify AWS technical resources and AWS Support options.",
+      "details": [
+        "Knowledge of: Resources and documentation available on official AWS websites",
+        "Knowledge of: AWS Support plans",
+        "Knowledge of: Role of the AWS Partner Network, including independent software vendors and system integrators",
+        "Knowledge of: AWS Support Center",
+        "Skills in: Locating AWS whitepapers, blogs, and documentation on official AWS websites",
+        "Skills in: Identifying and locating AWS technical resources (for example AWS Prescriptive Guidance, AWS Knowledge Center, AWS re:Post)",
+        "Skills in: Identifying AWS Support options for AWS customers (for example, customer service and communities, AWS Developer Support, AWS Business Support, AWS Enterprise On-Ramp Support, AWS Enterprise Support)",
+        "Skills in: Identifying the role of Trusted Advisor, AWS Health Dashboard, and the AWS Health API to help manage and monitor environments for cost optimization",
+        "Skills in: Identifying the role of the AWS Trust and Safety team to report abuse of AWS resources",
+        "Skills in: Understanding the role of AWS Partners (for example AWS Marketplace, independent software vendors, system integrators)",
+        "Skills in: Identifying the benefits of being an AWS Partner (for example, partner training and certification, partner events, partner volume discounts)",
+        "Skills in: Identifying the key services that AWS Marketplace offers (for example, cost management, governance and entitlement)",
+        "Skills in: Identifying technical assistance options available at AWS (for example, AWS Professional Services, AWS Solutions Architects)"
+      ]
+    }
+  ]
+}

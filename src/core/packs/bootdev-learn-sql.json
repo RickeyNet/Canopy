@@ -1,0 +1,87 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-sql",
+  "name": "boot.dev: Learn SQL",
+  "platform": "boot.dev",
+  "skills": [
+    "sql"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 15
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-sql",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn SQL",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Introduction"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Tables"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Constraints"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "CRUD"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Basic Queries"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Structuring"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Aggregations"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Subqueries"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Normalization"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Joins"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Performance"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn SQL",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-sql"
+    }
+  ]
+}

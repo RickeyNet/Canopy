@@ -1,0 +1,324 @@
+{
+  "id": "netplus-n10-009",
+  "name": "CompTIA Network+",
+  "vendor": "CompTIA",
+  "level": "foundational",
+  "examCode": "N10-009",
+  "blueprintVersion": "9",
+  "scoreScale": 900,
+  "passingScore": 720,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/35a7403ab73211ef9dcda6f347fbf652",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 30,
+    "renewedBy": [
+      "secplus-sy0-801",
+      "cysa-cs0-004",
+      "pentest-pt0-003",
+      "securityx-cas-005",
+      "serverplus-sk0-005"
+    ],
+    "note": "Earn 30 CEUs in the three years, earn a CompTIA cert that fully renews it, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer Network+", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion Network+ practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "Networking Concepts", "weight": 23},
+    {"id": "2", "name": "Network Implementation", "weight": 20},
+    {"id": "3", "name": "Network Operations", "weight": 19},
+    {"id": "4", "name": "Network Security", "weight": 14},
+    {"id": "5", "name": "Network Troubleshooting", "weight": 24}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Explain concepts related to the Open Systems Interconnection (OSI) reference model.",
+      "details": [
+        "Layer 1 - Physical",
+        "Layer 2 - Data link",
+        "Layer 3 - Network",
+        "Layer 4 - Transport",
+        "Layer 5 - Session",
+        "Layer 6 - Presentation",
+        "Layer 7 - Application"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Compare and contrast networking appliances, applications, and functions.",
+      "details": [
+        "Physical and virtual appliances: Router; Switch; Firewall; Intrusion detection system (IDS)/intrusion prevention system (IPS); Load balancer; Proxy; Network-attached storage (NAS); Storage area network (SAN); Wireless [Access point (AP), Controller]",
+        "Applications: Content delivery network (CDN)",
+        "Functions: Virtual private network (VPN); Quality of service (QoS); Time to live (TTL)"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Summarize cloud concepts and connectivity options.",
+      "details": [
+        "Network functions virtualization (NFV)",
+        "Virtual private cloud (VPC)",
+        "Network security groups",
+        "Network security lists",
+        "Cloud gateways: Internet gateway; Network address translation (NAT) gateway",
+        "Cloud connectivity options: VPN; Direct Connect",
+        "Deployment models: Public; Private; Hybrid",
+        "Service models: Software as a service (SaaS); Infrastructure as a service (IaaS); Platform as a service (PaaS)",
+        "Scalability",
+        "Elasticity",
+        "Multitenancy"
+      ]
+    },
+    {
+      "id": "1.4", "domainId": "1",
+      "text": "Explain common networking ports, protocols, services, and traffic types.",
+      "details": [
+        "Protocols/Ports: File Transfer Protocol (FTP) – 20/21; Secure File Transfer Protocol (SFTP) – 22; Secure Shell (SSH) – 22; Telnet – 23; Simple Mail Transfer Protocol (SMTP) – 25; Domain Name System (DNS) – 53; Dynamic Host Configuration Protocol (DHCP) – 67/68; Trivial File Transfer Protocol (TFTP) – 69; Hypertext Transfer Protocol (HTTP) – 80; Network Time Protocol (NTP) – 123; Simple Network Management Protocol (SNMP) – 161/162; Lightweight Directory Access Protocol (LDAP) – 389; Hypertext Transfer Protocol Secure (HTTPS) – 443; Server Message Block (SMB) – 445; Syslog – 514; Simple Mail Transfer Protocol Secure (SMTPS) – 587; Lightweight Directory Access Protocol over SSL (LDAPS) – 636; Structured Query Language (SQL) Server – 1433; Remote Desktop Protocol (RDP) – 3389; Session Initiation Protocol (SIP) – 5060/5061",
+        "Internet Protocol (IP) types: Internet Control Message Protocol (ICMP); Transmission Control Protocol (TCP); User Datagram Protocol (UDP); Generic Routing Encapsulation (GRE); Internet Protocol Security (IPSec) [Authentication Header (AH), Encapsulating Security Payload (ESP), Internet Key Exchange (IKE)]",
+        "Traffic types: Unicast; Multicast; Anycast; Broadcast"
+      ]
+    },
+    {
+      "id": "1.5", "domainId": "1",
+      "text": "Compare and contrast transmission media and transceivers.",
+      "details": [
+        "Wireless: 802.11 standards; Cellular; Satellite",
+        "Wired: 802.3 standards; Single-mode vs. multimode fiber; Direct attach copper (DAC) cable [Twinaxial cable]; Coaxial cable; Cable speeds; Plenum vs. non-plenum cable",
+        "Transceivers: Protocol [Ethernet, Fibre Channel (FC)]; Form factors [Small form-factor pluggable (SFP), Quad small form-factor pluggable (QSFP)]",
+        "Connector types: Subscriber connector (SC); Local connector (LC); Straight tip (ST); Multi-fiber push on (MPO); RJ11; RJ45; F-type; Bayonet Neill–Concelman (BNC)"
+      ]
+    },
+    {
+      "id": "1.6", "domainId": "1",
+      "text": "Compare and contrast network topologies, architectures, and types.",
+      "details": [
+        "Mesh",
+        "Hybrid",
+        "Star/hub and spoke",
+        "Spine and leaf",
+        "Point to point",
+        "Three-tier hierarchical model: Core; Distribution; Access",
+        "Collapsed core",
+        "Traffic flows: North-south; East-west"
+      ]
+    },
+    {
+      "id": "1.7", "domainId": "1",
+      "text": "Given a scenario, use appropriate IPv4 network addressing.",
+      "details": [
+        "Public vs. private: Automatic Private IP Addressing (APIPA); RFC1918; Loopback/localhost",
+        "Subnetting: Variable Length Subnet Mask (VLSM); Classless Inter-domain Routing (CIDR)",
+        "IPv4 address classes: Class A; Class B; Class C; Class D; Class E"
+      ]
+    },
+    {
+      "id": "1.8", "domainId": "1",
+      "text": "Summarize evolving use cases for modern network environments.",
+      "details": [
+        "Software-defined network (SDN) and software-defined wide area network (SD-WAN): Application aware; Zero-touch provisioning; Transport agnostic; Central policy management",
+        "Virtual Extensible Local Area Network (VXLAN): Data center interconnect (DCI); Layer 2 encapsulation",
+        "Zero trust architecture (ZTA): Policy-based authentication; Authorization; Least privilege access",
+        "Secure Access Secure Edge (SASE)/Security Service Edge (SSE)",
+        "Infrastructure as code (IaC): Automation [Playbooks/templates/reusable tasks, Configuration drift/compliance, Upgrades, Dynamic inventories]; Source control [Version control, Central repository, Conflict identification, Branching]",
+        "IPv6 addressing: Mitigating address exhaustion; Compatibility requirements [Tunneling, Dual stack, NAT64]"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Explain characteristics of routing technologies.",
+      "details": [
+        "Static routing",
+        "Dynamic routing: Border Gateway Protocol (BGP); Enhanced Interior Gateway Routing Protocol (EIGRP); Open Shortest Path First (OSPF)",
+        "Route selection: Administrative distance; Prefix length; Metric",
+        "Address translation: NAT; Port address translation (PAT)",
+        "First Hop Redundancy Protocol (FHRP)",
+        "Virtual IP (VIP)",
+        "Subinterfaces"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Given a scenario, configure switching technologies and features.",
+      "details": [
+        "Virtual Local Area Network (VLAN): VLAN database; Switch virtual interface (SVI)",
+        "Interface configuration: Native VLAN; Voice VLAN; 802.1Q tagging; Link aggregation; Speed; Duplex",
+        "Spanning tree",
+        "Maximum transmission unit (MTU): Jumbo frames"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Given a scenario, select and configure wireless devices and technologies.",
+      "details": [
+        "Channels: Channel width; Non-overlapping channels; Regulatory impacts [802.11h]",
+        "Frequency options: 2.4GHz; 5GHz; 6GHz; Band steering",
+        "Service set identifier (SSID): Basic service set identifier (BSSID); Extended service set identifier (ESSID)",
+        "Network types: Mesh networks; Ad hoc; Point to point; Infrastructure",
+        "Encryption: Wi-Fi Protected Access 2 (WPA2); WPA3",
+        "Guest networks: Captive portals",
+        "Authentication: Pre-shared key (PSK) vs. Enterprise",
+        "Antennas: Omnidirectional vs. directional",
+        "Autonomous vs. lightweight AP"
+      ]
+    },
+    {
+      "id": "2.4", "domainId": "2",
+      "text": "Explain important factors of physical installations.",
+      "details": [
+        "Important installation implications: Locations [Intermediate distribution frame (IDF), Main distribution frame (MDF)]; Rack size; Port-side exhaust/intake; Cabling [Patch panel, Fiber distribution panel]; Lockable",
+        "Power: Uninterruptible power supply (UPS); Power distribution unit (PDU); Power load; Voltage",
+        "Environmental factors: Humidity; Fire suppression; Temperature"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Explain the purpose of organizational processes and procedures.",
+      "details": [
+        "Documentation: Physical vs. logical diagrams; Rack diagrams; Cable maps and diagrams; Network diagrams [Layer 1, Layer 2, Layer 3]; Asset inventory [Hardware, Software, Licensing, Warranty support]; IP address management (IPAM); Service-level agreement (SLA); Wireless survey/heat map",
+        "Life-cycle management: End-of-life (EOL); End-of-support (EOS); Software management [Patches and bug fixes, Operating system (OS), Firmware]; Decommissioning",
+        "Change management: Request process tracking/service request",
+        "Configuration management: Production configuration; Backup configuration; Baseline/golden configuration"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Given a scenario, use network monitoring technologies.",
+      "details": [
+        "Methods: SNMP [Traps [Management information base (MIB), Versions [v2c, v3]], Community strings, Authentication]; Flow data; Packet capture; Baseline metrics [Anomaly alerting/notification]; Log aggregation [Syslog collector, Security information and event management (SIEM)]; Application programming interface (API) integration; Port mirroring",
+        "Solutions: Network discovery [Ad hoc, Scheduled]; Traffic analysis; Performance monitoring; Availability monitoring; Configuration monitoring"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Explain disaster recovery (DR) concepts.",
+      "details": [
+        "DR metrics: Recovery point objective (RPO); Recovery time objective (RTO); Mean time to repair (MTTR); Mean time between failures (MTBF)",
+        "DR sites: Cold site; Warm site; Hot site",
+        "High-availability approaches: Active-active; Active-passive",
+        "Testing: Tabletop exercises; Validation tests"
+      ]
+    },
+    {
+      "id": "3.4", "domainId": "3",
+      "text": "Given a scenario, implement IPv4 and IPv6 network services.",
+      "details": [
+        "Dynamic addressing: DHCP [Reservations, Scope, Lease time, Options, Relay/IP helper, Exclusions]; Stateless address autoconfiguration (SLAAC)",
+        "Name resolution: DNS [Domain Name System Security Extensions (DNSSEC), DNS over HTTPS (DoH) and DNS over TLS (DoT), Record types [Address (A), AAAA, Canonical name (CNAME), Mail exchange (MX), Text (TXT), Nameserver (NS), Pointer (PTR)], Zone types [Forward, Reverse], Authoritative vs. non-authoritative, Primary vs. secondary, Recursive]; Hosts file",
+        "Time protocols: NTP; Precision Time Protocol (PTP); Network Time Security (NTS)"
+      ]
+    },
+    {
+      "id": "3.5", "domainId": "3",
+      "text": "Compare and contrast network access and management methods.",
+      "details": [
+        "Site-to-site VPN",
+        "Client-to-site VPN: Clientless; Split tunnel vs. full tunnel",
+        "Connection methods: SSH; Graphical user interface (GUI); API; Console",
+        "Jump box/host",
+        "In-band vs. out-of-band management"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Explain the importance of basic network security concepts.",
+      "details": [
+        "Logical security: Encryption [Data in transit, Data at rest]; Certificates [Public key infrastructure (PKI), Self-signed]; Identity and access management (IAM) [Authentication [Multifactor authentication (MFA), Single sign-on (SSO), Remote Authentication Dial-in User Service (RADIUS), LDAP, Security Assertion Markup Language (SAML), Terminal Access Controller Access Control System Plus (TACACS+), Time-based authentication], Authorization [Least privilege, Role-based access control]]; Geofencing",
+        "Physical security: Camera; Locks",
+        "Deception technologies: Honeypot; Honeynet",
+        "Common security terminology: Risk; Vulnerability; Exploit; Threat; Confidentiality, Integrity, and Availability (CIA) triad",
+        "Audits and regulatory compliance: Data locality; Payment Card Industry Data Security Standards (PCI DSS); General Data Protection Regulation (GDPR)",
+        "Network segmentation enforcement: Internet of Things (IoT) and Industrial Internet of Things (IIoT); Supervisory control and data acquisition (SCADA), industrial control System (ICS), operational technology (OT); Guest; Bring your own device (BYOD)"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Summarize various types of attacks and their impact to the network.",
+      "details": [
+        "Denial-of-service (DoS)/distributed denial-of-service (DDoS)",
+        "VLAN hopping",
+        "Media Access Control (MAC) flooding",
+        "Address Resolution Protocol (ARP) poisoning",
+        "ARP spoofing",
+        "DNS poisoning",
+        "DNS spoofing",
+        "Rogue devices and services: DHCP; AP",
+        "Evil twin",
+        "On-path attack",
+        "Social engineering: Phishing; Dumpster diving; Shoulder surfing; Tailgating",
+        "Malware"
+      ]
+    },
+    {
+      "id": "4.3", "domainId": "4",
+      "text": "Given a scenario, apply network security features, defense techniques, and solutions.",
+      "details": [
+        "Device hardening: Disable unused ports and services; Change default passwords",
+        "Network access control (NAC): Port security; 802.1X; MAC filtering",
+        "Key management",
+        "Security rules: Access control list (ACL); Uniform Resource Locator (URL) filtering; Content filtering",
+        "Zones: Trusted vs. untrusted; Screened subnet"
+      ]
+    },
+    {
+      "id": "5.1", "domainId": "5",
+      "text": "Explain the troubleshooting methodology.",
+      "details": [
+        "Identify the problem: Gather information; Question users; Identify symptoms; Determine if anything has changed; Duplicate the problem, if possible; Approach multiple problems individually",
+        "Establish a theory of probable cause: Question the obvious; Consider multiple approaches [Top-to-bottom/bottom-to-top OSI model, Divide and conquer]",
+        "Test the theory to determine the cause: If theory is confirmed, determine next steps to resolve problem; If theory is not confirmed, establish a new theory or escalate",
+        "Establish a plan of action to resolve the problem and identify potential effects",
+        "Implement the solution or escalate as necessary",
+        "Verify full system functionality and implement preventive measures if applicable",
+        "Document findings, actions, outcomes, and lessons learned throughout the process"
+      ]
+    },
+    {
+      "id": "5.2", "domainId": "5",
+      "text": "Given a scenario, troubleshoot common cabling and physical interface issues.",
+      "details": [
+        "Cable issues: Incorrect cable [Single mode vs. multimode, Category 5/6/7/8, Shielded twisted pair (STP) vs. unshielded twisted pair (UTP)]; Signal degradation [Crosstalk, Interference, Attenuation]; Improper termination; Transmitter (TX)/Receiver (RX) transposed",
+        "Interface issues: Increasing interface counters [Cyclic redundancy check (CRC), Runts, Giants, Drops]; Port status [Error disabled, Administratively down, Suspended]",
+        "Hardware issues: Power over Ethernet (PoE) [Power budget exceeded, Incorrect standard]; Transceivers [Mismatch [Signal strength]]"
+      ]
+    },
+    {
+      "id": "5.3", "domainId": "5",
+      "text": "Given a scenario, troubleshoot common issues with network services.",
+      "details": [
+        "Switching issues: STP [Network loops, Root bridge selection, Port roles, Port states]; Incorrect VLAN assignment; ACLs",
+        "Route selection: Routing table; Default routes",
+        "Address pool exhaustion",
+        "Incorrect default gateway",
+        "Incorrect IP address: Duplicate IP address",
+        "Incorrect subnet mask"
+      ]
+    },
+    {
+      "id": "5.4", "domainId": "5",
+      "text": "Given a scenario, troubleshoot common performance issues.",
+      "details": [
+        "Congestion/contention",
+        "Bottlenecking",
+        "Bandwidth: Throughput capacity",
+        "Latency",
+        "Packet loss",
+        "Jitter",
+        "Wireless: Interference [Channel overlap]; Signal degradation or loss; Insufficient wireless coverage; Client disassociation issues; Roaming misconfiguration"
+      ]
+    },
+    {
+      "id": "5.5", "domainId": "5",
+      "text": "Given a scenario, use the appropriate tool or protocol to solve networking issues.",
+      "details": [
+        "Software tools: Protocol analyzer; Command line [ping, traceroute/tracert, nslookup, tcpdump, dig, netstat, ip/ifconfig/ipconfig, arp]; Nmap; Link Layer Discovery Protocol (LLDP)/Cisco Discovery Protocol (CDP); Speed tester",
+        "Hardware tools: Toner; Cable tester; Taps; Wi-Fi analyzer; Visual fault locator",
+        "Basic networking device commands: show mac-address-table; show route; show interface; show config; show arp; show vlan; show power"
+      ]
+    }
+  ]
+}

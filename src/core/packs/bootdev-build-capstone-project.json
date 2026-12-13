@@ -1,0 +1,37 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-capstone-project",
+  "name": "boot.dev: Capstone Project",
+  "platform": "boot.dev",
+  "skills": [
+    "projects"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 23
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-capstone-project",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Capstone Project",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Placeholder"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Capstone Project",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-capstone-project"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-golang",
+  "name": "boot.dev: Learn Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 12
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-golang",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Variables"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Constants and Formatting"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Conditionals"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Structs"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Interfaces"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Errors"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Loops"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Slices"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Maps"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Pointers"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Packages and Modules"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Channels"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Mutexes"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Generics"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Enums"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Quiz"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-golang"
+    }
+  ]
+}

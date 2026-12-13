@@ -1,0 +1,245 @@
+{
+  "id": "panw-sse-engineer",
+  "name": "Palo Alto Networks Security Service Edge Engineer",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "SSE Engineer",
+  "blueprintVersion": "2026.03",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/sse-engineer-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "renewedBy": [
+      "panw-netsec-architect"
+    ],
+    "note": "Retake the exam in the 6 months before it expires, or pass a higher-level cert in the same track while it is active.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: SSE Engineer learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: SSE Engineer",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Prisma Access Planning and Deployment",
+      "weight": 22
+    },
+    {
+      "id": "2",
+      "name": "Prisma Access Services",
+      "weight": 22
+    },
+    {
+      "id": "3",
+      "name": "Prisma Browser",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Prisma Access Administration and Operation",
+      "weight": 16
+    },
+    {
+      "id": "5",
+      "name": "Prisma Access Troubleshooting",
+      "weight": 18
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Identify and describe Prisma Access architecture and components",
+      "details": [
+        "Security processing nodes",
+        "IP addressing",
+        "Compute locations",
+        "DNS"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Explain Prisma Access routing",
+      "details": [
+        "Routing preference",
+        "Backbone routing",
+        "Traffic steering"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Configure and deploy Prisma Access service infrastructure"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Configure and deploy Prisma Access for mobile users",
+      "details": [
+        "VPN client",
+        "Explicit proxy"
+      ]
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Configure, implement, and deploy Prisma Access for remote networks"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Configure and manage private application access",
+      "details": [
+        "Service connections",
+        "Colo-Connect",
+        "Zero Trust Network Access (ZTNA) Connector"
+      ]
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Configure and implement identity authentication within Prisma Access",
+      "details": [
+        "Cloud Identity Engine",
+        "SAML, Kerberos, Certificate, LDAP, RADIUS"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Configure and implement advanced Prisma Access features and services",
+      "details": [
+        "App Acceleration",
+        "Traffic replication",
+        "IoT Security",
+        "Remote Browser Isolation (RBI)"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure and implement Prisma Access data security services",
+      "details": [
+        "SaaS Security",
+        "Enterprise DLP",
+        "AI Access Security"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Configure and implement profiles and policies for Prisma Access",
+      "details": [
+        "Security",
+        "Decryption",
+        "QoS"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Configure and implement user-based policies within Prisma Access",
+      "details": [
+        "Cloud Identity Engine",
+        "User-ID"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Configure and deploy Prisma Browser",
+      "details": [
+        "Public applications",
+        "Private applications",
+        "Prisma Browser Extension"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Configure and implement Prisma Browser policies and profiles",
+      "details": [
+        "Security",
+        "Decryption",
+        "Data loss prevention (DLP)"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Manage and operate Prisma Access with Panorama",
+      "details": [
+        "Tenant management and multitenancy",
+        "User- and role-based access control",
+        "Configuration management and version control",
+        "Reporting and log management",
+        "Release and upgrades"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Manage and operate Prisma Access with Strata Cloud Manager (SCM)",
+      "details": [
+        "Tenant management and multitenancy",
+        "User- and role-based access control",
+        "Configuration management and version control",
+        "Reporting and log management",
+        "Copilot"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Configure and deploy Strata Logging Service",
+      "details": [
+        "SCM and Panorama",
+        "Log forwarding"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Maintain security posture in Prisma Access",
+      "details": [
+        "Best Practice Assessment (BPA)",
+        "Compliance"
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Monitor and troubleshoot Prisma Access connectivity",
+      "details": [
+        "Mobile users",
+        "Remote networks",
+        "Service connections",
+        "ZTNA connectors",
+        "Performance and latency"
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Troubleshoot Prisma Access traffic enforcement issues",
+      "details": [
+        "Security policy",
+        "HIP enforcement",
+        "User-ID mismatch",
+        "Split tunneling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "id": "ccnaauto-200-901",
+  "name": "Cisco CCNA Automation",
+  "vendor": "Cisco",
+  "level": "associate",
+  "examCode": "200-901",
+  "blueprintVersion": "1.1",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-901-CCNAAUTO_v.1.1.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 30,
+    "renewedBy": [
+      "ccna-200-301",
+      "encor-350-401",
+      "scor-350-701",
+      "sncf-300-710",
+      "sise-300-715",
+      "ssca-300-740"
+    ],
+    "note": "Earn 30 CE credits, or pass an exam that grants them: any Associate exam (30), a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Boson ExSim CCNA Automation",
+      "kind": "practice-exam",
+      "url": "https://www.boson.com"
+    },
+    {
+      "name": "CBT Nuggets CCNA Automation",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Software Development and Design",
+      "weight": 15
+    },
+    {
+      "id": "2",
+      "name": "Understanding and Using APIs",
+      "weight": 20
+    },
+    {
+      "id": "3",
+      "name": "Cisco Platforms and Development",
+      "weight": 15
+    },
+    {
+      "id": "4",
+      "name": "Application Deployment and Security",
+      "weight": 15
+    },
+    {
+      "id": "5",
+      "name": "Infrastructure and Automation",
+      "weight": 20
+    },
+    {
+      "id": "6",
+      "name": "Network Fundamentals",
+      "weight": 15
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Compare data formats (XML, JSON, and YAML)"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Describe parsing of common data format (XML, JSON, and YAML) to Python data structures"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Describe the concepts of test-driven development"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Compare software development methods (agile, lean, and waterfall)"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Explain the benefits of organizing code into methods / functions, classes, and modules"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Explain the advantages of common design patterns (MVC and Observer)"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Explain the advantages of version control"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Utilize common version control operations with Git",
+      "details": [
+        "Clone",
+        "Add/remove",
+        "Commit",
+        "Push / pull",
+        "Branch",
+        "Merge and handling conflicts",
+        "diff"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Construct a REST API request to accomplish a task given API documentation"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Describe common usage patterns related to webhooks"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Describe the constraints when consuming APIs"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Explain common HTTP response codes associated with REST APIs"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Troubleshoot a problem given the HTTP response code, request and API documentation"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Interpret the parts of an HTTP response (response code, headers, body)"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Utilize common API authentication mechanisms: basic, custom token, and API keys"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Compare common API styles (REST, RPC, synchronous, and asynchronous)"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Construct a Python script that calls a REST API using the requests library"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Construct a Python script that uses a Cisco SDK given SDK documentation"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Describe the capabilities of Cisco network management platforms and APIs (Meraki, Cisco Catalyst Center, ACI, Cisco Catalyst SD-WAN, and NSO)"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Describe the capabilities of Cisco compute management platforms and APIs (UCS Manager and Intersight)"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Describe the capabilities of Cisco collaboration platforms and APIs (Webex, Webex devices, Cisco Unified Communications Manager including AXL and UDS interfaces)"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Describe the capabilities of Cisco security platforms and APIs (XDR, Firepower, Secure Connect, Secure Endpoint, ISE, and Secure Malware Analytics)"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Describe the device level APIs and dynamic interfaces for IOS XE and NX-OS"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Describe the appropriate DevNet resource for a given scenario (Sandbox, Code Exchange, support, forums, Learning Labs, and API documentation)"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Apply concepts of model driven programmability (YANG, RESTCONF, and NETCONF) in a Cisco environment"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Construct code to perform a specific operation based on a set of requirements and given API reference documentation such as these:",
+      "details": [
+        "Obtain a list of network devices by using Meraki, Cisco Catalyst Center, ACI, Cisco Catalyst SD-WAN, or NSO",
+        "Manage spaces, participants, and messages in Webex",
+        "Obtain a list of clients / hosts seen on a network using Meraki or Cisco Catalyst Center"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Describe the benefits of edge computing"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Describe the attributes of different application deployment models (private cloud, public cloud, hybrid cloud, and edge)"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Describe the attributes of these application deployment types",
+      "details": [
+        "Virtual machines",
+        "Bare metal",
+        "Containers"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Describe components for a CI/CD pipeline in application deployments"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Construct a Python unit test"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Interpret contents of a Dockerfile"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Utilize Docker images in local developer environment"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Describe application security issues related to secret protection, encryption (storage and transport), and data handling"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Explain the role of firewalls, DNS, load balancers, and reverse proxy in application deployment"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Describe top OWASP threats (such as XSS, SQL injections, and CSRF)"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "Utilize Bash commands (file management, directory navigation, and environmental variables)"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Describe the principles of DevOps practices"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Describe the value of model driven programmability for infrastructure automation"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Compare controller-level to device-level management"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Describe the use and roles of network simulation and test tools (such as Cisco Modeling Labs and pyATS)"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Describe the components and benefits of CI/CD pipeline in infrastructure automation"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Describe the principles of infrastructure as code"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Describe the capabilities of automation tools such as Ansible, Terraform, and Cisco NSO"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Identify the workflow being automated by a Python script that uses Cisco APIs including ACI, Meraki, Cisco Catalyst Center, and RESTCONF"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Interpret the workflow being automated by an Ansible playbook (management packages, user management related to services, basic service configuration, and start/stop)"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Interpret the workflow being automated by a bash script (such as file management, app install, user management, directory navigation)"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Interpret the results of a RESTCONF or NETCONF query"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "Interpret basic YANG models"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "Interpret a unified diff"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "Describe the principles and benefits of a code review process"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": "Interpret a sequence diagram that includes API calls"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Describe the purpose and usage of MAC addresses and VLANs"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Describe the purpose and usage of IP addresses, routes, subnet mask / prefix, and gateways"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Describe the function of common networking components (such as switches, routers, firewalls, and load balancers)"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Interpret a basic network topology diagram with elements such as switches, routers, firewalls, load balancers, and port values"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Describe the function of management, data, and control planes in a network device"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Describe the functionality of these IP Services: DHCP, DNS, NAT, SNMP, NTP"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Recognize common protocol port values (such as, SSH, Telnet, HTTP, HTTPS, and NETCONF)"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Diagnose application connectivity issues (NAT problem, Transport Port blocked, proxy, and VPN)"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Explain the impacts of network constraints on applications"
+    }
+  ]
+}

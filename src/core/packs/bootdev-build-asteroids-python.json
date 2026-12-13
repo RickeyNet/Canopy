@@ -1,0 +1,52 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-asteroids-python",
+  "name": "boot.dev: Build Asteroids using Python and Pygame",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 6
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-asteroids-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build Asteroids using Python and Pygame",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Pygame"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Gameloop"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Player"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Asteroids"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build Asteroids using Python and Pygame",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-asteroids-python"
+    }
+  ]
+}

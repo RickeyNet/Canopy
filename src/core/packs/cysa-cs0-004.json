@@ -1,0 +1,224 @@
+{
+  "id": "cysa-cs0-004",
+  "name": "CompTIA CySA+",
+  "vendor": "CompTIA",
+  "level": "associate",
+  "examCode": "CS0-004",
+  "blueprintVersion": "4",
+  "scoreScale": 900,
+  "passingScore": 750,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/68b1eae88e5011f08868a275d699e612",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 60,
+    "renewedBy": [
+      "securityx-cas-005"
+    ],
+    "note": "Earn 60 CEUs in the three years, earn a CompTIA cert that fully renews it, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer CySA+", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion CySA+ practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "Security Operations", "weight": 34},
+    {"id": "2", "name": "Vulnerability Management", "weight": 26},
+    {"id": "3", "name": "Incident Response and Management", "weight": 24},
+    {"id": "4", "name": "Reporting and Communication", "weight": 16}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Explain concepts related to system and network architecture in security operations.",
+      "details": [
+        "Logging concepts: Ingestion; Configuration; Integrity and security; Time synchronization; Retention",
+        "Operating system concepts: System hardening; File structure [Critical files]; System processes",
+        "Infrastructure/system architecture concepts: Cloud native; Virtualization; Containerization; Application programming interfaces (APIs)",
+        "Device management concepts: Mobile; Endpoint",
+        "Network architecture concepts: Zero Trust Network Architecture (ZTNA); Secure access service edge (SASE); Hybrid cloud",
+        "Identity and access management (IAM): Privileged access management (PAM); Authentication and authorization methods; Secrets management",
+        "Encryption techniques",
+        "Data protection concepts",
+        "Critical infrastructure concepts: Operational technology (OT); Industrial control system (ICS); Supervisory control and data acquisition (SCADA)"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Given a scenario, analyze indicators of potential malicious activity.",
+      "details": [
+        "Network-related indicators: Rogue devices; Enumeration; Anomalous activity; Activity on unexpected ports",
+        "Host-related indicators: Resource consumption; Unauthorized software; Anomalous activity [Suspicious or rogue processes, Living Off the Land Binaries (LOLBins) and Scripts, File system changes, Data exfiltration]",
+        "Unauthorized configuration",
+        "Application-related indicators: Service disruption; Anomalous activity",
+        "Cloud-related indicators: Anomalous activity; Resource compromise",
+        "Social engineering attacks: Typosquatting; URL shorteners",
+        "Identity-based indicators: IAM account compromise; Unauthorized access; Impossible travel",
+        "Email-related attacks: Business email compromise (BEC)"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Given a scenario, use tools to determine malicious activity.",
+      "details": [
+        "Tools: Decoding/parsing [CyberChef]; Packet analysis [Wireshark, tcpdump, Snort, Suricata, Zeek]; Log analysis [Security information and event management (SIEM)]; Threat-intelligence platforms [Open Threat Exchange (OTX), Malware Information Sharing Platform (MISP), Open Cyber Threat Intelligence (OpenCTI)]; Endpoint security [Endpoint detection and response (EDR) and extended detection and response (XDR), Mobile device management (MDM)]; Domain and IP reputation [WHOIS, AbuseIPDB, Geolocation by IP Address (GEO-IP)]; File analysis [Strings, VirusTotal, Yet another recursive acronym (YARA)]; Sandboxing [Joe Sandbox, Cuckoo Sandbox]; Pattern recognition [Regular expressions, Interpreting suspicious commands]; Email analysis [MXToolbox]; User and entity behavior analysis (UEBA) [Open User and Entity Behavior Analytics (OpenUBA)]",
+        "File formats: JSON; XML; YAML; EVTX",
+        "Programming/scripting languages: Python; PowerShell; Shell script"
+      ]
+    },
+    {
+      "id": "1.4", "domainId": "1",
+      "text": "Explain threat intelligence and threat-hunting concepts.",
+      "details": [
+        "Threat actors: Advanced persistent threat (APT); Insider threat",
+        "Tactics, techniques, and procedures (TTPs): Heat maps; Pyramid of Pain; MITRE ATT&CK; Attribution",
+        "Confidence-level impacts: Timeliness; Relevance; Accuracy",
+        "Collection methods and sources: Open-source intelligence (OSINT); Closed-source intelligence; Threat intelligence sharing",
+        "Indicator of compromise (IoC): Collection; Analysis; Application/usage; Types [Atomic, Behavioral]",
+        "Threat modeling: Spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege (STRIDE)",
+        "Threat mapping",
+        "Cyber deception"
+      ]
+    },
+    {
+      "id": "1.5", "domainId": "1",
+      "text": "Explain the importance of efficiency and process improvement in security operations.",
+      "details": [
+        "Standardize processes: Manage and facilitate team coordination; Playbook/runbook creation",
+        "Streamline operations: Automation and orchestration [Security orchestration, automation, and Response (SOAR), Infrastructure as code (IaC)]; Data enrichment [Rule/alert tuning, Dashboard creation]",
+        "Technology and tool integration: APIs; Webhooks; Plug-ins"
+      ]
+    },
+    {
+      "id": "1.6", "domainId": "1",
+      "text": "Summarize concepts related to the use of AI in security operations.",
+      "details": [
+        "AI risks: Hallucinations; Data exposure; Model poisoning; Malicious prompts",
+        "Governance: Legal or regulatory compliance; AI usage policies",
+        "Use cases: Comparing artifacts; Analyzing log files; Document creation; Incident investigation; Event correlation; Automation and orchestration"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Given a scenario, implement the appropriate vulnerability scanning method.",
+      "details": [
+        "Asset inventory",
+        "Planning considerations: Scheduling; Operations; Performance; Sensitivity levels; Segmentation; Regulatory requirements",
+        "Scan types: Internal vs. external; Agent vs. agentless; Credentialed vs. non-credentialed; Passive vs. active; Discovery [Mapping scans, Device fingerprinting]; Security baseline scanning [Payment Card Industry Data Security Standard (PCI DSS), Center for Internet Security (CIS) benchmarks, International Organization for Standardization (ISO) 27000 series]"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Given a scenario, analyze output from vulnerability assessment tools.",
+      "details": [
+        "Network scanning and mapping: Angry IP Scanner; Masscan",
+        "Multipurpose tools: Nmap; Metasploit Framework (MSF); Maltego; Recon-ng",
+        "Web application scanners: Burp Suite; Zed Attack Proxy (ZAP); Nikto",
+        "Vulnerability scanners: Nessus; Nuclei; Open Vulnerability Assessment Scanner (OpenVAS)",
+        "Cloud infrastructure assessment tools: ScoutSuite; Prowler; Trivy; Checkov",
+        "Breach attack simulation (BAS) tools: Atomic Red Team; Caldera"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Given a scenario, analyze data to prioritize and mitigate vulnerabilities.",
+      "details": [
+        "Criteria: Exploitability; Active exploitation/threat intelligence; Asset value; Impact; Patch/remediation availability; True/false positives; True/false negatives",
+        "Scoring methods: Common Vulnerability Scoring System (CVSS) metrics; First Exploitability Prediction Scoring System (EPSS)",
+        "Context awareness: Internal; External; Isolated",
+        "Mitigation strategies: Attack surface management; Secure coding best practices; Patching and configuration management; Exceptions; Compensating controls",
+        "Validation of remediation"
+      ]
+    },
+    {
+      "id": "2.4", "domainId": "2",
+      "text": "Explain concepts related to control types, risks, and vulnerability management.",
+      "details": [
+        "Control types: Administrative; Technical; Physical",
+        "Control functions: Preventative; Detective; Responsive; Corrective",
+        "Risk concepts: Risk appetite; Residual risk; Inherent risk",
+        "Risk management strategies: Accept; Transfer; Avoid; Mitigate",
+        "Policies, governance, and service-level objectives (SLOs)",
+        "Application security: Static application security testing (SAST); Dynamic application security testing (DAST); Software Assurance Maturity Model (SAMM)",
+        "Third-party risk: Supply chain; Software composition analysis (SCA); Software bill of materials (SBOM)"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Summarize concepts related to attack methodology frameworks.",
+      "details": [
+        "Cyber Kill Chain",
+        "Diamond Model of Intrusion Analysis",
+        "MITRE ATT&CK"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Summarize the incident response process.",
+      "details": [
+        "Preparation",
+        "Detection",
+        "Analysis",
+        "Containment",
+        "Eradication",
+        "Recovery",
+        "Post-incident"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Given a scenario, implement incident response techniques.",
+      "details": [
+        "Developing plans: Incident response plan; Communication plan",
+        "Creating playbooks",
+        "Defining roles",
+        "Performing training: Tabletop; Simulation",
+        "Log collection",
+        "Log correlation",
+        "Log augmentation and enrichment",
+        "Alerts and notifications",
+        "Triage",
+        "Establishment of a timeline",
+        "Determining severity and impact",
+        "Prioritization",
+        "Evidence gathering: Chain of custody; Data integrity validation; Preservation; Legal hold",
+        "Isolating affected targets",
+        "Escalation",
+        "Remediation and verification",
+        "Release from isolation",
+        "Performing restoration",
+        "Root cause analysis (RCA)",
+        "Corrective action development"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Explain the importance of vulnerability management reporting and communication.",
+      "details": [
+        "Vulnerability scan reports",
+        "Compliance findings",
+        "Risk scorecards",
+        "Action plans: Escalation; Dependencies",
+        "Inhibitors to remediation: Contractual agreements; Organizational governance; Business process interruption; Degrading functionality; Legacy systems; Proprietary systems; Patch availability",
+        "Stakeholder identification and communication",
+        "Metrics and key performance indicators (KPIs): Trends; Top risks; Service-level agreement (SLA)"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Explain the importance of security operations and incident response reporting and communication.",
+      "details": [
+        "Incident declaration and escalation",
+        "Executive summary",
+        "Communication plan: Stakeholder identification; Legal team; Public relations; Regulatory reporting agencies; Law enforcement; Customers",
+        "Operational security awareness: Communication channels",
+        "Post-incident reporting: After action report; Lessons learned; Root cause analysis",
+        "Shift/incident handover",
+        "Internal threat intelligence report: Tailored to organization/environment",
+        "Metrics and KPIs: Alert volume; False-positive rate; True-positive rate; Mean time to close; Mean time to detect; Mean time to respond; Mean time to remediate; Phishing campaign click rate"
+      ]
+    }
+  ]
+}

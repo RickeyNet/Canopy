@@ -1,0 +1,86 @@
+{
+  "kind": "degree",
+  "id": "wgu-mscscs",
+  "school": "Western Governors University",
+  "name": "Master of Science, Computer Science, Computing Systems",
+  "programCode": "MSCSCS",
+  "catalogVersion": "202504",
+  "catalogDate": "2025-02-26",
+  "totalCUs": 31,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSCSCS.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/computer-science-masters-program/computing-systems.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D793",
+      "title": "Formal Languages Overview",
+      "cus": 3,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D794",
+      "title": "Computer Architecture and Systems",
+      "cus": 3,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D795",
+      "title": "Applied Algorithms and Reasoning",
+      "cus": 3,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D796",
+      "title": "Unix and Linux",
+      "cus": 3,
+      "term": 2,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D797",
+      "title": "Artificial Intelligence and Machine Learning Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D486",
+      "title": "Governance, Risk, and Compliance",
+      "cus": 2,
+      "term": 2,
+      "area": "Risk Management"
+    },
+    {
+      "code": "D798",
+      "title": "Emerging Computing Systems",
+      "cus": 4,
+      "term": 3,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D799",
+      "title": "Mobile and Ubiquitous Design",
+      "cus": 4,
+      "term": 3,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D782",
+      "title": "Network Architecture and Cloud Computing",
+      "cus": 3,
+      "term": 4,
+      "area": "Software"
+    },
+    {
+      "code": "D780",
+      "title": "Software Architecture and Design",
+      "cus": 3,
+      "term": 4,
+      "area": "Software"
+    }
+  ]
+}

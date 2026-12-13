@@ -1,0 +1,1528 @@
+{
+  "id": "htb-cwes",
+  "name": "HTB Certified Web Exploitation Specialist",
+  "vendor": "Hack The Box",
+  "level": "associate",
+  "examCode": "CWES",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Web Penetration Tester job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/web-penetration-tester"
+    },
+    {
+      "name": "HTB Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/hacking-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Web Requests",
+      "weight": 5
+    },
+    {
+      "id": "2",
+      "name": "Introduction to Web Applications",
+      "weight": 5
+    },
+    {
+      "id": "3",
+      "name": "Using Web Proxies",
+      "weight": 5
+    },
+    {
+      "id": "4",
+      "name": "Information Gathering - Web Edition",
+      "weight": 5
+    },
+    {
+      "id": "5",
+      "name": "Web Fuzzing",
+      "weight": 5
+    },
+    {
+      "id": "6",
+      "name": "JavaScript Deobfuscation",
+      "weight": 5
+    },
+    {
+      "id": "7",
+      "name": "Cross-Site Scripting (XSS)",
+      "weight": 5
+    },
+    {
+      "id": "8",
+      "name": "SQL Injection Fundamentals",
+      "weight": 5
+    },
+    {
+      "id": "9",
+      "name": "SQLMap Essentials",
+      "weight": 5
+    },
+    {
+      "id": "10",
+      "name": "Command Injections",
+      "weight": 5
+    },
+    {
+      "id": "11",
+      "name": "File Upload Attacks",
+      "weight": 5
+    },
+    {
+      "id": "12",
+      "name": "Server-side Attacks",
+      "weight": 5
+    },
+    {
+      "id": "13",
+      "name": "Login Brute Forcing",
+      "weight": 5
+    },
+    {
+      "id": "14",
+      "name": "Broken Authentication",
+      "weight": 5
+    },
+    {
+      "id": "15",
+      "name": "Web Attacks",
+      "weight": 5
+    },
+    {
+      "id": "16",
+      "name": "File Inclusion",
+      "weight": 5
+    },
+    {
+      "id": "17",
+      "name": "Attacking GraphQL",
+      "weight": 5
+    },
+    {
+      "id": "18",
+      "name": "API Attacks",
+      "weight": 5
+    },
+    {
+      "id": "19",
+      "name": "Attacking Common Applications",
+      "weight": 5
+    },
+    {
+      "id": "20",
+      "name": "Bug Bounty Hunting Process",
+      "weight": 5
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "HyperText Transfer Protocol (HTTP)"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Hypertext Transfer Protocol Secure (HTTPS)"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "HTTP Requests and Responses"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "HTTP Headers"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "HTTP Methods and Codes"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "GET"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "POST"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "CRUD API"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Introduction"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Web Application Layout"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Front End vs. Back End"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "HTML"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Cascading Style Sheets (CSS)"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "JavaScript"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Sensitive Data Exposure"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "HTML Injection"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Cross-Site Scripting (XSS)"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "Cross-Site Request Forgery (CSRF)"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Back End Servers"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Web Servers"
+    },
+    {
+      "id": "2.13",
+      "domainId": "2",
+      "text": "Databases"
+    },
+    {
+      "id": "2.14",
+      "domainId": "2",
+      "text": "Development Frameworks & APIs"
+    },
+    {
+      "id": "2.15",
+      "domainId": "2",
+      "text": "Common Web Vulnerabilities"
+    },
+    {
+      "id": "2.16",
+      "domainId": "2",
+      "text": "Public Vulnerabilities"
+    },
+    {
+      "id": "2.17",
+      "domainId": "2",
+      "text": "Next Steps"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Intro to Web Proxies"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Setting Up"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Proxy Setup"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Intercepting Web Requests"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Intercepting Responses"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Automatic Modification"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Repeating Requests"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Encoding/Decoding"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Proxying Tools"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Burp Intruder"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "ZAP Fuzzer"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "Burp Scanner"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "ZAP Scanner"
+    },
+    {
+      "id": "3.14",
+      "domainId": "3",
+      "text": "Extensions"
+    },
+    {
+      "id": "3.15",
+      "domainId": "3",
+      "text": "Skills Assessment - Using Web Proxies"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Introduction"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "WHOIS"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Utilizing WHOIS"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "DNS"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Digging DNS"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Subdomains"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Subdomain Bruteforcing"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "DNS Zone Transfers"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Virtual Hosts"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Certificate Transparency Logs"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "Fingerprinting"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Crawling"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "robots.txt"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": ".Well-Known URIs"
+    },
+    {
+      "id": "4.15",
+      "domainId": "4",
+      "text": "Creepy Crawlies"
+    },
+    {
+      "id": "4.16",
+      "domainId": "4",
+      "text": "Search Engine Discovery"
+    },
+    {
+      "id": "4.17",
+      "domainId": "4",
+      "text": "Web Archives"
+    },
+    {
+      "id": "4.18",
+      "domainId": "4",
+      "text": "Automating Recon"
+    },
+    {
+      "id": "4.19",
+      "domainId": "4",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Tooling"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Directory and File Fuzzing"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Recursive Fuzzing"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Parameter and Value Fuzzing"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Virtual Host and Subdomain Fuzzing"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Filtering Fuzzing Output"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Validating Findings"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Web APIs"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Identifying Endpoints"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "API Fuzzing"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Introduction"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Source Code"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Code Obfuscation"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Basic Obfuscation"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Advanced Obfuscation"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Deobfuscation"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Code Analysis"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "HTTP Requests"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Decoding"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Summary"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Intro to XSS"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Stored XSS"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Reflected XSS"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "DOM XSS"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "XSS Discovery"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Defacing"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Phishing"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Session Hijacking"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "XSS Prevention"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Introduction"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "Intro to Databases"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Types of Databases"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "Intro to MySQL"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "SQL Statements"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Query Results"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "SQL Operators"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "Intro to SQL Injections"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "Subverting Query Logic"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "Using Comments"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "Union Clause"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "Union Injection"
+    },
+    {
+      "id": "8.13",
+      "domainId": "8",
+      "text": "Database Enumeration"
+    },
+    {
+      "id": "8.14",
+      "domainId": "8",
+      "text": "Reading Files"
+    },
+    {
+      "id": "8.15",
+      "domainId": "8",
+      "text": "Writing Files"
+    },
+    {
+      "id": "8.16",
+      "domainId": "8",
+      "text": "Mitigating SQL Injection"
+    },
+    {
+      "id": "8.17",
+      "domainId": "8",
+      "text": "Skills Assessment - SQL Injection Fundamentals"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "SQLMap Overview"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Getting Started with SQLMap"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "SQLMap Output Description"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "Running SQLMap on an HTTP Request"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Handling SQLMap Errors"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Attack Tuning"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Database Enumeration"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "Advanced Database Enumeration"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Bypassing Web Application Protections"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "OS Exploitation"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Intro to Command Injections"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Detection"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Injecting Commands"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Other Injection Operators"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Identifying Filters"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Bypassing Space Filters"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Bypassing Other Blacklisted Characters"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Bypassing Blacklisted Commands"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Advanced Command Obfuscation"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Evasion Tools"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Command Injection Prevention"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Intro to File Upload Attacks"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "Absent Validation"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "Upload Exploitation"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "Client-Side Validation"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "Blacklist Filters"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "Whitelist Filters"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Type Filters"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "Limited File Uploads"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "Other Upload Attacks"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Preventing File Upload Vulnerabilities"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Skills Assessment - File Upload Attacks"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction to Server-side Attacks"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "Introduction to SSRF"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Identifying SSRF"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Exploiting SSRF"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Blind SSRF"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Preventing SSRF"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "Template Engines"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "Introduction to SSTI"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "Identifying SSTI"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Exploiting SSTI - Jinja2"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "Exploiting SSTI - Twig"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "SSTI Tools of the Trade & Preventing SSTI"
+    },
+    {
+      "id": "12.13",
+      "domainId": "12",
+      "text": "Introduction to SSI Injection"
+    },
+    {
+      "id": "12.14",
+      "domainId": "12",
+      "text": "Exploiting SSI Injection"
+    },
+    {
+      "id": "12.15",
+      "domainId": "12",
+      "text": "Preventing SSI Injection"
+    },
+    {
+      "id": "12.16",
+      "domainId": "12",
+      "text": "Intro to XSLT Injection"
+    },
+    {
+      "id": "12.17",
+      "domainId": "12",
+      "text": "Exploiting XSLT Injection"
+    },
+    {
+      "id": "12.18",
+      "domainId": "12",
+      "text": "Preventing XSLT Injection"
+    },
+    {
+      "id": "12.19",
+      "domainId": "12",
+      "text": "Server-Side Attacks - Skills Assessment"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Introduction"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Password Security Fundamentals"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Brute Force Attacks"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "Dictionary Attacks"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Hybrid Attacks"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "Hydra"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "Basic HTTP Authentication"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "Login Forms"
+    },
+    {
+      "id": "13.9",
+      "domainId": "13",
+      "text": "Medusa"
+    },
+    {
+      "id": "13.10",
+      "domainId": "13",
+      "text": "Web Services"
+    },
+    {
+      "id": "13.11",
+      "domainId": "13",
+      "text": "Custom Wordlists"
+    },
+    {
+      "id": "13.12",
+      "domainId": "13",
+      "text": "Skills Assessment Part 1"
+    },
+    {
+      "id": "13.13",
+      "domainId": "13",
+      "text": "Skills Assessment Part 2"
+    },
+    {
+      "id": "14.1",
+      "domainId": "14",
+      "text": "What is Authentication"
+    },
+    {
+      "id": "14.2",
+      "domainId": "14",
+      "text": "Attacks on Authentication"
+    },
+    {
+      "id": "14.3",
+      "domainId": "14",
+      "text": "Enumerating Users"
+    },
+    {
+      "id": "14.4",
+      "domainId": "14",
+      "text": "Brute-Forcing Passwords"
+    },
+    {
+      "id": "14.5",
+      "domainId": "14",
+      "text": "Brute-Forcing Password Reset Tokens"
+    },
+    {
+      "id": "14.6",
+      "domainId": "14",
+      "text": "Brute-Forcing 2FA Codes"
+    },
+    {
+      "id": "14.7",
+      "domainId": "14",
+      "text": "Weak Brute-Force Protection"
+    },
+    {
+      "id": "14.8",
+      "domainId": "14",
+      "text": "Default Credentials"
+    },
+    {
+      "id": "14.9",
+      "domainId": "14",
+      "text": "Vulnerable Password Reset"
+    },
+    {
+      "id": "14.10",
+      "domainId": "14",
+      "text": "Authentication Bypass via Direct Access"
+    },
+    {
+      "id": "14.11",
+      "domainId": "14",
+      "text": "Authentication Bypass via Parameter Modification"
+    },
+    {
+      "id": "14.12",
+      "domainId": "14",
+      "text": "Attacking Session Tokens"
+    },
+    {
+      "id": "14.13",
+      "domainId": "14",
+      "text": "Further Session Attacks"
+    },
+    {
+      "id": "14.14",
+      "domainId": "14",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "15.1",
+      "domainId": "15",
+      "text": "Introduction to Web Attacks"
+    },
+    {
+      "id": "15.2",
+      "domainId": "15",
+      "text": "Intro to HTTP Verb Tampering"
+    },
+    {
+      "id": "15.3",
+      "domainId": "15",
+      "text": "Bypassing Basic Authentication"
+    },
+    {
+      "id": "15.4",
+      "domainId": "15",
+      "text": "Bypassing Security Filters"
+    },
+    {
+      "id": "15.5",
+      "domainId": "15",
+      "text": "Verb Tampering Prevention"
+    },
+    {
+      "id": "15.6",
+      "domainId": "15",
+      "text": "Intro to IDOR"
+    },
+    {
+      "id": "15.7",
+      "domainId": "15",
+      "text": "Identifying IDORs"
+    },
+    {
+      "id": "15.8",
+      "domainId": "15",
+      "text": "Mass IDOR Enumeration"
+    },
+    {
+      "id": "15.9",
+      "domainId": "15",
+      "text": "Bypassing Encoded References"
+    },
+    {
+      "id": "15.10",
+      "domainId": "15",
+      "text": "IDOR in Insecure APIs"
+    },
+    {
+      "id": "15.11",
+      "domainId": "15",
+      "text": "Chaining IDOR Vulnerabilities"
+    },
+    {
+      "id": "15.12",
+      "domainId": "15",
+      "text": "IDOR Prevention"
+    },
+    {
+      "id": "15.13",
+      "domainId": "15",
+      "text": "Intro to XXE"
+    },
+    {
+      "id": "15.14",
+      "domainId": "15",
+      "text": "Local File Disclosure"
+    },
+    {
+      "id": "15.15",
+      "domainId": "15",
+      "text": "Advanced File Disclosure"
+    },
+    {
+      "id": "15.16",
+      "domainId": "15",
+      "text": "Blind Data Exfiltration"
+    },
+    {
+      "id": "15.17",
+      "domainId": "15",
+      "text": "XXE Prevention"
+    },
+    {
+      "id": "15.18",
+      "domainId": "15",
+      "text": "Web Attacks - Skills Assessment"
+    },
+    {
+      "id": "16.1",
+      "domainId": "16",
+      "text": "Intro to File Inclusions"
+    },
+    {
+      "id": "16.2",
+      "domainId": "16",
+      "text": "Local File Inclusion (LFI)"
+    },
+    {
+      "id": "16.3",
+      "domainId": "16",
+      "text": "Basic Bypasses"
+    },
+    {
+      "id": "16.4",
+      "domainId": "16",
+      "text": "PHP Filters"
+    },
+    {
+      "id": "16.5",
+      "domainId": "16",
+      "text": "PHP Wrappers"
+    },
+    {
+      "id": "16.6",
+      "domainId": "16",
+      "text": "Remote File Inclusion (RFI)"
+    },
+    {
+      "id": "16.7",
+      "domainId": "16",
+      "text": "LFI and File Uploads"
+    },
+    {
+      "id": "16.8",
+      "domainId": "16",
+      "text": "Log Poisoning"
+    },
+    {
+      "id": "16.9",
+      "domainId": "16",
+      "text": "Automated Scanning"
+    },
+    {
+      "id": "16.10",
+      "domainId": "16",
+      "text": "File Inclusion Prevention"
+    },
+    {
+      "id": "16.11",
+      "domainId": "16",
+      "text": "Skills Assessment - File Inclusion"
+    },
+    {
+      "id": "17.1",
+      "domainId": "17",
+      "text": "Introduction to GraphQL"
+    },
+    {
+      "id": "17.2",
+      "domainId": "17",
+      "text": "Information Disclosure"
+    },
+    {
+      "id": "17.3",
+      "domainId": "17",
+      "text": "Insecure Direct Object Reference (IDOR)"
+    },
+    {
+      "id": "17.4",
+      "domainId": "17",
+      "text": "Injection Attacks"
+    },
+    {
+      "id": "17.5",
+      "domainId": "17",
+      "text": "Denial-of-Service (DoS) & Batching Attacks"
+    },
+    {
+      "id": "17.6",
+      "domainId": "17",
+      "text": "Mutations"
+    },
+    {
+      "id": "17.7",
+      "domainId": "17",
+      "text": "Tools of the Trade"
+    },
+    {
+      "id": "17.8",
+      "domainId": "17",
+      "text": "GraphQL Vulnerability Prevention"
+    },
+    {
+      "id": "17.9",
+      "domainId": "17",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "18.1",
+      "domainId": "18",
+      "text": "Introduction to API Attacks"
+    },
+    {
+      "id": "18.2",
+      "domainId": "18",
+      "text": "Introduction to Lab"
+    },
+    {
+      "id": "18.3",
+      "domainId": "18",
+      "text": "Broken Object Level Authorization"
+    },
+    {
+      "id": "18.4",
+      "domainId": "18",
+      "text": "Broken Authentication"
+    },
+    {
+      "id": "18.5",
+      "domainId": "18",
+      "text": "Broken Object Property Level Authorization"
+    },
+    {
+      "id": "18.6",
+      "domainId": "18",
+      "text": "Unrestricted Resource Consumption"
+    },
+    {
+      "id": "18.7",
+      "domainId": "18",
+      "text": "Broken Function Level Authorization"
+    },
+    {
+      "id": "18.8",
+      "domainId": "18",
+      "text": "Unrestricted Access to Sensitive Business Flows"
+    },
+    {
+      "id": "18.9",
+      "domainId": "18",
+      "text": "Server Side Request Forgery"
+    },
+    {
+      "id": "18.10",
+      "domainId": "18",
+      "text": "Security Misconfiguration"
+    },
+    {
+      "id": "18.11",
+      "domainId": "18",
+      "text": "Improper Inventory Management"
+    },
+    {
+      "id": "18.12",
+      "domainId": "18",
+      "text": "Unsafe Consumption of APIs"
+    },
+    {
+      "id": "18.13",
+      "domainId": "18",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "19.1",
+      "domainId": "19",
+      "text": "Introduction to Attacking Common Applications"
+    },
+    {
+      "id": "19.2",
+      "domainId": "19",
+      "text": "Application Discovery & Enumeration"
+    },
+    {
+      "id": "19.3",
+      "domainId": "19",
+      "text": "WordPress - Discovery & Enumeration"
+    },
+    {
+      "id": "19.4",
+      "domainId": "19",
+      "text": "Attacking WordPress"
+    },
+    {
+      "id": "19.5",
+      "domainId": "19",
+      "text": "Joomla - Discovery & Enumeration"
+    },
+    {
+      "id": "19.6",
+      "domainId": "19",
+      "text": "Attacking Joomla"
+    },
+    {
+      "id": "19.7",
+      "domainId": "19",
+      "text": "Drupal - Discovery & Enumeration"
+    },
+    {
+      "id": "19.8",
+      "domainId": "19",
+      "text": "Attacking Drupal"
+    },
+    {
+      "id": "19.9",
+      "domainId": "19",
+      "text": "Tomcat - Discovery & Enumeration"
+    },
+    {
+      "id": "19.10",
+      "domainId": "19",
+      "text": "Attacking Tomcat"
+    },
+    {
+      "id": "19.11",
+      "domainId": "19",
+      "text": "Jenkins - Discovery & Enumeration"
+    },
+    {
+      "id": "19.12",
+      "domainId": "19",
+      "text": "Attacking Jenkins"
+    },
+    {
+      "id": "19.13",
+      "domainId": "19",
+      "text": "Splunk - Discovery & Enumeration"
+    },
+    {
+      "id": "19.14",
+      "domainId": "19",
+      "text": "Attacking Splunk"
+    },
+    {
+      "id": "19.15",
+      "domainId": "19",
+      "text": "PRTG Network Monitor"
+    },
+    {
+      "id": "19.16",
+      "domainId": "19",
+      "text": "osTicket"
+    },
+    {
+      "id": "19.17",
+      "domainId": "19",
+      "text": "Gitlab - Discovery & Enumeration"
+    },
+    {
+      "id": "19.18",
+      "domainId": "19",
+      "text": "Attacking GitLab"
+    },
+    {
+      "id": "19.19",
+      "domainId": "19",
+      "text": "Attacking Tomcat CGI"
+    },
+    {
+      "id": "19.20",
+      "domainId": "19",
+      "text": "Attacking CGI Applications - Shellshock"
+    },
+    {
+      "id": "19.21",
+      "domainId": "19",
+      "text": "Attacking Thick Client Applications"
+    },
+    {
+      "id": "19.22",
+      "domainId": "19",
+      "text": "Exploiting Web Vulnerabilities in Thick-Client Applications"
+    },
+    {
+      "id": "19.23",
+      "domainId": "19",
+      "text": "ColdFusion - Discovery & Enumeration"
+    },
+    {
+      "id": "19.24",
+      "domainId": "19",
+      "text": "Attacking ColdFusion"
+    },
+    {
+      "id": "19.25",
+      "domainId": "19",
+      "text": "IIS Tilde Enumeration"
+    },
+    {
+      "id": "19.26",
+      "domainId": "19",
+      "text": "Attacking LDAP"
+    },
+    {
+      "id": "19.27",
+      "domainId": "19",
+      "text": "Web Mass Assignment Vulnerabilities"
+    },
+    {
+      "id": "19.28",
+      "domainId": "19",
+      "text": "Attacking Applications Connecting to Services"
+    },
+    {
+      "id": "19.29",
+      "domainId": "19",
+      "text": "Other Notable Applications"
+    },
+    {
+      "id": "19.30",
+      "domainId": "19",
+      "text": "Application Hardening"
+    },
+    {
+      "id": "19.31",
+      "domainId": "19",
+      "text": "Attacking Common Applications - Skills Assessment I"
+    },
+    {
+      "id": "19.32",
+      "domainId": "19",
+      "text": "Attacking Common Applications - Skills Assessment II"
+    },
+    {
+      "id": "19.33",
+      "domainId": "19",
+      "text": "Attacking Common Applications - Skills Assessment III"
+    },
+    {
+      "id": "20.1",
+      "domainId": "20",
+      "text": "Bug Bounty Programs"
+    },
+    {
+      "id": "20.2",
+      "domainId": "20",
+      "text": "Writing a Good Report"
+    },
+    {
+      "id": "20.3",
+      "domainId": "20",
+      "text": "Interacting with Organizations/BBP Hosts"
+    },
+    {
+      "id": "20.4",
+      "domainId": "20",
+      "text": "Example 1: Reporting Stored XSS"
+    },
+    {
+      "id": "20.5",
+      "domainId": "20",
+      "text": "Example 2: Reporting CSRF"
+    },
+    {
+      "id": "20.6",
+      "domainId": "20",
+      "text": "Example 3: Reporting RCE"
+    }
+  ]
+}

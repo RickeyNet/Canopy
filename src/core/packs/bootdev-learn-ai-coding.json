@@ -1,0 +1,97 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-ai-coding",
+  "name": "boot.dev: Learn AI Coding",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 22
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-ai-coding",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn AI Coding",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Agent Harness"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Models and Providers"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Tools"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Prompting"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Agents"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Context"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Rules"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Feedback Loops"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Skills"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "MCP"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Computer Use"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Plugins"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Best Practices"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn AI Coding",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-ai-coding"
+    }
+  ]
+}

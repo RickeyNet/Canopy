@@ -1,0 +1,296 @@
+{
+  "kind": "degree",
+  "id": "wgu-bsaiio",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, AI Infrastructure and Operations",
+  "programCode": "BSAIIO",
+  "catalogVersion": "202701",
+  "catalogDate": "2026-09-14",
+  "totalCUs": 125,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSAIIO.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/ai-infrastructure-and-operations-bachelors-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E004",
+      "title": "Introduction to IT",
+      "cus": 3,
+      "term": 1,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D333",
+      "title": "Ethics in Technology",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D339",
+      "title": "Technical Communication",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D281",
+      "title": "Linux Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Operating Systems"
+    },
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D267",
+      "title": "US History: Stories of American Democracy",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D315",
+      "title": "Network and Security - Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D325",
+      "title": "Networks",
+      "cus": 4,
+      "term": 3,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D412",
+      "title": "Network Analytics and Troubleshooting",
+      "cus": 3,
+      "term": 3,
+      "area": "Networking"
+    },
+    {
+      "code": "D415",
+      "title": "Software Defined Networking",
+      "cus": 3,
+      "term": 3,
+      "area": "Networking"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 4,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "E010",
+      "title": "Foundations of Programming (Python)",
+      "cus": 3,
+      "term": 4,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "E204",
+      "title": "Introduction to AI Coding Assistants",
+      "cus": 2,
+      "term": 4,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D522",
+      "title": "Python for IT Automation",
+      "cus": 3,
+      "term": 4,
+      "area": "Networking"
+    },
+    {
+      "code": "E027",
+      "title": "Virtualization and IaaS",
+      "cus": 3,
+      "term": 4,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "D282",
+      "title": "Cloud Foundations",
+      "cus": 3,
+      "term": 5,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "E172",
+      "title": "Cloud AI Systems and Security",
+      "cus": 3,
+      "term": 5,
+      "area": "Web and Cloud Security"
+    },
+    {
+      "code": "E205",
+      "title": "Introduction to AI on Hyperscalers",
+      "cus": 3,
+      "term": 5,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "C957",
+      "title": "Applied Algebra",
+      "cus": 3,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "E206",
+      "title": "Foundations of AI Infrastructure",
+      "cus": 3,
+      "term": 6,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E207",
+      "title": "Applied Cloud Architecture",
+      "cus": 3,
+      "term": 6,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D341",
+      "title": "Cloud Deployment and Operations",
+      "cus": 3,
+      "term": 6,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "E208",
+      "title": "Sustainable AI",
+      "cus": 3,
+      "term": 6,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E025",
+      "title": "Cloud and Network Security Models",
+      "cus": 4,
+      "term": 7,
+      "area": "Web and Cloud Security"
+    },
+    {
+      "code": "D329",
+      "title": "Network and Security - Applications",
+      "cus": 4,
+      "term": 7,
+      "area": "Network and Security"
+    },
+    {
+      "code": "E028",
+      "title": "Hybrid Cloud Infrastructure and Orchestration",
+      "cus": 4,
+      "term": 7,
+      "area": "Cloud Technologies"
+    },
+    {
+      "code": "E209",
+      "title": "Containerization",
+      "cus": 3,
+      "term": 8,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E210",
+      "title": "Continuous Integration and Continuous Deployment",
+      "cus": 3,
+      "term": 8,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "C165",
+      "title": "Integrated Physical Sciences",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D459",
+      "title": "Introduction to Systems Thinking and Applications",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "E211",
+      "title": "AI Workloads and Orchestration",
+      "cus": 3,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E212",
+      "title": "ML DevSecOps",
+      "cus": 4,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D246",
+      "title": "Influential Communication through Visual Design and Storytelling",
+      "cus": 3,
+      "term": 9,
+      "area": "General Education"
+    },
+    {
+      "code": "E213",
+      "title": "Content Delivery Networks and Global Infrastructure",
+      "cus": 3,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 10,
+      "area": "General Education"
+    },
+    {
+      "code": "E214",
+      "title": "Cloud Cost Management and FinOps",
+      "cus": 4,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E215",
+      "title": "High-Performance Computing",
+      "cus": 3,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E216",
+      "title": "AI Infrastructure and Operations Capstone",
+      "cus": 4,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Internal design docs and plans (local only). The wiki is the exception: the app bundles it.
+docs/*
+!docs/wiki/
+
+# Rust build output
+src-tauri/target/
+
+# Test coverage
+coverage/
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Personal data exported from the app
+questlog-export*.json
+skilltree-export*.json

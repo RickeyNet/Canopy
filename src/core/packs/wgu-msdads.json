@@ -1,0 +1,92 @@
+{
+  "kind": "degree",
+  "id": "wgu-msdads",
+  "school": "Western Governors University",
+  "name": "Master of Science, Data Analytics - Data Science",
+  "programCode": "MSDADS",
+  "catalogVersion": "202408",
+  "totalCUs": 32,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSDADS.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/data-analytics-masters-program/data-science.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D596",
+      "title": "The Data Analytics Journey",
+      "cus": 2,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D597",
+      "title": "Data Management",
+      "cus": 3,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D598",
+      "title": "Analytics Programming",
+      "cus": 3,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D599",
+      "title": "Data Preparation and Exploration",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D600",
+      "title": "Statistical Data Mining",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D601",
+      "title": "Data Storytelling for Diverse Audiences",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D602",
+      "title": "Deployment",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D603",
+      "title": "Machine Learning",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Science"
+    },
+    {
+      "code": "D604",
+      "title": "Advanced Analytics",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Science"
+    },
+    {
+      "code": "D605",
+      "title": "Optimization",
+      "cus": 3,
+      "term": 4,
+      "area": "Data Science"
+    },
+    {
+      "code": "D606",
+      "title": "Data Science Capstone",
+      "cus": 3,
+      "term": 4,
+      "area": "Data Science"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-http-servers-golang",
+  "name": "boot.dev: Learn HTTP Servers in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 17
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-http-servers-golang",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn HTTP Servers in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Servers"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Routing"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Architecture"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "JSON"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Storage"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Authentication"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Authorization"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Webhooks"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Documentation"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn HTTP Servers in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-http-servers-golang"
+    }
+  ]
+}

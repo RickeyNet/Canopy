@@ -1,0 +1,92 @@
+{
+  "kind": "degree",
+  "id": "wgu-msdadpe",
+  "school": "Western Governors University",
+  "name": "Master of Science, Data Analytics - Decision Process Engineering",
+  "programCode": "MSDADPE",
+  "catalogVersion": "202408",
+  "totalCUs": 33,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSDADPE.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/data-analytics-masters-program/decision-process-engineering.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D596",
+      "title": "The Data Analytics Journey",
+      "cus": 2,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D597",
+      "title": "Data Management",
+      "cus": 3,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D598",
+      "title": "Analytics Programming",
+      "cus": 3,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D599",
+      "title": "Data Preparation and Exploration",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D600",
+      "title": "Statistical Data Mining",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D601",
+      "title": "Data Storytelling for Diverse Audiences",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D602",
+      "title": "Deployment",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "C783",
+      "title": "Project Management",
+      "cus": 4,
+      "term": 3,
+      "area": "IT Management"
+    },
+    {
+      "code": "D612",
+      "title": "Business Process Engineering",
+      "cus": 3,
+      "term": 3,
+      "area": "Decision Process Engineering"
+    },
+    {
+      "code": "D613",
+      "title": "Decision Intelligence",
+      "cus": 3,
+      "term": 4,
+      "area": "Decision Process Engineering"
+    },
+    {
+      "code": "D614",
+      "title": "Decision Process Engineering Capstone",
+      "cus": 3,
+      "term": 4,
+      "area": "Decision Process Engineering"
+    }
+  ]
+}

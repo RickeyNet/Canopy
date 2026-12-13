@@ -1,0 +1,6 @@
+# LF everywhere, also on Windows checkouts: `npm run index -- --check` compares file contents.
+* text=auto eol=lf
+*.docx binary
+*.png binary
+*.ico binary
+*.icns binary

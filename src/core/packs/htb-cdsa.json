@@ -1,0 +1,943 @@
+{
+  "id": "htb-cdsa",
+  "name": "HTB Certified Defensive Security Analyst",
+  "vendor": "Hack The Box",
+  "level": "associate",
+  "examCode": "CDSA",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-defensive-security-analyst",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: SOC Analyst job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/soc-analyst"
+    },
+    {
+      "name": "HTB Labs: Sherlocks",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/blue-team-labs-for-dfir"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Incident Handling Process",
+      "weight": 7
+    },
+    {
+      "id": "2",
+      "name": "Security Monitoring & SIEM Fundamentals",
+      "weight": 7
+    },
+    {
+      "id": "3",
+      "name": "Windows Event Logs & Finding Evil",
+      "weight": 7
+    },
+    {
+      "id": "4",
+      "name": "Introduction to Threat Hunting & Hunting With Elastic",
+      "weight": 7
+    },
+    {
+      "id": "5",
+      "name": "Understanding Log Sources & Investigating with Splunk",
+      "weight": 7
+    },
+    {
+      "id": "6",
+      "name": "Windows Attacks & Defense",
+      "weight": 7
+    },
+    {
+      "id": "7",
+      "name": "Intro to Network Traffic Analysis",
+      "weight": 7
+    },
+    {
+      "id": "8",
+      "name": "Intermediate Network Traffic Analysis",
+      "weight": 7
+    },
+    {
+      "id": "9",
+      "name": "Working with IDS/IPS",
+      "weight": 7
+    },
+    {
+      "id": "10",
+      "name": "Introduction to Malware Analysis",
+      "weight": 7
+    },
+    {
+      "id": "11",
+      "name": "JavaScript Deobfuscation",
+      "weight": 6
+    },
+    {
+      "id": "12",
+      "name": "YARA & Sigma for SOC Analysts",
+      "weight": 6
+    },
+    {
+      "id": "13",
+      "name": "Introduction to Digital Forensics",
+      "weight": 6
+    },
+    {
+      "id": "14",
+      "name": "Detecting Windows Attacks with Splunk",
+      "weight": 6
+    },
+    {
+      "id": "15",
+      "name": "Security Incident Reporting",
+      "weight": 6
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Incident Handling"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Cyber Kill Chain"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Incident Handling Process Overview"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Preparation Stage (Part 1)"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Preparation Stage (Part 2)"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Detection & Analysis Stage (Part 1)"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Detection & Analysis Stage (Part 2)"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Containment, Eradication, and Recovery Stage"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Post-Incident Activity Stage"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Analysis of Insight Nexus Breach"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "SIEM Definition & Fundamentals"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Introduction To The Elastic Stack"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "SOC Definition & Fundamentals"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "MITRE ATT&CK & Security Operations"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "SIEM Use Case Development"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "SIEM Visualization Example 1: Failed Logon Attempts (All Users)"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "SIEM Visualization Example 2: Failed Logon Attempts (Disabled Users)"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "SIEM Visualization Example 3: Successful RDP Logon Related To Service Accounts"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "SIEM Visualization Example 4: Users Added Or Removed From A Local Group (Within A Specific Timeframe)"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "The Triaging Process"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Windows Event Logs"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Analyzing Evil With Sysmon & Event Logs"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Event Tracing for Windows (ETW)"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Tapping Into ETW"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Get-WinEvent"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Threat Hunting Fundamentals"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "The Threat Hunting Process"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Threat Hunting Glossary"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Threat Intelligence Fundamentals"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Hunting For Stuxbot"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction To Splunk & SPL"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Using Splunk Applications"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Intrusion Detection With Splunk (Real-world Scenario)"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Detecting Attacker Behavior With Splunk Based On TTPs"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Detecting Attacker Behavior With Splunk Based On Analytics"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Introduction and Terminology"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Overview and Lab Environment"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Kerberoasting"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "AS-REProasting"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "GPP Passwords"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "GPO Permissions/GPO Files"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Credentials in Shares"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Credentials in Object Properties"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "DCSync"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Golden Ticket"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Kerberos Constrained Delegation"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "Print Spooler & NTLM Relaying"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Coercing Attacks & Unconstrained Delegation"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "Object ACLs"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "PKI - ESC1"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Network Traffic Analysis"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Networking Primer - Layers 1-4"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Networking Primer - Layers 5-7"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "The Analysis Process"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "Analysis in Practice"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Tcpdump Fundamentals"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Capturing With Tcpdump (Fundamentals Labs)"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Tcpdump Packet Filtering"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Interrogating Network Traffic With Capture and Display Filters"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Analysis with Wireshark"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "Familiarity With Wireshark"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "Wireshark Advanced Usage"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "Packet Inception, Dissecting Network Traffic With Wireshark"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "Guided Lab: Traffic Analysis Workflow"
+    },
+    {
+      "id": "7.15",
+      "domainId": "7",
+      "text": "Decrypting RDP connections"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Intermediate Network Traffic Analysis Overview"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "ARP Spoofing & Abnormality Detection"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "ARP Scanning & Denial-of-Service"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "802.11 Denial-of-Service"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "Rogue Access Point & Evil-Twin Attacks"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Fragmentation Attacks"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "IP Source & Destination Spoofing Attacks"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "IP Time-to-Live Attacks"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "TCP Handshake Abnormalities"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "TCP Connection Resets & Hijacking"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "ICMP Tunneling"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "HTTP/HTTPs Service Enumeration Detection"
+    },
+    {
+      "id": "8.13",
+      "domainId": "8",
+      "text": "Strange HTTP Headers"
+    },
+    {
+      "id": "8.14",
+      "domainId": "8",
+      "text": "Cross-Site Scripting (XSS) & Code Injection Detection"
+    },
+    {
+      "id": "8.15",
+      "domainId": "8",
+      "text": "SSL Renegotiation Attacks"
+    },
+    {
+      "id": "8.16",
+      "domainId": "8",
+      "text": "Peculiar DNS Traffic"
+    },
+    {
+      "id": "8.17",
+      "domainId": "8",
+      "text": "Strange Telnet & UDP Connections"
+    },
+    {
+      "id": "8.18",
+      "domainId": "8",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Introduction To IDS/IPS"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Suricata Fundamentals"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "Suricata Rule Development Part 1"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "Suricata Rule Development Part 2 (Encrypted Traffic)"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Snort Fundamentals"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Snort Rule Development"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Zeek Fundamentals"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "Intrusion Detection With Zeek"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Skills Assessment - Suricata"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "Skills Assessment - Snort"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "Skills Assessment - Zeek"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Introduction To Malware & Malware Analysis"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Windows Internals"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Static Analysis On Linux"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Static Analysis On Windows"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Dynamic Analysis"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Code Analysis"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Debugging"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Creating Detection Rules"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Introduction"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "Source Code"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "Code Obfuscation"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "Basic Obfuscation"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "Advanced Obfuscation"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "Deobfuscation"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Code Analysis"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "HTTP Requests"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "Decoding"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Summary"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction to YARA & Sigma"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "YARA and YARA Rules"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Developing YARA Rules"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Hunting Evil with YARA (Windows Edition)"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Hunting Evil with YARA (Linux Edition)"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Hunting Evil with YARA (Web Edition)"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "Sigma and Sigma Rules"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "Developing Sigma Rules"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "Hunting Evil with Sigma (Chainsaw Edition)"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Hunting Evil with Sigma (Splunk Edition)"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Introduction to Digital Forensics"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Windows Forensics Overview"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Evidence Acquisition Techniques & Tools"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "Memory Forensics"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Disk Forensics"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "Rapid Triage Examination & Analysis Tools"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "Practical Digital Forensics Scenario"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "14.1",
+      "domainId": "14",
+      "text": "Detecting Common User/Domain Recon"
+    },
+    {
+      "id": "14.2",
+      "domainId": "14",
+      "text": "Detecting Password Spraying"
+    },
+    {
+      "id": "14.3",
+      "domainId": "14",
+      "text": "Detecting Responder-like Attacks"
+    },
+    {
+      "id": "14.4",
+      "domainId": "14",
+      "text": "Detecting Kerberoasting/AS-REProasting"
+    },
+    {
+      "id": "14.5",
+      "domainId": "14",
+      "text": "Detecting Pass-the-Hash"
+    },
+    {
+      "id": "14.6",
+      "domainId": "14",
+      "text": "Detecting Pass-the-Ticket"
+    },
+    {
+      "id": "14.7",
+      "domainId": "14",
+      "text": "Detecting Overpass-the-Hash"
+    },
+    {
+      "id": "14.8",
+      "domainId": "14",
+      "text": "Detecting Golden Tickets/Silver Tickets"
+    },
+    {
+      "id": "14.9",
+      "domainId": "14",
+      "text": "Detecting Unconstrained Delegation/Constrained Delegation Attacks"
+    },
+    {
+      "id": "14.10",
+      "domainId": "14",
+      "text": "Detecting DCSync/DCShadow"
+    },
+    {
+      "id": "14.11",
+      "domainId": "14",
+      "text": "Creating Custom Splunk Applications"
+    },
+    {
+      "id": "14.12",
+      "domainId": "14",
+      "text": "Detecting RDP Brute Force Attacks"
+    },
+    {
+      "id": "14.13",
+      "domainId": "14",
+      "text": "Detecting Beaconing Malware"
+    },
+    {
+      "id": "14.14",
+      "domainId": "14",
+      "text": "Detecting Nmap Port Scanning"
+    },
+    {
+      "id": "14.15",
+      "domainId": "14",
+      "text": "Detecting Kerberos Brute Force Attacks"
+    },
+    {
+      "id": "14.16",
+      "domainId": "14",
+      "text": "Detecting Kerberoasting"
+    },
+    {
+      "id": "14.17",
+      "domainId": "14",
+      "text": "Detecting Golden Tickets"
+    },
+    {
+      "id": "14.18",
+      "domainId": "14",
+      "text": "Detecting Cobalt Strike's PSExec"
+    },
+    {
+      "id": "14.19",
+      "domainId": "14",
+      "text": "Detecting Zerologon"
+    },
+    {
+      "id": "14.20",
+      "domainId": "14",
+      "text": "Detecting Exfiltration (HTTP)"
+    },
+    {
+      "id": "14.21",
+      "domainId": "14",
+      "text": "Detecting Exfiltration (DNS)"
+    },
+    {
+      "id": "14.22",
+      "domainId": "14",
+      "text": "Detecting Ransomware"
+    },
+    {
+      "id": "14.23",
+      "domainId": "14",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "15.1",
+      "domainId": "15",
+      "text": "Introduction to Security Incident Reporting"
+    },
+    {
+      "id": "15.2",
+      "domainId": "15",
+      "text": "The Incident Reporting Process"
+    },
+    {
+      "id": "15.3",
+      "domainId": "15",
+      "text": "Elements of a Proper Incident Report"
+    },
+    {
+      "id": "15.4",
+      "domainId": "15",
+      "text": "Communications"
+    },
+    {
+      "id": "15.5",
+      "domainId": "15",
+      "text": "Real-world Incident Report"
+    }
+  ]
+}

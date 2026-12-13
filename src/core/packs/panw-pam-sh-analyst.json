@@ -1,0 +1,143 @@
+{
+  "id": "panw-pam-sh-analyst",
+  "name": "Palo Alto Networks Privileged Access Manager Self-Hosted Analyst",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "PAM Self-Hosted Analyst",
+  "blueprintVersion": "2026.11",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/pam-sh-analyst-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "note": "Retake the exam in the 6 months before it expires.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: PAM Self-Hosted Analyst learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: PAM Self-Hosted Analyst",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Account Onboarding",
+      "weight": 18
+    },
+    {
+      "id": "2",
+      "name": "Application Management",
+      "weight": 10
+    },
+    {
+      "id": "3",
+      "name": "Ongoing Maintenance and Troubleshooting",
+      "weight": 10
+    },
+    {
+      "id": "4",
+      "name": "Password Configuration and Management",
+      "weight": 25
+    },
+    {
+      "id": "5",
+      "name": "Security and Audit Function Management",
+      "weight": 17
+    },
+    {
+      "id": "6",
+      "name": "Session Management Configuration",
+      "weight": 10
+    },
+    {
+      "id": "7",
+      "name": "User Management Configuration",
+      "weight": 10
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Plan and execute discovery (e.g., project onboarding prioritization, UNIX discovery setup, Windows discovery setup)"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Automate account onboarding (e.g., bulk upload accounts, create onboarding rules, onboard accounts from the pending accounts list)"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Identify and describe tools used to monitor PANW Idira PAM SaaS Self-Hosted application health"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Explain how each component communicates with other devices"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Verify component operational status"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure workflows and access controls (e.g., request/approval process, ensure non-repudiation, reduce risk of credential theft, Safe data retention, time-of-use restrictions)"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Manage platforms and accounts (e.g., link service account platform to target account platform, platform duplication, out-of-the-box platforms, custom platforms in Marketplace, supported usage passwords, loosely connected devices)"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Administer Safes (e.g., naming conventions, add users/groups per access control policies)"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Automate and secure credentials (e.g., password and SSH key automatic verification, change, and reconciliation)"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Manage reporting and telemetry (e.g., generate reports, use Safe permissions to limit report scope)"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Audit sessions and recordings"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Identify and describe elements of the PANW Idira PAM SaaS Self-Hosted Blueprint"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Configure Master Policy for sessions (e.g., split workflow, Idira Session Manager recordings, connect button enablement)"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Manage session infrastructure (e.g., HTML5 Gateway, recording Safes)"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Administer and operate Idira Vendor Privileged Access Manager (Remote Access)"
+    }
+  ]
+}

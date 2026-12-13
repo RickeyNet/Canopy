@@ -1,0 +1,289 @@
+{
+  "kind": "degree",
+  "id": "wgu-mssweug",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, Software Engineering (BSSWE to MSSWE)",
+  "programCode": "MSSWEUG",
+  "catalogVersion": "202610",
+  "catalogDate": "2026-09-21",
+  "totalCUs": 120,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSSWEUG.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/software-engineering-bachelors-program/accelerated.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E063",
+      "title": "Introduction to Software Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "E064",
+      "title": "Mathematics for Programmers",
+      "cus": 3,
+      "term": 1,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "D276",
+      "title": "Web Development Foundations",
+      "cus": 3,
+      "term": 1,
+      "area": "Web Development"
+    },
+    {
+      "code": "D370",
+      "title": "IT Leadership Foundations",
+      "cus": 3,
+      "term": 1,
+      "area": "Business of IT"
+    },
+    {
+      "code": "E066",
+      "title": "Object Oriented Programming in Python",
+      "cus": 3,
+      "term": 2,
+      "area": "Programming"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 2,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "E065",
+      "title": "JavaScript Programming",
+      "cus": 3,
+      "term": 2,
+      "area": "Programming"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D459",
+      "title": "Introduction to Systems Thinking and Applications",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "E067",
+      "title": "Calculus I",
+      "cus": 4,
+      "term": 3,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "E068",
+      "title": "Ethical Engineering",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Management"
+    },
+    {
+      "code": "E069",
+      "title": "Foundations of UI/UX",
+      "cus": 4,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "E070",
+      "title": "Front End Development",
+      "cus": 3,
+      "term": 4,
+      "area": "Software Development"
+    },
+    {
+      "code": "E071",
+      "title": "Applied Discrete Mathematics",
+      "cus": 3,
+      "term": 4,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 4,
+      "area": "General Education"
+    },
+    {
+      "code": "C949",
+      "title": "Data Structures and Algorithms I",
+      "cus": 4,
+      "term": 4,
+      "area": "Computer Science"
+    },
+    {
+      "code": "E082",
+      "title": "Linear Algebra for Engineers",
+      "cus": 3,
+      "term": 5,
+      "area": "Mathematics"
+    },
+    {
+      "code": "E072",
+      "title": "Data for AI",
+      "cus": 3,
+      "term": 5,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D845",
+      "title": "General Physics I",
+      "cus": 3,
+      "term": 5,
+      "area": "General Science Content"
+    },
+    {
+      "code": "E073",
+      "title": "Physics I Lab for Programmers",
+      "cus": 1,
+      "term": 5,
+      "area": "Physics Content"
+    },
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "D287",
+      "title": "Java Frameworks",
+      "cus": 3,
+      "term": 6,
+      "area": "Software"
+    },
+    {
+      "code": "D779",
+      "title": "Software Product Design and Requirement Engineering",
+      "cus": 3,
+      "term": 6,
+      "area": "Software"
+    },
+    {
+      "code": "D843",
+      "title": "General Chemistry I",
+      "cus": 3,
+      "term": 6,
+      "area": "General Science Content"
+    },
+    {
+      "code": "D321",
+      "title": "AWS Developer",
+      "cus": 3,
+      "term": 6,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "D336",
+      "title": "Business of IT - Applications",
+      "cus": 4,
+      "term": 7,
+      "area": "Business of IT"
+    },
+    {
+      "code": "E155",
+      "title": "Advanced Java",
+      "cus": 3,
+      "term": 7,
+      "area": "Software"
+    },
+    {
+      "code": "D686",
+      "title": "Operating Systems for Computer Scientists",
+      "cus": 3,
+      "term": 7,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D778",
+      "title": "Advanced Software Engineering",
+      "cus": 3,
+      "term": 7,
+      "area": "Software"
+    },
+    {
+      "code": "D199",
+      "title": "Introduction to Physical and Human Geography",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D288",
+      "title": "Back-End Programming",
+      "cus": 3,
+      "term": 8,
+      "area": "Software"
+    },
+    {
+      "code": "D339",
+      "title": "Technical Communication",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D385",
+      "title": "Software Security and Testing",
+      "cus": 3,
+      "term": 8,
+      "area": "Software"
+    },
+    {
+      "code": "D780",
+      "title": "Software Architecture and Design",
+      "cus": 3,
+      "term": 9,
+      "area": "Software"
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 9,
+      "area": "General Education"
+    },
+    {
+      "code": "E075",
+      "title": "Special Topics in Software Engineering and AI",
+      "cus": 3,
+      "term": 9,
+      "area": "Software"
+    },
+    {
+      "code": "D781",
+      "title": "Software Quality Assurance and Deployment",
+      "cus": 4,
+      "term": 9,
+      "area": "Software"
+    },
+    {
+      "code": "E076",
+      "title": "Applied Software Engineering",
+      "cus": 4,
+      "term": 10,
+      "area": "Software Applications"
+    }
+  ]
+}

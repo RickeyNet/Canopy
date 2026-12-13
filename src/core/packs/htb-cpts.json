@@ -1,0 +1,2648 @@
+{
+  "id": "htb-cpts",
+  "name": "HTB Certified Penetration Testing Specialist",
+  "vendor": "Hack The Box",
+  "level": "associate",
+  "examCode": "CPTS",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Penetration Tester job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/penetration-tester"
+    },
+    {
+      "name": "HTB Labs: Pro Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/pro-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Penetration Testing Process",
+      "weight": 4
+    },
+    {
+      "id": "2",
+      "name": "Getting Started",
+      "weight": 4
+    },
+    {
+      "id": "3",
+      "name": "Network Enumeration with Nmap",
+      "weight": 4
+    },
+    {
+      "id": "4",
+      "name": "Footprinting",
+      "weight": 4
+    },
+    {
+      "id": "5",
+      "name": "Information Gathering - Web Edition",
+      "weight": 4
+    },
+    {
+      "id": "6",
+      "name": "Vulnerability Assessment",
+      "weight": 4
+    },
+    {
+      "id": "7",
+      "name": "File Transfers",
+      "weight": 4
+    },
+    {
+      "id": "8",
+      "name": "Shells & Payloads",
+      "weight": 4
+    },
+    {
+      "id": "9",
+      "name": "Using the Metasploit Framework",
+      "weight": 4
+    },
+    {
+      "id": "10",
+      "name": "Password Attacks",
+      "weight": 4
+    },
+    {
+      "id": "11",
+      "name": "Attacking Common Services",
+      "weight": 4
+    },
+    {
+      "id": "12",
+      "name": "Pivoting, Tunneling, and Port Forwarding",
+      "weight": 4
+    },
+    {
+      "id": "13",
+      "name": "Active Directory Enumeration & Attacks",
+      "weight": 4
+    },
+    {
+      "id": "14",
+      "name": "Using Web Proxies",
+      "weight": 4
+    },
+    {
+      "id": "15",
+      "name": "Attacking Web Applications with Ffuf",
+      "weight": 4
+    },
+    {
+      "id": "16",
+      "name": "Login Brute Forcing",
+      "weight": 4
+    },
+    {
+      "id": "17",
+      "name": "SQL Injection Fundamentals",
+      "weight": 3
+    },
+    {
+      "id": "18",
+      "name": "SQLMap Essentials",
+      "weight": 3
+    },
+    {
+      "id": "19",
+      "name": "Cross-Site Scripting (XSS)",
+      "weight": 3
+    },
+    {
+      "id": "20",
+      "name": "File Inclusion",
+      "weight": 3
+    },
+    {
+      "id": "21",
+      "name": "File Upload Attacks",
+      "weight": 3
+    },
+    {
+      "id": "22",
+      "name": "Command Injections",
+      "weight": 3
+    },
+    {
+      "id": "23",
+      "name": "Web Attacks",
+      "weight": 3
+    },
+    {
+      "id": "24",
+      "name": "Attacking Common Applications",
+      "weight": 3
+    },
+    {
+      "id": "25",
+      "name": "Linux Privilege Escalation",
+      "weight": 3
+    },
+    {
+      "id": "26",
+      "name": "Windows Privilege Escalation",
+      "weight": 3
+    },
+    {
+      "id": "27",
+      "name": "Documentation & Reporting",
+      "weight": 3
+    },
+    {
+      "id": "28",
+      "name": "Attacking Enterprise Networks",
+      "weight": 3
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Introduction to the Penetration Tester Path"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Academy Modules Layout"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Academy Exercises & Questions"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Penetration Testing Overview"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Laws and Regulations"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Penetration Testing Process"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Pre-Engagement"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Information Gathering"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Vulnerability Assessment"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Exploitation"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Post-Exploitation"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Lateral Movement"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Proof-of-Concept"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Post-Engagement"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Practice"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Infosec Overview"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Getting Started with a Pentest Distro"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Staying Organized"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Connecting Using VPN"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Common Terms"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Basic Tools"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Service Scanning"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Web Enumeration"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Public Exploits"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "Types of Shells"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Privilege Escalation"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Transferring Files"
+    },
+    {
+      "id": "2.13",
+      "domainId": "2",
+      "text": "Starting Out"
+    },
+    {
+      "id": "2.14",
+      "domainId": "2",
+      "text": "Navigating HTB"
+    },
+    {
+      "id": "2.15",
+      "domainId": "2",
+      "text": "Nibbles - Enumeration"
+    },
+    {
+      "id": "2.16",
+      "domainId": "2",
+      "text": "Nibbles - Web Footprinting"
+    },
+    {
+      "id": "2.17",
+      "domainId": "2",
+      "text": "Nibbles - Initial Foothold"
+    },
+    {
+      "id": "2.18",
+      "domainId": "2",
+      "text": "Nibbles - Privilege Escalation"
+    },
+    {
+      "id": "2.19",
+      "domainId": "2",
+      "text": "Nibbles - Alternate User Method - Metasploit"
+    },
+    {
+      "id": "2.20",
+      "domainId": "2",
+      "text": "Common Pitfalls"
+    },
+    {
+      "id": "2.21",
+      "domainId": "2",
+      "text": "Getting Help"
+    },
+    {
+      "id": "2.22",
+      "domainId": "2",
+      "text": "Next Steps"
+    },
+    {
+      "id": "2.23",
+      "domainId": "2",
+      "text": "Knowledge Check"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Enumeration"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Introduction to Nmap"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Host Discovery"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Host and Port Scanning"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Saving the Results"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Service Enumeration"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Nmap Scripting Engine"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Performance"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Firewall and IDS/IPS Evasion"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Firewall and IDS/IPS Evasion - Easy Lab"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Firewall and IDS/IPS Evasion - Medium Lab"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "Firewall and IDS/IPS Evasion - Hard Lab"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Enumeration Principles"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Enumeration Methodology"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Domain Information"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Cloud Resources"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Staff"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "FTP"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "SMB"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "NFS"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "DNS"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "SMTP"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "IMAP / POP3"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "SNMP"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "MySQL"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": "MSSQL"
+    },
+    {
+      "id": "4.15",
+      "domainId": "4",
+      "text": "Oracle TNS"
+    },
+    {
+      "id": "4.16",
+      "domainId": "4",
+      "text": "IPMI"
+    },
+    {
+      "id": "4.17",
+      "domainId": "4",
+      "text": "Linux Remote Management Protocols"
+    },
+    {
+      "id": "4.18",
+      "domainId": "4",
+      "text": "Windows Remote Management Protocols"
+    },
+    {
+      "id": "4.19",
+      "domainId": "4",
+      "text": "Footprinting Lab - Easy"
+    },
+    {
+      "id": "4.20",
+      "domainId": "4",
+      "text": "Footprinting Lab - Medium"
+    },
+    {
+      "id": "4.21",
+      "domainId": "4",
+      "text": "Footprinting Lab - Hard"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "WHOIS"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Utilizing WHOIS"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "DNS"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Digging DNS"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Subdomains"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Subdomain Bruteforcing"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "DNS Zone Transfers"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Virtual Hosts"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Certificate Transparency Logs"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "Fingerprinting"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "Crawling"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "robots.txt"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": ".Well-Known URIs"
+    },
+    {
+      "id": "5.15",
+      "domainId": "5",
+      "text": "Creepy Crawlies"
+    },
+    {
+      "id": "5.16",
+      "domainId": "5",
+      "text": "Search Engine Discovery"
+    },
+    {
+      "id": "5.17",
+      "domainId": "5",
+      "text": "Web Archives"
+    },
+    {
+      "id": "5.18",
+      "domainId": "5",
+      "text": "Automating Recon"
+    },
+    {
+      "id": "5.19",
+      "domainId": "5",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Security Assessments"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Vulnerability Assessment"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Assessment Standards"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Common Vulnerability Scoring System (CVSS)"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Common Vulnerabilities and Exposures (CVE)"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Vulnerability Scanning Overview"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Getting Started with Nessus"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Nessus Scan"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Advanced Settings"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Working with Nessus Scan Output"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Scanning Issues"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "Nessus Skills Assessment"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Getting Started with OpenVAS"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "OpenVAS Scan"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "Exporting The Results"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "OpenVAS Skills Assessment"
+    },
+    {
+      "id": "6.17",
+      "domainId": "6",
+      "text": "Reporting"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "File Transfers"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Windows File Transfer Methods"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Linux File Transfer Methods"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "Transferring Files with Code"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "Miscellaneous File Transfer Methods"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Protected File Transfers"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Catching Files over HTTP/S"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Living off The Land"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Detection"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Evading Detection"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Shells Jack Us In, Payloads Deliver Us Shells"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "CAT5 Security's Engagement Preparation"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Anatomy of a Shell"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "Bind Shells"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "Reverse Shells"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Introduction to Payloads"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "Automating Payloads & Delivery with Metasploit"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "Crafting payloads with MSFvenom"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "Infiltrating Windows"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "Infiltrating Unix/Linux"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "Spawning Interactive Shells"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "Introduction to Web Shells"
+    },
+    {
+      "id": "8.13",
+      "domainId": "8",
+      "text": "Laudanum, One Webshell to Rule Them All"
+    },
+    {
+      "id": "8.14",
+      "domainId": "8",
+      "text": "Antak Webshell"
+    },
+    {
+      "id": "8.15",
+      "domainId": "8",
+      "text": "PHP Web Shells"
+    },
+    {
+      "id": "8.16",
+      "domainId": "8",
+      "text": "The Live Engagement"
+    },
+    {
+      "id": "8.17",
+      "domainId": "8",
+      "text": "Detection & Prevention"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Preface"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Introduction to Metasploit"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "Introduction to MSFconsole"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "Modules"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Targets"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Payloads"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Encoders"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "Databases"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Plugins & Mixins"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "Sessions & Jobs"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "Meterpreter"
+    },
+    {
+      "id": "9.12",
+      "domainId": "9",
+      "text": "Writing & Importing Modules"
+    },
+    {
+      "id": "9.13",
+      "domainId": "9",
+      "text": "Introduction to MSFVenom"
+    },
+    {
+      "id": "9.14",
+      "domainId": "9",
+      "text": "Firewall and IDS/IPS evasion"
+    },
+    {
+      "id": "9.15",
+      "domainId": "9",
+      "text": "Metasploit-Framework Updates - August 2020"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Introduction"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Introduction to Password Cracking"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Introduction to John The Ripper"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Introduction to Hashcat"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Writing Custom Wordlists and Rules"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Cracking Protected Files"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Cracking Protected Archives"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Network Services"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Spraying, Stuffing, and Defaults"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Windows Authentication Process"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Attacking SAM, SYSTEM, and SECURITY"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Attacking LSASS"
+    },
+    {
+      "id": "10.13",
+      "domainId": "10",
+      "text": "Attacking Windows Credential Manager"
+    },
+    {
+      "id": "10.14",
+      "domainId": "10",
+      "text": "Attacking Active Directory and NTDS.dit"
+    },
+    {
+      "id": "10.15",
+      "domainId": "10",
+      "text": "Credential Hunting in Windows"
+    },
+    {
+      "id": "10.16",
+      "domainId": "10",
+      "text": "Linux Authentication Process"
+    },
+    {
+      "id": "10.17",
+      "domainId": "10",
+      "text": "Credential Hunting in Linux"
+    },
+    {
+      "id": "10.18",
+      "domainId": "10",
+      "text": "Credential Hunting in Network Traffic"
+    },
+    {
+      "id": "10.19",
+      "domainId": "10",
+      "text": "Credential Hunting in Network Shares"
+    },
+    {
+      "id": "10.20",
+      "domainId": "10",
+      "text": "Pass the Hash (PtH)"
+    },
+    {
+      "id": "10.21",
+      "domainId": "10",
+      "text": "Pass the Ticket (PtT) from Windows"
+    },
+    {
+      "id": "10.22",
+      "domainId": "10",
+      "text": "Pass the Ticket (PtT) from Linux"
+    },
+    {
+      "id": "10.23",
+      "domainId": "10",
+      "text": "Pass the Certificate"
+    },
+    {
+      "id": "10.24",
+      "domainId": "10",
+      "text": "Password Policies"
+    },
+    {
+      "id": "10.25",
+      "domainId": "10",
+      "text": "Password Managers"
+    },
+    {
+      "id": "10.26",
+      "domainId": "10",
+      "text": "Skills Assessment - Password Attacks"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Interacting with Common Services"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "The Concept of Attacks"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "Service Misconfigurations"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "Finding Sensitive Information"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "Attacking FTP"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "Latest FTP Vulnerabilities"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Attacking SMB"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "Latest SMB Vulnerabilities"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "Attacking SQL Databases"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Latest SQL Vulnerabilities"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Attacking RDP"
+    },
+    {
+      "id": "11.12",
+      "domainId": "11",
+      "text": "Latest RDP Vulnerabilities"
+    },
+    {
+      "id": "11.13",
+      "domainId": "11",
+      "text": "Attacking DNS"
+    },
+    {
+      "id": "11.14",
+      "domainId": "11",
+      "text": "Latest DNS Vulnerabilities"
+    },
+    {
+      "id": "11.15",
+      "domainId": "11",
+      "text": "Attacking Email Services"
+    },
+    {
+      "id": "11.16",
+      "domainId": "11",
+      "text": "Latest Email Service Vulnerabilities"
+    },
+    {
+      "id": "11.17",
+      "domainId": "11",
+      "text": "Attacking Common Services - Easy"
+    },
+    {
+      "id": "11.18",
+      "domainId": "11",
+      "text": "Attacking Common Services - Medium"
+    },
+    {
+      "id": "11.19",
+      "domainId": "11",
+      "text": "Attacking Common Services - Hard"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction to Pivoting, Tunneling, and Port Forwarding"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "The Networking Behind Pivoting"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Dynamic Port Forwarding with SSH and SOCKS Tunneling"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Remote/Reverse Port Forwarding with SSH"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Meterpreter Tunneling & Port Forwarding"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Socat Redirection with a Reverse Shell"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "Socat Redirection with a Bind Shell"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "SSH for Windows: plink.exe"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "SSH Pivoting with sshuttle"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Web Server Pivoting with Rpivot"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "Port Forwarding with Windows: Netsh"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "DNS Tunneling with Dnscat2"
+    },
+    {
+      "id": "12.13",
+      "domainId": "12",
+      "text": "SOCKS5 Tunneling with Chisel"
+    },
+    {
+      "id": "12.14",
+      "domainId": "12",
+      "text": "ICMP Tunneling with SOCKS"
+    },
+    {
+      "id": "12.15",
+      "domainId": "12",
+      "text": "RDP and SOCKS Tunneling with SocksOverRDP"
+    },
+    {
+      "id": "12.16",
+      "domainId": "12",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "12.17",
+      "domainId": "12",
+      "text": "Detection & Prevention"
+    },
+    {
+      "id": "12.18",
+      "domainId": "12",
+      "text": "Beyond this Module"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Introduction to Active Directory Enumeration & Attacks"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Tools Of The Trade"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Scenario"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "External Recon and Enumeration Principles"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Initial Enumeration of the Domain"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "LLMNR/NBT-NS Poisoning - from Linux"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "LLMNR/NBT-NS Poisoning - from Windows"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "Password Spraying Overview"
+    },
+    {
+      "id": "13.9",
+      "domainId": "13",
+      "text": "Enumerating & Retrieving Password Policies"
+    },
+    {
+      "id": "13.10",
+      "domainId": "13",
+      "text": "Password Spraying - Making a Target User List"
+    },
+    {
+      "id": "13.11",
+      "domainId": "13",
+      "text": "Internal Password Spraying - from Linux"
+    },
+    {
+      "id": "13.12",
+      "domainId": "13",
+      "text": "Internal Password Spraying - from Windows"
+    },
+    {
+      "id": "13.13",
+      "domainId": "13",
+      "text": "Enumerating Security Controls"
+    },
+    {
+      "id": "13.14",
+      "domainId": "13",
+      "text": "Credentialed Enumeration - from Linux"
+    },
+    {
+      "id": "13.15",
+      "domainId": "13",
+      "text": "Credentialed Enumeration - from Windows"
+    },
+    {
+      "id": "13.16",
+      "domainId": "13",
+      "text": "Living Off the Land"
+    },
+    {
+      "id": "13.17",
+      "domainId": "13",
+      "text": "Kerberoasting - from Linux"
+    },
+    {
+      "id": "13.18",
+      "domainId": "13",
+      "text": "Kerberoasting - from Windows"
+    },
+    {
+      "id": "13.19",
+      "domainId": "13",
+      "text": "Access Control List (ACL) Abuse Primer"
+    },
+    {
+      "id": "13.20",
+      "domainId": "13",
+      "text": "ACL Enumeration"
+    },
+    {
+      "id": "13.21",
+      "domainId": "13",
+      "text": "ACL Abuse Tactics"
+    },
+    {
+      "id": "13.22",
+      "domainId": "13",
+      "text": "DCSync"
+    },
+    {
+      "id": "13.23",
+      "domainId": "13",
+      "text": "Privileged Access"
+    },
+    {
+      "id": "13.24",
+      "domainId": "13",
+      "text": "Kerberos \"Double Hop\" Problem"
+    },
+    {
+      "id": "13.25",
+      "domainId": "13",
+      "text": "Bleeding Edge Vulnerabilities"
+    },
+    {
+      "id": "13.26",
+      "domainId": "13",
+      "text": "Miscellaneous Misconfigurations"
+    },
+    {
+      "id": "13.27",
+      "domainId": "13",
+      "text": "Domain Trusts Primer"
+    },
+    {
+      "id": "13.28",
+      "domainId": "13",
+      "text": "Attacking Domain Trusts - Child -> Parent Trusts - from Windows"
+    },
+    {
+      "id": "13.29",
+      "domainId": "13",
+      "text": "Attacking Domain Trusts - Child -> Parent Trusts - from Linux"
+    },
+    {
+      "id": "13.30",
+      "domainId": "13",
+      "text": "Attacking Domain Trusts - Cross-Forest Trust Abuse - from Windows"
+    },
+    {
+      "id": "13.31",
+      "domainId": "13",
+      "text": "Attacking Domain Trusts - Cross-Forest Trust Abuse - from Linux"
+    },
+    {
+      "id": "13.32",
+      "domainId": "13",
+      "text": "Hardening Active Directory"
+    },
+    {
+      "id": "13.33",
+      "domainId": "13",
+      "text": "Additional AD Auditing Techniques"
+    },
+    {
+      "id": "13.34",
+      "domainId": "13",
+      "text": "AD Enumeration & Attacks - Skills Assessment Part I"
+    },
+    {
+      "id": "13.35",
+      "domainId": "13",
+      "text": "AD Enumeration & Attacks - Skills Assessment Part II"
+    },
+    {
+      "id": "13.36",
+      "domainId": "13",
+      "text": "Beyond this Module"
+    },
+    {
+      "id": "14.1",
+      "domainId": "14",
+      "text": "Intro to Web Proxies"
+    },
+    {
+      "id": "14.2",
+      "domainId": "14",
+      "text": "Setting Up"
+    },
+    {
+      "id": "14.3",
+      "domainId": "14",
+      "text": "Proxy Setup"
+    },
+    {
+      "id": "14.4",
+      "domainId": "14",
+      "text": "Intercepting Web Requests"
+    },
+    {
+      "id": "14.5",
+      "domainId": "14",
+      "text": "Intercepting Responses"
+    },
+    {
+      "id": "14.6",
+      "domainId": "14",
+      "text": "Automatic Modification"
+    },
+    {
+      "id": "14.7",
+      "domainId": "14",
+      "text": "Repeating Requests"
+    },
+    {
+      "id": "14.8",
+      "domainId": "14",
+      "text": "Encoding/Decoding"
+    },
+    {
+      "id": "14.9",
+      "domainId": "14",
+      "text": "Proxying Tools"
+    },
+    {
+      "id": "14.10",
+      "domainId": "14",
+      "text": "Burp Intruder"
+    },
+    {
+      "id": "14.11",
+      "domainId": "14",
+      "text": "ZAP Fuzzer"
+    },
+    {
+      "id": "14.12",
+      "domainId": "14",
+      "text": "Burp Scanner"
+    },
+    {
+      "id": "14.13",
+      "domainId": "14",
+      "text": "ZAP Scanner"
+    },
+    {
+      "id": "14.14",
+      "domainId": "14",
+      "text": "Extensions"
+    },
+    {
+      "id": "14.15",
+      "domainId": "14",
+      "text": "Skills Assessment - Using Web Proxies"
+    },
+    {
+      "id": "15.1",
+      "domainId": "15",
+      "text": "Introduction"
+    },
+    {
+      "id": "15.2",
+      "domainId": "15",
+      "text": "Web Fuzzing"
+    },
+    {
+      "id": "15.3",
+      "domainId": "15",
+      "text": "Directory Fuzzing"
+    },
+    {
+      "id": "15.4",
+      "domainId": "15",
+      "text": "Page Fuzzing"
+    },
+    {
+      "id": "15.5",
+      "domainId": "15",
+      "text": "Recursive Fuzzing"
+    },
+    {
+      "id": "15.6",
+      "domainId": "15",
+      "text": "DNS Records"
+    },
+    {
+      "id": "15.7",
+      "domainId": "15",
+      "text": "Sub-domain Fuzzing"
+    },
+    {
+      "id": "15.8",
+      "domainId": "15",
+      "text": "Vhost Fuzzing"
+    },
+    {
+      "id": "15.9",
+      "domainId": "15",
+      "text": "Filtering Results"
+    },
+    {
+      "id": "15.10",
+      "domainId": "15",
+      "text": "Parameter Fuzzing - GET"
+    },
+    {
+      "id": "15.11",
+      "domainId": "15",
+      "text": "Parameter Fuzzing - POST"
+    },
+    {
+      "id": "15.12",
+      "domainId": "15",
+      "text": "Value Fuzzing"
+    },
+    {
+      "id": "15.13",
+      "domainId": "15",
+      "text": "Skills Assessment - Web Fuzzing"
+    },
+    {
+      "id": "16.1",
+      "domainId": "16",
+      "text": "Introduction"
+    },
+    {
+      "id": "16.2",
+      "domainId": "16",
+      "text": "Password Security Fundamentals"
+    },
+    {
+      "id": "16.3",
+      "domainId": "16",
+      "text": "Brute Force Attacks"
+    },
+    {
+      "id": "16.4",
+      "domainId": "16",
+      "text": "Dictionary Attacks"
+    },
+    {
+      "id": "16.5",
+      "domainId": "16",
+      "text": "Hybrid Attacks"
+    },
+    {
+      "id": "16.6",
+      "domainId": "16",
+      "text": "Hydra"
+    },
+    {
+      "id": "16.7",
+      "domainId": "16",
+      "text": "Basic HTTP Authentication"
+    },
+    {
+      "id": "16.8",
+      "domainId": "16",
+      "text": "Login Forms"
+    },
+    {
+      "id": "16.9",
+      "domainId": "16",
+      "text": "Medusa"
+    },
+    {
+      "id": "16.10",
+      "domainId": "16",
+      "text": "Web Services"
+    },
+    {
+      "id": "16.11",
+      "domainId": "16",
+      "text": "Custom Wordlists"
+    },
+    {
+      "id": "16.12",
+      "domainId": "16",
+      "text": "Skills Assessment Part 1"
+    },
+    {
+      "id": "16.13",
+      "domainId": "16",
+      "text": "Skills Assessment Part 2"
+    },
+    {
+      "id": "17.1",
+      "domainId": "17",
+      "text": "Introduction"
+    },
+    {
+      "id": "17.2",
+      "domainId": "17",
+      "text": "Intro to Databases"
+    },
+    {
+      "id": "17.3",
+      "domainId": "17",
+      "text": "Types of Databases"
+    },
+    {
+      "id": "17.4",
+      "domainId": "17",
+      "text": "Intro to MySQL"
+    },
+    {
+      "id": "17.5",
+      "domainId": "17",
+      "text": "SQL Statements"
+    },
+    {
+      "id": "17.6",
+      "domainId": "17",
+      "text": "Query Results"
+    },
+    {
+      "id": "17.7",
+      "domainId": "17",
+      "text": "SQL Operators"
+    },
+    {
+      "id": "17.8",
+      "domainId": "17",
+      "text": "Intro to SQL Injections"
+    },
+    {
+      "id": "17.9",
+      "domainId": "17",
+      "text": "Subverting Query Logic"
+    },
+    {
+      "id": "17.10",
+      "domainId": "17",
+      "text": "Using Comments"
+    },
+    {
+      "id": "17.11",
+      "domainId": "17",
+      "text": "Union Clause"
+    },
+    {
+      "id": "17.12",
+      "domainId": "17",
+      "text": "Union Injection"
+    },
+    {
+      "id": "17.13",
+      "domainId": "17",
+      "text": "Database Enumeration"
+    },
+    {
+      "id": "17.14",
+      "domainId": "17",
+      "text": "Reading Files"
+    },
+    {
+      "id": "17.15",
+      "domainId": "17",
+      "text": "Writing Files"
+    },
+    {
+      "id": "17.16",
+      "domainId": "17",
+      "text": "Mitigating SQL Injection"
+    },
+    {
+      "id": "17.17",
+      "domainId": "17",
+      "text": "Skills Assessment - SQL Injection Fundamentals"
+    },
+    {
+      "id": "18.1",
+      "domainId": "18",
+      "text": "SQLMap Overview"
+    },
+    {
+      "id": "18.2",
+      "domainId": "18",
+      "text": "Getting Started with SQLMap"
+    },
+    {
+      "id": "18.3",
+      "domainId": "18",
+      "text": "SQLMap Output Description"
+    },
+    {
+      "id": "18.4",
+      "domainId": "18",
+      "text": "Running SQLMap on an HTTP Request"
+    },
+    {
+      "id": "18.5",
+      "domainId": "18",
+      "text": "Handling SQLMap Errors"
+    },
+    {
+      "id": "18.6",
+      "domainId": "18",
+      "text": "Attack Tuning"
+    },
+    {
+      "id": "18.7",
+      "domainId": "18",
+      "text": "Database Enumeration"
+    },
+    {
+      "id": "18.8",
+      "domainId": "18",
+      "text": "Advanced Database Enumeration"
+    },
+    {
+      "id": "18.9",
+      "domainId": "18",
+      "text": "Bypassing Web Application Protections"
+    },
+    {
+      "id": "18.10",
+      "domainId": "18",
+      "text": "OS Exploitation"
+    },
+    {
+      "id": "18.11",
+      "domainId": "18",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "19.1",
+      "domainId": "19",
+      "text": "Intro to XSS"
+    },
+    {
+      "id": "19.2",
+      "domainId": "19",
+      "text": "Stored XSS"
+    },
+    {
+      "id": "19.3",
+      "domainId": "19",
+      "text": "Reflected XSS"
+    },
+    {
+      "id": "19.4",
+      "domainId": "19",
+      "text": "DOM XSS"
+    },
+    {
+      "id": "19.5",
+      "domainId": "19",
+      "text": "XSS Discovery"
+    },
+    {
+      "id": "19.6",
+      "domainId": "19",
+      "text": "Defacing"
+    },
+    {
+      "id": "19.7",
+      "domainId": "19",
+      "text": "Phishing"
+    },
+    {
+      "id": "19.8",
+      "domainId": "19",
+      "text": "Session Hijacking"
+    },
+    {
+      "id": "19.9",
+      "domainId": "19",
+      "text": "XSS Prevention"
+    },
+    {
+      "id": "19.10",
+      "domainId": "19",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "20.1",
+      "domainId": "20",
+      "text": "Intro to File Inclusions"
+    },
+    {
+      "id": "20.2",
+      "domainId": "20",
+      "text": "Local File Inclusion (LFI)"
+    },
+    {
+      "id": "20.3",
+      "domainId": "20",
+      "text": "Basic Bypasses"
+    },
+    {
+      "id": "20.4",
+      "domainId": "20",
+      "text": "PHP Filters"
+    },
+    {
+      "id": "20.5",
+      "domainId": "20",
+      "text": "PHP Wrappers"
+    },
+    {
+      "id": "20.6",
+      "domainId": "20",
+      "text": "Remote File Inclusion (RFI)"
+    },
+    {
+      "id": "20.7",
+      "domainId": "20",
+      "text": "LFI and File Uploads"
+    },
+    {
+      "id": "20.8",
+      "domainId": "20",
+      "text": "Log Poisoning"
+    },
+    {
+      "id": "20.9",
+      "domainId": "20",
+      "text": "Automated Scanning"
+    },
+    {
+      "id": "20.10",
+      "domainId": "20",
+      "text": "File Inclusion Prevention"
+    },
+    {
+      "id": "20.11",
+      "domainId": "20",
+      "text": "Skills Assessment - File Inclusion"
+    },
+    {
+      "id": "21.1",
+      "domainId": "21",
+      "text": "Intro to File Upload Attacks"
+    },
+    {
+      "id": "21.2",
+      "domainId": "21",
+      "text": "Absent Validation"
+    },
+    {
+      "id": "21.3",
+      "domainId": "21",
+      "text": "Upload Exploitation"
+    },
+    {
+      "id": "21.4",
+      "domainId": "21",
+      "text": "Client-Side Validation"
+    },
+    {
+      "id": "21.5",
+      "domainId": "21",
+      "text": "Blacklist Filters"
+    },
+    {
+      "id": "21.6",
+      "domainId": "21",
+      "text": "Whitelist Filters"
+    },
+    {
+      "id": "21.7",
+      "domainId": "21",
+      "text": "Type Filters"
+    },
+    {
+      "id": "21.8",
+      "domainId": "21",
+      "text": "Limited File Uploads"
+    },
+    {
+      "id": "21.9",
+      "domainId": "21",
+      "text": "Other Upload Attacks"
+    },
+    {
+      "id": "21.10",
+      "domainId": "21",
+      "text": "Preventing File Upload Vulnerabilities"
+    },
+    {
+      "id": "21.11",
+      "domainId": "21",
+      "text": "Skills Assessment - File Upload Attacks"
+    },
+    {
+      "id": "22.1",
+      "domainId": "22",
+      "text": "Intro to Command Injections"
+    },
+    {
+      "id": "22.2",
+      "domainId": "22",
+      "text": "Detection"
+    },
+    {
+      "id": "22.3",
+      "domainId": "22",
+      "text": "Injecting Commands"
+    },
+    {
+      "id": "22.4",
+      "domainId": "22",
+      "text": "Other Injection Operators"
+    },
+    {
+      "id": "22.5",
+      "domainId": "22",
+      "text": "Identifying Filters"
+    },
+    {
+      "id": "22.6",
+      "domainId": "22",
+      "text": "Bypassing Space Filters"
+    },
+    {
+      "id": "22.7",
+      "domainId": "22",
+      "text": "Bypassing Other Blacklisted Characters"
+    },
+    {
+      "id": "22.8",
+      "domainId": "22",
+      "text": "Bypassing Blacklisted Commands"
+    },
+    {
+      "id": "22.9",
+      "domainId": "22",
+      "text": "Advanced Command Obfuscation"
+    },
+    {
+      "id": "22.10",
+      "domainId": "22",
+      "text": "Evasion Tools"
+    },
+    {
+      "id": "22.11",
+      "domainId": "22",
+      "text": "Command Injection Prevention"
+    },
+    {
+      "id": "22.12",
+      "domainId": "22",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "23.1",
+      "domainId": "23",
+      "text": "Introduction to Web Attacks"
+    },
+    {
+      "id": "23.2",
+      "domainId": "23",
+      "text": "Intro to HTTP Verb Tampering"
+    },
+    {
+      "id": "23.3",
+      "domainId": "23",
+      "text": "Bypassing Basic Authentication"
+    },
+    {
+      "id": "23.4",
+      "domainId": "23",
+      "text": "Bypassing Security Filters"
+    },
+    {
+      "id": "23.5",
+      "domainId": "23",
+      "text": "Verb Tampering Prevention"
+    },
+    {
+      "id": "23.6",
+      "domainId": "23",
+      "text": "Intro to IDOR"
+    },
+    {
+      "id": "23.7",
+      "domainId": "23",
+      "text": "Identifying IDORs"
+    },
+    {
+      "id": "23.8",
+      "domainId": "23",
+      "text": "Mass IDOR Enumeration"
+    },
+    {
+      "id": "23.9",
+      "domainId": "23",
+      "text": "Bypassing Encoded References"
+    },
+    {
+      "id": "23.10",
+      "domainId": "23",
+      "text": "IDOR in Insecure APIs"
+    },
+    {
+      "id": "23.11",
+      "domainId": "23",
+      "text": "Chaining IDOR Vulnerabilities"
+    },
+    {
+      "id": "23.12",
+      "domainId": "23",
+      "text": "IDOR Prevention"
+    },
+    {
+      "id": "23.13",
+      "domainId": "23",
+      "text": "Intro to XXE"
+    },
+    {
+      "id": "23.14",
+      "domainId": "23",
+      "text": "Local File Disclosure"
+    },
+    {
+      "id": "23.15",
+      "domainId": "23",
+      "text": "Advanced File Disclosure"
+    },
+    {
+      "id": "23.16",
+      "domainId": "23",
+      "text": "Blind Data Exfiltration"
+    },
+    {
+      "id": "23.17",
+      "domainId": "23",
+      "text": "XXE Prevention"
+    },
+    {
+      "id": "23.18",
+      "domainId": "23",
+      "text": "Web Attacks - Skills Assessment"
+    },
+    {
+      "id": "24.1",
+      "domainId": "24",
+      "text": "Introduction to Attacking Common Applications"
+    },
+    {
+      "id": "24.2",
+      "domainId": "24",
+      "text": "Application Discovery & Enumeration"
+    },
+    {
+      "id": "24.3",
+      "domainId": "24",
+      "text": "WordPress - Discovery & Enumeration"
+    },
+    {
+      "id": "24.4",
+      "domainId": "24",
+      "text": "Attacking WordPress"
+    },
+    {
+      "id": "24.5",
+      "domainId": "24",
+      "text": "Joomla - Discovery & Enumeration"
+    },
+    {
+      "id": "24.6",
+      "domainId": "24",
+      "text": "Attacking Joomla"
+    },
+    {
+      "id": "24.7",
+      "domainId": "24",
+      "text": "Drupal - Discovery & Enumeration"
+    },
+    {
+      "id": "24.8",
+      "domainId": "24",
+      "text": "Attacking Drupal"
+    },
+    {
+      "id": "24.9",
+      "domainId": "24",
+      "text": "Tomcat - Discovery & Enumeration"
+    },
+    {
+      "id": "24.10",
+      "domainId": "24",
+      "text": "Attacking Tomcat"
+    },
+    {
+      "id": "24.11",
+      "domainId": "24",
+      "text": "Jenkins - Discovery & Enumeration"
+    },
+    {
+      "id": "24.12",
+      "domainId": "24",
+      "text": "Attacking Jenkins"
+    },
+    {
+      "id": "24.13",
+      "domainId": "24",
+      "text": "Splunk - Discovery & Enumeration"
+    },
+    {
+      "id": "24.14",
+      "domainId": "24",
+      "text": "Attacking Splunk"
+    },
+    {
+      "id": "24.15",
+      "domainId": "24",
+      "text": "PRTG Network Monitor"
+    },
+    {
+      "id": "24.16",
+      "domainId": "24",
+      "text": "osTicket"
+    },
+    {
+      "id": "24.17",
+      "domainId": "24",
+      "text": "Gitlab - Discovery & Enumeration"
+    },
+    {
+      "id": "24.18",
+      "domainId": "24",
+      "text": "Attacking GitLab"
+    },
+    {
+      "id": "24.19",
+      "domainId": "24",
+      "text": "Attacking Tomcat CGI"
+    },
+    {
+      "id": "24.20",
+      "domainId": "24",
+      "text": "Attacking CGI Applications - Shellshock"
+    },
+    {
+      "id": "24.21",
+      "domainId": "24",
+      "text": "Attacking Thick Client Applications"
+    },
+    {
+      "id": "24.22",
+      "domainId": "24",
+      "text": "Exploiting Web Vulnerabilities in Thick-Client Applications"
+    },
+    {
+      "id": "24.23",
+      "domainId": "24",
+      "text": "ColdFusion - Discovery & Enumeration"
+    },
+    {
+      "id": "24.24",
+      "domainId": "24",
+      "text": "Attacking ColdFusion"
+    },
+    {
+      "id": "24.25",
+      "domainId": "24",
+      "text": "IIS Tilde Enumeration"
+    },
+    {
+      "id": "24.26",
+      "domainId": "24",
+      "text": "Attacking LDAP"
+    },
+    {
+      "id": "24.27",
+      "domainId": "24",
+      "text": "Web Mass Assignment Vulnerabilities"
+    },
+    {
+      "id": "24.28",
+      "domainId": "24",
+      "text": "Attacking Applications Connecting to Services"
+    },
+    {
+      "id": "24.29",
+      "domainId": "24",
+      "text": "Other Notable Applications"
+    },
+    {
+      "id": "24.30",
+      "domainId": "24",
+      "text": "Application Hardening"
+    },
+    {
+      "id": "24.31",
+      "domainId": "24",
+      "text": "Attacking Common Applications - Skills Assessment I"
+    },
+    {
+      "id": "24.32",
+      "domainId": "24",
+      "text": "Attacking Common Applications - Skills Assessment II"
+    },
+    {
+      "id": "24.33",
+      "domainId": "24",
+      "text": "Attacking Common Applications - Skills Assessment III"
+    },
+    {
+      "id": "25.1",
+      "domainId": "25",
+      "text": "Introduction to Linux Privilege Escalation"
+    },
+    {
+      "id": "25.2",
+      "domainId": "25",
+      "text": "Environment Enumeration"
+    },
+    {
+      "id": "25.3",
+      "domainId": "25",
+      "text": "Linux Services & Internals Enumeration"
+    },
+    {
+      "id": "25.4",
+      "domainId": "25",
+      "text": "Credential Hunting"
+    },
+    {
+      "id": "25.5",
+      "domainId": "25",
+      "text": "Path Abuse"
+    },
+    {
+      "id": "25.6",
+      "domainId": "25",
+      "text": "Wildcard Abuse"
+    },
+    {
+      "id": "25.7",
+      "domainId": "25",
+      "text": "Escaping Restricted Shells"
+    },
+    {
+      "id": "25.8",
+      "domainId": "25",
+      "text": "Special Permissions"
+    },
+    {
+      "id": "25.9",
+      "domainId": "25",
+      "text": "Sudo Rights Abuse"
+    },
+    {
+      "id": "25.10",
+      "domainId": "25",
+      "text": "Privileged Groups"
+    },
+    {
+      "id": "25.11",
+      "domainId": "25",
+      "text": "Capabilities"
+    },
+    {
+      "id": "25.12",
+      "domainId": "25",
+      "text": "Vulnerable Services"
+    },
+    {
+      "id": "25.13",
+      "domainId": "25",
+      "text": "Cron Job Abuse"
+    },
+    {
+      "id": "25.14",
+      "domainId": "25",
+      "text": "LXD"
+    },
+    {
+      "id": "25.15",
+      "domainId": "25",
+      "text": "Docker"
+    },
+    {
+      "id": "25.16",
+      "domainId": "25",
+      "text": "Kubernetes"
+    },
+    {
+      "id": "25.17",
+      "domainId": "25",
+      "text": "Logrotate"
+    },
+    {
+      "id": "25.18",
+      "domainId": "25",
+      "text": "Miscellaneous Techniques"
+    },
+    {
+      "id": "25.19",
+      "domainId": "25",
+      "text": "Kernel Exploits"
+    },
+    {
+      "id": "25.20",
+      "domainId": "25",
+      "text": "Shared Libraries"
+    },
+    {
+      "id": "25.21",
+      "domainId": "25",
+      "text": "Shared Object Hijacking"
+    },
+    {
+      "id": "25.22",
+      "domainId": "25",
+      "text": "Python Library Hijacking"
+    },
+    {
+      "id": "25.23",
+      "domainId": "25",
+      "text": "Sudo"
+    },
+    {
+      "id": "25.24",
+      "domainId": "25",
+      "text": "Polkit"
+    },
+    {
+      "id": "25.25",
+      "domainId": "25",
+      "text": "Dirty Pipe"
+    },
+    {
+      "id": "25.26",
+      "domainId": "25",
+      "text": "Netfilter"
+    },
+    {
+      "id": "25.27",
+      "domainId": "25",
+      "text": "Linux Hardening"
+    },
+    {
+      "id": "25.28",
+      "domainId": "25",
+      "text": "Linux Local Privilege Escalation - Skills Assessment"
+    },
+    {
+      "id": "26.1",
+      "domainId": "26",
+      "text": "Introduction to Windows Privilege Escalation"
+    },
+    {
+      "id": "26.2",
+      "domainId": "26",
+      "text": "Useful Tools"
+    },
+    {
+      "id": "26.3",
+      "domainId": "26",
+      "text": "Situational Awareness"
+    },
+    {
+      "id": "26.4",
+      "domainId": "26",
+      "text": "Initial Enumeration"
+    },
+    {
+      "id": "26.5",
+      "domainId": "26",
+      "text": "Communication with Processes"
+    },
+    {
+      "id": "26.6",
+      "domainId": "26",
+      "text": "Windows Privileges Overview"
+    },
+    {
+      "id": "26.7",
+      "domainId": "26",
+      "text": "SeImpersonate and SeAssignPrimaryToken"
+    },
+    {
+      "id": "26.8",
+      "domainId": "26",
+      "text": "SeDebugPrivilege"
+    },
+    {
+      "id": "26.9",
+      "domainId": "26",
+      "text": "SeTakeOwnershipPrivilege"
+    },
+    {
+      "id": "26.10",
+      "domainId": "26",
+      "text": "Windows Built-in Groups"
+    },
+    {
+      "id": "26.11",
+      "domainId": "26",
+      "text": "Event Log Readers"
+    },
+    {
+      "id": "26.12",
+      "domainId": "26",
+      "text": "DnsAdmins"
+    },
+    {
+      "id": "26.13",
+      "domainId": "26",
+      "text": "Hyper-V Administrators"
+    },
+    {
+      "id": "26.14",
+      "domainId": "26",
+      "text": "Print Operators"
+    },
+    {
+      "id": "26.15",
+      "domainId": "26",
+      "text": "Server Operators"
+    },
+    {
+      "id": "26.16",
+      "domainId": "26",
+      "text": "User Account Control"
+    },
+    {
+      "id": "26.17",
+      "domainId": "26",
+      "text": "Weak Permissions"
+    },
+    {
+      "id": "26.18",
+      "domainId": "26",
+      "text": "Kernel Exploits"
+    },
+    {
+      "id": "26.19",
+      "domainId": "26",
+      "text": "Vulnerable Services"
+    },
+    {
+      "id": "26.20",
+      "domainId": "26",
+      "text": "DLL Injection"
+    },
+    {
+      "id": "26.21",
+      "domainId": "26",
+      "text": "Credential Hunting"
+    },
+    {
+      "id": "26.22",
+      "domainId": "26",
+      "text": "Other Files"
+    },
+    {
+      "id": "26.23",
+      "domainId": "26",
+      "text": "Further Credential Theft"
+    },
+    {
+      "id": "26.24",
+      "domainId": "26",
+      "text": "Citrix Breakout"
+    },
+    {
+      "id": "26.25",
+      "domainId": "26",
+      "text": "Interacting with Users"
+    },
+    {
+      "id": "26.26",
+      "domainId": "26",
+      "text": "Pillaging"
+    },
+    {
+      "id": "26.27",
+      "domainId": "26",
+      "text": "Miscellaneous Techniques"
+    },
+    {
+      "id": "26.28",
+      "domainId": "26",
+      "text": "Legacy Operating Systems"
+    },
+    {
+      "id": "26.29",
+      "domainId": "26",
+      "text": "Windows Server"
+    },
+    {
+      "id": "26.30",
+      "domainId": "26",
+      "text": "Windows Desktop Versions"
+    },
+    {
+      "id": "26.31",
+      "domainId": "26",
+      "text": "Windows Hardening"
+    },
+    {
+      "id": "26.32",
+      "domainId": "26",
+      "text": "Windows Privilege Escalation Skills Assessment - Part I"
+    },
+    {
+      "id": "26.33",
+      "domainId": "26",
+      "text": "Windows Privilege Escalation Skills Assessment - Part II"
+    },
+    {
+      "id": "27.1",
+      "domainId": "27",
+      "text": "Introduction to Documentation & Reporting"
+    },
+    {
+      "id": "27.2",
+      "domainId": "27",
+      "text": "Notetaking & Organization"
+    },
+    {
+      "id": "27.3",
+      "domainId": "27",
+      "text": "Types of Reports"
+    },
+    {
+      "id": "27.4",
+      "domainId": "27",
+      "text": "Components of a Report"
+    },
+    {
+      "id": "27.5",
+      "domainId": "27",
+      "text": "How to Write Up a Finding"
+    },
+    {
+      "id": "27.6",
+      "domainId": "27",
+      "text": "Reporting Tips and Tricks"
+    },
+    {
+      "id": "27.7",
+      "domainId": "27",
+      "text": "Documentation & Reporting Practice Lab"
+    },
+    {
+      "id": "27.8",
+      "domainId": "27",
+      "text": "Beyond this Module - Documentation & Reporting"
+    },
+    {
+      "id": "28.1",
+      "domainId": "28",
+      "text": "Intro to Attacking Enterprise Networks"
+    },
+    {
+      "id": "28.2",
+      "domainId": "28",
+      "text": "Scenario & Kickoff"
+    },
+    {
+      "id": "28.3",
+      "domainId": "28",
+      "text": "External Information Gathering"
+    },
+    {
+      "id": "28.4",
+      "domainId": "28",
+      "text": "Service Enumeration & Exploitation"
+    },
+    {
+      "id": "28.5",
+      "domainId": "28",
+      "text": "Web Enumeration & Exploitation"
+    },
+    {
+      "id": "28.6",
+      "domainId": "28",
+      "text": "Initial Access"
+    },
+    {
+      "id": "28.7",
+      "domainId": "28",
+      "text": "Post-Exploitation Persistence"
+    },
+    {
+      "id": "28.8",
+      "domainId": "28",
+      "text": "Internal Information Gathering"
+    },
+    {
+      "id": "28.9",
+      "domainId": "28",
+      "text": "Exploitation & Privilege Escalation"
+    },
+    {
+      "id": "28.10",
+      "domainId": "28",
+      "text": "Lateral Movement"
+    },
+    {
+      "id": "28.11",
+      "domainId": "28",
+      "text": "Active Directory Compromise"
+    },
+    {
+      "id": "28.12",
+      "domainId": "28",
+      "text": "Post-Exploitation"
+    },
+    {
+      "id": "28.13",
+      "domainId": "28",
+      "text": "Engagement Closeout"
+    },
+    {
+      "id": "28.14",
+      "domainId": "28",
+      "text": "Beyond this Module"
+    }
+  ]
+}

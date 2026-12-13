@@ -1,0 +1,86 @@
+{
+  "kind": "degree",
+  "id": "wgu-mssweddd",
+  "school": "Western Governors University",
+  "name": "Master of Science, Software Engineering - Domain Driven Design",
+  "programCode": "MSSWEDDD",
+  "catalogVersion": "202504",
+  "catalogDate": "2024-11-05",
+  "totalCUs": 30,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSSWEDDD.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/software-engineering-masters-program/domain-driven-design.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D777",
+      "title": "Real Life Applications of Data Structures",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D778",
+      "title": "Advanced Software Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D779",
+      "title": "Software Product Design and Requirement Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D780",
+      "title": "Software Architecture and Design",
+      "cus": 3,
+      "term": 2,
+      "area": "Software"
+    },
+    {
+      "code": "D781",
+      "title": "Software Quality Assurance and Deployment",
+      "cus": 4,
+      "term": 2,
+      "area": "Software"
+    },
+    {
+      "code": "D486",
+      "title": "Governance, Risk, and Compliance",
+      "cus": 2,
+      "term": 2,
+      "area": "Risk Management"
+    },
+    {
+      "code": "D782",
+      "title": "Network Architecture and Cloud Computing",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D788",
+      "title": "Domain Driven Design",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D787",
+      "title": "Scalability and Performance Optimization",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D786",
+      "title": "Microservices Design and Architecture",
+      "cus": 3,
+      "term": 4,
+      "area": "Software"
+    }
+  ]
+}

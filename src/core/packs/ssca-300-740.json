@@ -1,0 +1,245 @@
+{
+  "id": "ssca-300-740",
+  "name": "CCNP Security: Secure Cloud Access (SSCA)",
+  "vendor": "Cisco",
+  "level": "professional",
+  "examCode": "300-740",
+  "blueprintVersion": "2.0",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/300-740-SCAZT-v2.0.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 40,
+    "renewedBy": [
+      "scor-350-701",
+      "encor-350-401",
+      "sncf-300-710",
+      "sise-300-715"
+    ],
+    "note": "Counted at the Specialist level: earn 40 CE credits, or pass a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Boson ExSim SSCA",
+      "kind": "practice-exam",
+      "url": "https://www.boson.com"
+    },
+    {
+      "name": "CBT Nuggets SSCA",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Concepts",
+      "weight": 10
+    },
+    {
+      "id": "2",
+      "name": "Identity",
+      "weight": 20
+    },
+    {
+      "id": "3",
+      "name": "Policies",
+      "weight": 30
+    },
+    {
+      "id": "4",
+      "name": "Access",
+      "weight": 30
+    },
+    {
+      "id": "5",
+      "name": "Operations",
+      "weight": 10
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe industry cloud security frameworks such as NIST SP 800-207 and CISA Zero Trust Maturity Model v2.0"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Select mitigation methods to defend against attacker, tactics, and techniques using the MITRE ATT&CK cloud frameworks (identity providers [IDPs], SaaS, and IaaS)"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Describe security requirements for public cloud platforms such as AWS, Azure, and Google Cloud (GCP)",
+      "details": [
+        "Authentication and access control",
+        "Secure using cloud native constructs such as VPCs, security groups, access lists, or multi-cloud defense",
+        "Posture and compliance",
+        "Shared Responsibility Model"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Describe operational requirements for public cloud platforms such as AWS, Azure, and Google Cloud (GCP)",
+      "details": [
+        "Visibility and monitoring",
+        "Infrastructure",
+        "Consumption model (PaaS, IaaS, SaaS)"
+      ]
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Describe private cloud including local hypervisors such as VMware and container orchestration platforms such as Kubernetes"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Describe how eBPF-based tools (Cilium, Tetragon) provide runtime security observability and enforcement for containerized workloads"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Describe the use and function of identity intelligence across IDPs"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Implement user and device authentication via identity certificates"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Implement multifactor authentication (including phishing resistant) for users and devices with Cisco Duo"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Implement endpoint posture policies for user access to resources"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Configure user and device trust using SAML authentication for a mobile or web application"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Configure SSO and user provisioning using an IDP connection",
+      "details": [
+        "SCIM",
+        "SAML"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Describe encryption methods for data in transit and at rest in cloud environments such as TLS, IPsec in context, and tunnels"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Describe how features such as IPS, DLP, and malware protection help provide secure private access"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Describe the use, purpose, and characteristics of AI Defense"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Describe AI features in Secure Access such AI Access and AI Guardrails"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Describe how web application firewalls protect against DDoS"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Determine security policies for network security edge to enforce application policy",
+      "details": [
+        "Security services edge (SSE)",
+        "SDWAN devices such as Cisco Secure Firewall (FTD), Meraki, and Catalyst"
+      ]
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Determine security policies for application enforcement using Cisco Secure Workload and enforcement agents",
+      "details": [
+        "Lateral movement prevention",
+        "Microsegmentation",
+        "Vulnerability assessment and response",
+        "Application discovery and monitoring",
+        "Policy creation, validation, and analysis"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure DNS security"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Configure Secure Web Gateway"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Configure Data Loss Protection"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Configure CASB"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Configure secure private access for workloads",
+      "details": [
+        "Resource connector or IPsec backhaul",
+        "Branch connectivity"
+      ]
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Configure secure private access for users",
+      "details": [
+        "VPN as a service with ISE as a RADIUS server using Secure Access and Cisco Secure Client",
+        "Digital experience monitoring using Thousand Eyes and Secure Access",
+        "Zero-trust access (clientless and client-based) using Secure Access, Cisco Secure Client, QUIC, and MASQUE"
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Select the process or tool that provides cloud application (includes workloads and containers) visibility, microsegmentation, traffic analysis, and policy enforcement based on security requirements"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Interpret traffic flow and telemetry reports for baseline and compliance behavior analysis"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Interpret Cisco Secure Access dashboards"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Integrate Cisco Secure Access with Cisco XDR and Splunk Enterprise to enhance SOC operations"
+    }
+  ]
+}

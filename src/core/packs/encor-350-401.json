@@ -1,0 +1,263 @@
+{
+  "id": "encor-350-401",
+  "name": "CCNP Enterprise Core (ENCOR)",
+  "vendor": "Cisco",
+  "level": "professional",
+  "examCode": "350-401",
+  "blueprintVersion": "1.2",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/350-401-ENCORE-v1.2.pdf",
+  "retrieved": "2026-12-11",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 80,
+    "renewedBy": [
+      "scor-350-701"
+    ],
+    "ceFrom": {
+      "sncf-300-710": 40,
+      "sise-300-715": 40,
+      "ssca-300-740": 40
+    },
+    "note": "Counted at the CCNP level: earn 80 CE credits, pass a Professional core exam (80), or two concentration exams (40 each).",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Boson ExSim ENCOR",
+      "kind": "practice-exam",
+      "url": "https://www.boson.com"
+    },
+    {
+      "name": "CBT Nuggets ENCOR",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Architecture",
+      "weight": 15
+    },
+    {
+      "id": "2",
+      "name": "Virtualization",
+      "weight": 10
+    },
+    {
+      "id": "3",
+      "name": "Infrastructure",
+      "weight": 30
+    },
+    {
+      "id": "4",
+      "name": "Network Assurance",
+      "weight": 10
+    },
+    {
+      "id": "5",
+      "name": "Security",
+      "weight": 20
+    },
+    {
+      "id": "6",
+      "name": "Automation and Artificial Intelligence",
+      "weight": 15
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Explain the different design principles used in an enterprise network",
+      "details": [
+        "High-level enterprise network design such as 2-tier, 3-tier, fabric, and cloud",
+        "High availability techniques such as redundancy, FHRP, and SSO"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Explain the working principles of the Cisco Catalyst SD-WAN solution",
+      "details": [
+        "SD-WAN control and data planes elements",
+        "Benefits and limitations of Catalyst SD-WAN solution"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Explain the working principles of the Cisco SD-Access solution",
+      "details": [
+        "SD-Access control and data planes elements",
+        "Traditional campus interoperating with SD-Access"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Interpret QoS configurations"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Describe device virtualization technologies",
+      "details": [
+        "Hypervisor type 1 and 2",
+        "Virtual machine",
+        "Virtual switching"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure and verify data path virtualization technologies",
+      "details": [
+        "VRF",
+        "GRE and IPsec tunneling"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Describe network virtualization concepts",
+      "details": [
+        "LISP",
+        "VXLAN"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Layer 2",
+      "details": [
+        "Troubleshoot static and dynamic 802.1q trunking protocols",
+        "Troubleshoot static and dynamic EtherChannels",
+        "Configure and verify common Spanning Tree Protocols (RSTP, MST) and Spanning Tree enhancements such as root guard and BPDU guard"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Layer 3",
+      "details": [
+        "Compare routing concepts of EIGRP and OSPF (advanced distance vector vs. link state, load balancing, path selection, path operations, metrics, and area types)",
+        "Configure simple OSPFv2/v3 environments, including multiple normal areas, summarization, and filtering (neighbor adjacency, point-to-point, and broadcast network types, and passive-interface)",
+        "Configure and verify eBGP between directly connected neighbors (best path selection algorithm and neighbor relationships)",
+        "Describe policy-based routing"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "IP Services",
+      "details": [
+        "Interpret network time protocol configurations such as NTP and PTP",
+        "Configure NAT/PAT",
+        "Configure first hop redundancy protocols, such as HSRP, VRRP",
+        "Describe multicast protocols, such as RPF check, PIM SM, IGMP v2/v3, SSM, bidir, and MSDP"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Diagnose network problems using such as debugs, conditional debugs, traceroute, ping, SNMP, and syslog"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Configure and verify Flexible NetFlow"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Configure SPAN/RSPAN/ERSPAN"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Configure and verify IPSLA"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Describe how Cisco Catalyst Center (formerly Cisco DNA Center) is used to apply network configuration, monitoring, and management using traditional and AI-powered workflows"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Configure and verify NETCONF and RESTCONF"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Configure and verify device access control",
+      "details": [
+        "Lines and local user authentication",
+        "Authentication and authorization using AAA"
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Configure and verify infrastructure security features",
+      "details": [
+        "ACLs",
+        "CoPP"
+      ]
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Describe REST API security"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Describe the components of network security design",
+      "details": [
+        "Threat defense",
+        "Endpoint security",
+        "Next-generation firewall",
+        "TrustSec and MACsec"
+      ]
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Interpret basic Python components and scripts"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Construct valid JSON-encoded files"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Describe the high-level principles and benefits of a data modeling language, such as YANG"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Describe APIs for Cisco Catalyst Center and SD-WAN Manager"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Interpret REST API response codes and results in payload using Cisco Catalyst Center and RESTCONF"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Construct an EEM applet to automate configuration, troubleshooting, or data collection"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Compare agent vs. agentless orchestration tools"
+    }
+  ]
+}

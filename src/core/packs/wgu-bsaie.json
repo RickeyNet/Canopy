@@ -1,0 +1,296 @@
+{
+  "kind": "degree",
+  "id": "wgu-bsaie",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, AI Engineering",
+  "programCode": "BSAIE",
+  "catalogVersion": "202607",
+  "catalogDate": "2026-05-07",
+  "totalCUs": 121,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSAIE.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/ai-engineering.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E077",
+      "title": "Introduction to AI Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E066",
+      "title": "Object Oriented Programming in Python",
+      "cus": 3,
+      "term": 1,
+      "area": "Programming"
+    },
+    {
+      "code": "E067",
+      "title": "Calculus I",
+      "cus": 4,
+      "term": 1,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D276",
+      "title": "Web Development Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Web Development"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "E078",
+      "title": "Calculus II for Engineers",
+      "cus": 3,
+      "term": 2,
+      "area": "Mathematics"
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Management"
+    },
+    {
+      "code": "D315",
+      "title": "Network and Security - Foundations",
+      "cus": 3,
+      "term": 3,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 3,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "E079",
+      "title": "Calculus III for Engineers",
+      "cus": 3,
+      "term": 3,
+      "area": "Mathematics Education"
+    },
+    {
+      "code": "E080",
+      "title": "AI Engineering with C#",
+      "cus": 3,
+      "term": 3,
+      "area": "Software Development"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "E071",
+      "title": "Applied Discrete Mathematics",
+      "cus": 3,
+      "term": 4,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "E081",
+      "title": "Azure AI Fundamentals",
+      "cus": 3,
+      "term": 4,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E082",
+      "title": "Linear Algebra for Engineers",
+      "cus": 3,
+      "term": 4,
+      "area": "Mathematics"
+    },
+    {
+      "code": "C949",
+      "title": "Data Structures and Algorithms I",
+      "cus": 4,
+      "term": 4,
+      "area": "Computer Science"
+    },
+    {
+      "code": "C960",
+      "title": "Discrete Mathematics II",
+      "cus": 4,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "C950",
+      "title": "Data Structures and Algorithms II",
+      "cus": 4,
+      "term": 5,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D495",
+      "title": "Big Data Foundations",
+      "cus": 4,
+      "term": 5,
+      "area": "Data Science"
+    },
+    {
+      "code": "D459",
+      "title": "Introduction to Systems Thinking and Applications",
+      "cus": 3,
+      "term": 6,
+      "area": "General Education"
+    },
+    {
+      "code": "E083",
+      "title": "Mathematics of AI",
+      "cus": 3,
+      "term": 6,
+      "area": "Mathematics"
+    },
+    {
+      "code": "E084",
+      "title": "Advanced C#",
+      "cus": 3,
+      "term": 6,
+      "area": "Software Development"
+    },
+    {
+      "code": "D268",
+      "title": "Introduction to Communication: Connecting with Others",
+      "cus": 3,
+      "term": 6,
+      "area": "General Education"
+    },
+    {
+      "code": "E068",
+      "title": "Ethical Engineering",
+      "cus": 3,
+      "term": 7,
+      "area": "General Education"
+    },
+    {
+      "code": "C952",
+      "title": "Computer Architecture",
+      "cus": 3,
+      "term": 7,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D430",
+      "title": "Fundamentals of Information Security",
+      "cus": 3,
+      "term": 7,
+      "area": "Secure Systems Analysis & Design"
+    },
+    {
+      "code": "E085",
+      "title": "C# .NET Back End Development",
+      "cus": 3,
+      "term": 7,
+      "area": "Software Development"
+    },
+    {
+      "code": "D499",
+      "title": "Machine Learning",
+      "cus": 3,
+      "term": 8,
+      "area": "Data Science"
+    },
+    {
+      "code": "E086",
+      "title": "Computer Systems for AI",
+      "cus": 3,
+      "term": 8,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E087",
+      "title": "Deep Learning for AI Engineers",
+      "cus": 3,
+      "term": 8,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D494",
+      "title": "Data and Information Governance",
+      "cus": 2,
+      "term": 8,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D501",
+      "title": "Machine Learning DevOps",
+      "cus": 2,
+      "term": 9,
+      "area": "Data Science"
+    },
+    {
+      "code": "E088",
+      "title": "Natural Language Processing for AI Engineers",
+      "cus": 3,
+      "term": 9,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D843",
+      "title": "General Chemistry I",
+      "cus": 3,
+      "term": 9,
+      "area": "General Science Content"
+    },
+    {
+      "code": "D844",
+      "title": "General Chemistry I Lab",
+      "cus": 1,
+      "term": 9,
+      "area": "General Science Content"
+    },
+    {
+      "code": "D284",
+      "title": "Software Engineering",
+      "cus": 4,
+      "term": 9,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "E089",
+      "title": "Computer Vision for AI Engineers",
+      "cus": 3,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "E090",
+      "title": "Applied AI Engineering",
+      "cus": 3,
+      "term": 10,
+      "area": "Artificial Intelligence"
+    }
+  ]
+}

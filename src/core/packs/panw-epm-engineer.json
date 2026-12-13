@@ -1,0 +1,128 @@
+{
+  "id": "panw-epm-engineer",
+  "name": "Palo Alto Networks Endpoint Privilege Manager Engineer",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "EPM Engineer",
+  "blueprintVersion": "2026.11",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/epm-engineer-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "note": "Retake the exam in the 6 months before it expires.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: EPM Engineer learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: EPM Engineer",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Endpoint Privilege Manager (EPM) Key Concepts and Architecture",
+      "weight": 20
+    },
+    {
+      "id": "2",
+      "name": "Agent Installation, Configuration, and Policy Implementation",
+      "weight": 56
+    },
+    {
+      "id": "3",
+      "name": "SaaS Security, Operations, and Processes",
+      "weight": 11
+    },
+    {
+      "id": "4",
+      "name": "SaaS Security, Operations, and Processes",
+      "weight": 13
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Manage administrative roles, permissions, and sets"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Implement core application control (e.g., \"Authorized Applications,\" \"Developer Applications\") and policy concepts (e.g., trusted sources)"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Plan tenant deployment, identity integration, and licensing"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Deploy, upgrade, and maintain EPM agents"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Integrate with operating system security architecture (e.g., Windows User Access Tokens, mutual exclusions for third-party security software)"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Design, activate, and administer policies (e.g., Privilege Threat Protection, user policies, default policies, trust policies, access control rules)"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Implement Endpoint Threat Protection and Privilege Security use cases (e.g., Protect Against Ransomware policies, Create Credential Lures policy)"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Configure endpoint user experience (e.g., end user dialog boxes, justification prompts, balloon notifications)"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Manage endpoint events"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Integrate threat intelligence and reputation services (e.g., National Software Reference Library [NSRL], Check Point ThreatCloud Emulation Service)"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Configure advanced agent controls, security, and offline access (e.g., anti-tampering controls, self-defense mechanisms, authorization tokens, Immediate Enforcement Agent)"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "Administer server settings and troubleshoot policies"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Manage EPM SaaS architecture and data protection (e.g., multi-tenant architecture, cloud infrastructure, endpoint metadata)"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Reports, Dashboards, and Catalogs"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Manage application catalogs and distribution tools"
+    }
+  ]
+}

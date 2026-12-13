@@ -1,0 +1,67 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-linux",
+  "name": "boot.dev: Learn Linux",
+  "platform": "boot.dev",
+  "skills": [
+    "linux"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 2
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-linux",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Linux",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "The Command Line"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Filesystems"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Programs"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Input/Output"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Local CLI"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Permissions"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Editors and Packages"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Linux",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-linux"
+    }
+  ]
+}

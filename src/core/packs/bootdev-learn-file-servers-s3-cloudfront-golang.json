@@ -1,0 +1,72 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-file-servers-s3-cloudfront-golang",
+  "name": "boot.dev: Learn File Servers and CDNs with S3 and CloudFront",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 18
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-file-servers-s3-cloudfront-golang",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn File Servers and CDNs with S3 and CloudFront",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "File Storage"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Caching"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "AWS S3"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Object Storage"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Video Streaming"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Security"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "CDNs"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Resiliency"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn File Servers and CDNs with S3 and CloudFront",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-file-servers-s3-cloudfront-golang"
+    }
+  ]
+}

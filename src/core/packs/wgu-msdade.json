@@ -1,0 +1,92 @@
+{
+  "kind": "degree",
+  "id": "wgu-msdade",
+  "school": "Western Governors University",
+  "name": "Master of Science, Data Analytics - Data Engineering",
+  "programCode": "MSDADE",
+  "catalogVersion": "202408",
+  "totalCUs": 32,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSDADE.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/data-analytics-masters-program/data-engineering.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D596",
+      "title": "The Data Analytics Journey",
+      "cus": 2,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D597",
+      "title": "Data Management",
+      "cus": 3,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D598",
+      "title": "Analytics Programming",
+      "cus": 3,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D599",
+      "title": "Data Preparation and Exploration",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D600",
+      "title": "Statistical Data Mining",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D601",
+      "title": "Data Storytelling for Diverse Audiences",
+      "cus": 3,
+      "term": 2,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D602",
+      "title": "Deployment",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D607",
+      "title": "Cloud Databases",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Engineering"
+    },
+    {
+      "code": "D608",
+      "title": "Data Processing",
+      "cus": 3,
+      "term": 3,
+      "area": "Data Engineering"
+    },
+    {
+      "code": "D609",
+      "title": "Data Analytics at Scale",
+      "cus": 3,
+      "term": 4,
+      "area": "Data Engineering"
+    },
+    {
+      "code": "D610",
+      "title": "Data Engineering Capstone",
+      "cus": 3,
+      "term": 4,
+      "area": "Data Engineering"
+    }
+  ]
+}

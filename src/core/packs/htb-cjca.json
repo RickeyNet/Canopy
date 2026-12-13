@@ -1,0 +1,1723 @@
+{
+  "id": "htb-cjca",
+  "name": "HTB Certified Junior Cybersecurity Associate",
+  "vendor": "Hack The Box",
+  "level": "foundational",
+  "examCode": "CJCA",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-junior-cybersecurity-associate",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-junior-cybersecurity-associate",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Junior Cybersecurity Analyst job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/junior-cybersecurity-analyst"
+    },
+    {
+      "name": "HTB Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/hacking-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Introduction to Information Security",
+      "weight": 5
+    },
+    {
+      "id": "2",
+      "name": "Network Foundations",
+      "weight": 5
+    },
+    {
+      "id": "3",
+      "name": "Introduction to Networking",
+      "weight": 5
+    },
+    {
+      "id": "4",
+      "name": "Linux Fundamentals",
+      "weight": 5
+    },
+    {
+      "id": "5",
+      "name": "Introduction to Bash Scripting",
+      "weight": 5
+    },
+    {
+      "id": "6",
+      "name": "Windows Fundamentals",
+      "weight": 5
+    },
+    {
+      "id": "7",
+      "name": "Introduction to Windows Command Line",
+      "weight": 5
+    },
+    {
+      "id": "8",
+      "name": "Web Requests",
+      "weight": 5
+    },
+    {
+      "id": "9",
+      "name": "Introduction to Web Applications",
+      "weight": 5
+    },
+    {
+      "id": "10",
+      "name": "Introduction to Penetration Testing",
+      "weight": 5
+    },
+    {
+      "id": "11",
+      "name": "Pentest in a Nutshell",
+      "weight": 5
+    },
+    {
+      "id": "12",
+      "name": "Network Enumeration with Nmap",
+      "weight": 5
+    },
+    {
+      "id": "13",
+      "name": "Footprinting",
+      "weight": 5
+    },
+    {
+      "id": "14",
+      "name": "Hacking WordPress",
+      "weight": 5
+    },
+    {
+      "id": "15",
+      "name": "Using the Metasploit Framework",
+      "weight": 5
+    },
+    {
+      "id": "16",
+      "name": "Intro to Network Traffic Analysis",
+      "weight": 5
+    },
+    {
+      "id": "17",
+      "name": "Incident Handling Process",
+      "weight": 5
+    },
+    {
+      "id": "18",
+      "name": "Windows Event Logs & Finding Evil",
+      "weight": 5
+    },
+    {
+      "id": "19",
+      "name": "Security Monitoring & SIEM Fundamentals",
+      "weight": 5
+    },
+    {
+      "id": "20",
+      "name": "Introduction to Threat Hunting & Hunting With Elastic",
+      "weight": 5
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Structure of InfoSec"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Principles of Information Security"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Network Security"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Application Security"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Operational Security"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Disaster Recovery and Business Continuity"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Cloud Security"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Physical Security"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Mobile Security"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Internet of Things Security"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Distributed Denial of Service"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Ransomware"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Social Engineering"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Insider Threat"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Advanced Persistent Threats"
+    },
+    {
+      "id": "1.16",
+      "domainId": "1",
+      "text": "Threat Actors"
+    },
+    {
+      "id": "1.17",
+      "domainId": "1",
+      "text": "Red Team"
+    },
+    {
+      "id": "1.18",
+      "domainId": "1",
+      "text": "Blue Team"
+    },
+    {
+      "id": "1.19",
+      "domainId": "1",
+      "text": "Purple Team"
+    },
+    {
+      "id": "1.20",
+      "domainId": "1",
+      "text": "Chief Information Security Officer"
+    },
+    {
+      "id": "1.21",
+      "domainId": "1",
+      "text": "Penetration Testers"
+    },
+    {
+      "id": "1.22",
+      "domainId": "1",
+      "text": "Security Operations Center"
+    },
+    {
+      "id": "1.23",
+      "domainId": "1",
+      "text": "Bug Bounty Hunter"
+    },
+    {
+      "id": "1.24",
+      "domainId": "1",
+      "text": "Recommendations"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Introduction to Networks"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Network Concepts"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Components of a Network"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Network Communication"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Dynamic Host Configuration Protocol (DHCP)"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Network Address Translation (NAT)"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Domain Name System (DNS)"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Internet Architecture"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Wireless Networks"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "Network Security"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Data Flow Example"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Networking Overview"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Network Types"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Networking Topologies"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Proxies"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Networking Models"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "The OSI Model"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "The TCP/IP Model"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Network Layer"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "IPv4 Addresses"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Subnetting"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "MAC Addresses"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "IPv6 Addresses"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "Networking Key Terminology"
+    },
+    {
+      "id": "3.14",
+      "domainId": "3",
+      "text": "Common Protocols"
+    },
+    {
+      "id": "3.15",
+      "domainId": "3",
+      "text": "Wireless Networks"
+    },
+    {
+      "id": "3.16",
+      "domainId": "3",
+      "text": "Virtual Private Networks"
+    },
+    {
+      "id": "3.17",
+      "domainId": "3",
+      "text": "Vendor Specific Information"
+    },
+    {
+      "id": "3.18",
+      "domainId": "3",
+      "text": "Key Exchange Mechanisms"
+    },
+    {
+      "id": "3.19",
+      "domainId": "3",
+      "text": "Authentication Protocols"
+    },
+    {
+      "id": "3.20",
+      "domainId": "3",
+      "text": "TCP/UDP Connections"
+    },
+    {
+      "id": "3.21",
+      "domainId": "3",
+      "text": "Cryptography"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Linux Structure"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Linux Distributions"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Introduction to Shell"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Prompt Description"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Getting Help"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "System Information"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Navigation"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Working with Files and Directories"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Editing Files"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Find Files and Directories"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "File Descriptors and Redirections"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Filter Contents"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "Regular Expressions"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": "Permission Management"
+    },
+    {
+      "id": "4.15",
+      "domainId": "4",
+      "text": "User Management"
+    },
+    {
+      "id": "4.16",
+      "domainId": "4",
+      "text": "Package Management"
+    },
+    {
+      "id": "4.17",
+      "domainId": "4",
+      "text": "Service and Process Management"
+    },
+    {
+      "id": "4.18",
+      "domainId": "4",
+      "text": "Task Scheduling"
+    },
+    {
+      "id": "4.19",
+      "domainId": "4",
+      "text": "Network Services"
+    },
+    {
+      "id": "4.20",
+      "domainId": "4",
+      "text": "Working with Web Services"
+    },
+    {
+      "id": "4.21",
+      "domainId": "4",
+      "text": "Backup and Restore"
+    },
+    {
+      "id": "4.22",
+      "domainId": "4",
+      "text": "File System Management"
+    },
+    {
+      "id": "4.23",
+      "domainId": "4",
+      "text": "Containerization"
+    },
+    {
+      "id": "4.24",
+      "domainId": "4",
+      "text": "Network Configuration"
+    },
+    {
+      "id": "4.25",
+      "domainId": "4",
+      "text": "Remote Desktop Protocols in Linux"
+    },
+    {
+      "id": "4.26",
+      "domainId": "4",
+      "text": "Linux Security"
+    },
+    {
+      "id": "4.27",
+      "domainId": "4",
+      "text": "Firewall Setup"
+    },
+    {
+      "id": "4.28",
+      "domainId": "4",
+      "text": "System Logs and Monitoring"
+    },
+    {
+      "id": "4.29",
+      "domainId": "4",
+      "text": "Solaris"
+    },
+    {
+      "id": "4.30",
+      "domainId": "4",
+      "text": "Shortcuts"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Bourne Again Shell"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Conditional Execution"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Arguments, Variables, and Arrays"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Comparison Operators"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Arithmetic"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Input and Output Control"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Flow Control - Loops"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Flow Control - Branches"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Functions"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Debugging"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Introduction to Windows"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Operating System Structure"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "File System"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "NTFS vs. Share Permissions"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Windows Registry"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Windows Services & Processes"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Service Permissions"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Windows Sessions"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Interacting with the Windows Operating System"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Windows Management Instrumentation (WMI)"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Microsoft Management Console (MMC)"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "Windows Subsystem for Linux (WSL)"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Desktop Experience vs. Server Core"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "Windows Security"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "Skills Assessment - Windows Fundamentals"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Introduction"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Command Prompt Basics"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Getting Help"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "System Navigation"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "Working with Directories and Files - CMD"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Gathering System Information"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Finding Files and Directories"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Environment Variables"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Managing Services"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Working With Scheduled Tasks"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "CMD Vs. PowerShell"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "All About Cmdlets and Modules"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "User and Group Management"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "Working with Files and Directories - PowerShell"
+    },
+    {
+      "id": "7.15",
+      "domainId": "7",
+      "text": "Finding & Filtering Content"
+    },
+    {
+      "id": "7.16",
+      "domainId": "7",
+      "text": "Working with Services"
+    },
+    {
+      "id": "7.17",
+      "domainId": "7",
+      "text": "Working with the Registry"
+    },
+    {
+      "id": "7.18",
+      "domainId": "7",
+      "text": "Working with the Windows Event Log"
+    },
+    {
+      "id": "7.19",
+      "domainId": "7",
+      "text": "Networking Management from The CLI"
+    },
+    {
+      "id": "7.20",
+      "domainId": "7",
+      "text": "Interacting with The Web"
+    },
+    {
+      "id": "7.21",
+      "domainId": "7",
+      "text": "PowerShell Scripting and Automation"
+    },
+    {
+      "id": "7.22",
+      "domainId": "7",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "7.23",
+      "domainId": "7",
+      "text": "Beyond This Module"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "HyperText Transfer Protocol (HTTP)"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "Hypertext Transfer Protocol Secure (HTTPS)"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "HTTP Requests and Responses"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "HTTP Headers"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "HTTP Methods and Codes"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "GET"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "POST"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "CRUD API"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Introduction"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Web Application Layout"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "Front End vs. Back End"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "HTML"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Cascading Style Sheets (CSS)"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "JavaScript"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Sensitive Data Exposure"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "HTML Injection"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Cross-Site Scripting (XSS)"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "Cross-Site Request Forgery (CSRF)"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "Back End Servers"
+    },
+    {
+      "id": "9.12",
+      "domainId": "9",
+      "text": "Web Servers"
+    },
+    {
+      "id": "9.13",
+      "domainId": "9",
+      "text": "Databases"
+    },
+    {
+      "id": "9.14",
+      "domainId": "9",
+      "text": "Development Frameworks & APIs"
+    },
+    {
+      "id": "9.15",
+      "domainId": "9",
+      "text": "Common Web Vulnerabilities"
+    },
+    {
+      "id": "9.16",
+      "domainId": "9",
+      "text": "Public Vulnerabilities"
+    },
+    {
+      "id": "9.17",
+      "domainId": "9",
+      "text": "Next Steps"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Introduction"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Types of Penetration Tests"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Areas and Domains of Testing"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Penetration Test Benefits"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Compliance and Penetration Testing"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Ethics of a Penetration Test"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Penetration Testing vs. Vulnerability Assessment"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Structure of a Penetration Test"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Prerequisites for a Penetration Test"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Required Skills"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Methodologies & Frameworks"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Web App Pentesting"
+    },
+    {
+      "id": "10.13",
+      "domainId": "10",
+      "text": "Network Security Testing"
+    },
+    {
+      "id": "10.14",
+      "domainId": "10",
+      "text": "Cloud Security Testing"
+    },
+    {
+      "id": "10.15",
+      "domainId": "10",
+      "text": "Physical Security Testing"
+    },
+    {
+      "id": "10.16",
+      "domainId": "10",
+      "text": "Social Engineering"
+    },
+    {
+      "id": "10.17",
+      "domainId": "10",
+      "text": "Mobile Security Testing"
+    },
+    {
+      "id": "10.18",
+      "domainId": "10",
+      "text": "Reverse Engineering"
+    },
+    {
+      "id": "10.19",
+      "domainId": "10",
+      "text": "Utilization of Penetration Testing Results"
+    },
+    {
+      "id": "10.20",
+      "domainId": "10",
+      "text": "Daily Routine of a Penetration Tester"
+    },
+    {
+      "id": "10.21",
+      "domainId": "10",
+      "text": "Penetration Testing as a Profession"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Intro"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "Scope Definition"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "Rules of Engagement"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "Agreement & Preparation"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "Publicly Available Data"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "Network and Service Scanning"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Low Hanging Fruits"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "Linux Information Gathering"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "Linux Initial Access"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Linux System Enumeration"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Linux Vulnerability Assessment"
+    },
+    {
+      "id": "11.12",
+      "domainId": "11",
+      "text": "Linux Privilege Escalation"
+    },
+    {
+      "id": "11.13",
+      "domainId": "11",
+      "text": "Linux Pillaging"
+    },
+    {
+      "id": "11.14",
+      "domainId": "11",
+      "text": "Windows Information Gathering"
+    },
+    {
+      "id": "11.15",
+      "domainId": "11",
+      "text": "Windows Initial Access"
+    },
+    {
+      "id": "11.16",
+      "domainId": "11",
+      "text": "Windows System Enumeration"
+    },
+    {
+      "id": "11.17",
+      "domainId": "11",
+      "text": "Windows Vulnerability Assessment"
+    },
+    {
+      "id": "11.18",
+      "domainId": "11",
+      "text": "Windows Privilege Escalation"
+    },
+    {
+      "id": "11.19",
+      "domainId": "11",
+      "text": "Windows Pillaging"
+    },
+    {
+      "id": "11.20",
+      "domainId": "11",
+      "text": "Proof-of-Concept"
+    },
+    {
+      "id": "11.21",
+      "domainId": "11",
+      "text": "Documentation"
+    },
+    {
+      "id": "11.22",
+      "domainId": "11",
+      "text": "Reporting"
+    },
+    {
+      "id": "11.23",
+      "domainId": "11",
+      "text": "Recommendations"
+    },
+    {
+      "id": "11.24",
+      "domainId": "11",
+      "text": "Conclusion"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Enumeration"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "Introduction to Nmap"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Host Discovery"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Host and Port Scanning"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Saving the Results"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Service Enumeration"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "Nmap Scripting Engine"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "Performance"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "Firewall and IDS/IPS Evasion"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Firewall and IDS/IPS Evasion - Easy Lab"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "Firewall and IDS/IPS Evasion - Medium Lab"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "Firewall and IDS/IPS Evasion - Hard Lab"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Enumeration Principles"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Enumeration Methodology"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Domain Information"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "Cloud Resources"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Staff"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "FTP"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "SMB"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "NFS"
+    },
+    {
+      "id": "13.9",
+      "domainId": "13",
+      "text": "DNS"
+    },
+    {
+      "id": "13.10",
+      "domainId": "13",
+      "text": "SMTP"
+    },
+    {
+      "id": "13.11",
+      "domainId": "13",
+      "text": "IMAP / POP3"
+    },
+    {
+      "id": "13.12",
+      "domainId": "13",
+      "text": "SNMP"
+    },
+    {
+      "id": "13.13",
+      "domainId": "13",
+      "text": "MySQL"
+    },
+    {
+      "id": "13.14",
+      "domainId": "13",
+      "text": "MSSQL"
+    },
+    {
+      "id": "13.15",
+      "domainId": "13",
+      "text": "Oracle TNS"
+    },
+    {
+      "id": "13.16",
+      "domainId": "13",
+      "text": "IPMI"
+    },
+    {
+      "id": "13.17",
+      "domainId": "13",
+      "text": "Linux Remote Management Protocols"
+    },
+    {
+      "id": "13.18",
+      "domainId": "13",
+      "text": "Windows Remote Management Protocols"
+    },
+    {
+      "id": "13.19",
+      "domainId": "13",
+      "text": "Footprinting Lab - Easy"
+    },
+    {
+      "id": "13.20",
+      "domainId": "13",
+      "text": "Footprinting Lab - Medium"
+    },
+    {
+      "id": "13.21",
+      "domainId": "13",
+      "text": "Footprinting Lab - Hard"
+    },
+    {
+      "id": "14.1",
+      "domainId": "14",
+      "text": "Intro"
+    },
+    {
+      "id": "14.2",
+      "domainId": "14",
+      "text": "WordPress Structure"
+    },
+    {
+      "id": "14.3",
+      "domainId": "14",
+      "text": "WordPress User Roles"
+    },
+    {
+      "id": "14.4",
+      "domainId": "14",
+      "text": "WordPress Core Version Enumeration"
+    },
+    {
+      "id": "14.5",
+      "domainId": "14",
+      "text": "Plugins and Themes Enumeration"
+    },
+    {
+      "id": "14.6",
+      "domainId": "14",
+      "text": "Directory Indexing"
+    },
+    {
+      "id": "14.7",
+      "domainId": "14",
+      "text": "User Enumeration"
+    },
+    {
+      "id": "14.8",
+      "domainId": "14",
+      "text": "Login"
+    },
+    {
+      "id": "14.9",
+      "domainId": "14",
+      "text": "WPScan Overview"
+    },
+    {
+      "id": "14.10",
+      "domainId": "14",
+      "text": "WPScan Enumeration"
+    },
+    {
+      "id": "14.11",
+      "domainId": "14",
+      "text": "Exploiting a Vulnerable Plugin"
+    },
+    {
+      "id": "14.12",
+      "domainId": "14",
+      "text": "Attacking WordPress Users"
+    },
+    {
+      "id": "14.13",
+      "domainId": "14",
+      "text": "RCE via the Theme Editor"
+    },
+    {
+      "id": "14.14",
+      "domainId": "14",
+      "text": "Attacking WordPress with Metasploit"
+    },
+    {
+      "id": "14.15",
+      "domainId": "14",
+      "text": "WordPress Hardening"
+    },
+    {
+      "id": "14.16",
+      "domainId": "14",
+      "text": "Skills Assessment - WordPress"
+    },
+    {
+      "id": "15.1",
+      "domainId": "15",
+      "text": "Preface"
+    },
+    {
+      "id": "15.2",
+      "domainId": "15",
+      "text": "Introduction to Metasploit"
+    },
+    {
+      "id": "15.3",
+      "domainId": "15",
+      "text": "Introduction to MSFconsole"
+    },
+    {
+      "id": "15.4",
+      "domainId": "15",
+      "text": "Modules"
+    },
+    {
+      "id": "15.5",
+      "domainId": "15",
+      "text": "Targets"
+    },
+    {
+      "id": "15.6",
+      "domainId": "15",
+      "text": "Payloads"
+    },
+    {
+      "id": "15.7",
+      "domainId": "15",
+      "text": "Encoders"
+    },
+    {
+      "id": "15.8",
+      "domainId": "15",
+      "text": "Databases"
+    },
+    {
+      "id": "15.9",
+      "domainId": "15",
+      "text": "Plugins & Mixins"
+    },
+    {
+      "id": "15.10",
+      "domainId": "15",
+      "text": "Sessions & Jobs"
+    },
+    {
+      "id": "15.11",
+      "domainId": "15",
+      "text": "Meterpreter"
+    },
+    {
+      "id": "15.12",
+      "domainId": "15",
+      "text": "Writing & Importing Modules"
+    },
+    {
+      "id": "15.13",
+      "domainId": "15",
+      "text": "Introduction to MSFVenom"
+    },
+    {
+      "id": "15.14",
+      "domainId": "15",
+      "text": "Firewall and IDS/IPS evasion"
+    },
+    {
+      "id": "15.15",
+      "domainId": "15",
+      "text": "Metasploit-Framework Updates - August 2020"
+    },
+    {
+      "id": "16.1",
+      "domainId": "16",
+      "text": "Network Traffic Analysis"
+    },
+    {
+      "id": "16.2",
+      "domainId": "16",
+      "text": "Networking Primer - Layers 1-4"
+    },
+    {
+      "id": "16.3",
+      "domainId": "16",
+      "text": "Networking Primer - Layers 5-7"
+    },
+    {
+      "id": "16.4",
+      "domainId": "16",
+      "text": "The Analysis Process"
+    },
+    {
+      "id": "16.5",
+      "domainId": "16",
+      "text": "Analysis in Practice"
+    },
+    {
+      "id": "16.6",
+      "domainId": "16",
+      "text": "Tcpdump Fundamentals"
+    },
+    {
+      "id": "16.7",
+      "domainId": "16",
+      "text": "Capturing With Tcpdump (Fundamentals Labs)"
+    },
+    {
+      "id": "16.8",
+      "domainId": "16",
+      "text": "Tcpdump Packet Filtering"
+    },
+    {
+      "id": "16.9",
+      "domainId": "16",
+      "text": "Interrogating Network Traffic With Capture and Display Filters"
+    },
+    {
+      "id": "16.10",
+      "domainId": "16",
+      "text": "Analysis with Wireshark"
+    },
+    {
+      "id": "16.11",
+      "domainId": "16",
+      "text": "Familiarity With Wireshark"
+    },
+    {
+      "id": "16.12",
+      "domainId": "16",
+      "text": "Wireshark Advanced Usage"
+    },
+    {
+      "id": "16.13",
+      "domainId": "16",
+      "text": "Packet Inception, Dissecting Network Traffic With Wireshark"
+    },
+    {
+      "id": "16.14",
+      "domainId": "16",
+      "text": "Guided Lab: Traffic Analysis Workflow"
+    },
+    {
+      "id": "16.15",
+      "domainId": "16",
+      "text": "Decrypting RDP connections"
+    },
+    {
+      "id": "17.1",
+      "domainId": "17",
+      "text": "Incident Handling"
+    },
+    {
+      "id": "17.2",
+      "domainId": "17",
+      "text": "Cyber Kill Chain"
+    },
+    {
+      "id": "17.3",
+      "domainId": "17",
+      "text": "Incident Handling Process Overview"
+    },
+    {
+      "id": "17.4",
+      "domainId": "17",
+      "text": "Preparation Stage (Part 1)"
+    },
+    {
+      "id": "17.5",
+      "domainId": "17",
+      "text": "Preparation Stage (Part 2)"
+    },
+    {
+      "id": "17.6",
+      "domainId": "17",
+      "text": "Detection & Analysis Stage (Part 1)"
+    },
+    {
+      "id": "17.7",
+      "domainId": "17",
+      "text": "Detection & Analysis Stage (Part 2)"
+    },
+    {
+      "id": "17.8",
+      "domainId": "17",
+      "text": "Containment, Eradication, and Recovery Stage"
+    },
+    {
+      "id": "17.9",
+      "domainId": "17",
+      "text": "Post-Incident Activity Stage"
+    },
+    {
+      "id": "17.10",
+      "domainId": "17",
+      "text": "Analysis of Insight Nexus Breach"
+    },
+    {
+      "id": "17.11",
+      "domainId": "17",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "18.1",
+      "domainId": "18",
+      "text": "Windows Event Logs"
+    },
+    {
+      "id": "18.2",
+      "domainId": "18",
+      "text": "Analyzing Evil With Sysmon & Event Logs"
+    },
+    {
+      "id": "18.3",
+      "domainId": "18",
+      "text": "Event Tracing for Windows (ETW)"
+    },
+    {
+      "id": "18.4",
+      "domainId": "18",
+      "text": "Tapping Into ETW"
+    },
+    {
+      "id": "18.5",
+      "domainId": "18",
+      "text": "Get-WinEvent"
+    },
+    {
+      "id": "18.6",
+      "domainId": "18",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "19.1",
+      "domainId": "19",
+      "text": "SIEM Definition & Fundamentals"
+    },
+    {
+      "id": "19.2",
+      "domainId": "19",
+      "text": "Introduction To The Elastic Stack"
+    },
+    {
+      "id": "19.3",
+      "domainId": "19",
+      "text": "SOC Definition & Fundamentals"
+    },
+    {
+      "id": "19.4",
+      "domainId": "19",
+      "text": "MITRE ATT&CK & Security Operations"
+    },
+    {
+      "id": "19.5",
+      "domainId": "19",
+      "text": "SIEM Use Case Development"
+    },
+    {
+      "id": "19.6",
+      "domainId": "19",
+      "text": "SIEM Visualization Example 1: Failed Logon Attempts (All Users)"
+    },
+    {
+      "id": "19.7",
+      "domainId": "19",
+      "text": "SIEM Visualization Example 2: Failed Logon Attempts (Disabled Users)"
+    },
+    {
+      "id": "19.8",
+      "domainId": "19",
+      "text": "SIEM Visualization Example 3: Successful RDP Logon Related To Service Accounts"
+    },
+    {
+      "id": "19.9",
+      "domainId": "19",
+      "text": "SIEM Visualization Example 4: Users Added Or Removed From A Local Group (Within A Specific Timeframe)"
+    },
+    {
+      "id": "19.10",
+      "domainId": "19",
+      "text": "The Triaging Process"
+    },
+    {
+      "id": "19.11",
+      "domainId": "19",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "20.1",
+      "domainId": "20",
+      "text": "Threat Hunting Fundamentals"
+    },
+    {
+      "id": "20.2",
+      "domainId": "20",
+      "text": "The Threat Hunting Process"
+    },
+    {
+      "id": "20.3",
+      "domainId": "20",
+      "text": "Threat Hunting Glossary"
+    },
+    {
+      "id": "20.4",
+      "domainId": "20",
+      "text": "Threat Intelligence Fundamentals"
+    },
+    {
+      "id": "20.5",
+      "domainId": "20",
+      "text": "Hunting For Stuxbot"
+    },
+    {
+      "id": "20.6",
+      "domainId": "20",
+      "text": "Skills Assessment"
+    }
+  ]
+}

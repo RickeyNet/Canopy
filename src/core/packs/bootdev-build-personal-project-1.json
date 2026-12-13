@@ -1,0 +1,37 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-personal-project-1",
+  "name": "boot.dev: First Personal Project",
+  "platform": "boot.dev",
+  "skills": [
+    "projects"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 11
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-personal-project-1",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "First Personal Project",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Placeholder"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev First Personal Project",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-personal-project-1"
+    }
+  ]
+}

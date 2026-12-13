@@ -1,0 +1,413 @@
+{
+  "id": "panw-netsec-architect",
+  "name": "Palo Alto Networks Network Security Architect",
+  "vendor": "Palo Alto Networks",
+  "level": "professional",
+  "examCode": "NetSec Architect",
+  "blueprintVersion": "2025.10",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/netsec-architect-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "note": "Retake the exam in the 6 months before it expires.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: NetSec Architect learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: NetSec Architect",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Zero Trust Enterprise",
+      "weight": 8
+    },
+    {
+      "id": "2",
+      "name": "AI Security",
+      "weight": 11
+    },
+    {
+      "id": "3",
+      "name": "Centralized Management and IAM",
+      "weight": 13
+    },
+    {
+      "id": "4",
+      "name": "SSE Private Application Access",
+      "weight": 11
+    },
+    {
+      "id": "5",
+      "name": "Mobile User Security",
+      "weight": 7
+    },
+    {
+      "id": "6",
+      "name": "Modernizing Branches",
+      "weight": 11
+    },
+    {
+      "id": "7",
+      "name": "Data Security",
+      "weight": 7
+    },
+    {
+      "id": "8",
+      "name": "Securing IoT Environments",
+      "weight": 11
+    },
+    {
+      "id": "9",
+      "name": "Public Cloud",
+      "weight": 11
+    },
+    {
+      "id": "10",
+      "name": "Private Cloud (PA-Series, VM-Series, Hypervisors)",
+      "weight": 10
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Design User-ID and device health, host information profile (HIP) and security posture, and Device-ID-based least privilege access Security policy controls"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Design and differentiate between network segmentation and microsegmentation"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Differentiate access to specific applications"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Implement continuous security scanning of allowed traffic to stop malware and exploits"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Implement continuous monitoring and analytics of zero trust environment"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Differentiate between and explain the specific Palo Alto Networks products that make up Prisma AI Runtime Security (AIRS) and AI Access",
+      "details": [
+        "Prisma AIRS – AI red teaming, AI model scanning, AI runtime security, AI security, AI agents",
+        "Prisma AIRS – Kubernetes integration / microsegmentation",
+        "AI Access – App-ID Cloud Engine, Advanced Threat Prevention, Advanced URL Filtering, Enterprise DLP"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Determine recommended standard architectures for AI security",
+      "details": [
+        "AI products that solve specific AI architectures",
+        "AIRS form factors",
+        "AI security content and data security"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Identify and explain the classification and attributes of AI applications and apply security controls",
+      "details": [
+        "Application sanctioning and controls of sanctioned applications, including data loss prevention (DLP)",
+        "AI applications and security frameworks (i.e., GDPR, NIST, EU Data Act, PCI DSS, HIPAA)"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Architect Panorama and log collectors",
+      "details": [
+        "Panorama high availability (HA)",
+        "Log collection resilience and redundancy"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Architect Strata Cloud Manager (SCM), Strata Logging Service, and Cloud Identity Engine"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Recommend Cloud Identity Engine directory sync options",
+      "details": [
+        "On-premises agent",
+        "Cloud Directory / SAML 2.0, including Entra ID and Okta"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Recommend Strata Logging Service log forwarding methods and integrations (e.g., syslog over TLS, HTTP, email)"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Recommend User identification and authentication methods (e.g., Cloud Identity Engine, CAS for SAML)"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Evaluate Cloud Identity Engine use cases",
+      "details": [
+        "NGFW",
+        "Prisma Access",
+        "Prisma SD-WAN"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Architect Prisma Access in regional and global deployments"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Differentiate between on-ramp and off-ramp architectures",
+      "details": [
+        "Service connection routing modes (default and hot-potato) and failover modes",
+        "Zero Trust Network Access (ZTNA) Connectors (e.g., FQDN, wildcard, IP subnet, Connector IP Blocks, CSP scalability)",
+        "Colo-Connect and Google Cloud Network Connectivity Center (NCC)"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Determine private application access through Prisma Browser"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Evaluate Prisma Browser, Prisma Access Agent, explicit proxy, and GlobalProtect use cases"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Architect GlobalProtect connection methods: On-demand, User-logon (Always On), Pre-logon (Always On)"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Architect Prisma Access Mobile Users"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Design AI-Powered Autonomous Digital Experience Manager (ADEM)"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Compare and design branch architectures for SASE security and HA",
+      "details": [
+        "Prisma Access remote networks",
+        "Prisma SD-WAN",
+        "PAN-OS SD-WAN",
+        "ADEM",
+        "Third-party edge / SD-WAN"
+      ]
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Evaluate advanced security for Prisma SD-WAN",
+      "details": [
+        "App-ID, Device-ID, User-ID",
+        "Threat, URL, DNS"
+      ]
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Differentiate between SaaS Security Inline and SaaS API Security",
+      "details": [
+        "In-motion (inline)",
+        "At-rest (API)",
+        "SaaS Security Posture Management (SSPM)",
+        "Enterprise DLP and advanced web filtering"
+      ]
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Determine the most secure approach for SaaS application usage control"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Analyze and architect to Enterprise DLP functionality",
+      "details": [
+        "Classifiers",
+        "Traditional / Regex",
+        "Exact Data Matching (EDM), Indexed Document Matching (IDM), Optical Character Recognition (OCR)",
+        "Machine learning (ML) classification",
+        "Endpoint DLP",
+        "Policy-based DLP"
+      ]
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Architect Device Security",
+      "details": [
+        "Visibility / discovery and risk assessment",
+        "Enforcement"
+      ]
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "Differentiate between IoT sensor placement options"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Explain visibility functionality (e.g., NGFW, virtual metadata collector, Prisma SD-WAN, PAN-OS SD-WAN)"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "Evaluate and design to Device-ID capabilities"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "Confirm and design to Device Security capabilities"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Explain NGFW standard integrations, including AWS, Azure, GCP, and OCI"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Design for maintenance and security across CSP environments",
+      "details": [
+        "Maintenance and OS upgrade process",
+        "VPN termination",
+        "SSL decryption",
+        "Centralized / decentralized architectures"
+      ]
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "Design to AWS NGFW standards",
+      "details": [
+        "Insertion options, AWS Gateway Load Balancer (GWLB), Transit Gateway Connect",
+        "HA and high resilience",
+        "NGFW subinterfaces"
+      ]
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "Design to Azure NGFW standards",
+      "details": [
+        "Insertion options and load balancer",
+        "HA and high resilience"
+      ]
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Design to GCP NGFW standards",
+      "details": [
+        "Insertion options and load balancer",
+        "HA and high resilience"
+      ]
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Justify VM-Series and Cloud NGFW solutions",
+      "details": [
+        "Cloud NGFW use cases",
+        "VM-Series use cases"
+      ]
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Assess private cloud scope and capacity requirements",
+      "details": [
+        "Edge",
+        "Core",
+        "East-west uSeg"
+      ]
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Design VM-Series deployments across hypervisors (e.g., AHV, KVM, ESXi)",
+      "details": [
+        "Resource allocation strategy per hypervisor type",
+        "Hardware offload and scaling for encrypted traffic",
+        "vCPU sizing, hyperthreading, NUMA placement",
+        "Data Plane Development Kit (DPDK), SR-IOV"
+      ]
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Evaluate SSL decryption versus performance trade-offs"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Architect HA deployment for private cloud resilience",
+      "details": [
+        "HA options (e.g., active/passive, active/active)",
+        "Hardware firewall clustering (4th vs. 5th generation silicon)",
+        "Software firewall Hyperscale Security Fabric (HSF)",
+        "Fast failover guidelines for UDP and TCP applications"
+      ]
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Explain Layer 3 deployment routing considerations",
+      "details": [
+        "Redistribution (i.e., ECMP, static routing, and BGP and OSPF dynamic routing)",
+        "Routing design"
+      ]
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Evaluate systems management options and considerations"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Evaluate new hardware deployment trending and scoping"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Evaluate SSL inspection sizing requirements"
+    }
+  ]
+}

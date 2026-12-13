@@ -1,0 +1,400 @@
+{
+  "id": "secplus-sy0-801",
+  "name": "CompTIA Security+",
+  "vendor": "CompTIA",
+  "level": "foundational",
+  "examCode": "SY0-801",
+  "blueprintVersion": "8",
+  "scoreScale": 900,
+  "passingScore": 750,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/77f3bd3223ac11f180820e495f189928",
+  "retrieved": "2026-12-11",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 50,
+    "renewedBy": [
+      "cysa-cs0-004",
+      "pentest-pt0-003",
+      "securityx-cas-005"
+    ],
+    "note": "Earn 50 CEUs in the three years, earn a CompTIA cert that fully renews it, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer Security+", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion Security+ practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "General Security Concepts", "weight": 16},
+    {"id": "2", "name": "Threats, Vulnerabilities, and Attacks", "weight": 24},
+    {"id": "3", "name": "Security Architecture", "weight": 19},
+    {"id": "4", "name": "Security Operations", "weight": 27},
+    {"id": "5", "name": "Security Program Management and Oversight", "weight": 14}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Explain security concepts and controls.",
+      "details": [
+        "Defense in depth: Confidentiality, integrity, and availability (CIA); Authentication, authorization, accounting (AAA); Non-repudiation; Zero Trust principles; Least privilege",
+        "Control categories: Technical/logical; Managerial/administrative; Physical/environmental; Operational",
+        "Control types: Preventive; Deterring; Corrective; Detective; Compensating; Directive"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Given a scenario, demonstrate the impact of change management processes on security.",
+      "details": [
+        "Business processes impacting security operations: Change advisory board (CAB) [Approval process]; Ownership; Stakeholders; Impact analysis; Test results; Backout planning; Fail forward; Maintenance window; Standard operating procedures (SOPs)",
+        "Technical implications: Allow lists/deny lists; Restricted activities; Downtime; Service restart; Application restart; Legacy applications; Dependencies",
+        "Documentation: Updating diagrams; Updating policies/procedures",
+        "Version control"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Explain the importance of using appropriate cryptographic solutions.",
+      "details": [
+        "Public key infrastructure (PKI): Public key; Private key; Key escrow",
+        "Certificates: Certificate authorities; Certificate revocation lists (CRLs); Online Certificate Status Protocol (OCSP); Self-signed; Third-party; Root of trust; Certificate signing request (CSR) generation; Wildcard",
+        "Encryption: Protocols; Symmetric; Asymmetric; Level [Full disk, Partition, File, Volume, Database, Record]; Transport/communication; Key exchange; Algorithms; Key length",
+        "Digital signatures",
+        "Salting",
+        "Tools",
+        "Obfuscation",
+        "Hashing algorithms"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Explain characteristics of threats and vulnerabilities.",
+      "details": [
+        "Threats: Threat feeds; Likelihood; Impact; Intelligence sources; Life cycle",
+        "Vulnerabilities: Scoring [Common Vulnerability Scoring System (CVSS)]; Prioritization; Vulnerability types; Common Vulnerabilities and Exposures (CVE)"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Describe common threat actors and motivations.",
+      "details": [
+        "Threat actors: Crime syndicate/organized crime; Terrorist; Unskilled attacker; Hacktivist; Insider; Accidental/unintentional; Competitor; State-sponsored",
+        "Motivations: Financial; Influence; Intellectual property; Notoriety; Espionage; Fear/chaos; Extortion; General curiosity; Revenge; Ideological; Political; Ethical",
+        "Attributes of actors: Internal/external; Resources/funding; Level of sophistication/capability"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Describe threat vectors and sources.",
+      "details": [
+        "Advanced persistent threat (APT)",
+        "Message-based: Email; Short Message Service (SMS); Rich Communication Services (RCS); Instant messaging; Collaboration tools",
+        "Image-based: Quick response (QR) codes; Embedded content; Completely Automated Public Turing test to tell Computers and Humans Apart(CAPTCHA)",
+        "Attachment-based: Embedded macros; Rich Text Format (RTF) documents; Portable Document Formats (PDFs)",
+        "Browser-based: Extensions; JavaScript; Password managers; Cookies; Session tokens",
+        "Network-based: Infrastructure devices; Virtualized devices; Session keys",
+        "Remote access: Remote desktop; Virtual Network Computing (VNC); Virtual private network (VPN)",
+        "Endpoint-based: Mobile devices; Workstations; Servers; Tablets; Trusted devices; Built-in tools; Living-off-the-land tools",
+        "Supply chain-based: Third-party providers; Managed service providers; Logistic providers; Software as a service (SaaS) providers",
+        "External media-based: Malicious Universal Serial Bus (USB)",
+        "Human-based: Impersonation; Contractor; Visitor; Biometric; Watering hole",
+        "Internet of Things (IoT)-based: Cameras; Sensors; Printers",
+        "Operational technology (OT)-based",
+        "Physical-based: Lock and key; Access vestibule; Access passes",
+        "Signal-based: Bluetooth; Radio frequency (RF); Near-field communications (NFC)"
+      ]
+    },
+    {
+      "id": "2.4", "domainId": "2",
+      "text": "Explain types of vulnerabilities and attack surfaces.",
+      "details": [
+        "Unsupported products",
+        "Unpatched systems",
+        "Obsolete systems",
+        "Unmanaged systems",
+        "Ports and services",
+        "Applications: Race conditions [Time-of-check (TOC), Time-of-use (TOU)]; Malicious update",
+        "Code: Hardcoded secrets; Unsafe exception handling",
+        "Operating system (OS)-based",
+        "Virtualization",
+        "Zero-day",
+        "Cryptographic vulnerabilities",
+        "Unmanaged/stale credentials",
+        "Rogue devices",
+        "Shadow IT",
+        "Wireless and low-powered communications",
+        "Large language models (LLMs)",
+        "Identity providers",
+        "Mobile devices",
+        "Misconfiguration",
+        "Public repositories",
+        "Public object storage"
+      ]
+    },
+    {
+      "id": "2.5", "domainId": "2",
+      "text": "Given a scenario, analyze indicators of malicious activity.",
+      "details": [
+        "Malware attacks: Ransomware; Trojan; Worm; Spyware; Adware; Virus; Rootkit; Keylogger; Logic bomb; Fileless malware",
+        "Physical attacks: Tailgating; Shoulder surfing; Skimming; Forced entry",
+        "Network attacks: Distributed denial of service (DDoS); Protocol downgrade; Rogue; Sniffing; Spoofing; On-path; Domain Name System (DNS) attacks; Cache poisoning",
+        "Social engineering attacks: Smishing; Vishing; Phishing; Whaling; Spear phishing; Quishing; Impersonation; Deepfake",
+        "Indicators of compromise: Hash; Internet Protocol (IP) address; Domain; Malicious processes; File system artifacts; Timestamp; Log manipulation; Excessive resource consumption; Plaintext strings; Account lockout; Impossible travel; Concurrent sessions",
+        "Application attacks: Injection; Buffer overflow; Replay; Privilege escalation; Forgery; Directory traversal",
+        "Credential attacks: Password spraying; Brute force; User enumeration; Replay; Multifactor authentication (MFA) bypass"
+      ]
+    },
+    {
+      "id": "2.6", "domainId": "2",
+      "text": "Summarize threats and vulnerabilities associated with artificial intelligence (AI) usage.",
+      "details": [
+        "Model manipulation",
+        "Poisoning",
+        "Prompt injection",
+        "Data loss",
+        "Bias",
+        "Explainability",
+        "Hallucinations",
+        "Jailbreaking",
+        "Evasion",
+        "Privacy",
+        "Ethical considerations",
+        "Session hijacking",
+        "Code execution"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Compare and contrast security implications of different architecture models.",
+      "details": [
+        "Architecture and infrastructure concepts: Cloud [Serverless, Multicloud, Deployment models [Hybrid, Private, Public, Community], Infrastructure as Code (IaC)]; OT; On-premises infrastructure; Air-gapped network; Microservices; Logical segmentation; Physical segmentation",
+        "Technical considerations: Availability; Resilience; Proprietary vs. open source; Usability; Responsibility; Compute; Power requirements; Ease of recovery",
+        "Business considerations: Data sovereignty; Data classification; Cost; Ownership; Environmental requirements; Scalability; Risk"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Given a scenario, manage the security architecture to best protect the infrastructure.",
+      "details": [
+        "Infrastructure considerations: Device placement; Security zones; Attack surface; Diversity",
+        "Zero Trust architecture: User authentication; Device management [Health, Inventory]; Application access control",
+        "Secure communication/access: Virtual private network (VPN); Remote access; Tunneling; User management; User access [Least privilege]; End-to-end encrypted messaging; Out-of-band management; File transfer; Security Service Edge (SSE)",
+        "Identity management: Group Managed Service Accounts (gMSAs); Least privilege access accounts; Privilege creep",
+        "Failure modes"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Summarize concepts and strategies used to protect data.",
+      "details": [
+        "Data types: Structured; Unstructured",
+        "Data states: Data at rest; Data in use; Data in transit",
+        "Data classifications: Sensitive; Secret; Critical; Confidential; Public; Top secret; Restricted",
+        "Methods used to secure data: Masking; Hashing; Filtering; Tokenization; Encryption; Data transpose; Deidentification; Obfuscation",
+        "Data protection roles: Data owner; Data custodian; Data steward; Data operator; Data controller; Data subprocessor",
+        "Data handling: Endpoints; Marking and labeling; Geofencing; Data location; Data placement",
+        "Data management life cycle: Creation; Management; Distribution; Retention; Disposal",
+        "Data compliance: Standards; Health data; Personal information; Financial; Child/minor data; Intellectual property; Legal data"
+      ]
+    },
+    {
+      "id": "3.4", "domainId": "3",
+      "text": "Explain the importance of resilience and recovery in security architecture.",
+      "details": [
+        "Site considerations: Hot; Cold; Warm; Environmental",
+        "Platform diversity: Vendor platform; Hardware; Virtualization",
+        "Redundancy strategies and solutions: Load balancing; Clustering; Autoscaling; High availability; Multicloud systems; Power [Uninterruptible power supply (UPS), Redundant power supply (RPS), Power generator, Surge protector]",
+        "Storage",
+        "Backups: Retention; Immutability; Scope; Restoration testing",
+        "Testing: Failover; Simulation; Parallel processing",
+        "Disaster recovery",
+        "Business continuity",
+        "Capacity planning",
+        "Recovery metrics: Recovery time objective (RTO); Recovery point objective (RPO); Mean time to repair (MTTR); Mean time between failures (MTBF)"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Given a scenario, apply mitigating controls, techniques, and solutions to secure the environment.",
+      "details": [
+        "Segmentation",
+        "Access controls",
+        "Hardening",
+        "Sandboxing",
+        "Deception and disruption technology: Honeypot; Honeynet; Honeyfile; Honeytoken; Canary account",
+        "Monitoring/alerting",
+        "Mobile device management (MDM)",
+        "Application control: Allow lists; Block lists",
+        "Intrusion detection/prevention systems: Network-based intrusion detection system (NIDS)/Network-based intrusion prevention system (NIPS); Host-based intrusion detection system (HIDS)/Host-based Intrusion prevention system (HIPS); Wireless intrusion prevention system (WIPS)",
+        "Firewalls: Rate-limiting requests; Web application firewall (WAF); Rule-based; Unified threat management (UTM); Layer 4/Layer 7",
+        "Content filter: Data loss prevention (DLP); Agent-based; Centralized proxy",
+        "Endpoint security: Endpoint detection and response (EDR); Extended detection and response (XDR); Antivirus",
+        "Network access control: Captive portals; 802.1X; Endpoint posture/compliance",
+        "Repositories: Secrets scanning",
+        "Application security: Input validation; Secure cookies; Static code analysis; Code signing",
+        "Email security: Domain-based Message Authentication, Reporting, and Conformance (DMARC); Sender Policy Framework (SPF); DomainKeys Identified Mail (DKIM); Brand Indicators for Message Identification (BIMI)",
+        "Operating systems security: Group Policy; Security-enhanced Linux (SELinux)"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Explain the security implications of proper hardware, software, and data asset management.",
+      "details": [
+        "Asset management life cycle",
+        "Planning/scoping",
+        "Acquisition/procurement process",
+        "Assignment/accounting",
+        "Monitoring/asset tracking",
+        "Disposal/decommissioning"
+      ]
+    },
+    {
+      "id": "4.3", "domainId": "4",
+      "text": "Given a scenario, perform tasks associated with vulnerability management.",
+      "details": [
+        "Identification methods: Scanning; Internet Protocol Address Management (IPAM); Cloud security posture management (CSPM); Source code review",
+        "Prioritization: Severity assessment; Penetration test report review",
+        "Remediation",
+        "Verification",
+        "Reporting: Internal; External [Bounty program, Responsible disclosure policies]"
+      ]
+    },
+    {
+      "id": "4.4", "domainId": "4",
+      "text": "Explain security alerting and monitoring concepts and tools.",
+      "details": [
+        "Monitoring computing resources: Systems; Application; Infrastructure",
+        "Activities: Log aggregation; Alerting; Scanning; Archiving; Reporting; Alert tuning",
+        "Tools: Benchmarks; Agents/agentless; Security information and event management (SIEM); Antivirus; DLP; Vulnerability scanners; Orchestration; Packet analyzer",
+        "Protocols: NetFlow; Simple Network Management Protocol (SNMP); syslog; Security Content Automation Protocol (SCAP)",
+        "Automated alerts",
+        "Port mirroring",
+        "Dashboards",
+        "Network management systems"
+      ]
+    },
+    {
+      "id": "4.5", "domainId": "4",
+      "text": "Given a scenario, apply concepts related to identity and access management.",
+      "details": [
+        "Provisioning/deprovisioning user accounts",
+        "Permissions assignments and implications",
+        "Identity proofing",
+        "Federation",
+        "Single sign-on (SSO): Security Assertions Markup Language (SAML); Lightweight Directory Access Protocol (LDAP); Open authorization (OAuth)",
+        "Account types: User; Privileged [Global, Local]; Service; Third-party; Emergency access",
+        "MFA: Hard token; Soft token; Biometrics; One-time password (OTP); Backup code",
+        "Access control models: Rule-based; Role-based; Time-based; Mandatory; Discretionary; Just-in-time",
+        "Access management: Authentication; Policies [Logical/technical, Administrative/business]",
+        "Access review",
+        "Password concepts: Passkey; Password managers; Passwordless; Password best practices [Length, Complexity, Reuse, Expiration, Age, Compromised credential monitoring, Account auditing, Policy report]"
+      ]
+    },
+    {
+      "id": "4.6", "domainId": "4",
+      "text": "Given a scenario, apply automation and orchestration solutions to secure operations.",
+      "details": [
+        "Use cases of automation and scripting: User provisioning; Resource provisioning; Desired state management; Anomaly detection; Ticket management",
+        "Considerations: Guardrails; Automation logic; Process engineering; Complexity; Financial; Process risks; Deployment",
+        "AI: Capabilities [Agentic, Chatbot, Predictive analysis, AI-augmented baselines]",
+        "Intended outcomes: Efficiency/time saving; Enforcing baselines; Continuous improvements; Productivity improvements; Reduced downtime; Increased proactivity",
+        "SecOps: Continuous integration and continuous deployment (CI/CD)",
+        "Workflows: Automation; Integrations"
+      ]
+    },
+    {
+      "id": "4.7", "domainId": "4",
+      "text": "Summarize concepts associated with incident response activities.",
+      "details": [
+        "Preparation: Training; Testing; Tabletop exercises; Playbooks; Simulation; Roles",
+        "Identification: Detection; Internal advisory; External advisory; Threat hunting",
+        "Investigation: Digital forensics; Chain of custody; E-discovery; Preservation",
+        "Containment: Quarantine/isolation",
+        "Negotiation",
+        "Eradication/recovery",
+        "Notification/external reporting: Stakeholders; Customers; Law enforcement; Mandatory",
+        "Post-incident: Lessons learned; Root cause analysis; Post-incident reporting (PIR)"
+      ]
+    },
+    {
+      "id": "4.8", "domainId": "4",
+      "text": "Given a scenario, use data, artifacts and sources to support a security investigation.",
+      "details": [
+        "Log and trace data types: Access and accounting [Logical, Physical]; Device; Server; Application; Authentication; Communication; Audit; Endpoint; Network; Metadata",
+        "Data sources: Vulnerability scans; Automated reports; NetFlow/Internet Protocol Flow Information Export (IPFIX); Surveillance footage; Security tools; Dashboards; Packet captures",
+        "File/log integrity",
+        "System image: Memory dump; Bit-level copy; Snapshot",
+        "Stakeholders: Human Resources (HR); Accounts; Legal",
+        "Log-parsing techniques"
+      ]
+    },
+    {
+      "id": "5.1", "domainId": "5",
+      "text": "Explain the importance of governance, risk, and compliance artifacts.",
+      "details": [
+        "Guidelines: Benchmarks; Advisories; Implementation guides; Reference architecture",
+        "Standards: Baselines; Passwords; Physical security; Request for comments (RFC); Encryption",
+        "Procedures: Standard operating procedure (SOP); Runbooks",
+        "Plans: Business continuity; Disaster recovery",
+        "Policies: Bring your own device (BYOD); Acceptable use policy (AUP); Clean desk; Information security; Incident response; Data classification and retention; Access control; Data disposal; Vulnerability disclosure; Privacy"
+      ]
+    },
+    {
+      "id": "5.2", "domainId": "5",
+      "text": "Explain the impact of risk management processes on the security of the organization.",
+      "details": [
+        "Risk identification: Asset identification; Stakeholder ownership",
+        "Risk assessment: Scoring; Categorization",
+        "Risk analysis: Impact; Likelihood/probability; Owner; Current mitigations; Qualitative vs. quantitative",
+        "Risk register: Communication; Reviews",
+        "Risk treatment: Transferring; Accepting; Avoiding; Mitigating",
+        "Business-level considerations: Business impact analysis; Risk appetite; Residual risk; Stakeholder involvement; Management oversight; Regulatory; Legal; Single loss expectancy (SLE); Annualized loss expectancy (ALE); Annualized rate of occurrence (ARO)"
+      ]
+    },
+    {
+      "id": "5.3", "domainId": "5",
+      "text": "Explain the assessment and management processes associated with third-party risk.",
+      "details": [
+        "Vendor selection: Request for proposal (RFP); Request for information (RFI); Request for quote (RFQ); Expression of interest (EOI); Due diligence; Conflict of interest",
+        "Agreement types: Service-level agreement (SLA); Service-level objective (SLO); Memorandum of understanding (MOU); Memorandum of agreement (MOA); Non-disclosure agreement (NDA); Master services agreement (MSA); Statement of work (SOW)",
+        "Vendor monitoring: Right to audit; Service-level monitoring; Vendor registry; Vendor assessment; Compliance attestation; Penetration testing",
+        "Limitations/constraints: Staffing limitations; Resource availability; Environment; Legal and regulatory factors; Geography/jurisdiction; Financial/return on investment (ROI); Vendor lock-in; Assurance mechanisms",
+        "Rules of engagement"
+      ]
+    },
+    {
+      "id": "5.4", "domainId": "5",
+      "text": "Summarize elements of effective security compliance.",
+      "details": [
+        "Compliance training: Data handling; Anti-money laundering/counter-terrorism financing (AML/CTF); Anti-bribery",
+        "Compliance monitoring: Attestations; Acknowledgements",
+        "Consequences of non-compliance: Reputational damage; Financial; Legal; Contractual; Sanctions; Loss of license",
+        "Privacy: Right to be forgotten; Opt-in or opt-out; Data correction; Processing restrictions; Processing prevention; Controller vs. processor; Ownership",
+        "Legal compliance: Legal hold; Legal orders; Data retention requirements"
+      ]
+    },
+    {
+      "id": "5.5", "domainId": "5",
+      "text": "Explain concepts associated with audit and assessment activities.",
+      "details": [
+        "Data gathering: Sampling; Questionnaires/surveys; Interviews; Assertion; Reference sources [MITRE ATT&CK, Cyber Kill Chain, Diamond Model of Intrusion Analysis]",
+        "Scoping: Audit charter; Frequency",
+        "Engagement types: Gap analysis; Internal [Compliance, Audit committee, Self-assessments]; External [Examinations, Assessments, Regulatory, Independent third-party audits]; Benchmarking",
+        "Penetration testing: Known environment; Unknown environment; Partially known environment; Physical; Offensive; Defensive; Integrated; Reconnaissance [Passive, Active]",
+        "Frameworks and standards: Industry-based standards; International standards; Region-specific standards",
+        "Functional testing",
+        "Behavioral testing"
+      ]
+    },
+    {
+      "id": "5.6", "domainId": "5",
+      "text": "Given a scenario, apply security awareness concepts to improve organizational security.",
+      "details": [
+        "Types of training: Initial/onboarding; Ongoing; Targeted; Corrective",
+        "Delivery mechanisms: Learning management system (LMS); Self-service portals; One-to-one; One-to-many",
+        "Reporting and monitoring of effectiveness: Metrics; Managerial reports; Personnel behavior risk scoring",
+        "Common training topics: Social engineering; Emerging security topics; Password and credential management; Remote work/teleworking/hybrid; BYOD; Business email compromise (BEC); Removable media and cables; Situational awareness; Operational security"
+      ]
+    }
+  ]
+}

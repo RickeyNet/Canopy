@@ -1,0 +1,177 @@
+{
+  "id": "aruba-switching-assoc-hpe6-a86",
+  "name": "HPE Aruba Networking Certified Associate - Switching",
+  "vendor": "HPE Aruba Networking",
+  "level": "associate",
+  "examCode": "HPE6-A86",
+  "blueprintVersion": "2024.12",
+  "scoreScale": 100,
+  "passingScore": 73,
+  "officialUrl": "https://certification-learning.hpe.com/tr/datacard/exam/HPE6-A86",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aruba-switching-pro-hpe7-a08"
+    ],
+    "note": "Pass the current exam, or complete or recertify the Professional cert in the same track, before it expires.",
+    "policyUrl": "https://certification-learning.hpe.com/tr/technical-certifications/keep-current",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HPE Aruba Networking training: AOS-CX Switching Fundamentals, Rev. 24.31",
+      "kind": "course",
+      "url": "https://certification-learning.hpe.com/tr/TrainingCalendar?excludePartners=false&CourseId=0001208242"
+    },
+    {
+      "name": "HPE Press study guide: HPE Aruba Networking Certified Associate - Switching Study Guide (HPE6-A86)",
+      "kind": "book",
+      "url": "https://hpepress.hpe.com/product/HPE+Aruba+Networking+Certified+Associate+-+Switching+Official+Certification+Study+Guide+HPE6-A86-Hardcover-20189"
+    },
+    {
+      "name": "HPE Press practice tests",
+      "kind": "practice-exam",
+      "url": "https://hpepress.hpe.com/catalog/Practice+Tests-169"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Identify, describe, and apply foundational networking architectures and technologies.",
+      "weight": 24
+    },
+    {
+      "id": "2",
+      "name": "Identify, describe, and differentiate HPE Aruba Networking products' and solutions' functions and features.",
+      "weight": 21
+    },
+    {
+      "id": "3",
+      "name": "Install, configure, set up, and validate wired network solutions.",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Troubleshoot, operate, and maintain HPE Aruba Networking solutions.",
+      "weight": 17
+    },
+    {
+      "id": "5",
+      "name": "Manage and monitor HPE Aruba Networking solutions.",
+      "weight": 16
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe and explain the OSI Model."
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Describe and explain the most common layer media (Layer 1)."
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Describe the basics of Layer 2 Ethernet, including broadcast domains."
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Describe the basics of Layer 3 addressing, including subnetting, ARP, and routing."
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Define and recognize the purpose and interaction of Layer 4 (Transport) protocols in an IP network."
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Identify the role of various network management protocols such as TFTP, SFTP, FTP, Telnet, and SNMPv2"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Identify and describe the concept of QoS and explain its significance in converged networks."
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Describe and explain the basic network security setup on HPE Aruba Networking switches."
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Describe Layer 2 redundancy technologies such as STP/RSTP and VSF, including their benefits."
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Describe and apply link aggregation."
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Identify, describe, and explain VLANs"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Identify basic features and management options for HPE Aruba Networking wired products"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Identify the software capabilities and differentiators in the HPE Networking switching product line"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Identify the hardware capabilities and differentiators in the HPE Networking switching product line"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Identify and describe available tool sets for managing HPE Aruba Networking products (CLI-based, web, scripted, SNMP, Aruba Central, mobile app, and API)."
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Configure basic features on HPE Aruba Networking switches, including initial settings and management access."
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Configure HPE Aruba Networking switches with Layer 2 technologies such as RSTP/MSTP, link aggregation, VLANs, and LLDP."
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Configure HPE Aruba Networking switches with Layer 3 technologies including IP addressing, routing"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Validate the installed solution via show commands."
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Troubleshoot switched and routed networks."
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Use general troubleshooting tools."
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Perform network management and administrative tasks according to best practices."
+    }
+  ]
+}

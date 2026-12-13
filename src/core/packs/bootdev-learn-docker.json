@@ -1,0 +1,77 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-docker",
+  "name": "boot.dev: Learn Docker",
+  "platform": "boot.dev",
+  "skills": [
+    "docker"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 19
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-docker",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Docker",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Install"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Containers"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Storage"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Execute"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Networks"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Dockerfiles"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Debug"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Compose"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Publish"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Docker",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-docker"
+    }
+  ]
+}

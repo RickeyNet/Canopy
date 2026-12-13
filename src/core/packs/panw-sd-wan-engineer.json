@@ -1,0 +1,223 @@
+{
+  "id": "panw-sd-wan-engineer",
+  "name": "Palo Alto Networks SD-WAN Engineer",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "SD-WAN Engineer",
+  "blueprintVersion": "2025.08",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/sd-wan-engineer-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "renewedBy": [
+      "panw-netsec-architect"
+    ],
+    "note": "Retake the exam in the 6 months before it expires, or pass a higher-level cert in the same track while it is active.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: SD-WAN Engineer learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: SD-WAN Engineer",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Planning and Design",
+      "weight": 24
+    },
+    {
+      "id": "2",
+      "name": "Deployment and Configuration",
+      "weight": 24
+    },
+    {
+      "id": "3",
+      "name": "Operations and Monitoring",
+      "weight": 18
+    },
+    {
+      "id": "4",
+      "name": "Unified SASE",
+      "weight": 14
+    },
+    {
+      "id": "5",
+      "name": "Troubleshooting",
+      "weight": 20
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Identify and describe device selection criteria"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Demonstrate understanding of the bandwidth plan"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Identify and describe device licensing options and tiers"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Explain the assessment of existing network architecture"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Identify and describe data center configuration and data center interconnection (DCI) options"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Explain branch (gateway) configuration"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Identify and describe security requirements and configuration"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Explain the process of planning for interconnectivity and high availability (HA)"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Explain policy design and management",
+      "details": [
+        "Path policies",
+        "Security policies",
+        "Quality of Service (QoS)",
+        "Performance policies",
+        "NAT policies"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Explain Prisma SD-WAN deployment and configuration"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Identify and describe site-specific settings"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Explain the process of developing configuration templates for data centers and branches"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Explain dynamic and static routing protocol tuning"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Explain VRF implementation for network segmentation"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Demonstrate understanding of device-level statistics monitoring"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Explain controller-generated incident, alert, statistics, and audit log monitoring"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Explain alert and notification configuration"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Demonstrate understanding of WAN Clarity reports"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Explain the implementation of network monitoring tools for real-time visibility"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Demonstrate understanding of monitoring and managing SASE-related events"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Explain the integration of Prisma SD-WAN with Prisma Access and Security policy setup"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Explain ADEM configuration for monitoring application performance"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Identify and describe network setting configurations to support IoT device connectivity based on Device-ID"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Explain the integration of Prisma SD-WAN with Cloud Identity Engine (CIE)"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Demonstrate understanding of path and Security policy implementation based on User / Group ID"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Explain the process of troubleshooting connectivity issues between sites"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Demonstrate understanding of routing and forwarding issue resolution"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Identify and describe application performance issues"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Explain policy issue troubleshooting"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Describe data analysis using the co-pilot"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Explain the use of analytics to optimize network configurations and reporting"
+    }
+  ]
+}

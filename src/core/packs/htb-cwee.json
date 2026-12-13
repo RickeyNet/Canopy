@@ -1,0 +1,1333 @@
+{
+  "id": "htb-cwee",
+  "name": "HTB Certified Web Exploitation Expert",
+  "vendor": "Hack The Box",
+  "level": "professional",
+  "examCode": "CWEE",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-expert",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-expert",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Senior Web Penetration Tester job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/senior-web-penetration-tester"
+    },
+    {
+      "name": "HTB Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/hacking-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Injection Attacks",
+      "weight": 7
+    },
+    {
+      "id": "2",
+      "name": "Introduction to NoSQL Injection",
+      "weight": 7
+    },
+    {
+      "id": "3",
+      "name": "Attacking Authentication Mechanisms",
+      "weight": 7
+    },
+    {
+      "id": "4",
+      "name": "Advanced XSS and CSRF Exploitation",
+      "weight": 7
+    },
+    {
+      "id": "5",
+      "name": "HTTPs/TLS Attacks",
+      "weight": 7
+    },
+    {
+      "id": "6",
+      "name": "Abusing HTTP Misconfigurations",
+      "weight": 7
+    },
+    {
+      "id": "7",
+      "name": "HTTP Attacks",
+      "weight": 7
+    },
+    {
+      "id": "8",
+      "name": "Blind SQL Injection",
+      "weight": 7
+    },
+    {
+      "id": "9",
+      "name": "Intro to Whitebox Pentesting",
+      "weight": 7
+    },
+    {
+      "id": "10",
+      "name": "Modern Web Exploitation Techniques",
+      "weight": 7
+    },
+    {
+      "id": "11",
+      "name": "Introduction to Deserialization Attacks",
+      "weight": 6
+    },
+    {
+      "id": "12",
+      "name": "Whitebox Attacks",
+      "weight": 6
+    },
+    {
+      "id": "13",
+      "name": "Advanced SQL Injections",
+      "weight": 6
+    },
+    {
+      "id": "14",
+      "name": "Advanced Deserialization Attacks",
+      "weight": 6
+    },
+    {
+      "id": "15",
+      "name": "Parameter Logic Bugs",
+      "weight": 6
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Introduction to Injection Attacks"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Introduction to XPath Injection"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "XPath - Authentication Bypass"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "XPath - Data Exfiltration"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "XPath - Advanced Data Exfiltration"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "XPath - Blind Exploitation"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "XPath Injection Prevention & Tools"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Introduction to LDAP Injection"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "LDAP - Authentication Bypass"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "LDAP - Data Exfiltration & Blind Exploitation"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "LDAP Injection Prevention"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Introduction to PDF Generation Vulnerabilities"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Exploitation of PDF Generation Vulnerabilities"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Prevention of PDF Generation Vulnerabilities"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Introduction to NoSQL"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Introduction to NoSQL Injection"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Bypassing Authentication"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "In-Band Data Extraction"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Blind Data Extraction"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Automating Blind Data Extraction"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Server-Side JavaScript Injection"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Automating Server-Side JavaScript Injection"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Tools of the Trade"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "Preventing NoSQL Injection Vulnerabilities"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Skills Assessment I"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Skills Assessment II"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Introduction to Authentication Mechanisms"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Introduction to JWTs"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Attacking Signature Verification"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Attacking the Signing Secret"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Algorithm Confusion"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Further JWT Attacks"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "JWT Tools of the Trade & Vulnerability Prevention"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Introduction to OAuth"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "OAuth Lab Setup"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Stealing Access Tokens"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Improper CSRF Protection"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "Additional OAuth Vulnerabilities"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "OAuth Vulnerability Prevention"
+    },
+    {
+      "id": "3.14",
+      "domainId": "3",
+      "text": "Introduction to SAML"
+    },
+    {
+      "id": "3.15",
+      "domainId": "3",
+      "text": "SAML Lab Setup"
+    },
+    {
+      "id": "3.16",
+      "domainId": "3",
+      "text": "Signature Exclusion Attack"
+    },
+    {
+      "id": "3.17",
+      "domainId": "3",
+      "text": "Signature Wrapping Attack"
+    },
+    {
+      "id": "3.18",
+      "domainId": "3",
+      "text": "Additional SAML Vulnerabilities"
+    },
+    {
+      "id": "3.19",
+      "domainId": "3",
+      "text": "SAML Tools of the Trade & Vulnerability Prevention"
+    },
+    {
+      "id": "3.20",
+      "domainId": "3",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Introduction to Advanced CSRF & XSS Exploitation"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Introduction to the Lab Environment"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Lab Warmup"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Introduction to CSRF Exploitation"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Same-Origin Policy & CORS"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "CORS Misconfigurations"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Bypassing CSRF Tokens via CORS Misconfigurations"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Miscellaneous CSRF Exploitation"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Introduction to XSS Exploitation"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Launching Attacks from the Victim's Session"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "Enumerating internal APIs"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Exploiting internal Web Applications I"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "Exploiting internal Web Applications II"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": "Content-Security Policy (CSP)"
+    },
+    {
+      "id": "4.15",
+      "domainId": "4",
+      "text": "Bypassing Weak CSPs"
+    },
+    {
+      "id": "4.16",
+      "domainId": "4",
+      "text": "XSS Filter Bypasses"
+    },
+    {
+      "id": "4.17",
+      "domainId": "4",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction to HTTPS/TLS"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Public Key Infrastructure"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "TLS 1.2 Handshake"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "TLS 1.3"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Padding Oracles"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "POODLE & BEAST"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Bleichenbacher & DROWN"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Intro to Compression"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "CRIME & BREACH"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Heartbleed Bug"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "SSL Stripping"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "Cryptographic Attacks"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "Downgrade Attacks"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": "Testing TLS Configuration"
+    },
+    {
+      "id": "5.15",
+      "domainId": "5",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Introduction to HTTP Misconfigurations"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Introduction to Web Cache Poisoning"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Identifying Unkeyed Parameters"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Web Cache Poisoning Attacks"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Advanced Cache Poisoning Techniques"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Tools & Prevention"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Introduction to Host Header Attacks"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Authentication Bypass"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Password Reset Poisoning"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Web Cache Poisoning"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Bypassing Flawed Validation"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "Host Header Attacks Prevention"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Introduction to Session Puzzling"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "Weak Session IDs"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "Common Session Variables (Auth Bypass)"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "Premature Session Population (Auth Bypass)"
+    },
+    {
+      "id": "6.17",
+      "domainId": "6",
+      "text": "Common Session Variables (Account Takeover)"
+    },
+    {
+      "id": "6.18",
+      "domainId": "6",
+      "text": "Session Puzzling Prevention"
+    },
+    {
+      "id": "6.19",
+      "domainId": "6",
+      "text": "Skills Assessment - Easy"
+    },
+    {
+      "id": "6.20",
+      "domainId": "6",
+      "text": "Skills Assessment - Hard"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Introduction to HTTP Attacks"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Introduction to CRLF Injection"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Log Injection"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "HTTP Response Splitting"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "SMTP Header Injection"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "CRLF Injection Prevention & Tools"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Introduction to Request Smuggling"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "CL.TE"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "TE.TE"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "TE.CL"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "Vulnerable Software"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "Exploitation of Request Smuggling"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "Request Smuggling Tools & Prevention"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "Introduction to HTTP/2"
+    },
+    {
+      "id": "7.15",
+      "domainId": "7",
+      "text": "HTTP/2 Downgrading"
+    },
+    {
+      "id": "7.16",
+      "domainId": "7",
+      "text": "Further H2 Vulnerabilities"
+    },
+    {
+      "id": "7.17",
+      "domainId": "7",
+      "text": "HTTP/2 Downgrading Tools & Prevention"
+    },
+    {
+      "id": "7.18",
+      "domainId": "7",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Introduction to MSSQL/SQL Server"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "Introduction to Blind SQL Injection"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Identifying Boolean-based SQLi"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "Designing the Oracle"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "Extracting Data"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Optimizing"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "Identifying Time-based SQLi"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "Oracle Design"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "Data Extraction"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "Out-of-Band DNS"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "Remote Code Execution"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "Leaking NetNTLM Hashes"
+    },
+    {
+      "id": "8.13",
+      "domainId": "8",
+      "text": "File Read"
+    },
+    {
+      "id": "8.14",
+      "domainId": "8",
+      "text": "Tools of the Trade"
+    },
+    {
+      "id": "8.15",
+      "domainId": "8",
+      "text": "Defending against SQL Injection"
+    },
+    {
+      "id": "8.16",
+      "domainId": "8",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Intro to Whitebox Pentesting"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Whitebox Pentesting Process"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "Code review"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "Local Testing"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Proof of Concept"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Patching & Remediation"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Code Review - Authentication"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "Code Review - Services"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Planning"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "Eval Injection"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "Target Function"
+    },
+    {
+      "id": "9.12",
+      "domainId": "9",
+      "text": "Code Injection"
+    },
+    {
+      "id": "9.13",
+      "domainId": "9",
+      "text": "Command Execution"
+    },
+    {
+      "id": "9.14",
+      "domainId": "9",
+      "text": "HTTP Response Injection"
+    },
+    {
+      "id": "9.15",
+      "domainId": "9",
+      "text": "Blind Exploitation"
+    },
+    {
+      "id": "9.16",
+      "domainId": "9",
+      "text": "Exploit Development"
+    },
+    {
+      "id": "9.17",
+      "domainId": "9",
+      "text": "Applied Patching & Remediation"
+    },
+    {
+      "id": "9.18",
+      "domainId": "9",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Introduction to Modern Web Exploitation Techniques"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Introduction to DNS Rebinding"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "SSRF Basic Filter Bypasses"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "DNS Rebinding: SSRF Filter Bypass"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "DNS Rebinding: Same-Origin Policy Bypass"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "DNS Rebinding: Tools & Prevention"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Introduction to Second-Order Attacks"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Second-Order IDOR (Whitebox)"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Second-Order IDOR (Blackbox)"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Second-Order LFI"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Second-Order Command Injection"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Introduction to WebSockets"
+    },
+    {
+      "id": "10.13",
+      "domainId": "10",
+      "text": "WebSocket Analysis in Burp"
+    },
+    {
+      "id": "10.14",
+      "domainId": "10",
+      "text": "Exploiting XSS via WebSockets"
+    },
+    {
+      "id": "10.15",
+      "domainId": "10",
+      "text": "Exploiting SQLi via WebSockets"
+    },
+    {
+      "id": "10.16",
+      "domainId": "10",
+      "text": "Cross-Site WebSocket Hijacking (CSWH)"
+    },
+    {
+      "id": "10.17",
+      "domainId": "10",
+      "text": "WebSocket Attacks: Tools & Prevention"
+    },
+    {
+      "id": "10.18",
+      "domainId": "10",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Introduction to Serialization"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "Introduction to Deserialization Attacks"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "Identifying a Vulnerability (PHP)"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "Object Injection (PHP)"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "RCE: Magic Methods"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "RCE: Phar Deserialization"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Tools of the Trade (PHP Deserialization)"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "Identifying a Vulnerability (Python)"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "Object Injection (Python)"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Remote Code Execution"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Tools of the Trade (Python Deserialization)"
+    },
+    {
+      "id": "11.12",
+      "domainId": "11",
+      "text": "Patching Deserialization Vulnerabilities"
+    },
+    {
+      "id": "11.13",
+      "domainId": "11",
+      "text": "Avoiding Deserialization Vulnerabilities"
+    },
+    {
+      "id": "11.14",
+      "domainId": "11",
+      "text": "Skills Assessment I"
+    },
+    {
+      "id": "11.15",
+      "domainId": "11",
+      "text": "Skills Assessment II"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction to Whitebox Attacks"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "JavaScript Objects & Prototypes"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Introduction to Prototype Pollution"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Privilege Escalation"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Remote Code Execution"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Client-Side Prototype Pollution"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "Exploitation Remarks & Prevention"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "Introduction to Race Conditions & Timing Attacks"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "User Enumeration via Response Timing"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Data Exfiltration via Response Timing"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "Race Conditions"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "Introduction to Type Juggling"
+    },
+    {
+      "id": "12.13",
+      "domainId": "12",
+      "text": "Authentication Bypass"
+    },
+    {
+      "id": "12.14",
+      "domainId": "12",
+      "text": "Advanced Exploitation"
+    },
+    {
+      "id": "12.15",
+      "domainId": "12",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Introduction to PostgreSQL"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Decompiling Java Archives"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Searching for Strings"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "Live-debugging Java Applications"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Hunting for SQL Errors"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "Common Character Bypasses"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "Error-Based SQL Injection"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "Second-Order SQL Injection"
+    },
+    {
+      "id": "13.9",
+      "domainId": "13",
+      "text": "Reading and Writing Files"
+    },
+    {
+      "id": "13.10",
+      "domainId": "13",
+      "text": "Command Execution"
+    },
+    {
+      "id": "13.11",
+      "domainId": "13",
+      "text": "Preventing SQL Injection Vulnerabilities"
+    },
+    {
+      "id": "13.12",
+      "domainId": "13",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "14.1",
+      "domainId": "14",
+      "text": "Introduction"
+    },
+    {
+      "id": "14.2",
+      "domainId": "14",
+      "text": "Decompiling .NET Applications"
+    },
+    {
+      "id": "14.3",
+      "domainId": "14",
+      "text": "Identifying Vulnerable Functions"
+    },
+    {
+      "id": "14.4",
+      "domainId": "14",
+      "text": "Debugging .NET Applications"
+    },
+    {
+      "id": "14.5",
+      "domainId": "14",
+      "text": "The ObjectDataProvider Gadget"
+    },
+    {
+      "id": "14.6",
+      "domainId": "14",
+      "text": "Example 1: JSON"
+    },
+    {
+      "id": "14.7",
+      "domainId": "14",
+      "text": "Example 2: XML"
+    },
+    {
+      "id": "14.8",
+      "domainId": "14",
+      "text": "The TypeConfuseDelegate Gadget"
+    },
+    {
+      "id": "14.9",
+      "domainId": "14",
+      "text": "Example 3: Binary"
+    },
+    {
+      "id": "14.10",
+      "domainId": "14",
+      "text": "Automating Exploitation with YSoSerial.NET"
+    },
+    {
+      "id": "14.11",
+      "domainId": "14",
+      "text": "Preventing Deserialization Vulnerabilities"
+    },
+    {
+      "id": "14.12",
+      "domainId": "14",
+      "text": "Patching Deserialization Vulnerabilities"
+    },
+    {
+      "id": "14.13",
+      "domainId": "14",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "15.1",
+      "domainId": "15",
+      "text": "Introduction to Logic Bugs"
+    },
+    {
+      "id": "15.2",
+      "domainId": "15",
+      "text": "Types of Logic Bugs"
+    },
+    {
+      "id": "15.3",
+      "domainId": "15",
+      "text": "Module Methodology"
+    },
+    {
+      "id": "15.4",
+      "domainId": "15",
+      "text": "Setting Up"
+    },
+    {
+      "id": "15.5",
+      "domainId": "15",
+      "text": "Validation Logic Disparity"
+    },
+    {
+      "id": "15.6",
+      "domainId": "15",
+      "text": "Code Review - Validation Logic Disparity"
+    },
+    {
+      "id": "15.7",
+      "domainId": "15",
+      "text": "Local Testing - Validation Logic Disparity"
+    },
+    {
+      "id": "15.8",
+      "domainId": "15",
+      "text": "PoC and Patching - Validation Logic Disparity"
+    },
+    {
+      "id": "15.9",
+      "domainId": "15",
+      "text": "Unexpected Input"
+    },
+    {
+      "id": "15.10",
+      "domainId": "15",
+      "text": "Code Review - Unexpected Input"
+    },
+    {
+      "id": "15.11",
+      "domainId": "15",
+      "text": "Local Testing (Validation) - Unexpected Input"
+    },
+    {
+      "id": "15.12",
+      "domainId": "15",
+      "text": "Local Testing (Manipulation) - Unexpected Input"
+    },
+    {
+      "id": "15.13",
+      "domainId": "15",
+      "text": "PoC and Patching - Unexpected Input"
+    },
+    {
+      "id": "15.14",
+      "domainId": "15",
+      "text": "Null Safety"
+    },
+    {
+      "id": "15.15",
+      "domainId": "15",
+      "text": "Code Review (Null Variables) - Null Safety"
+    },
+    {
+      "id": "15.16",
+      "domainId": "15",
+      "text": "Code Review (Optional Parameters) - Null Safety"
+    },
+    {
+      "id": "15.17",
+      "domainId": "15",
+      "text": "Local Testing (Schemas) - Null Safety"
+    },
+    {
+      "id": "15.18",
+      "domainId": "15",
+      "text": "Local Testing (functions) - Null Safety"
+    },
+    {
+      "id": "15.19",
+      "domainId": "15",
+      "text": "PoC and Patching - Null Safety"
+    },
+    {
+      "id": "15.20",
+      "domainId": "15",
+      "text": "Avoiding Parameter Logic Bugs"
+    },
+    {
+      "id": "15.21",
+      "domainId": "15",
+      "text": "Skill Assessment - Parameter Logic Bugs"
+    }
+  ]
+}

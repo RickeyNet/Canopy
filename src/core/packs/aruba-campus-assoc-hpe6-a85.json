@@ -1,0 +1,172 @@
+{
+  "id": "aruba-campus-assoc-hpe6-a85",
+  "name": "HPE Aruba Networking Certified Associate - Campus Access",
+  "vendor": "HPE Aruba Networking",
+  "level": "associate",
+  "examCode": "HPE6-A85",
+  "blueprintVersion": "2026.08",
+  "scoreScale": 100,
+  "passingScore": 67,
+  "officialUrl": "https://certification-learning.hpe.com/tr/datacard/exam/HPE6-A85",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aruba-campus-pro-hpe7-a01"
+    ],
+    "note": "Pass the current exam, or complete or recertify the Professional cert in the same track, before it expires.",
+    "policyUrl": "https://certification-learning.hpe.com/tr/technical-certifications/keep-current",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HPE Aruba Networking training: Campus Access Fundamentals, Rev. 26.31",
+      "kind": "course",
+      "url": "https://certification-learning.hpe.com/tr/TrainingCalendar?excludePartners=false&CourseId=0001215478"
+    },
+    {
+      "name": "HPE Press study guide: HPE Aruba Networking certified associate - Campus access, Second edition study guide",
+      "kind": "book",
+      "url": "https://hpepress.hpe.com/product/HPE+Aruba+Networking+certified+associate+-+Campus+access+Second+edition+Official+certification+study+guide+HPE6-A85-eBook-20953"
+    },
+    {
+      "name": "HPE Press practice tests",
+      "kind": "practice-exam",
+      "url": "https://hpepress.hpe.com/catalog/Practice+Tests-169"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Plan the Solution",
+      "weight": 13
+    },
+    {
+      "id": "2",
+      "name": "Configure the Solution",
+      "weight": 32
+    },
+    {
+      "id": "3",
+      "name": "Operate the Solution",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Troubleshoot the Solution",
+      "weight": 25
+    },
+    {
+      "id": "5",
+      "name": "Optimize the Solution",
+      "weight": 8
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Analyze the current environment"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Interpret an architect's high-level design"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Create a low-level design"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Prepare for implementation"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Perform device onboarding"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Perform device provisioning"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Deploy the solution"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Validate the solution"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Perform monitoring and reporting tasks"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Perform firmware updates"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Perform basic ongoing configuration changes"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Maintain documentation"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Define basic troubleshooting methodology"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Determine the issue scope"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Perform physical layer troubleshooting"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Perform L2-L7 troubleshooting"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Implement and validate resolution"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Perform environment baseline"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Apply WLAN best practices"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Apply LAN best practices"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Compare results to baseline"
+    }
+  ]
+}

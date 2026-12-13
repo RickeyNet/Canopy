@@ -1,0 +1,82 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-http-clients-golang",
+  "name": "boot.dev: Learn HTTP Clients in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 13
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-http-clients-golang",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn HTTP Clients in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Why HTTP?"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "JSON"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "DNS"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "URIs"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Headers"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Methods"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Paths"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "HTTPS"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Errors"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "cURL"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn HTTP Clients in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-http-clients-golang"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "id": "aplus-220-1201",
+  "name": "CompTIA A+ Core 1",
+  "vendor": "CompTIA",
+  "level": "foundational",
+  "examCode": "220-1201",
+  "blueprintVersion": "15",
+  "scoreScale": 900,
+  "passingScore": 675,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/34be017cb73211ef8985a6f347fbf652",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 20,
+    "renewedBy": [
+      "netplus-n10-009",
+      "secplus-sy0-801",
+      "cysa-cs0-004",
+      "pentest-pt0-003",
+      "securityx-cas-005",
+      "linuxplus-xk0-006",
+      "serverplus-sk0-005"
+    ],
+    "note": "Earn 20 CEUs in the three years, earn a CompTIA cert that fully renews it, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer A+ Core 1", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion A+ Core 1 practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "Mobile Devices", "weight": 13},
+    {"id": "2", "name": "Networking", "weight": 23},
+    {"id": "3", "name": "Hardware", "weight": 25},
+    {"id": "4", "name": "Virtualization and Cloud Computing", "weight": 11},
+    {"id": "5", "name": "Hardware and Network Troubleshooting", "weight": 28}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Given a scenario, monitor mobile device hardware and use appropriate replacement techniques.",
+      "details": [
+        "Battery",
+        "Keyboard/keys",
+        "Random-access memory (RAM)",
+        "Hard disk drive (HDD)/solid-state drive (SSD)",
+        "Wireless cards",
+        "Physical privacy and security components: Biometrics; Near-field scanner features",
+        "Wi-Fi antenna connector/placement",
+        "Camera/webcam",
+        "Microphone"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Compare and contrast accessories and connectivity options for mobile devices.",
+      "details": [
+        "Connection methods: Universal Serial Bus (USB)/USB-C/microUSB/miniUSB; Lightning; Near-field communication (NFC); Bluetooth; Tethering/hotspot",
+        "Accessories: Stylus; Headsets; Speakers; Webcam",
+        "Docking station",
+        "Port replicator",
+        "Trackpad/drawing pad/track points"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Given a scenario, configure basic mobile device network connectivity and provide application support.",
+      "details": [
+        "Wireless/cellular data network (enable/disable): 3G/4G/5G; Hotspot; Wi-Fi; Subscriber Identity Module (SIM)/eSIM",
+        "Bluetooth: Enable Bluetooth; Enable pairing; Find a device for pairing; Enter the appropriate personal identification number (PIN) code; Test connectivity",
+        "Location services: Global positioning system (GPS) services; Cellular location services",
+        "Mobile device management (MDM): Device configurations [Corporate, Bring your own device (BYOD)]; Policy enforcement; Corporate applications",
+        "Mobile device synchronization: Recognizing data caps; Calendar; Contacts; Business applications [Mail, Cloud storage]"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Compare and contrast Transmission Control Protocol (TCP) and User Datagram Protocol (UDP) ports, protocols, and their purposes.",
+      "details": [
+        "Ports and protocols: 20-21 – File Transfer Protocol (FTP); 22 – Secure Shell (SSH); 23 – Telnet; 25 – Simple Mail Transfer Protocol (SMTP); 53 – Domain Name System (DNS); 67/68 – Dynamic Host Configuration Protocol (DHCP); 80 – Hypertext Transfer Protocol (HTTP); 110 – Post Office Protocol 3 (POP3); 143 – Internet Mail Access Protocol (IMAP); 137-139 Network Basic Input/Output System (NetBIOS)/NetBIOS over TCP/IP (NetBT); 389 – Lightweight Directory Access Protocol (LDAP); 443 – Hypertext Transfer Protocol Secure (HTTPS); 445 – Server Message Block (SMB)/Common Internet File System (CIFS); 3389 – Remote Desktop Protocol (RDP)",
+        "TCP vs. UDP"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Explain wireless networking technologies.",
+      "details": [
+        "Frequencies: 2.4GHz; 5GHz; 6GHz",
+        "Channels: Regulations; Channel selection [Widths, Frequencies, Bands]",
+        "Bluetooth",
+        "802.11 standards",
+        "NFC",
+        "Radio-frequency identification (RFID)"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Summarize services provided by networked hosts.",
+      "details": [
+        "Server roles: DNS; DHCP; Fileshare; Print servers; Mail servers; Syslog; Web servers; Authentication, Authorization, and Accounting (AAA); Database servers; Network Time Protocol (NTP)",
+        "Internet appliances: Spam gateways; Unified threat management (UTM); Load balancers; Proxy servers",
+        "Legacy/embedded systems: Supervisory control and data acquisition (SCADA)",
+        "Internet of Things (IoT) devices"
+      ]
+    },
+    {
+      "id": "2.4", "domainId": "2",
+      "text": "Explain common network configuration concepts.",
+      "details": [
+        "DNS: A; AAAA; Canonical Name (CNAME); Mail exchanger (MX); Text (TXT) [Spam management [DomainKeys Identified Mail (DKIM), Sender Policy Framework (SPF), Domain-based Message Authentication, Reporting, and Conformance (DMARC)]]",
+        "DHCP: Leases; Reservations; Scope; Exclusions",
+        "Virtual LAN [local area network] (VLAN)",
+        "Virtual private network (VPN)"
+      ]
+    },
+    {
+      "id": "2.5", "domainId": "2",
+      "text": "Compare and contrast common networking hardware devices.",
+      "details": [
+        "Routers",
+        "Switches: Managed; Unmanaged",
+        "Access points",
+        "Patch panel",
+        "Firewall",
+        "Power over Ethernet (PoE): Injectors; Switch; PoE standards",
+        "Cable modem",
+        "Digital subscriber line (DSL)",
+        "Optical network terminal (ONT)",
+        "Network interface card (NIC): Physical media access control (MAC) address"
+      ]
+    },
+    {
+      "id": "2.6", "domainId": "2",
+      "text": "Given a scenario, configure basic wired/wireless small office/home office (SOHO) networks.",
+      "details": [
+        "Internet Protocol (IP) addressing: IPv4 [Private addresses, Public addresses]; IPv6; Automatic Private IP Addressing (APIPA); Static; Dynamic; Subnet mask; Gateway"
+      ]
+    },
+    {
+      "id": "2.7", "domainId": "2",
+      "text": "Compare and contrast internet connection types, network types, and their characteristics.",
+      "details": [
+        "Internet connection types: Satellite; Fiber; Cable; DSL; Cellular; Wireless internet service provider (WISP)",
+        "Network types: LAN; Wide area network (WAN); Personal area network (PAN); Metropolitan area network (MAN); Storage area network (SAN); Wireless local area network (WLAN)"
+      ]
+    },
+    {
+      "id": "2.8", "domainId": "2",
+      "text": "Explain networking tools and their purposes.",
+      "details": [
+        "Crimper",
+        "Cable stripper",
+        "Wi-Fi analyzer",
+        "Toner probe",
+        "Punchdown tool",
+        "Cable tester",
+        "Loopback plug",
+        "Network tap"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Compare and contrast display components and attributes.",
+      "details": [
+        "Types: Liquid crystal display (LCD) [In-plane switching (IPS), Twisted nematic (TN), Vertical alignment (VA)]; Organic light-emitting diode (OLED); Mini light-emitting diode (Mini-LED)",
+        "Touch screen/digitizer",
+        "Inverter",
+        "Attributes: Pixel density; Refresh rates; Screen resolution; Color gamut"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Summarize basic cable types and their connectors, features, and purposes.",
+      "details": [
+        "Network cables: Copper [Categories [T568A/T568B standards], Coaxial, Shielded twisted pair [Direct burial], Unshielded twisted pair]; Plenum-rated; Optical [Single-mode, Multimode]",
+        "Peripheral cables: USB 2.0; USB 3.0; Serial; Thunderbolt",
+        "Video cables: High-definition Multimedia Interface (HDMI); DisplayPort; Digital Visual Interface (DVI); Video Graphics Array (VGA); USB-C",
+        "Hard drive cables: Serial Advanced Technology Attachment (SATA); External SATA (eSATA)",
+        "Adapters",
+        "Connector types: RJ11; RJ45; F-type; Straight tip (ST); Subscriber connector (SC); Lucent connector (LC); Punchdown block; MicroUSB; MiniUSB; USB-C; Molex; Lightning; DB9"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Compare and contrast RAM characteristics.",
+      "details": [
+        "Form factors: Small Outline Dual In-line Memory Module (SODIMM); Dual In-line Memory Module (DIMM)",
+        "Double Data Rate (DDR) iterations",
+        "Error-correcting code (ECC) vs. non-ECC RAM",
+        "Channel configurations"
+      ]
+    },
+    {
+      "id": "3.4", "domainId": "3",
+      "text": "Compare and contrast storage devices.",
+      "details": [
+        "Hard drives: Spindle speeds; Form factors [2.5-inch, 3.5-inch]",
+        "Solid-state drives: Communications interfaces [Non-volatile Memory Express (NVMe), SATA, Peripheral Component Interconnect Express (PCIe), Serial Attached SCSI [Small Computer System Interface] (SAS)]; Form factors [M.2, Mini-serial Advanced Technology Attachment (mSATA)]",
+        "Drive configurations: Redundant Array of Independent Disks (RAID) 0, 1, 5, 6, 10",
+        "Removable storage: Flash drives; Memory cards",
+        "Optical drives"
+      ]
+    },
+    {
+      "id": "3.5", "domainId": "3",
+      "text": "Given a scenario, install and configure motherboards, central processing units (CPUs), and add-on cards.",
+      "details": [
+        "Motherboard form factors: Advanced Technology Extended (ATX); microATX; Information Technology eXtended (ITX)",
+        "Motherboard connector types: Peripheral Component Interconnect (PCI); PCIe; Power connectors; SATA; eSATA; Headers; M.2",
+        "Motherboard compatibility: CPU socket types [Advanced Micro Devices, Inc. (AMD), Intel]; Multisocket",
+        "BIOS/Unified Extensible Firmware Interface (UEFI) settings: Boot options; USB permissions; Trusted Platform Module (TPM) security features; Fan considerations; Secure Boot; Boot password; BIOS password; Temperature monitoring",
+        "Virtualization support",
+        "Encryption: TPM; Hardware security module (HSM)",
+        "CPU architecture: x86/x64; Advanced RISC [Reduced Instruction Set Computer] Machine (ARM); Core configurations",
+        "Expansion cards: Sound card; Video card; Capture card; Network interface card",
+        "Cooling: Fans; Heat sink; Thermal paste/pads; Liquid"
+      ]
+    },
+    {
+      "id": "3.6", "domainId": "3",
+      "text": "Given a scenario, install the appropriate power supply.",
+      "details": [
+        "Input 110–120 VAC vs. 220–240 VAC",
+        "Output 3.3V vs. 5V vs. 12V",
+        "20+4 pin motherboard connector",
+        "Redundant power supply",
+        "Modular power supply",
+        "Wattage rating",
+        "Energy efficiency"
+      ]
+    },
+    {
+      "id": "3.7", "domainId": "3",
+      "text": "Given a scenario, deploy and configure multifunction devices/printers and settings.",
+      "details": [
+        "Properly unbox device and consider set-up location",
+        "Use appropriate drivers for a given operating system: Printer Control Language (PCL) vs. postscript",
+        "Firmware",
+        "Device connectivity: USB; Ethernet; Wireless",
+        "Public/shared devices: Printer share; Print server",
+        "Configuration settings: Duplex; Orientation; Tray settings; Quality",
+        "Security: User authentication; Badging; Audit logs; Secured prints",
+        "Network scan services: Email; SMB; Cloud services",
+        "Automatic document feeder (ADF)/flatbed scanner"
+      ]
+    },
+    {
+      "id": "3.8", "domainId": "3",
+      "text": "Given a scenario, perform appropriate printer maintenance.",
+      "details": [
+        "Laser: Maintenance: Replace toner, apply maintenance kit, calibrate, and clean",
+        "Inkjet: Ink cartridge, printhead, roller, and feeder; Maintenance: Clean printheads, replace cartridges, calibrate, and clear jams",
+        "Thermal: Feed assembly; Special thermal paper; Maintenance: Replace paper, clean heating element, and remove debris",
+        "Impact: Multipart paper; Maintenance: Replace ribbon, printhead, and paper"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Explain virtualization concepts.",
+      "details": [
+        "Purpose of virtual machines: Sandbox; Test development; Application virtualization [Legacy software/OS, Cross-platform virtualization]",
+        "Requirements: Security; Network; Storage",
+        "Desktop virtualization: Virtual Desktop Infrastructure (VDI)",
+        "Containers",
+        "Hypervisors: Type 1; Type 2"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Summarize cloud computing concepts.",
+      "details": [
+        "Common cloud models: Private cloud; Public cloud; Hybrid cloud; Community cloud; Infrastructure as a service (IaaS); Software as a service (SaaS); Platform as a service (PaaS)",
+        "Cloud characteristics: Shared resources vs. dedicated resources; Metered utilization [Ingress/egress]; Elasticity; Availability; File synchronization; Multitenancy"
+      ]
+    },
+    {
+      "id": "5.1", "domainId": "5",
+      "text": "Given a scenario, troubleshoot motherboards, RAM, CPUs, and power.",
+      "details": [
+        "Common symptoms: Power-on self-test (POST) beeps; Proprietary crash screens; Blank screen; No power; Sluggish performance; Overheating; Burning smell; Random shutdown; Application crashes; Unusual noise; Capacitor swelling; Inaccurate system date/time"
+      ]
+    },
+    {
+      "id": "5.2", "domainId": "5",
+      "text": "Given a scenario, troubleshoot drive and RAID issues.",
+      "details": [
+        "Common symptoms: Light-emitting diode (LED) status indicators; Grinding noises; Clicking sounds; Bootable device not found; Data loss/corruption; RAID failure; Self-monitoring and Reporting Technology (S.M.A.R.T.) failure; Extended read/write times; Low performance input/output operations per second (IOPS); Missing drives in OS; Array missing; Audible alarms"
+      ]
+    },
+    {
+      "id": "5.3", "domainId": "5",
+      "text": "Given a scenario, troubleshoot video, projector, and display issues.",
+      "details": [
+        "Common symptoms: Incorrect input source; Physical cabling issues; Burnt-out bulb; Fuzzy image; Display burn-in; Dead pixels; Flashing screen; Incorrect color display; Audio issues; Dim image; Intermittent projector shutdown; Sizing issues; Distorted image"
+      ]
+    },
+    {
+      "id": "5.4", "domainId": "5",
+      "text": "Given a scenario, troubleshoot common mobile device issues.",
+      "details": [
+        "Common symptoms: Poor battery health; Swollen battery; Broken screen; Improper charging; Poor/no connectivity; Liquid damage; Overheating; Digitizer issues; Physically damaged ports; Malware; Cursor drift/touch calibration; Unable to install new applications; Stylus does not work; Degraded performance"
+      ]
+    },
+    {
+      "id": "5.5", "domainId": "5",
+      "text": "Given a scenario, troubleshoot network issues.",
+      "details": [
+        "Common symptoms: Intermittent wireless connectivity; Slow network speeds; Limited connectivity; Jitter; Poor Voice over Internet Protocol (VoIP) quality; Port flapping; High latency; External interference; Authentication failures; Intermittent internet connectivity"
+      ]
+    },
+    {
+      "id": "5.6", "domainId": "5",
+      "text": "Given a scenario, troubleshoot printer issues.",
+      "details": [
+        "Lines down the printed pages",
+        "Garbled print",
+        "Paper jams",
+        "Faded prints",
+        "Paper not feeding",
+        "Multipage misfeed",
+        "Multiple prints pending in queue",
+        "Speckling on printed pages",
+        "Double/echo images on the print",
+        "Grinding noise",
+        "Finishing issues: Staple jams; Hole punch",
+        "Incorrect page orientation",
+        "Tray not recognized",
+        "Connectivity issues",
+        "Frozen print queue"
+      ]
+    }
+  ]
+}

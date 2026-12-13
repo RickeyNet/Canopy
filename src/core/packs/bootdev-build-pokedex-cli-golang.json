@@ -1,0 +1,47 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-pokedex-cli-golang",
+  "name": "boot.dev: Build a Pokedex in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 14
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-pokedex-cli-golang",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Pokedex in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "REPL"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Cache"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Pokedex"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Pokedex in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-pokedex-cli-golang"
+    }
+  ]
+}

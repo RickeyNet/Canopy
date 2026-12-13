@@ -1,0 +1,933 @@
+{
+  "id": "htb-cwpe",
+  "name": "HTB Certified Wi-Fi Pentesting Expert",
+  "vendor": "Hack The Box",
+  "level": "professional",
+  "examCode": "CWPE",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-wi-fi-pentesting-expert",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-wi-fi-pentesting-expert",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Wi-Fi Penetration Tester job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/wi-fi-penetration-tester"
+    },
+    {
+      "name": "HTB Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/hacking-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Wi-Fi Penetration Testing Basics",
+      "weight": 10
+    },
+    {
+      "id": "2",
+      "name": "Attacking Wi-Fi Protected Setup (WPS)",
+      "weight": 10
+    },
+    {
+      "id": "3",
+      "name": "Wired Equivalent Privacy (WEP) Attacks",
+      "weight": 10
+    },
+    {
+      "id": "4",
+      "name": "Attacking WPA/WPA2 Wi-Fi Networks",
+      "weight": 10
+    },
+    {
+      "id": "5",
+      "name": "Wi-Fi Evil Twin Attacks",
+      "weight": 10
+    },
+    {
+      "id": "6",
+      "name": "Attacking WPA3 Wi-Fi Networks",
+      "weight": 10
+    },
+    {
+      "id": "7",
+      "name": "Bypassing Wi-Fi Captive Portals",
+      "weight": 10
+    },
+    {
+      "id": "8",
+      "name": "Wi-Fi Password Cracking Techniques",
+      "weight": 10
+    },
+    {
+      "id": "9",
+      "name": "Wi-Fi Penetration Testing Tools and Techniques",
+      "weight": 10
+    },
+    {
+      "id": "10",
+      "name": "Attacking Corporate Wi-Fi Networks",
+      "weight": 10
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Wi-Fi Penetration Testing Basics Overview"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "802.11 Frames and Types"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Authentication Methods"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Wi-Fi Interfaces"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Interface Modes"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Introduction to Aircrack-ng"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Airmon-ng"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Airodump-ng"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Airgraph-ng"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Aireplay-ng"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Airdecap-ng"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Aircrack-ng"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Connecting to Wi-Fi Networks"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Finding Hidden SSIDs"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Bypassing Mac Filtering"
+    },
+    {
+      "id": "1.16",
+      "domainId": "1",
+      "text": "Wi-Fi Penetration Testing Basics - Skills Assessment"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Wi-Fi Protected Setup Overview"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "How WPS Works"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "WPS Reconnaissance"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Online PIN Brute-Forcing Overview"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Online PIN Brute-Forcing Using Reaver"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Secured Access Points"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Using Multiple Pre-defined PINs"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Using PIN Generation Tools"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Pixie Dust Attack Overview"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "The Pixie Dust Attack"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Push Button Configuration"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Crashing a Target AP with MDK4"
+    },
+    {
+      "id": "2.13",
+      "domainId": "2",
+      "text": "Attacking Wi-Fi Protected Setup - Skills Assessment"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Wired Equivalent Privacy Overview"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "WEP Encryption Algorithm Overview"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Seed Generation and the RC4 Algorithm"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "CRC32 Generation (WEP's ICV Algorithm)"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Putting Together the Algorithms"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Finding the Initialization Vector with Wireshark"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "ARP Request Replay Attack"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Fragmentation Attack"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "KoreK Chop Chop Attack"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "The Cafe Latte Attack"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Attacking WEP Access Points Without Clients"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "Additional WEP Cracking"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "Wired Equivalent Privacy Attacks - Skills Assessment"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Wi-Fi Protected Access Overview"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "WPA Personal Overview"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Reconnaissance and Bruteforce"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Cracking MIC (4-Way Handshake)"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "PMKID Attack"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "WPA Enterprise Overview"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "WPA Enterprise Reconnaissance"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Performing Bruteforce Attacks"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "EAP Downgrade Attack (Enumeration)"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "EAP Downgrade Attack (Attacking)"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "Enterprise Evil-Twin Attack"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "PEAP Relay Attack"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "Attacking EAP-TLS Authentication"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": "Cracking EAP-MD5"
+    },
+    {
+      "id": "4.15",
+      "domainId": "4",
+      "text": "Attacking WPA/WPA2 Wi-Fi Networks - Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction to Evil Twin Attacks"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Evil Twin Attack on WPA2"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Karma & Mana Attacks"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Evil Twin Attack on WPA3"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Enterprise Evil Twin Attack"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Using Fluxion"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Using Airgeddon"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Using WifiPhisher"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Using EAPHammer"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "MiTM Overview"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "DNS Spoofing (Config)"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "DNS Spoofing (Attack)"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "Bypassing MFA with evilginx2"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": "SSL Interception"
+    },
+    {
+      "id": "5.15",
+      "domainId": "5",
+      "text": "Evil Portals using Flipper Zero"
+    },
+    {
+      "id": "5.16",
+      "domainId": "5",
+      "text": "Wi-Fi Evil Twin Attacks - Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Wi-Fi Protected Access 3 Overview"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "OWE Overview"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "OWE Reconnaissance"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Recreating Handshake Steps in Python"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "OWE Evil Twin Attack"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "OWE Collider Evil Twin Attack"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "OWE Transition Mode Evil Twin"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "SAE Overview"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "SAE Reconnaissance"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "SAE Downgrade Attack"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Online Brute-Forcing"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "SAE Collider Evil Twin Attack"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "SAE Evil Twin Attack"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "SAE DOS Attacks"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "Enterprise Overview & Attacks"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "Attacking WPA3 Wi-Fi Networks - Skills Assessment"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Introduction"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Captive Portal Usage and Lab Setup"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Reconnaissance and Public Networks"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "MAC Address Spoofing"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "VPN Bypasses"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "ARP Spoofing and Hijacking"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "External HTTP Credential Interception"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "External HTTP Session Interception"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Hostile Portal Attacks"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Client Hijacking through Vulnerable Service"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "Client Hijacking through Interception"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "Client Hijacking through Malware Portal"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "Brute Forcing"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "Portal Hijacking through XSS and Command Injection"
+    },
+    {
+      "id": "7.15",
+      "domainId": "7",
+      "text": "Host Header Manipulation and File Upload Attacks"
+    },
+    {
+      "id": "7.16",
+      "domainId": "7",
+      "text": "File Inclusion and Granting our own Exception"
+    },
+    {
+      "id": "7.17",
+      "domainId": "7",
+      "text": "Bypassing Wi-Fi Captive Portals - Skills Assessment"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Introduction"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "The Traditional WPA Password Attack"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Anatomy of a Password"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "CPU vs GPU Based Cracking (Theory)"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "CPU vs GPU Based Cracking (Attack)"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Hashcat Rules"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "Mask Attacks"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "Combinator Attacks"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "Hybrid Mode"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "Generating Default Credentials"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "Generating Wordlists"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "Generating Usernames"
+    },
+    {
+      "id": "8.13",
+      "domainId": "8",
+      "text": "Precomputation (Rainbow Table) Attack"
+    },
+    {
+      "id": "8.14",
+      "domainId": "8",
+      "text": "Using Cloud for Cracking"
+    },
+    {
+      "id": "8.15",
+      "domainId": "8",
+      "text": "Cisco Password Cracking"
+    },
+    {
+      "id": "8.16",
+      "domainId": "8",
+      "text": "Wi-Fi Password Cracking Techniques - Skills Assessment"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "WiFi Security Essentials"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Airodump-ng"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "GPSD"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "Kismet WebUI"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "KismetDB Tools"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Sparrow-Wifi"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Wifi_db"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "LinSSID"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "WiGLE"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "Air-Hammer"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "Reaver"
+    },
+    {
+      "id": "9.12",
+      "domainId": "9",
+      "text": "WifiBF"
+    },
+    {
+      "id": "9.13",
+      "domainId": "9",
+      "text": "Wacker"
+    },
+    {
+      "id": "9.14",
+      "domainId": "9",
+      "text": "Fern Wi-Fi Cracker"
+    },
+    {
+      "id": "9.15",
+      "domainId": "9",
+      "text": "H4rpy"
+    },
+    {
+      "id": "9.16",
+      "domainId": "9",
+      "text": "Wifite2"
+    },
+    {
+      "id": "9.17",
+      "domainId": "9",
+      "text": "EAPHammer"
+    },
+    {
+      "id": "9.18",
+      "domainId": "9",
+      "text": "Airgeddon"
+    },
+    {
+      "id": "9.19",
+      "domainId": "9",
+      "text": "Wirespy"
+    },
+    {
+      "id": "9.20",
+      "domainId": "9",
+      "text": "Wifipumpkin3"
+    },
+    {
+      "id": "9.21",
+      "domainId": "9",
+      "text": "Aircrack-ng"
+    },
+    {
+      "id": "9.22",
+      "domainId": "9",
+      "text": "Cowpatty"
+    },
+    {
+      "id": "9.23",
+      "domainId": "9",
+      "text": "Pyrit"
+    },
+    {
+      "id": "9.24",
+      "domainId": "9",
+      "text": "Pmkidcracker"
+    },
+    {
+      "id": "9.25",
+      "domainId": "9",
+      "text": "Ettercap"
+    },
+    {
+      "id": "9.26",
+      "domainId": "9",
+      "text": "Bettercap"
+    },
+    {
+      "id": "9.27",
+      "domainId": "9",
+      "text": "DHCP Starvation Attack"
+    },
+    {
+      "id": "9.28",
+      "domainId": "9",
+      "text": "Checking for Router Firmware Vulnerabilities"
+    },
+    {
+      "id": "9.29",
+      "domainId": "9",
+      "text": "Gathering Wi-Fi Passwords from Exploited Machines"
+    },
+    {
+      "id": "9.30",
+      "domainId": "9",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Intro to Attacking Corporate Wi-Fi Networks"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Scenario & Kickoff"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Initial Reconnaissance"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Abusing the Guest Wi-Fi Network"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Compromising WPA2 Wi-Fi Network"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Attacking WPA3 Wi-Fi Network"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Performing Karma & Mana Attack"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Reconnaissance and Enumeration"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Attacking WPA2 Wi-Fi Network"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Compromising WPA3 Wi-Fi Network"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Router Exploitation"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Compromising an Enterprise Wi-Fi Network"
+    },
+    {
+      "id": "10.13",
+      "domainId": "10",
+      "text": "AD Enumeration & Internal Foothold"
+    },
+    {
+      "id": "10.14",
+      "domainId": "10",
+      "text": "Exploitation and Privilege Escalation"
+    },
+    {
+      "id": "10.15",
+      "domainId": "10",
+      "text": "Lateral Movement"
+    },
+    {
+      "id": "10.16",
+      "domainId": "10",
+      "text": "Active Directory Domain Compromise"
+    },
+    {
+      "id": "10.17",
+      "domainId": "10",
+      "text": "Post-Exploitation"
+    },
+    {
+      "id": "10.18",
+      "domainId": "10",
+      "text": "Engagement Closeout"
+    }
+  ]
+}

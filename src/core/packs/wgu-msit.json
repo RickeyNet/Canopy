@@ -1,0 +1,93 @@
+{
+  "kind": "degree",
+  "id": "wgu-msit",
+  "school": "Western Governors University",
+  "name": "Master of Science, Information Technology",
+  "programCode": "MSIT",
+  "catalogVersion": "202604",
+  "catalogDate": "2026-01-28",
+  "totalCUs": 32,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSIT.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/information-technology-masters-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E011",
+      "title": "Technical Communication",
+      "cus": 3,
+      "term": 1,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "E012",
+      "title": "Information Technology Management and Leadership",
+      "cus": 3,
+      "term": 1,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "E013",
+      "title": "Financial Planning for IT Professionals",
+      "cus": 3,
+      "term": 1,
+      "area": "IT Management"
+    },
+    {
+      "code": "E014",
+      "title": "Problem Solving for Technology Business Problems",
+      "cus": 2,
+      "term": 2,
+      "area": "IT Management"
+    },
+    {
+      "code": "E015",
+      "title": "Project Management",
+      "cus": 4,
+      "term": 2,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "E016",
+      "title": "Risk Management and Information Technology",
+      "cus": 3,
+      "term": 2,
+      "area": "IT Management"
+    },
+    {
+      "code": "E017",
+      "title": "Agile Processes and Culture in Technology",
+      "cus": 3,
+      "term": 3,
+      "area": "IT Management"
+    },
+    {
+      "code": "E018",
+      "title": "Cloud Strategy",
+      "cus": 3,
+      "term": 3,
+      "area": "IT Management"
+    },
+    {
+      "code": "E019",
+      "title": "Cybersecurity Strategy",
+      "cus": 3,
+      "term": 3,
+      "area": "IT Management"
+    },
+    {
+      "code": "E020",
+      "title": "Data and AI Strategy",
+      "cus": 2,
+      "term": 4,
+      "area": "IT Management"
+    },
+    {
+      "code": "E021",
+      "title": "Leading a Technology Transformation",
+      "cus": 3,
+      "term": 4,
+      "area": "IT Management"
+    }
+  ]
+}

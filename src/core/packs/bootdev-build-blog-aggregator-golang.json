@@ -1,0 +1,57 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-blog-aggregator-golang",
+  "name": "boot.dev: Build a Blog Aggregator in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 16
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-blog-aggregator-golang",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Blog Aggregator in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Config"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Database"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "RSS"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Following"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Aggregate"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Blog Aggregator in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-blog-aggregator-golang"
+    }
+  ]
+}

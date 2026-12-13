@@ -1,0 +1,112 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-data-structures-and-algorithms-python",
+  "name": "boot.dev: Learn Data Structures and Algorithms in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 9
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-data-structures-and-algorithms-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Data Structures and Algorithms in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Algorithms Intro"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Math"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Big-O Analysis"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Sorting Algorithms"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Exponential Time"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Data Structures Intro"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Stacks"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Queues"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Linked Lists"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Binary Trees"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Red Black Trees"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Hashmaps"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Tries"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Graphs"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "BFS and DFS"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "P vs NP"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Data Structures and Algorithms in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-data-structures-and-algorithms-python"
+    }
+  ]
+}

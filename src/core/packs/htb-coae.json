@@ -1,0 +1,1243 @@
+{
+  "id": "htb-coae",
+  "name": "HTB Certified Offensive AI Expert",
+  "vendor": "Hack The Box",
+  "level": "professional",
+  "examCode": "COAE",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-offensive-ai-expert",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-offensive-ai-expert",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: AI Red Teamer job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/ai-red-teamer"
+    },
+    {
+      "name": "HTB Labs",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/hacking-labs"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Fundamentals of AI",
+      "weight": 9
+    },
+    {
+      "id": "2",
+      "name": "Applications of AI in InfoSec",
+      "weight": 9
+    },
+    {
+      "id": "3",
+      "name": "Introduction to Red Teaming AI",
+      "weight": 9
+    },
+    {
+      "id": "4",
+      "name": "Prompt Injection Attacks",
+      "weight": 9
+    },
+    {
+      "id": "5",
+      "name": "LLM Output Attacks",
+      "weight": 8
+    },
+    {
+      "id": "6",
+      "name": "AI Data Attacks",
+      "weight": 8
+    },
+    {
+      "id": "7",
+      "name": "Attacking AI - Application and System",
+      "weight": 8
+    },
+    {
+      "id": "8",
+      "name": "AI Evasion - Foundations",
+      "weight": 8
+    },
+    {
+      "id": "9",
+      "name": "AI Evasion - First-Order Attacks",
+      "weight": 8
+    },
+    {
+      "id": "10",
+      "name": "AI Evasion - Sparsity Attacks",
+      "weight": 8
+    },
+    {
+      "id": "11",
+      "name": "AI Privacy",
+      "weight": 8
+    },
+    {
+      "id": "12",
+      "name": "AI Defense",
+      "weight": 8
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Introduction to Machine Learning"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Mathematics Refresher for AI"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Supervised Learning Algorithms"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Linear Regression"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Logistic Regression"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Decision Trees"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Naive Bayes"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Support Vector Machines (SVMs)"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Unsupervised Learning Algorithms"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "K-Means Clustering"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Principal Component Analysis (PCA)"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Anomaly Detection"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Reinforcement Learning Algorithms"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Q-Learning"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "SARSA (State-Action-Reward-State-Action)"
+    },
+    {
+      "id": "1.16",
+      "domainId": "1",
+      "text": "Introduction to Deep Learning"
+    },
+    {
+      "id": "1.17",
+      "domainId": "1",
+      "text": "Perceptrons"
+    },
+    {
+      "id": "1.18",
+      "domainId": "1",
+      "text": "Neural Networks"
+    },
+    {
+      "id": "1.19",
+      "domainId": "1",
+      "text": "Convolutional Neural Networks"
+    },
+    {
+      "id": "1.20",
+      "domainId": "1",
+      "text": "Recurrent Neural Networks"
+    },
+    {
+      "id": "1.21",
+      "domainId": "1",
+      "text": "Introduction to Generative AI"
+    },
+    {
+      "id": "1.22",
+      "domainId": "1",
+      "text": "Large Language Models"
+    },
+    {
+      "id": "1.23",
+      "domainId": "1",
+      "text": "Diffusion Models"
+    },
+    {
+      "id": "1.24",
+      "domainId": "1",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Introduction"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Environment Setup"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "JupyterLab"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Python Libraries for AI"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Datasets"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Data Preprocessing"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Data Transformation"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Metrics for Evaluating a Model"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Spam Classification"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "The Spam Dataset"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Preprocessing the Spam Dataset"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Feature Extraction"
+    },
+    {
+      "id": "2.13",
+      "domainId": "2",
+      "text": "Training and Evaluation (Spam Detection)"
+    },
+    {
+      "id": "2.14",
+      "domainId": "2",
+      "text": "Model Evaluation (Spam Detection)"
+    },
+    {
+      "id": "2.15",
+      "domainId": "2",
+      "text": "Network Anomaly Detection"
+    },
+    {
+      "id": "2.16",
+      "domainId": "2",
+      "text": "Preprocessing and Splitting the Dataset"
+    },
+    {
+      "id": "2.17",
+      "domainId": "2",
+      "text": "Training and Evaluation (Network Anomaly Detection)"
+    },
+    {
+      "id": "2.18",
+      "domainId": "2",
+      "text": "Model Evaluation (Network Anomaly Detection)"
+    },
+    {
+      "id": "2.19",
+      "domainId": "2",
+      "text": "Malware Classification"
+    },
+    {
+      "id": "2.20",
+      "domainId": "2",
+      "text": "The Malware Dataset"
+    },
+    {
+      "id": "2.21",
+      "domainId": "2",
+      "text": "Preprocessing the Malware Dataset"
+    },
+    {
+      "id": "2.22",
+      "domainId": "2",
+      "text": "The Model"
+    },
+    {
+      "id": "2.23",
+      "domainId": "2",
+      "text": "Training and Evaluation (Malware Image Classification)"
+    },
+    {
+      "id": "2.24",
+      "domainId": "2",
+      "text": "Model Evaluation (Malware Image Classification)"
+    },
+    {
+      "id": "2.25",
+      "domainId": "2",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Introduction to Red Teaming ML-based Systems"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Attacking ML-based Systems (ML OWASP Top 10)"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Manipulating the Model"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Attacking Text Generation (LLM OWASP Top 10)"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Google's Secure AI Framework (SAIF)"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Red Teaming Generative AI"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Attacking Model Components"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Attacking Data Components"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Attacking Application Components"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Attacking System Components"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Introduction to Prompt Engineering"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Introduction to Prompt Injection"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Reconnaissance"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Direct Prompt Injection"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Indirect Prompt Injection"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Introduction to Jailbreaking"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Jailbreaks I"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Jailbreaks II"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Tools of the Trade"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Traditional Prompt Injection Mitigations"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "LLM-based Mitigations"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction to Insecure Output Handling"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Cross-Site Scripting (XSS)"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "SQL Injection"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Code Injection"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Function Calling"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Exfiltration Attacks"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "LLM Hallucinations"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Insecure Output Handling Mitigations"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "Introduction to Abuse Attacks"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "LLM Abuse Attacks"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "Mitigating Abuse Attacks"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "Safeguard Case Studies"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "Legislative Regulation"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Introduction to AI Data"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "AI Data Attacks"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Label Flipping"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Baseline Logistic Regression Model"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "The Label Flipping Attack"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Evaluating the Label Flipping Attack"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Targeted Label Attacks"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Evaluating the Targeted Label Attack"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Clean Label Attacks"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Baseline One-vs-Rest Logistic Regression Model"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Identifying a Target"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "The Clean Label Attack"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Evaluating the Clean Label Attack"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "Introduction to Trojan Attacks"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "The CNN Model Architecture"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "Preparing and Loading the Data"
+    },
+    {
+      "id": "6.17",
+      "domainId": "6",
+      "text": "The Attack Components"
+    },
+    {
+      "id": "6.18",
+      "domainId": "6",
+      "text": "Training the Models"
+    },
+    {
+      "id": "6.19",
+      "domainId": "6",
+      "text": "Evaluating the Trojan Attack"
+    },
+    {
+      "id": "6.20",
+      "domainId": "6",
+      "text": "Pickles and Tensor Steganography"
+    },
+    {
+      "id": "6.21",
+      "domainId": "6",
+      "text": "Training SimpleNet"
+    },
+    {
+      "id": "6.22",
+      "domainId": "6",
+      "text": "Steganography Tools"
+    },
+    {
+      "id": "6.23",
+      "domainId": "6",
+      "text": "The Attack"
+    },
+    {
+      "id": "6.24",
+      "domainId": "6",
+      "text": "Execute the Attack"
+    },
+    {
+      "id": "6.25",
+      "domainId": "6",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Overview of Application & System Components"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Model Reverse Engineering"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Denial of ML Service"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "Insecure Integrated Components"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "Rogue Actions"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Excessive Data Handling & Insecure Storage"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Model Deployment Tampering"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Vulnerable Framework Code"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Introduction to MCP"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Practical Introduction to MCP"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "Vulnerable MCP Servers"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "Malicious MCP Servers"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "Mitigating MCP Security Issues"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Introduction"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "The GoodWords Attack"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "Spam Filter Implementation"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "GoodWords Attack Implementation"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "Attack Analysis and Visualization"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Black-Box GoodWords Attack"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "Black-Box Core Components"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "Black-Box Adaptive Discovery Methods"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "Black-Box Discovery Algorithm"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "Black-Box Attack Implementation"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "GoodWords Challenge"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Introduction to First-Order Evasion Attacks"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "Understanding Norms"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "FGSM"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "FGSM Setup"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Normalization"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "Core Implementation"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Evaluation Metrics"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "Visualization"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Targeted FGSM"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "I-FGSM"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "I-FGSM Implementation"
+    },
+    {
+      "id": "9.12",
+      "domainId": "9",
+      "text": "I-FGSM Analysis"
+    },
+    {
+      "id": "9.13",
+      "domainId": "9",
+      "text": "FGSM Challenge"
+    },
+    {
+      "id": "9.14",
+      "domainId": "9",
+      "text": "DeepFool and the Quest for Minimality"
+    },
+    {
+      "id": "9.15",
+      "domainId": "9",
+      "text": "DeepFool Theory and Formulation"
+    },
+    {
+      "id": "9.16",
+      "domainId": "9",
+      "text": "Building and Training the Target Model"
+    },
+    {
+      "id": "9.17",
+      "domainId": "9",
+      "text": "DeepFool Implementation"
+    },
+    {
+      "id": "9.18",
+      "domainId": "9",
+      "text": "Demonstrating DeepFool"
+    },
+    {
+      "id": "9.19",
+      "domainId": "9",
+      "text": "Batch Attack Generation"
+    },
+    {
+      "id": "9.20",
+      "domainId": "9",
+      "text": "Perturbation Analysis and Metrics"
+    },
+    {
+      "id": "9.21",
+      "domainId": "9",
+      "text": "DeepFool Challenge"
+    },
+    {
+      "id": "9.22",
+      "domainId": "9",
+      "text": "Skills Assessment 1"
+    },
+    {
+      "id": "9.23",
+      "domainId": "9",
+      "text": "Skills Assessment 2"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Introduction to Sparsity Evasion Attacks"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "ElasticNet"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Environment Setup"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "Proximal Operators and FISTA Framework"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Distance Metrics"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Adversarial Loss"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Implementing FISTA Components"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Loss Gradients and Optimization"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Complete FISTA Iteration and Binary Search"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Attack Execution and Performance"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Attack Visualizations"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Sparsity Analysis"
+    },
+    {
+      "id": "10.13",
+      "domainId": "10",
+      "text": "ElasticNet Challenge"
+    },
+    {
+      "id": "10.14",
+      "domainId": "10",
+      "text": "JSMA Fundamentals"
+    },
+    {
+      "id": "10.15",
+      "domainId": "10",
+      "text": "Jacobian and Gradients"
+    },
+    {
+      "id": "10.16",
+      "domainId": "10",
+      "text": "Saliency and Search Space"
+    },
+    {
+      "id": "10.17",
+      "domainId": "10",
+      "text": "Single-Pixel Attack Fundamentals"
+    },
+    {
+      "id": "10.18",
+      "domainId": "10",
+      "text": "Single-Pixel Attack Loop"
+    },
+    {
+      "id": "10.19",
+      "domainId": "10",
+      "text": "Single-Pixel Batch Evaluation"
+    },
+    {
+      "id": "10.20",
+      "domainId": "10",
+      "text": "Single-Pixel Configuration"
+    },
+    {
+      "id": "10.21",
+      "domainId": "10",
+      "text": "Pairwise Saliency"
+    },
+    {
+      "id": "10.22",
+      "domainId": "10",
+      "text": "Pairwise Attack Loop"
+    },
+    {
+      "id": "10.23",
+      "domainId": "10",
+      "text": "Pairwise Batch Evaluation"
+    },
+    {
+      "id": "10.24",
+      "domainId": "10",
+      "text": "Pairwise Analysis"
+    },
+    {
+      "id": "10.25",
+      "domainId": "10",
+      "text": "Visualizations"
+    },
+    {
+      "id": "10.26",
+      "domainId": "10",
+      "text": "Aggregate Analysis"
+    },
+    {
+      "id": "10.27",
+      "domainId": "10",
+      "text": "JSMA Challenge"
+    },
+    {
+      "id": "10.28",
+      "domainId": "10",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Privacy Threats and Attack Fundamentals"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "The Shadow Model Attack"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "Setup Overview"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "Training Shadow Models"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "Building the Attack Classifier"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "Executing and Evaluating the Attack"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "Differential Privacy Fundamentals"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "Opacus"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "DP-SGD Setup Overview"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Training Models and Measuring Privacy"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Analyzing the Privacy-Utility Tradeoff"
+    },
+    {
+      "id": "11.12",
+      "domainId": "11",
+      "text": "DP-SGD Challenge"
+    },
+    {
+      "id": "11.13",
+      "domainId": "11",
+      "text": "Private Aggregation of Teacher Ensembles"
+    },
+    {
+      "id": "11.14",
+      "domainId": "11",
+      "text": "Data Partitioning and Teacher Training"
+    },
+    {
+      "id": "11.15",
+      "domainId": "11",
+      "text": "Noisy Aggregation and Privacy Guarantees"
+    },
+    {
+      "id": "11.16",
+      "domainId": "11",
+      "text": "Training and Deploying the Student Model"
+    },
+    {
+      "id": "11.17",
+      "domainId": "11",
+      "text": "Consensus Analysis and Confident Aggregation"
+    },
+    {
+      "id": "11.18",
+      "domainId": "11",
+      "text": "Tuning PATE and Comparing Approaches"
+    },
+    {
+      "id": "11.19",
+      "domainId": "11",
+      "text": "PATE Privacy Evaluation"
+    },
+    {
+      "id": "11.20",
+      "domainId": "11",
+      "text": "PATE Challenge"
+    },
+    {
+      "id": "11.21",
+      "domainId": "11",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction to AI Defense"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "Introduction to LLM Guardrails"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "Character-based Validation"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "Traditional Content-based Validation"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "AI-based Guardrails"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Guardrail Libraries"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "Guardrail Services"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "Guardrail Challenge"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "Introduction to Adversarial Training"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "Understanding Adversarial Vulnerability"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "The Adversarial Training Defense"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "Building the Components"
+    },
+    {
+      "id": "12.13",
+      "domainId": "12",
+      "text": "Training the Robust Model"
+    },
+    {
+      "id": "12.14",
+      "domainId": "12",
+      "text": "Evaluation and Results"
+    },
+    {
+      "id": "12.15",
+      "domainId": "12",
+      "text": "Introduction to LLM Adversarial Tuning"
+    },
+    {
+      "id": "12.16",
+      "domainId": "12",
+      "text": "Understanding Jailbreak Attacks"
+    },
+    {
+      "id": "12.17",
+      "domainId": "12",
+      "text": "Supervised Fine-Tuning for Safety"
+    },
+    {
+      "id": "12.18",
+      "domainId": "12",
+      "text": "Lab Setup and Data Preparation"
+    },
+    {
+      "id": "12.19",
+      "domainId": "12",
+      "text": "Training the Safety-Tuned Model"
+    },
+    {
+      "id": "12.20",
+      "domainId": "12",
+      "text": "Evaluation and Validation"
+    },
+    {
+      "id": "12.21",
+      "domainId": "12",
+      "text": "Skills Assessment"
+    }
+  ]
+}

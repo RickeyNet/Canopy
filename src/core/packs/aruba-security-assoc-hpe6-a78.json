@@ -1,0 +1,182 @@
+{
+  "id": "aruba-security-assoc-hpe6-a78",
+  "name": "HPE Aruba Networking Certified Associate - Network Security",
+  "vendor": "HPE Aruba Networking",
+  "level": "associate",
+  "examCode": "HPE6-A78",
+  "blueprintVersion": "2024.10",
+  "scoreScale": 100,
+  "passingScore": 63,
+  "officialUrl": "https://certification-learning.hpe.com/tr/datacard/exam/HPE6-A78",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aruba-security-pro-hpe7-a02"
+    ],
+    "note": "Pass the current exam, or complete or recertify the Professional cert in the same track, before it expires.",
+    "policyUrl": "https://certification-learning.hpe.com/tr/technical-certifications/keep-current",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HPE Aruba Networking training: Network Security Fundamentals, Rev. 24.41",
+      "kind": "course",
+      "url": "https://certification-learning.hpe.com/tr/TrainingCalendar?excludePartners=false&CourseId=0001210364"
+    },
+    {
+      "name": "HPE Press study guide: HPE Aruba Networking Certified Network Security Associate, Second Edition (HPE6-A78) Study Guide",
+      "kind": "book",
+      "url": "https://hpepress.hpe.com/product/HPE+Aruba+Networking+Certified+Network+Security+Associate+Second+Edition+Official+Certification+Study+Guide+HPE6-A78-Hardcover-20199"
+    },
+    {
+      "name": "HPE Press practice tests",
+      "kind": "practice-exam",
+      "url": "https://hpepress.hpe.com/catalog/Practice+Tests-169"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Protect and Defend",
+      "weight": 70
+    },
+    {
+      "id": "2",
+      "name": "Analyze",
+      "weight": 24
+    },
+    {
+      "id": "3",
+      "name": "Investigate",
+      "weight": 6
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe common security threats (MiM, DDOS, spoofing, zero day, etc.) and identify the difference between a threat and a vulnerability."
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Explain common security protocols and their use cases"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Describe PKI components"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Describe firewall (PEF), dynamic segmentation, RBAC, AppRF"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Describe user roles and policy enforcement"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Explain the purpose and methods of a packet capture"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Explain social engineering and defense"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Disable insecure protocols and follow best practices for implementing secure management protocols such as SSH, HTTPS, authenticated NTP, and CPsec"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Describe best practices to protect network infrastructure devices with passwords, physical security, and out-of-band management."
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Use external authentication for network managers"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Compare and contrast wireless LAN methodologies"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Deploy basic WLAN security"
+    },
+    {
+      "id": "1.13",
+      "domainId": "1",
+      "text": "Describe and deploy basic user roles for wireless users"
+    },
+    {
+      "id": "1.14",
+      "domainId": "1",
+      "text": "Compare and contrast wired LAN methodologies"
+    },
+    {
+      "id": "1.15",
+      "domainId": "1",
+      "text": "Define and deploy basic user roles for wired users"
+    },
+    {
+      "id": "1.16",
+      "domainId": "1",
+      "text": "Compare endpoint classification methods"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "View and acknowledge WIPS and WIDS, alarms"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Explain attack stages and kill chain"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Collect logs"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Troubleshoot with access tracker"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Collect and monitor historical network pattern data"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Identify and evaluate discovered endpoints"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Collect logs"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Identify the chain of custody"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Initiate an investigation"
+    }
+  ]
+}

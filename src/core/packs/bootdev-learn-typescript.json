@@ -1,0 +1,102 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-typescript",
+  "name": "boot.dev: Learn TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-typescript",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Types"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Unions"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Arrays"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Objects"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Tuples"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Intersections"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Interfaces"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Enums"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Type Narrowing"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Classes"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Utility Types"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Generics"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Conditional Types"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Local Development"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-typescript"
+    }
+  ]
+}

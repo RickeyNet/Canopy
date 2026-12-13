@@ -1,0 +1,346 @@
+{
+  "id": "aws-saa-c03",
+  "name": "AWS Certified Solutions Architect – Associate",
+  "vendor": "AWS",
+  "level": "associate",
+  "examCode": "SAA-C03",
+  "blueprintVersion": "1.1",
+  "scoreScale": 1000,
+  "passingScore": 720,
+  "officialUrl": "https://d1.awsstatic.com/training-and-certification/docs-sa-assoc/AWS-Certified-Solutions-Architect-Associate_Exam-Guide.pdf",
+  "retrieved": "2026-12-11",
+  "renewal": {
+    "validityYears": 3,
+    "note": "Pass the latest version of this exam or the Solutions Architect - Professional exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo Solutions Architect Associate practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill Solutions Architect Associate",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder Solutions Architect Associate",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Design Secure Architectures",
+      "weight": 30
+    },
+    {
+      "id": "2",
+      "name": "Design Resilient Architectures",
+      "weight": 26
+    },
+    {
+      "id": "3",
+      "name": "Design High-Performing Architectures",
+      "weight": 24
+    },
+    {
+      "id": "4",
+      "name": "Design Cost-Optimized Architectures",
+      "weight": 20
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Design secure access to AWS resources.",
+      "details": [
+        "Knowledge of: Access controls and management across multiple accounts",
+        "Knowledge of: AWS federated access and identity services (for example, AWS Identity and Access Management [IAM], AWS IAM Identity Center [AWS Single Sign-On])",
+        "Knowledge of: AWS global infrastructure (for example, Availability Zones, AWS Regions)",
+        "Knowledge of: AWS security best practices (for example, the principle of least privilege)",
+        "Knowledge of: The AWS shared responsibility model",
+        "Skills in: Applying AWS security best practices to IAM users and root users (for example, multi-factor authentication [MFA])",
+        "Skills in: Designing a flexible authorization model that includes IAM users, groups, roles, and policies",
+        "Skills in: Designing a role-based access control strategy (for example, AWS Security Token Service [AWS STS], role switching, cross-account access)",
+        "Skills in: Designing a security strategy for multiple AWS accounts (for example, AWS Control Tower, service control policies [SCPs])",
+        "Skills in: Determining the appropriate use of resource policies for AWS services",
+        "Skills in: Determining when to federate a directory service with IAM roles"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Design secure workloads and applications.",
+      "details": [
+        "Knowledge of: Application configuration and credentials security",
+        "Knowledge of: AWS service endpoints",
+        "Knowledge of: Control ports, protocols, and network traffic on AWS",
+        "Knowledge of: Secure application access",
+        "Knowledge of: Security services with appropriate use cases (for example, Amazon Cognito, Amazon GuardDuty, Amazon Macie)",
+        "Knowledge of: Threat vectors external to AWS (for example, DDoS, SQL injection)",
+        "Skills in: Designing VPC architectures with security components (for example, security groups, route tables, network ACLs, NAT gateways)",
+        "Skills in: Determining network segmentation strategies (for example, using public subnets and private subnets)",
+        "Skills in: Integrating AWS services to secure applications (for example, AWS Shield, AWS WAF, IAM Identity Center, AWS Secrets Manager)",
+        "Skills in: Securing external network connections to and from the AWS Cloud (for example, VPN, AWS Direct Connect)"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Determine appropriate data security controls.",
+      "details": [
+        "Knowledge of: Data access and governance",
+        "Knowledge of: Data recovery",
+        "Knowledge of: Data retention and classification",
+        "Knowledge of: Encryption and appropriate key management",
+        "Skills in: Aligning AWS technologies to meet compliance requirements",
+        "Skills in: Encrypting data at rest (for example, AWS Key Management Service [AWS KMS])",
+        "Skills in: Encrypting data in transit (for example, AWS Certificate Manager [ACM] using TLS)",
+        "Skills in: Implementing access policies for encryption keys",
+        "Skills in: Implementing data backups and replications",
+        "Skills in: Implementing policies for data access, lifecycle, and protection",
+        "Skills in: Rotating encryption keys and renewing certificates"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Design scalable and loosely coupled architectures.",
+      "details": [
+        "Knowledge of: API creation and management (for example, Amazon API Gateway, REST API)",
+        "Knowledge of: AWS managed services with appropriate use cases (for example, AWS Transfer Family, Amazon Simple Queue Service [Amazon SQS], Secrets Manager)",
+        "Knowledge of: Caching strategies",
+        "Knowledge of: Design principles for microservices (for example, stateless workloads compared with stateful workloads)",
+        "Knowledge of: Event-driven architectures",
+        "Knowledge of: Horizontal scaling and vertical scaling",
+        "Knowledge of: How to appropriately use edge accelerators (for example, content delivery network [CDN])",
+        "Knowledge of: How to migrate applications into containers",
+        "Knowledge of: Load balancing concepts (for example, Application Load Balancer)",
+        "Knowledge of: Multi-tier architectures",
+        "Knowledge of: Queuing and messaging concepts (for example, publish/subscribe)",
+        "Knowledge of: Serverless technologies and patterns (for example, AWS Fargate, AWS Lambda)",
+        "Knowledge of: Storage types with associated characteristics (for example, object, file, block)",
+        "Knowledge of: The orchestration of containers (for example, Amazon Elastic Container Service [Amazon ECS], Amazon Elastic Kubernetes Service [Amazon EKS])",
+        "Knowledge of: When to use read replicas",
+        "Knowledge of: Workflow orchestration (for example, AWS Step Functions)",
+        "Skills in: Designing event-driven, microservice, and/or multi-tier architectures based on requirements",
+        "Skills in: Determining scaling strategies for components used in an architecture design",
+        "Skills in: Determining the AWS services required to achieve loose coupling based on requirements",
+        "Skills in: Determining when to use containers",
+        "Skills in: Determining when to use serverless technologies and patterns",
+        "Skills in: Recommending appropriate compute, storage, networking, and database technologies based on requirements",
+        "Skills in: Using purpose-built AWS services for workloads"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Design highly available and/or fault-tolerant architectures.",
+      "details": [
+        "Knowledge of: AWS global infrastructure (for example, Availability Zones, AWS Regions, Amazon Route 53)",
+        "Knowledge of: AWS managed services with appropriate use cases (for example, Amazon Comprehend, Amazon Polly)",
+        "Knowledge of: Basic networking concepts (for example, route tables)",
+        "Knowledge of: Disaster recovery (DR) strategies (for example, backup and restore, pilot light, warm standby, active-active failover, recovery point objective [RPO], recovery time objective [RTO])",
+        "Knowledge of: Distributed design patterns",
+        "Knowledge of: Failover strategies",
+        "Knowledge of: Immutable infrastructure",
+        "Knowledge of: Load balancing concepts (for example, Application Load Balancer)",
+        "Knowledge of: Proxy concepts (for example, Amazon RDS Proxy)",
+        "Knowledge of: Service quotas and throttling (for example, how to configure the service quotas for a workload in a standby environment)",
+        "Knowledge of: Storage options and characteristics (for example, durability, replication)",
+        "Knowledge of: Workload visibility (for example, AWS X-Ray)",
+        "Skills in: Determining automation strategies to ensure infrastructure integrity",
+        "Skills in: Determining the AWS services required to provide a highly available and/or fault-tolerant architecture across AWS Regions or Availability Zones",
+        "Skills in: Identifying metrics based on business requirements to deliver a highly available solution",
+        "Skills in: Implementing designs to mitigate single points of failure",
+        "Skills in: Implementing strategies to ensure the durability and availability of data (for example, backups)",
+        "Skills in: Selecting an appropriate DR strategy to meet business requirements",
+        "Skills in: Using AWS services that improve the reliability of legacy applications and applications not built for the cloud (for example, when application changes are not possible)",
+        "Skills in: Using purpose-built AWS services for workloads"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Determine high-performing and/or scalable storage solutions.",
+      "details": [
+        "Knowledge of: Hybrid storage solutions to meet business requirements",
+        "Knowledge of: Storage services with appropriate use cases (for example, Amazon S3, Amazon Elastic File System [Amazon EFS], Amazon Elastic Block Store [Amazon EBS])",
+        "Knowledge of: Storage types with associated characteristics (for example, object, file, block)",
+        "Skills in: Determining storage services and configurations that meet performance demands",
+        "Skills in: Determining storage services that can scale to accommodate future needs"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Design high-performing and elastic compute solutions.",
+      "details": [
+        "Knowledge of: AWS compute services with appropriate use cases (for example, AWS Batch, Amazon EMR, Fargate)",
+        "Knowledge of: Distributed computing concepts supported by AWS global infrastructure and edge services",
+        "Knowledge of: Queuing and messaging concepts (for example, publish/subscribe)",
+        "Knowledge of: Scalability capabilities with appropriate use cases (for example, Amazon EC2 Auto Scaling, AWS Auto Scaling)",
+        "Knowledge of: Serverless technologies and patterns (for example, Lambda, Fargate)",
+        "Knowledge of: The orchestration of containers (for example, Amazon ECS, Amazon EKS)",
+        "Skills in: Decoupling workloads so that components can scale independently",
+        "Skills in: Identifying metrics and conditions to perform scaling actions",
+        "Skills in: Selecting the appropriate compute options and features (for example, EC2 instance types) to meet business requirements",
+        "Skills in: Selecting the appropriate resource type and size (for example, the amount of Lambda memory) to meet business requirements"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Determine high-performing database solutions.",
+      "details": [
+        "Knowledge of: AWS global infrastructure (for example, Availability Zones, AWS Regions)",
+        "Knowledge of: Caching strategies and services (for example, Amazon ElastiCache)",
+        "Knowledge of: Data access patterns (for example, read-intensive compared with write-intensive)",
+        "Knowledge of: Database capacity planning (for example, capacity units, instance types, Provisioned IOPS)",
+        "Knowledge of: Database connections and proxies",
+        "Knowledge of: Database engines with appropriate use cases (for example, heterogeneous migrations, homogeneous migrations)",
+        "Knowledge of: Database replication (for example, read replicas)",
+        "Knowledge of: Database types and services (for example, serverless, relational compared with non-relational, in-memory)",
+        "Skills in: Configuring read replicas to meet business requirements",
+        "Skills in: Designing database architectures",
+        "Skills in: Determining an appropriate database engine (for example, MySQL compared with PostgreSQL)",
+        "Skills in: Determining an appropriate database type (for example, Amazon Aurora, Amazon DynamoDB)",
+        "Skills in: Integrating caching to meet business requirements"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Determine high-performing and/or scalable network architectures.",
+      "details": [
+        "Knowledge of: Edge networking services with appropriate use cases (for example, Amazon CloudFront, AWS Global Accelerator)",
+        "Knowledge of: How to design network architecture (for example, subnet tiers, routing, IP addressing)",
+        "Knowledge of: Load balancing concepts (for example, Application Load Balancer)",
+        "Knowledge of: Network connection options (for example, AWS VPN, Direct Connect, AWS PrivateLink)",
+        "Skills in: Creating a network topology for various architectures (for example, global, hybrid, multi-tier)",
+        "Skills in: Determining network configurations that can scale to accommodate future needs",
+        "Skills in: Determining the appropriate placement of resources to meet business requirements",
+        "Skills in: Selecting the appropriate load balancing strategy"
+      ]
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Determine high-performing data ingestion and transformation solutions.",
+      "details": [
+        "Knowledge of: Data analytics and visualization services with appropriate use cases (for example, Amazon Athena, AWS Lake Formation, Amazon QuickSight)",
+        "Knowledge of: Data ingestion patterns (for example, frequency)",
+        "Knowledge of: Data transfer services with appropriate use cases (for example, AWS DataSync, AWS Storage Gateway)",
+        "Knowledge of: Data transformation services with appropriate use cases (for example, AWS Glue)",
+        "Knowledge of: Secure access to ingestion access points",
+        "Knowledge of: Sizes and speeds needed to meet business requirements",
+        "Knowledge of: Streaming data services with appropriate use cases (for example, Amazon Kinesis)",
+        "Skills in: Building and securing data lakes",
+        "Skills in: Designing data streaming architectures",
+        "Skills in: Designing data transfer solutions",
+        "Skills in: Implementing visualization strategies",
+        "Skills in: Selecting appropriate compute options for data processing (for example, Amazon EMR)",
+        "Skills in: Selecting appropriate configurations for ingestion",
+        "Skills in: Transforming data between formats (for example, .csv to .parquet)"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Design cost-optimized storage solutions.",
+      "details": [
+        "Knowledge of: Access options (for example, an S3 bucket with Requester Pays object storage)",
+        "Knowledge of: AWS cost management service features (for example, cost allocation tags, multi-account billing)",
+        "Knowledge of: AWS cost management tools with appropriate use cases (for example, AWS Cost Explorer, AWS Budgets, AWS Cost and Usage Report)",
+        "Knowledge of: AWS storage services with appropriate use cases (for example, Amazon FSx, Amazon EFS, Amazon S3, Amazon EBS)",
+        "Knowledge of: Backup strategies",
+        "Knowledge of: Block storage options (for example, hard disk drive [HDD] volume types, solid state drive [SSD] volume types)",
+        "Knowledge of: Data lifecycles",
+        "Knowledge of: Hybrid storage options (for example, DataSync, Transfer Family, Storage Gateway)",
+        "Knowledge of: Storage access patterns",
+        "Knowledge of: Storage tiering (for example, cold tiering for object storage)",
+        "Knowledge of: Storage types with associated characteristics (for example, object, file, block)",
+        "Skills in: Designing appropriate storage strategies (for example, batch uploads to Amazon S3 compared with individual uploads)",
+        "Skills in: Determining the correct storage size for a workload",
+        "Skills in: Determining the lowest cost method of transferring data for a workload to AWS storage",
+        "Skills in: Determining when storage auto scaling is required",
+        "Skills in: Managing S3 object lifecycles",
+        "Skills in: Selecting the appropriate backup and/or archival solution",
+        "Skills in: Selecting the appropriate service for data migration to storage services",
+        "Skills in: Selecting the appropriate storage tier",
+        "Skills in: Selecting the correct data lifecycle for storage",
+        "Skills in: Selecting the most cost-effective storage service for a workload"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Design cost-optimized compute solutions.",
+      "details": [
+        "Knowledge of: AWS cost management service features (for example, cost allocation tags, multi-account billing)",
+        "Knowledge of: AWS cost management tools with appropriate use cases (for example, Cost Explorer, AWS Budgets, AWS Cost and Usage Report)",
+        "Knowledge of: AWS global infrastructure (for example, Availability Zones, AWS Regions)",
+        "Knowledge of: AWS purchasing options (for example, Spot Instances, Reserved Instances, Savings Plans)",
+        "Knowledge of: Distributed compute strategies (for example, edge processing)",
+        "Knowledge of: Hybrid compute options (for example, AWS Outposts, AWS Snowball Edge)",
+        "Knowledge of: Instance types, families, and sizes (for example, memory optimized, compute optimized, virtualization)",
+        "Knowledge of: Optimization of compute utilization (for example, containers, serverless computing, microservices)",
+        "Knowledge of: Scaling strategies (for example, auto scaling, hibernation)",
+        "Skills in: Determining an appropriate load balancing strategy (for example, Application Load Balancer [Layer 7] compared with Network Load Balancer [Layer 4] compared with Gateway Load Balancer)",
+        "Skills in: Determining appropriate scaling methods and strategies for elastic workloads (for example, horizontal compared with vertical, EC2 hibernation)",
+        "Skills in: Determining cost-effective AWS compute services with appropriate use cases (for example, Lambda, Amazon EC2, Fargate)",
+        "Skills in: Determining the required availability for different classes of workloads (for example, production workloads, non-production workloads)",
+        "Skills in: Selecting the appropriate instance family for a workload",
+        "Skills in: Selecting the appropriate instance size for a workload"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Design cost-optimized database solutions.",
+      "details": [
+        "Knowledge of: AWS cost management service features (for example, cost allocation tags, multi-account billing)",
+        "Knowledge of: AWS cost management tools with appropriate use cases (for example, Cost Explorer, AWS Budgets, AWS Cost and Usage Report)",
+        "Knowledge of: Caching strategies",
+        "Knowledge of: Data retention policies",
+        "Knowledge of: Database capacity planning (for example, capacity units)",
+        "Knowledge of: Database connections and proxies",
+        "Knowledge of: Database engines with appropriate use cases (for example, heterogeneous migrations, homogeneous migrations)",
+        "Knowledge of: Database replication (for example, read replicas)",
+        "Knowledge of: Database types and services (for example, relational compared with non-relational, Aurora, DynamoDB)",
+        "Skills in: Designing appropriate backup and retention policies (for example, snapshot frequency)",
+        "Skills in: Determining an appropriate database engine (for example, MySQL compared with PostgreSQL)",
+        "Skills in: Determining cost-effective AWS database services with appropriate use cases (for example, DynamoDB compared with Amazon RDS, serverless)",
+        "Skills in: Determining cost-effective AWS database types (for example, time series format, columnar format)",
+        "Skills in: Migrating database schemas and data to different locations and/or different database engines"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Design cost-optimized network architectures.",
+      "details": [
+        "Knowledge of: AWS cost management service features (for example, cost allocation tags, multi-account billing)",
+        "Knowledge of: AWS cost management tools with appropriate use cases (for example, Cost Explorer, AWS Budgets, AWS Cost and Usage Report)",
+        "Knowledge of: Load balancing concepts (for example, Application Load Balancer)",
+        "Knowledge of: NAT gateways (for example, NAT instance costs compared with NAT gateway costs)",
+        "Knowledge of: Network connectivity (for example, private lines, dedicated lines, VPNs)",
+        "Knowledge of: Network routing, topology, and peering (for example, AWS Transit Gateway, VPC peering)",
+        "Knowledge of: Network services with appropriate use cases (for example, DNS)",
+        "Skills in: Configuring appropriate NAT gateway types for a network (for example, a single shared NAT gateway compared with NAT gateways for each Availability Zone)",
+        "Skills in: Configuring appropriate network connections (for example, Direct Connect compared with VPN compared with internet)",
+        "Skills in: Configuring appropriate network routes to minimize network transfer costs (for example, Region to Region, Availability Zone to Availability Zone, private to public, Global Accelerator, VPC endpoints)",
+        "Skills in: Determining strategic needs for content delivery networks (CDNs) and edge caching",
+        "Skills in: Reviewing existing workloads for network optimizations",
+        "Skills in: Selecting an appropriate throttling strategy",
+        "Skills in: Selecting the appropriate bandwidth allocation for a network device (for example, a single VPN compared with multiple VPNs, Direct Connect speed)"
+      ]
+    }
+  ]
+}

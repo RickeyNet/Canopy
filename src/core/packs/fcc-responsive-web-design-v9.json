@@ -1,0 +1,188 @@
+{
+  "kind": "course",
+  "id": "fcc-responsive-web-design-v9",
+  "name": "freeCodeCamp: Responsive Web Design Certification",
+  "platform": "freeCodeCamp",
+  "skills": [
+    "html",
+    "css"
+  ],
+  "officialUrl": "https://www.freecodecamp.org/learn/responsive-web-design-v9/",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "HTML",
+      "weight": 25
+    },
+    {
+      "id": "2",
+      "name": "Computers",
+      "weight": 25
+    },
+    {
+      "id": "3",
+      "name": "CSS",
+      "weight": 25
+    },
+    {
+      "id": "4",
+      "name": "Responsive Web Design Certification Exam",
+      "weight": 25
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Basic HTML"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Semantic HTML"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Forms and Tables"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Build a Survey Form"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Accessibility"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "HTML Review"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Computer Basics"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Basic CSS"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Design"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Absolute and Relative Units"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Pseudo Classes and Elements"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Colors"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Styling Forms"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "The Box Model"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Flexbox"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Build a Page of Playing Cards"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Typography"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Accessibility"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "Positioning"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "Attribute Selectors"
+    },
+    {
+      "id": "3.14",
+      "domainId": "3",
+      "text": "Build a Book Inventory App"
+    },
+    {
+      "id": "3.15",
+      "domainId": "3",
+      "text": "Responsive Design"
+    },
+    {
+      "id": "3.16",
+      "domainId": "3",
+      "text": "Build a Technical Documentation Page"
+    },
+    {
+      "id": "3.17",
+      "domainId": "3",
+      "text": "Variables"
+    },
+    {
+      "id": "3.18",
+      "domainId": "3",
+      "text": "Grid"
+    },
+    {
+      "id": "3.19",
+      "domainId": "3",
+      "text": "Build a Product Landing Page"
+    },
+    {
+      "id": "3.20",
+      "domainId": "3",
+      "text": "Animations"
+    },
+    {
+      "id": "3.21",
+      "domainId": "3",
+      "text": "CSS Review"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Responsive Web Design Certification Exam"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "freeCodeCamp Responsive Web Design Certification",
+      "kind": "course",
+      "url": "https://www.freecodecamp.org/learn/responsive-web-design-v9/"
+    }
+  ]
+}

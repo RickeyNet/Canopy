@@ -1,0 +1,248 @@
+{
+  "id": "panw-pam-saas-engineer",
+  "name": "Palo Alto Networks Privileged Access Manager SaaS Engineer",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "PAM SaaS Engineer",
+  "blueprintVersion": "2026.11",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/pam-saas-engineer-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "note": "Retake the exam in the 6 months before it expires.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: PAM SaaS Engineer learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: PAM SaaS Engineer",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Idira Privilege Cloud Architecture, Services, and Integrations",
+      "weight": 20
+    },
+    {
+      "id": "2",
+      "name": "Identity Management, Connectors, and Discovery Deployment",
+      "weight": 56
+    },
+    {
+      "id": "3",
+      "name": "Safe Permissions, Policies, Workflows, and Credential Management",
+      "weight": 11
+    },
+    {
+      "id": "4",
+      "name": "Session Management, Auditing, and Reporting",
+      "weight": 13
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Identify supported key management services for bring your own key (BYOK) data encryption in Idira Privilege Cloud"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Explain the Idira-managed cloud Vault architecture and Tier 0 infrastructure asset classifications"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Explain hybrid integration architecture and outbound-only encrypted communication tunnels between on-premises connectors and the Idira cloud"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Explain the primary role and capabilities of Secure Infrastructure Access (SIA) in Idira Privilege Cloud"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Identify core out-of-the-box services provided by Idira Identity Security Platform Shared Services (ISPSS)"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Explain REST API authentication and endpoint behavior when migrating from self-hosted PAM to Idira Privilege Cloud on ISPSS"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Identify native Idira Privilege Cloud capabilities and account onboarding activities within the implementation program lifecycle"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Describe cloud-native password rotation workflows using the Secrets Rotation service and Connector Management Agent"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Troubleshoot customer-environment network connectivity issues affecting password reconciliation tasks"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Configure third-party Security Information and Event Management (SIEM) integrations with Idira Privilege Cloud"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Explain how Identity Security Intelligence (ISI) uses dashboards and outbound webhooks for automated remediation"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Identify Identity Security Intelligence (ISI) privilege threat detection categories and machine learning (ML) detection capabilities"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Explain centralized user and role management in Identity Administration across ISPSS"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure multifactor authentication (MFA) policies for Idira Privilege Cloud users in Identity Administration"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Design active-active load balancing and failover architectures for the Idira Identity Connector"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Identify deployment prerequisites and LDAPS/HTTPS network port requirements for the Idira Identity Connector"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Identify ISPSS services that require on-premises connectors to broker target infrastructure access"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Explain centralized lifecycle management and software upgrade capabilities in the Idira Connector Management service"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Apply connector pool design principles across single and multiple network segments in Connector Management"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Apply network-to-connector-pool mapping best practices to ensure complete target segment coverage"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Identify and describe Idira Connector Management Agent capabilities and automated Windows service dependency detection during Account Discovery"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "Explain component deployment modularity for Central Policy Manager (CPM) and Privileged Session Manager (PSM) on on-premises connector hosts"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Determine required Safe permissions for initiating transparent target sessions through Privileged Session Manager (PSM)"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Identify prerequisites and version retention requirements for permanently deleting a Safe in Idira Privilege Cloud"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Identify administrative role assignments required to access and configure the Master Policy"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Configure Master Policy rule combinations for exclusive check-in/check-out access, one-time password rotation, and MinValidityPeriod enforcement"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Configure Dual Control password access approval centrally within the Master Policy"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Calculate total required approvers for multi-level password access approval workflows"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Configure Dual Control access request parameters, including the TimeFrame duration setting"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Identify conditions that invalidate existing Dual Control access requests"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Determine Safe permission and Dual Control approval requirements for Secure Infrastructure Access (SIA) RDP connections using vaulted credentials"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Explain Account Group behavior and secret synchronization across member accounts within a Safe"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Configure platform Additional Policy Settings to rotate passwords via reconcile-account reset (ChangePasswordInResetMode)"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "Populate missing credentials on vaulted account objects using password reconciliation tasks"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "Diagnose reconcile account permission errors during password reconciliation failures"
+    },
+    {
+      "id": "3.14",
+      "domainId": "3",
+      "text": "Troubleshoot empty Activity Log reports and verify Master Policy activity audit retention settings"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Distinguish Secure Infrastructure Access (SIA) cloud-hosted gateway connections from Privileged Session Manager (PSM) on-premises proxy sessions"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Configure granular Safe permissions across Account Safes and Recording Safes for delegated session review"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Manage audit visibility, Session Monitoring access, Privilege Cloud Auditors role responsibilities, and Entitlement Reports"
+    }
+  ]
+}

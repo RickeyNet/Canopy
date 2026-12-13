@@ -1,0 +1,167 @@
+{
+  "id": "panw-netsec-analyst",
+  "name": "Palo Alto Networks Network Security Analyst",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "NetSec Analyst",
+  "blueprintVersion": "2025.08",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/netsec-analyst-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "renewedBy": [
+      "panw-netsec-architect"
+    ],
+    "note": "Retake the exam in the 6 months before it expires, or pass a higher-level cert in the same track while it is active.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: NetSec Analyst learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: NetSec Analyst",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Object Configuration Creation and Application",
+      "weight": 30
+    },
+    {
+      "id": "2",
+      "name": "Policy Creation and Application",
+      "weight": 30
+    },
+    {
+      "id": "3",
+      "name": "Management and Operations",
+      "weight": 26
+    },
+    {
+      "id": "4",
+      "name": "Troubleshooting",
+      "weight": 14
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Create and apply security profiles and security profile groups"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Create and apply decryption profiles"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Create and apply external dynamic lists"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Create and apply custom objects (e.g., URL categories, signatures, data patterns)"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Create and apply Log Forwarding profile"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Create and apply data security profiles"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Create and apply internet of things (IoT) security profiles"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Create and apply DoS protection profiles"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Create and apply SD-WAN profiles and templates"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Create and apply Security policies (i.e., App-ID, User-ID, Content-ID)"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Create and apply NAT policies"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Create and apply decryption policies"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Create and apply application override policies"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Create and apply Policy Based Forwarding (PBF) policies"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Create and apply SD-WAN routing and service-level agreement (SLA) policies"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Use centralized management system",
+      "details": [
+        "Strata Cloud Manager (SCM)",
+        "Folders and snippets",
+        "Automations and variables",
+        "Strata Logging Service"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Use Command Center, Activity Insights, and Policy Optimizer to improve security posture"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Use Log Viewer and the Incidents and Alerts page to remediate incidents and alerts"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Troubleshoot misconfigurations across all management and on-box options"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Troubleshoot runtime and commit / push errors"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Troubleshoot device usage and health"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "panw-secops-professional",
+  "name": "Palo Alto Networks Security Operations Professional",
+  "vendor": "Palo Alto Networks",
+  "level": "associate",
+  "examCode": "SecOps Professional",
+  "blueprintVersion": "2026.07",
+  "scoreScale": 100,
+  "officialUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/secops-professional-datasheet.pdf",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 2,
+    "renewedBy": [
+      "panw-xsiam-analyst",
+      "panw-xdr-analyst",
+      "panw-xsiam-engineer",
+      "panw-xdr-engineer",
+      "panw-xsoar-engineer",
+      "panw-secops-architect"
+    ],
+    "note": "Retake the exam in the 6 months before it expires, or pass a higher-level cert in the same track while it is active.",
+    "policyUrl": "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/datasheets/education/certification-faq.pdf",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Palo Alto Networks Learning: SecOps Professional learning path",
+      "kind": "course",
+      "url": "https://learn.paloaltonetworks.com/"
+    },
+    {
+      "name": "Palo Alto Networks practice test: SecOps Professional",
+      "kind": "practice-exam",
+      "url": "https://learn.paloaltonetworks.com/"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Security Operations Fundamentals",
+      "weight": 25
+    },
+    {
+      "id": "2",
+      "name": "Threat Intelligence and Incident / Case Response",
+      "weight": 16
+    },
+    {
+      "id": "3",
+      "name": "Cortex XDR",
+      "weight": 23
+    },
+    {
+      "id": "4",
+      "name": "Cortex XSOAR",
+      "weight": 16
+    },
+    {
+      "id": "5",
+      "name": "Cortex XSIAM",
+      "weight": 20
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Explain the function of users, roles, log management, compliance, and data protection in Cortex XDR"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Explain the process of creating and managing reports and dashboards in Cortex products"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Explain the common components and functions of a security operations center (SOC)",
+      "details": [
+        "Roles and responsibilities",
+        "Tools, technologies, and analytics"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Differentiate between AI and machine learning (ML) in security operations"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Identify and explain the steps of the NIST Incident Response Plan"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Explain the concept of incident management and response"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Explain the role of threat intelligence in incident response"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Explain the function of case categorization and prioritization"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Explain how file, IP address, domain, and URL indicator types are used in Cortex products"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Compare and contrast WildFire, Unit 42 intelligence, and VirusTotal"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Evaluate false positive, false negative, and true positive security cases"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Conduct basic threat hunting based on a common indicator types"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Identify and explain the use of key Cortex XDR elements",
+      "details": [
+        "Sensors",
+        "Log stitching",
+        "Causality View",
+        "WildFire",
+        "Detection and response",
+        "Behavioral analytics",
+        "Data sources, users, artifacts, and assets in investigations"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Explain the process of agent management and deployment, including cloud workloads"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Identify use cases in which an organization would benefit from Cortex XDR compared to an endpoint detection and response (EDR) solution"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Explain the features and functionality of Cortex XSOAR",
+      "details": [
+        "Marketplace",
+        "Playbooks",
+        "Third-party system integration",
+        "Indicators and feeds in Threat Intelligence Management (TIM)",
+        "War Room",
+        "Case investigation"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Differentiate between scripts and jobs in Cortex XSOAR"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Explain the function of key Cortex XSIAM components",
+      "details": [
+        "Sensors",
+        "Log stitching",
+        "Automations and integrations",
+        "Content packs",
+        "Playbooks"
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Explain Cortex XSIAM processes, capabilities, use cases, and rules",
+      "details": [
+        "Data ingestion",
+        "Key investigation artifacts and assets",
+        "Threat management, detection, and response",
+        "Threat hunting and investigation searches and queries",
+        "Indicators of compromise (IOCs), behavioral indicators of compromise (BIOCs), and correlations"
+      ]
+    }
+  ]
+}

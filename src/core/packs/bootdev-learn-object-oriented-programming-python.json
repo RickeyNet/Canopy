@@ -1,0 +1,62 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-object-oriented-programming-python",
+  "name": "boot.dev: Learn Object Oriented Programming in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 5
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-object-oriented-programming-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Object Oriented Programming in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Clean Code"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Classes"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Encapsulation"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Abstraction"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Inheritance"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Polymorphism"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Object Oriented Programming in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-object-oriented-programming-python"
+    }
+  ]
+}

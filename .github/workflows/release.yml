@@ -1,0 +1,271 @@
+name: Release
+
+# Run by hand only: Actions > Release > Run workflow. It raises the version, commits and tags it on the
+# branch it ran on, builds the installers into a draft release with the updater's signatures and
+# latest.json, and publishes that draft only when "publish" is ticked and every platform built.
+# Installed copies only see a release (releases/latest) once it is published.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, e.g. 0.2.0 (empty: raise the patch of the current one)"
+        type: string
+        default: ""
+      publish:
+        description: "Publish when every platform has built (unticked: leave a draft)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# One release at a time, whichever branch it runs on.
+concurrency:
+  group: release
+
+jobs:
+  # One job commits the version and creates the draft, so the build jobs all build the same commit.
+  draft:
+    runs-on: ubuntu-22.04
+    outputs:
+      tag: ${{ steps.release.outputs.tag }}
+      sha: ${{ steps.release.outputs.sha }}
+    steps:
+      # Before anything is committed: without the key the builds could not sign their updates.
+      - name: Check the signing secret
+        env:
+          HAS_UPDATER_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY != '' }}
+        run: |
+          if [ "$HAS_UPDATER_KEY" != true ]; then
+            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See the README."
+            exit 1
+          fi
+          if [ "$GITHUB_REF_TYPE" != branch ]; then
+            echo "::error::Run the Release workflow on a branch, not on a tag."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Set the version, then commit, tag and push it
+        id: release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION_INPUT: ${{ inputs.version }}
+        run: |
+          gh release list --exclude-drafts --limit 1000 --json tagName --jq '.[].tagName' > "$RUNNER_TEMP/published.txt"
+          version="$(node tools/release.mjs "$VERSION_INPUT" "$RUNNER_TEMP/published.txt" "$RUNNER_TEMP/notes.md")"
+          tag="v$version"
+          node tools/check-version.mjs "$tag"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json src-tauri/tauri.conf.json src-tauri/Cargo.toml src-tauri/Cargo.lock CHANGELOG.md
+          # Nothing to commit when an unpublished version is run again unchanged.
+          git diff --cached --quiet || git commit -m "Release $tag"
+          git tag "$tag"
+          # Both or neither. The + moves a tag left by an earlier, unpublished run of this version.
+          if ! git push --atomic origin "HEAD:refs/heads/$GITHUB_REF_NAME" "+refs/tags/$tag"; then
+            echo "::error::Could not push $tag to $GITHUB_REF_NAME. The branch moved since this run started (start a new run), or the repository refused the push (see above). Nothing was released."
+            exit 1
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Create the draft release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          # A draft of this version left by an earlier run is replaced, with its files.
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release delete "$TAG" --yes
+          fi
+          app="$(node -p "require('./src-tauri/tauri.conf.json').productName")"
+          gh release create "$TAG" --draft --verify-tag --title "$app $TAG" --notes-file "$RUNNER_TEMP/notes.md"
+
+  build:
+    needs: draft
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            args: ""
+          - os: macos-latest
+            args: --target aarch64-apple-darwin
+          - os: macos-latest
+            args: --target x86_64-apple-darwin
+          - os: ubuntu-22.04
+            args: ""
+    runs-on: ${{ matrix.os }}
+    env:
+      # `secrets` can't be read in a step's `if`, so say here whether each certificate exists.
+      HAS_WINDOWS_CERTIFICATE: ${{ secrets.WINDOWS_CERTIFICATE != '' }}
+      HAS_APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE != '' }}
+      HAS_UPDATER_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.draft.outputs.sha }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install Linux packages
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev \
+            libayatana-appindicator3-dev librsvg2-dev patchelf xdg-utils pkg-config libdbus-1-dev
+
+      - name: Install Rust
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+
+      - name: Add the macOS targets
+        if: runner.os == 'macOS'
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - run: npm ci
+
+      # ---- Code signing: SWITCHED OFF. Each step runs only once its certificate secret exists. ----
+      # Secrets are set in the repository settings, never written in this repo.
+
+      # Windows (https://v2.tauri.app/distribute/sign/windows/). Secrets:
+      #   WINDOWS_CERTIFICATE           base64 of the .pfx file
+      #   WINDOWS_CERTIFICATE_PASSWORD  its export password
+      # Optional variable WINDOWS_TIMESTAMP_URL: your certificate provider's timestamp server.
+      - name: Set up Windows signing
+        if: runner.os == 'Windows' && env.HAS_WINDOWS_CERTIFICATE == 'true'
+        shell: pwsh
+        env:
+          WINDOWS_CERTIFICATE: ${{ secrets.WINDOWS_CERTIFICATE }}
+          WINDOWS_CERTIFICATE_PASSWORD: ${{ secrets.WINDOWS_CERTIFICATE_PASSWORD }}
+          TIMESTAMP_URL: ${{ vars.WINDOWS_TIMESTAMP_URL || 'http://timestamp.digicert.com' }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $pfx = Join-Path $env:RUNNER_TEMP 'certificate.pfx'
+          [IO.File]::WriteAllBytes($pfx, [Convert]::FromBase64String($env:WINDOWS_CERTIFICATE))
+          $password = ConvertTo-SecureString $env:WINDOWS_CERTIFICATE_PASSWORD -AsPlainText -Force
+          $cert = Import-PfxCertificate -FilePath $pfx -CertStoreLocation Cert:\CurrentUser\My -Password $password
+          Remove-Item $pfx
+          $config = Join-Path $env:RUNNER_TEMP 'signing.json'
+          @{ bundle = @{ windows = @{
+            certificateThumbprint = $cert.Thumbprint
+            digestAlgorithm = 'sha256'
+            timestampUrl = $env:TIMESTAMP_URL
+          } } } | ConvertTo-Json -Depth 4 | Set-Content $config
+          "SIGNING_ARGS=--config $($config -replace '\\', '/')" >> $env:GITHUB_ENV
+
+      # macOS signing and notarisation (https://v2.tauri.app/distribute/sign/macos/). Secrets:
+      #   APPLE_CERTIFICATE             base64 of the Developer ID Application .p12 file
+      #   APPLE_CERTIFICATE_PASSWORD    its export password
+      #   APPLE_SIGNING_IDENTITY        "Developer ID Application: Name (TEAMID)"
+      #   APPLE_ID, APPLE_PASSWORD      Apple account and an app-specific password (notarisation)
+      #   APPLE_TEAM_ID
+      # The variables are exported only here: Tauri would try to use them even if they were empty.
+      - name: Set up macOS signing and notarisation
+        if: runner.os == 'macOS' && env.HAS_APPLE_CERTIFICATE == 'true'
+        env:
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          for name in APPLE_CERTIFICATE APPLE_CERTIFICATE_PASSWORD APPLE_SIGNING_IDENTITY APPLE_ID APPLE_PASSWORD APPLE_TEAM_ID; do
+            if [ -n "${!name}" ]; then
+              printf '%s<<END_OF_VALUE\n%s\nEND_OF_VALUE\n' "$name" "${!name}" >> "$GITHUB_ENV"
+            fi
+          done
+
+      # ---- Updater signatures: always on. ----
+      # Every update is signed with the private key whose public half is plugins.updater.pubkey in
+      # tauri.conf.json; installed copies refuse anything else. Secrets:
+      #   TAURI_SIGNING_PRIVATE_KEY           contents of the private key file (made by `tauri signer generate`)
+      #   TAURI_SIGNING_PRIVATE_KEY_PASSWORD  its password, if it has one
+      # tauri.updater.conf.json turns on the signed update files for CI builds only, so a local
+      # `npm run tauri build` works without the key.
+      - name: Turn on updater artifacts
+        shell: bash
+        run: |
+          if [ "$HAS_UPDATER_KEY" != true ]; then
+            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See the README."
+            exit 1
+          fi
+          echo "UPDATER_ARGS=--config ${GITHUB_WORKSPACE//\\//}/src-tauri/tauri.updater.conf.json" >> "$GITHUB_ENV"
+
+      # No tagName or releaseId: the action only builds. The files are renamed before upload.
+      - uses: tauri-apps/tauri-action@v1
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        with:
+          args: ${{ matrix.args }} ${{ env.SIGNING_ARGS }} ${{ env.UPDATER_ARGS }}
+
+      - run: npm run name-installers
+
+      - name: Attach the installers to the draft release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.draft.outputs.tag }}
+        run: |
+          version="$(node -p "require('./src-tauri/tauri.conf.json').version")"
+          files=()
+          while IFS= read -r file; do files+=("$file"); done \
+            < <(find src-tauri/target -type f -path '*/release/bundle/*' \
+                \( -name "*-$version-*-installer.*" -o -name "*-$version-*-update.*" \))
+          gh release upload "$TAG" "${files[@]}" --clobber
+
+  # One job writes latest.json from every build's signatures, once they are all attached.
+  updater:
+    needs: [draft, build]
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.draft.outputs.sha }}
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Attach latest.json to the draft release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.draft.outputs.tag }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/sigs"
+          gh release download "$TAG" --pattern '*.sig' --dir "$RUNNER_TEMP/sigs"
+          gh release view "$TAG" --json body --jq .body > "$RUNNER_TEMP/notes.md"
+          node tools/updater-json.mjs "$RUNNER_TEMP/sigs" \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$TAG" latest.json "$RUNNER_TEMP/notes.md"
+          gh release upload "$TAG" latest.json --clobber
+
+  # Only reached when every build and latest.json succeeded.
+  publish:
+    if: inputs.publish
+    needs: [draft, updater]
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.draft.outputs.tag }}
+        run: gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest

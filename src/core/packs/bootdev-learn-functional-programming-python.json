@@ -1,0 +1,77 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-functional-programming-python",
+  "name": "boot.dev: Learn Functional Programming in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 7
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-functional-programming-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Functional Programming in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Functional Programming"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "First-Class Functions"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Pure Functions"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Recursion"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Function Transformations"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Closures"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Currying"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Decorators"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Sum Types"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Functional Programming in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-functional-programming-python"
+    }
+  ]
+}

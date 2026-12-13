@@ -1,0 +1,261 @@
+{
+  "kind": "degree",
+  "id": "wgu-bscneazr",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, Cloud and Network Engineering - Microsoft Azure",
+  "programCode": "BSCNEAZR",
+  "catalogVersion": "202510",
+  "catalogDate": "2026-04-30",
+  "totalCUs": 112,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSCNEAZR.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/cloud-network-engineering-bachelors-program/azure.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E004",
+      "title": "Introduction to IT",
+      "cus": 3,
+      "term": 1,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D336",
+      "title": "Business of IT - Applications",
+      "cus": 4,
+      "term": 1,
+      "area": "Business of IT"
+    },
+    {
+      "code": "D333",
+      "title": "Ethics in Technology",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D339",
+      "title": "Technical Communication",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D281",
+      "title": "Linux Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Operating Systems"
+    },
+    {
+      "code": "D316",
+      "title": "IT Foundations",
+      "cus": 4,
+      "term": 2,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "C165",
+      "title": "Integrated Physical Sciences",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D317",
+      "title": "IT Applications",
+      "cus": 4,
+      "term": 3,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "C957",
+      "title": "Applied Algebra",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D315",
+      "title": "Network and Security - Foundations",
+      "cus": 3,
+      "term": 4,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D325",
+      "title": "Networks",
+      "cus": 4,
+      "term": 4,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D412",
+      "title": "Network Analytics and Troubleshooting",
+      "cus": 3,
+      "term": 4,
+      "area": "Networking"
+    },
+    {
+      "code": "D413",
+      "title": "Telecomm and Wireless Communications",
+      "cus": 3,
+      "term": 4,
+      "area": "Networking"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 5,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "E010",
+      "title": "Foundations of Programming (Python)",
+      "cus": 3,
+      "term": 5,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D522",
+      "title": "Python for IT Automation",
+      "cus": 3,
+      "term": 5,
+      "area": "Networking"
+    },
+    {
+      "code": "D415",
+      "title": "Software Defined Networking",
+      "cus": 3,
+      "term": 5,
+      "area": "Networking"
+    },
+    {
+      "code": "D267",
+      "title": "US History: Stories of American Democracy",
+      "cus": 3,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 6,
+      "area": "Data Management"
+    },
+    {
+      "code": "D329",
+      "title": "Network and Security - Applications",
+      "cus": 4,
+      "term": 6,
+      "area": "Network and Security"
+    },
+    {
+      "code": "E025",
+      "title": "Cloud and Network Security Models",
+      "cus": 4,
+      "term": 6,
+      "area": "Web and Cloud Security"
+    },
+    {
+      "code": "E026",
+      "title": "AI for IT Automation and Security",
+      "cus": 3,
+      "term": 6,
+      "area": "Web and Cloud Security"
+    },
+    {
+      "code": "D303",
+      "title": "Azure Fundamentals",
+      "cus": 3,
+      "term": 7,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "E027",
+      "title": "Virtualization and IaaS",
+      "cus": 3,
+      "term": 7,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "D337",
+      "title": "Internet of Things (IoT) and Infrastructure",
+      "cus": 3,
+      "term": 7,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "D338",
+      "title": "Cloud Platform Solutions",
+      "cus": 3,
+      "term": 7,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "E028",
+      "title": "Hybrid Cloud Infrastructure and Orchestration",
+      "cus": 4,
+      "term": 8,
+      "area": "Cloud Technologies"
+    },
+    {
+      "code": "E033",
+      "title": "Azure Solutions Architecture",
+      "cus": 3,
+      "term": 8,
+      "area": "Cloud and Virtualization"
+    },
+    {
+      "code": "D459",
+      "title": "Introduction to Systems Thinking and Applications",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D246",
+      "title": "Influential Communication through Visual Design and Storytelling",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D370",
+      "title": "IT Leadership Foundations",
+      "cus": 3,
+      "term": 9,
+      "area": "Business of IT"
+    },
+    {
+      "code": "E031",
+      "title": "BSCNE-Azure Capstone Project",
+      "cus": 4,
+      "term": 9,
+      "area": "Cloud and Virtualization"
+    }
+  ]
+}

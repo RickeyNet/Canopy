@@ -1,0 +1,86 @@
+{
+  "kind": "degree",
+  "id": "wgu-mscsaiml",
+  "school": "Western Governors University",
+  "name": "Master of Science, Computer Science, Artificial Intelligence and Machine Learning",
+  "programCode": "MSCSAIML",
+  "catalogVersion": "202504",
+  "catalogDate": "2025-02-26",
+  "totalCUs": 31,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSCSAIML.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/computer-science-masters-program/artificial-intelligence-machine-learning.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D793",
+      "title": "Formal Languages Overview",
+      "cus": 3,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D794",
+      "title": "Computer Architecture and Systems",
+      "cus": 3,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D795",
+      "title": "Applied Algorithms and Reasoning",
+      "cus": 3,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D796",
+      "title": "Unix and Linux",
+      "cus": 3,
+      "term": 2,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D797",
+      "title": "Artificial Intelligence and Machine Learning Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D486",
+      "title": "Governance, Risk, and Compliance",
+      "cus": 2,
+      "term": 2,
+      "area": "Risk Management"
+    },
+    {
+      "code": "D801",
+      "title": "Machine Learning for Computer Scientists",
+      "cus": 4,
+      "term": 3,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D802",
+      "title": "Deep Learning",
+      "cus": 3,
+      "term": 3,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D803",
+      "title": "Natural Language Processing",
+      "cus": 3,
+      "term": 3,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D804",
+      "title": "Advanced AI for Computer Scientists",
+      "cus": 4,
+      "term": 4,
+      "area": "Computer Science"
+    }
+  ]
+}

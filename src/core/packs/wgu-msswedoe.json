@@ -1,0 +1,86 @@
+{
+  "kind": "degree",
+  "id": "wgu-msswedoe",
+  "school": "Western Governors University",
+  "name": "Master of Science, Software Engineering - DevOps Engineering",
+  "programCode": "MSSWEDOE",
+  "catalogVersion": "202504",
+  "catalogDate": "2024-11-05",
+  "totalCUs": 30,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSSWEDOE.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/software-engineering-masters-program/devops-engineering.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D777",
+      "title": "Real Life Applications of Data Structures",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D778",
+      "title": "Advanced Software Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D779",
+      "title": "Software Product Design and Requirement Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D780",
+      "title": "Software Architecture and Design",
+      "cus": 3,
+      "term": 2,
+      "area": "Software"
+    },
+    {
+      "code": "D781",
+      "title": "Software Quality Assurance and Deployment",
+      "cus": 4,
+      "term": 2,
+      "area": "Software"
+    },
+    {
+      "code": "D486",
+      "title": "Governance, Risk, and Compliance",
+      "cus": 2,
+      "term": 2,
+      "area": "Risk Management"
+    },
+    {
+      "code": "D782",
+      "title": "Network Architecture and Cloud Computing",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D783",
+      "title": "DevOps Foundations",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D784",
+      "title": "Continuous Integration and Continuous Delivery",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D785",
+      "title": "DevOps Security",
+      "cus": 3,
+      "term": 4,
+      "area": "Software"
+    }
+  ]
+}

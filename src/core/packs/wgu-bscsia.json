@@ -1,0 +1,334 @@
+{
+  "kind": "degree",
+  "id": "wgu-bscsia",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, Cybersecurity and Information Assurance",
+  "programCode": "BSCSIA",
+  "catalogVersion": "202610",
+  "catalogDate": "2026-06-02",
+  "totalCUs": 122,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSCSIA.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/cybersecurity-information-assurance-bachelors-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D685",
+      "title": "Practical Applications of Prompt",
+      "cus": 2,
+      "term": 1,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "E004",
+      "title": "Introduction to IT",
+      "cus": 3,
+      "term": 1,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D333",
+      "title": "Ethics in Technology",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D316",
+      "title": "IT Foundations",
+      "cus": 4,
+      "term": 2,
+      "area": "IT Fundamentals",
+      "cert": {
+        "name": "CompTIA A+",
+        "packIds": [
+          "aplus-220-1201",
+          "aplus-220-1202"
+        ]
+      }
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "C683",
+      "title": "Natural Science Lab",
+      "cus": 2,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D317",
+      "title": "IT Applications",
+      "cus": 4,
+      "term": 3,
+      "area": "IT Fundamentals",
+      "cert": {
+        "name": "CompTIA A+",
+        "packIds": [
+          "aplus-220-1201",
+          "aplus-220-1202"
+        ]
+      }
+    },
+    {
+      "code": "C957",
+      "title": "Applied Algebra",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D827",
+      "title": "Fundamentals of Information Security",
+      "cus": 3,
+      "term": 3,
+      "area": "Secure Systems Analysis & Design"
+    },
+    {
+      "code": "D315",
+      "title": "Network and Security - Foundations",
+      "cus": 3,
+      "term": 3,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D265",
+      "title": "Critical Thinking: Reason and Evidence",
+      "cus": 3,
+      "term": 4,
+      "area": "General Education"
+    },
+    {
+      "code": "D325",
+      "title": "Networks",
+      "cus": 4,
+      "term": 4,
+      "area": "Network and Security",
+      "cert": {
+        "name": "CompTIA Network+",
+        "packIds": [
+          "netplus-n10-009"
+        ]
+      }
+    },
+    {
+      "code": "D268",
+      "title": "Introduction to Communication: Connecting with Others",
+      "cus": 3,
+      "term": 4,
+      "area": "General Education"
+    },
+    {
+      "code": "D336",
+      "title": "Business of IT - Applications",
+      "cus": 4,
+      "term": 4,
+      "area": "Business of IT",
+      "cert": {
+        "name": "ITIL® Foundation Certification"
+      }
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "D329",
+      "title": "Network and Security - Applications",
+      "cus": 4,
+      "term": 5,
+      "area": "Network and Security",
+      "cert": {
+        "name": "CompTIA Security+",
+        "packIds": [
+          "secplus-sy0-801"
+        ]
+      }
+    },
+    {
+      "code": "D828",
+      "title": "Legal Issues in Information Security",
+      "cus": 4,
+      "term": 5,
+      "area": "Ethics & Cyber Law"
+    },
+    {
+      "code": "E071",
+      "title": "Applied Discrete Mathematics",
+      "cus": 3,
+      "term": 5,
+      "area": "Mathematics Content"
+    },
+    {
+      "code": "D830",
+      "title": "Introduction to Cryptography",
+      "cus": 4,
+      "term": 6,
+      "area": "Information Assurance"
+    },
+    {
+      "code": "D829",
+      "title": "Digital Forensics in Cybersecurity",
+      "cus": 4,
+      "term": 6,
+      "area": "Digital Forensics and Incident Response"
+    },
+    {
+      "code": "C845",
+      "title": "Information Systems Security",
+      "cus": 4,
+      "term": 6,
+      "area": "Secure Systems Analysis & Design",
+      "cert": {
+        "name": "Systems Security Certified Practitioner (SSCP)"
+      }
+    },
+    {
+      "code": "E010",
+      "title": "Foundations of Programming (Python)",
+      "cus": 3,
+      "term": 7,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 7,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "D522",
+      "title": "Python for IT Automation",
+      "cus": 3,
+      "term": 7,
+      "area": "Networking"
+    },
+    {
+      "code": "D831",
+      "title": "Introduction to AI and Security",
+      "cus": 2,
+      "term": 7,
+      "area": "Artificial Intelligence"
+    },
+    {
+      "code": "D385",
+      "title": "Software Security and Testing",
+      "cus": 3,
+      "term": 7,
+      "area": "Software"
+    },
+    {
+      "code": "D281",
+      "title": "Linux Foundations",
+      "cus": 3,
+      "term": 8,
+      "area": "Operating Systems",
+      "cert": {
+        "name": "LPI Linux Essentials"
+      }
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 8,
+      "area": "Data Management"
+    },
+    {
+      "code": "D492",
+      "title": "Data Analytics - Applications",
+      "cus": 4,
+      "term": 8,
+      "area": "Data Science",
+      "cert": {
+        "name": "CompTIA Data+",
+        "packIds": [
+          "dataplus-da0-002"
+        ]
+      }
+    },
+    {
+      "code": "D832",
+      "title": "Managing Information Security",
+      "cus": 3,
+      "term": 8,
+      "area": "Risk Management"
+    },
+    {
+      "code": "D324",
+      "title": "Business of IT - Project Management",
+      "cus": 4,
+      "term": 9,
+      "area": "Business of IT",
+      "cert": {
+        "name": "CompTIA Project+"
+      }
+    },
+    {
+      "code": "D340",
+      "title": "Cyber Defense and Countermeasures",
+      "cus": 4,
+      "term": 9,
+      "area": "Hacking Countermeasures and Techniques",
+      "cert": {
+        "name": "CompTIA CySA+",
+        "packIds": [
+          "cysa-cs0-004"
+        ]
+      }
+    },
+    {
+      "code": "D320",
+      "title": "Managing Cloud Security",
+      "cus": 4,
+      "term": 9,
+      "area": "Web and Cloud Security",
+      "cert": {
+        "name": "Certified Cloud Security Professional (CCSP)"
+      }
+    },
+    {
+      "code": "D332",
+      "title": "Penetration Testing and Vulnerability Analysis",
+      "cus": 4,
+      "term": 10,
+      "area": "Penetration Testing",
+      "cert": {
+        "name": "CompTIA Pentest+",
+        "packIds": [
+          "pentest-pt0-003"
+        ]
+      }
+    },
+    {
+      "code": "D833",
+      "title": "Cybersecurity and Information Assurance Capstone",
+      "cus": 4,
+      "term": 10,
+      "area": "Capstone"
+    }
+  ]
+}

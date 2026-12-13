@@ -1,0 +1,256 @@
+{
+  "id": "ccna-200-301",
+  "name": "Cisco CCNA",
+  "vendor": "Cisco",
+  "level": "associate",
+  "examCode": "200-301",
+  "blueprintVersion": "2.0",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf",
+  "retrieved": "2026-12-11",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 30,
+    "renewedBy": [
+      "ccnaauto-200-901",
+      "encor-350-401",
+      "scor-350-701",
+      "sncf-300-710",
+      "sise-300-715",
+      "ssca-300-740"
+    ],
+    "note": "Earn 30 CE credits, or pass an exam that grants them: any Associate exam (30), a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "Boson ExSim CCNA",
+      "kind": "practice-exam",
+      "url": "https://www.boson.com"
+    },
+    {
+      "name": "CBT Nuggets CCNA",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Network Infrastructure and Connectivity",
+      "weight": 25
+    },
+    {
+      "id": "2",
+      "name": "Switching and Network Access",
+      "weight": 25
+    },
+    {
+      "id": "3",
+      "name": "IP Routing",
+      "weight": 20
+    },
+    {
+      "id": "4",
+      "name": "Network Services and Security",
+      "weight": 20
+    },
+    {
+      "id": "5",
+      "name": "AI, and Network Operations and Management",
+      "weight": 10
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Diagnose interface and cable (copper and fiber) issues such as collisions, errors, mismatched duplex, speed, distance, interface, signal levels, pin out, and cable types"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Describe the role and function of hypervisors, virtual machines, and containers"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Troubleshoot IPv4 address configuration, assignment, and subnetting (public and private)"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Troubleshoot IPv6 address configuration, assignment, and prefix sizing (unicast and modified EUI 64)"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Describe wireless principles",
+      "details": [
+        "Band and channel selection",
+        "RF characteristics",
+        "Security protocols",
+        "Cause of interference"
+      ]
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Troubleshoot wired and wireless client connectivity (IP configuration, network reachability, and wireless security parameters on Windows, MacOS, and Linux)"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Troubleshoot DHCPv4 client, server, and relay on IOS devices"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Configure network infrastructure connectivity (switch-to-switch and switch-to-router)",
+      "details": [
+        "Layer 2/Layer 3 physical interfaces",
+        "Layer 2 802.1Q trunk interfaces",
+        "Layer 2/Layer 3 LACP port-channel/EtherChannel",
+        "Switch virtual interface (SVI)"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Configure Layer 2 switch port attributes for edge-host connectivity (VLAN, PoE, port channel, and LACP)",
+      "details": [
+        "Desktop, printer, and IOT appliances",
+        "Wireless access points (standalone and controller based)",
+        "Voice over IP phone",
+        "Virtualized hosts",
+        "Network appliances"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Validate the accuracy of network documentation using CDP and LLDP"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Troubleshoot basic Layer 2/Layer 3 connectivity and device operations using show commands (including show logs), ping, extended ping, trace route, and packet capture output"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Configure operations of the Rapid Per VLAN Spanning Tree Protocol (Rapid PVST+)",
+      "details": [
+        "Root port, root bridge (primary/secondary), and other port names",
+        "Port states and roles",
+        "PortFast",
+        "Root guard, loop guard, and BPDU guard"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Interpret a routing table to identify the next hop for a packet (routing protocol, prefix/mask, administrative distance, metric, and default route)"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Troubleshoot IPv4 and IPv6 static routing",
+      "details": [
+        "Default route",
+        "Network route",
+        "Host route",
+        "Floating static"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Configure single area OSPFv2 for IPv4 and OSPFv3 for IPv6",
+      "details": [
+        "Neighbor adjacencies (excluding authentication)",
+        "Point-to-point",
+        "Broadcast (DR/BDR selection)",
+        "Router ID"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Interpret the operational status of First Hop Redundancy Protocols (HSRP and VRRP)"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure network devices with local usernames and as an AAA client (TACACS+ and RADIUS) for management"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Manage device configuration and software files using secure file transfer operations with SFTP/SCP"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Configure NAT/PAT on IOS XE routers"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Diagnose issues with DNS records (A, AAAA, CNAME, MX, NS, and PTR) to support host, web application, and mail server access by name"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Describe IPsec remote access and site-to-site VPNs (protocols and transport modes)"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Configure IPv4 access control lists (standard, extended, numbered, and named ACLs)"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Configure Layer 2 security features",
+      "details": [
+        "DHCP snooping",
+        "Dynamic ARP inspection",
+        "Storm control",
+        "RA guard",
+        "Port security"
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Describe the role of agentic AI in network operations"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Select a prompt to send to a generative AI system to support network operations considering prompt components such as data classification, output format, persona, and instructions"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Describe network management approaches (device-based, cloud-based, controller-based, automation-based, and infrastructure as code)"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Describe the function of SNMP in network operations"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Use configuration management mechanisms such as Ansible to execute commands"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "Interpret syslog message content, severity levels, and facilities"
+    }
+  ]
+}

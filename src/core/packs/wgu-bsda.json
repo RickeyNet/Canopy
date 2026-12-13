@@ -1,0 +1,310 @@
+{
+  "kind": "degree",
+  "id": "wgu-bsda",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, Data Analytics",
+  "programCode": "BSDA",
+  "catalogVersion": "202309",
+  "catalogDate": "2026-04-21",
+  "totalCUs": 122,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/BSDA.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/data-analytics-bachelors-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D265",
+      "title": "Critical Thinking: Reason and Evidence",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D491",
+      "title": "Introduction to Analytics",
+      "cus": 2,
+      "term": 1,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D388",
+      "title": "Fundamentals of Spreadsheets and Data Presentations",
+      "cus": 3,
+      "term": 2,
+      "area": "Business Core"
+    },
+    {
+      "code": "D278",
+      "title": "Scripting and Programming - Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Scripting and Programming"
+    },
+    {
+      "code": "D370",
+      "title": "IT Leadership Foundations",
+      "cus": 3,
+      "term": 2,
+      "area": "Business of IT"
+    },
+    {
+      "code": "C957",
+      "title": "Applied Algebra",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D199",
+      "title": "Introduction to Physical and Human Geography",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D335",
+      "title": "Introduction to Programming in Python",
+      "cus": 3,
+      "term": 3,
+      "area": "Scripting and Programming"
+    },
+    {
+      "code": "D428",
+      "title": "Design Thinking for Business",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D269",
+      "title": "Composition: Writing with a Strategy",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D268",
+      "title": "Introduction to Communication: Connecting with Others",
+      "cus": 3,
+      "term": 4,
+      "area": "General Education"
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 4,
+      "area": "Data Management"
+    },
+    {
+      "code": "D427",
+      "title": "Data Management - Applications",
+      "cus": 4,
+      "term": 4,
+      "area": "Data Management"
+    },
+    {
+      "code": "D333",
+      "title": "Ethics in Technology",
+      "cus": 3,
+      "term": 4,
+      "area": "General Education"
+    },
+    {
+      "code": "C683",
+      "title": "Natural Science Lab",
+      "cus": 2,
+      "term": 5,
+      "area": "General Education"
+    },
+    {
+      "code": "D326",
+      "title": "Advanced Data Management",
+      "cus": 3,
+      "term": 5,
+      "area": "Data Management"
+    },
+    {
+      "code": "D386",
+      "title": "Hardware and Operating Systems Essentials",
+      "cus": 3,
+      "term": 5,
+      "area": "Software"
+    },
+    {
+      "code": "D276",
+      "title": "Web Development Foundations",
+      "cus": 3,
+      "term": 5,
+      "area": "Web Development"
+    },
+    {
+      "code": "D197",
+      "title": "Version Control",
+      "cus": 1,
+      "term": 5,
+      "area": "Full Stack Engineering"
+    },
+    {
+      "code": "D246",
+      "title": "Influential Communication through Visual Design and Storytelling",
+      "cus": 3,
+      "term": 6,
+      "area": "General Education"
+    },
+    {
+      "code": "D315",
+      "title": "Network and Security - Foundations",
+      "cus": 3,
+      "term": 6,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D282",
+      "title": "Cloud Foundations",
+      "cus": 3,
+      "term": 6,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "D372",
+      "title": "Introduction to Systems Thinking",
+      "cus": 3,
+      "term": 6,
+      "area": "General Education"
+    },
+    {
+      "code": "D494",
+      "title": "Data and Information Governance",
+      "cus": 2,
+      "term": 7,
+      "area": "Data Analytics"
+    },
+    {
+      "code": "D492",
+      "title": "Data Analytics - Applications",
+      "cus": 4,
+      "term": 7,
+      "area": "Data Science"
+    },
+    {
+      "code": "D493",
+      "title": "Scripting and Programming - Applications",
+      "cus": 3,
+      "term": 7,
+      "area": "Software"
+    },
+    {
+      "code": "C949",
+      "title": "Data Structures and Algorithms I",
+      "cus": 4,
+      "term": 7,
+      "area": "Computer Science"
+    },
+    {
+      "code": "C721",
+      "title": "Change Management",
+      "cus": 3,
+      "term": 8,
+      "area": "Business Management"
+    },
+    {
+      "code": "D420",
+      "title": "Discrete Math: Logic",
+      "cus": 1,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D421",
+      "title": "Discrete Math: Functions and Relations",
+      "cus": 1,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D324",
+      "title": "Business of IT - Project Management",
+      "cus": 4,
+      "term": 8,
+      "area": "Business of IT"
+    },
+    {
+      "code": "D495",
+      "title": "Big Data Foundations",
+      "cus": 4,
+      "term": 9,
+      "area": "Data Science"
+    },
+    {
+      "code": "D496",
+      "title": "Introduction to Data Science",
+      "cus": 4,
+      "term": 9,
+      "area": "Data Science"
+    },
+    {
+      "code": "D497",
+      "title": "Data Wrangling",
+      "cus": 3,
+      "term": 9,
+      "area": "Data Science"
+    },
+    {
+      "code": "D498",
+      "title": "Data Analysis with R",
+      "cus": 2,
+      "term": 9,
+      "area": "Data Science"
+    },
+    {
+      "code": "D499",
+      "title": "Machine Learning",
+      "cus": 3,
+      "term": 10,
+      "area": "Data Science"
+    },
+    {
+      "code": "D500",
+      "title": "Data Visualization",
+      "cus": 2,
+      "term": 10,
+      "area": "Data Science"
+    },
+    {
+      "code": "D501",
+      "title": "Machine Learning DevOps",
+      "cus": 2,
+      "term": 10,
+      "area": "Data Science"
+    },
+    {
+      "code": "D502",
+      "title": "Data Analytics Capstone",
+      "cus": 4,
+      "term": 10,
+      "area": "Capstone"
+    }
+  ]
+}

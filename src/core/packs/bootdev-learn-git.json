@@ -1,0 +1,87 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-git",
+  "name": "boot.dev: Learn Git",
+  "platform": "boot.dev",
+  "skills": [
+    "git"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 4
+  },
+  "officialUrl": "https://www.boot.dev/courses/learn-git",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Git",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Setup"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Repositories"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Internals"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Config"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Branching"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Merge"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Rebase"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Reset"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Remote"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "GitHub"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Gitignore"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Git",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-git"
+    }
+  ]
+}

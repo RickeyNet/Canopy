@@ -1,0 +1,1348 @@
+{
+  "id": "htb-cdep",
+  "name": "HTB Certified Detection Engineering Principal",
+  "vendor": "Hack The Box",
+  "level": "professional",
+  "examCode": "CDEP",
+  "blueprintVersion": "2026",
+  "scoreScale": 100,
+  "officialUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-detection-engineering-principal",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": null,
+    "note": "HTB Academy certifications have no expiration date.",
+    "policyUrl": "https://academy.hackthebox.com/preview/certifications/htb-certified-detection-engineering-principal",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {
+      "name": "HTB Academy: Detection Engineer job-role path",
+      "kind": "course",
+      "url": "https://academy.hackthebox.com/path/preview/detection-engineer"
+    },
+    {
+      "name": "HTB Labs: Sherlocks",
+      "kind": "practice-exam",
+      "url": "https://www.hackthebox.com/hacker/blue-team-labs-for-dfir"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Detection & OpSec Cyber Range",
+      "weight": 8
+    },
+    {
+      "id": "2",
+      "name": "Introduction to Detection Engineering",
+      "weight": 8
+    },
+    {
+      "id": "3",
+      "name": "Introduction to Dynamic Analysis with WinDbg",
+      "weight": 8
+    },
+    {
+      "id": "4",
+      "name": "Process Injection Attacks and Detection",
+      "weight": 8
+    },
+    {
+      "id": "5",
+      "name": "Linux Process Injections & Detections",
+      "weight": 8
+    },
+    {
+      "id": "6",
+      "name": "Windows Low Level Detectability",
+      "weight": 8
+    },
+    {
+      "id": "7",
+      "name": "Detecting Access Token Manipulation Attacks",
+      "weight": 8
+    },
+    {
+      "id": "8",
+      "name": "Windows API Monitoring and Hooking",
+      "weight": 8
+    },
+    {
+      "id": "9",
+      "name": "Privilege Escalation Tradecraft Analysis",
+      "weight": 8
+    },
+    {
+      "id": "10",
+      "name": "Persistence Tradecraft Analysis",
+      "weight": 7
+    },
+    {
+      "id": "11",
+      "name": "WMI Tradecraft Analysis",
+      "weight": 7
+    },
+    {
+      "id": "12",
+      "name": "Credential Access Tradecraft Analysis",
+      "weight": 7
+    },
+    {
+      "id": "13",
+      "name": "Windows Kernel Telemetry & Detection Techniques",
+      "weight": 7
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Introduction to Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Detection & OpSec Cyber Range Prerequisite Knowledge"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Detecting T1014 on Linux with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Detecting T1485 on Linux with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Detecting T1136.001 on Windows with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Detecting Port Scanning on Windows with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Detecting T1053.003 on Linux with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Detecting T1547.001 on Windows with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Detecting T1555.003 on Windows with the Detection & OpSec Cyber Range"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Intro to Detection Engineering"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "The Pyramid of Pain"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Understanding MITRE ATT&CK"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "MITRE Cyber Analytics Repository (CAR)"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "MITRE D3FEND"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "ATT&CK Navigator"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Windows Telemetry Capabilities Breakdown - Part 1"
+    },
+    {
+      "id": "2.8",
+      "domainId": "2",
+      "text": "Windows Telemetry Capabilities Breakdown - Part 2"
+    },
+    {
+      "id": "2.9",
+      "domainId": "2",
+      "text": "Understanding Telemetry Sources"
+    },
+    {
+      "id": "2.10",
+      "domainId": "2",
+      "text": "ETW and Kernel Callbacks"
+    },
+    {
+      "id": "2.11",
+      "domainId": "2",
+      "text": "Study Malware Behavior - Statically"
+    },
+    {
+      "id": "2.12",
+      "domainId": "2",
+      "text": "Study Malware Behavior - Dynamically"
+    },
+    {
+      "id": "2.13",
+      "domainId": "2",
+      "text": "The Windows Call Stack"
+    },
+    {
+      "id": "2.14",
+      "domainId": "2",
+      "text": "Practical Exercise: Return Address Spoofing Investigation"
+    },
+    {
+      "id": "2.15",
+      "domainId": "2",
+      "text": "Finding and Signaturing Interesting Foreign Functions and Memory Regions"
+    },
+    {
+      "id": "2.16",
+      "domainId": "2",
+      "text": "Summiting the Pyramid"
+    },
+    {
+      "id": "2.17",
+      "domainId": "2",
+      "text": "Summiting the Pyramid: T1047/T1021.003 - Host-Based Model"
+    },
+    {
+      "id": "2.18",
+      "domainId": "2",
+      "text": "Summiting the Pyramid: T1047/T1021.003 - Network-Based Model & SPLs"
+    },
+    {
+      "id": "2.19",
+      "domainId": "2",
+      "text": "STP - Wrapping Up"
+    },
+    {
+      "id": "2.20",
+      "domainId": "2",
+      "text": "APT Investigation - T1218.010"
+    },
+    {
+      "id": "2.21",
+      "domainId": "2",
+      "text": "Potentially Unwanted Software Investigation"
+    },
+    {
+      "id": "2.22",
+      "domainId": "2",
+      "text": "Investigation of Suspicious DLL Activity"
+    },
+    {
+      "id": "2.23",
+      "domainId": "2",
+      "text": "APC Injection & DPAPI Activity Investigation"
+    },
+    {
+      "id": "2.24",
+      "domainId": "2",
+      "text": "Embedded sRDI Payload Investigation"
+    },
+    {
+      "id": "2.25",
+      "domainId": "2",
+      "text": "DPAPI Theft & Credential Access Investigation"
+    },
+    {
+      "id": "2.26",
+      "domainId": "2",
+      "text": "Injection Technique Investigation"
+    },
+    {
+      "id": "2.27",
+      "domainId": "2",
+      "text": "Investigate Credential Dumping Operation"
+    },
+    {
+      "id": "2.28",
+      "domainId": "2",
+      "text": "Privilege Escalation & COM Hijacking Investigation"
+    },
+    {
+      "id": "2.29",
+      "domainId": "2",
+      "text": "Advanced Evasion Investigation - Syscalls, Indirect Syscalls & Stack Analysis"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Introduction to WinDbg"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Structures, Modules, Functions related Commands"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Threads, Memory, Registers Commands"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Inspecting a Local Code Injection"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Debugger Objects"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Language Integrated Query (LINQ) Methods"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Time Travel Debugging (TTD)"
+    },
+    {
+      "id": "3.8",
+      "domainId": "3",
+      "text": "Payload Extraction with TTD"
+    },
+    {
+      "id": "3.9",
+      "domainId": "3",
+      "text": "Introduction to Kernel Debugging"
+    },
+    {
+      "id": "3.10",
+      "domainId": "3",
+      "text": "Process Privileges & Mitigations"
+    },
+    {
+      "id": "3.11",
+      "domainId": "3",
+      "text": "Defeat Process Hiding"
+    },
+    {
+      "id": "3.12",
+      "domainId": "3",
+      "text": "JavaScript Debugger Scripting"
+    },
+    {
+      "id": "3.13",
+      "domainId": "3",
+      "text": "Automating Analysis Tasks with Scripting"
+    },
+    {
+      "id": "3.14",
+      "domainId": "3",
+      "text": "Kernel Debugger Scripting - Hunting Hollowed Processes"
+    },
+    {
+      "id": "3.15",
+      "domainId": "3",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Windows Process Injection Attacks"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Process Injection Techniques"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Detections Primer"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Tools Usage"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Internals and Key Structures"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "ETW Threat-Intelligence (ETW-TI)"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Compiling Shellcode and DLL"
+    },
+    {
+      "id": "4.8",
+      "domainId": "4",
+      "text": "Self Injection (Local Process Injection)"
+    },
+    {
+      "id": "4.9",
+      "domainId": "4",
+      "text": "Detecting Self Injection"
+    },
+    {
+      "id": "4.10",
+      "domainId": "4",
+      "text": "Remote Dynamic-link Library Injection"
+    },
+    {
+      "id": "4.11",
+      "domainId": "4",
+      "text": "Detecting DLL Injection"
+    },
+    {
+      "id": "4.12",
+      "domainId": "4",
+      "text": "Intro to Thread Execution Hijacking"
+    },
+    {
+      "id": "4.13",
+      "domainId": "4",
+      "text": "TEH - Implementation and Debugging"
+    },
+    {
+      "id": "4.14",
+      "domainId": "4",
+      "text": "TEH - Detection Opportunities"
+    },
+    {
+      "id": "4.15",
+      "domainId": "4",
+      "text": "Introduction to APC Injection"
+    },
+    {
+      "id": "4.16",
+      "domainId": "4",
+      "text": "Early Bird APC Queue Injection"
+    },
+    {
+      "id": "4.17",
+      "domainId": "4",
+      "text": "APC - Detection Opportunities"
+    },
+    {
+      "id": "4.18",
+      "domainId": "4",
+      "text": "TLS Callback Injection"
+    },
+    {
+      "id": "4.19",
+      "domainId": "4",
+      "text": "Debugging TLS Callback"
+    },
+    {
+      "id": "4.20",
+      "domainId": "4",
+      "text": "Intro to Section View Mapping"
+    },
+    {
+      "id": "4.21",
+      "domainId": "4",
+      "text": "Section View Mapping - Implementation"
+    },
+    {
+      "id": "4.22",
+      "domainId": "4",
+      "text": "Detection Opportunities"
+    },
+    {
+      "id": "4.23",
+      "domainId": "4",
+      "text": "PE Injection - Implementation"
+    },
+    {
+      "id": "4.24",
+      "domainId": "4",
+      "text": "PE Injection - Detection Opportunities"
+    },
+    {
+      "id": "4.25",
+      "domainId": "4",
+      "text": "Understanding Process Hollowing"
+    },
+    {
+      "id": "4.26",
+      "domainId": "4",
+      "text": "Demo and Detections"
+    },
+    {
+      "id": "4.27",
+      "domainId": "4",
+      "text": "Intro to Reflective Code injection"
+    },
+    {
+      "id": "4.28",
+      "domainId": "4",
+      "text": "Deep dive into LoadLibrary"
+    },
+    {
+      "id": "4.29",
+      "domainId": "4",
+      "text": "RDLL Injection - Implementation"
+    },
+    {
+      "id": "4.30",
+      "domainId": "4",
+      "text": "Reflective DLL Injection - Detections"
+    },
+    {
+      "id": "4.31",
+      "domainId": "4",
+      "text": "Process Injection - Skills Assessment"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Introduction"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Executable Linkable Format (ELF)"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "The Proc File System (procfs)"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Dynamic PLT/GOT Inspection & Parsing - Part 1"
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Dynamic PLT/GOT Inspection & Parsing - Part 2"
+    },
+    {
+      "id": "5.6",
+      "domainId": "5",
+      "text": "x64 Calling Convention"
+    },
+    {
+      "id": "5.7",
+      "domainId": "5",
+      "text": "Ptrace System Calls - T1055.008"
+    },
+    {
+      "id": "5.8",
+      "domainId": "5",
+      "text": "Return-Oriented Programming (ROP) - T1055.009"
+    },
+    {
+      "id": "5.9",
+      "domainId": "5",
+      "text": "ROP Gadgets Detection with Ptrace"
+    },
+    {
+      "id": "5.10",
+      "domainId": "5",
+      "text": "Kernel Tracepoints & Yara"
+    },
+    {
+      "id": "5.11",
+      "domainId": "5",
+      "text": "Leveraging Auditd"
+    },
+    {
+      "id": "5.12",
+      "domainId": "5",
+      "text": "Inode Notify (Inotify)"
+    },
+    {
+      "id": "5.13",
+      "domainId": "5",
+      "text": "Fileless Process Execution - T1620"
+    },
+    {
+      "id": "5.14",
+      "domainId": "5",
+      "text": "Dynamic Linker Hijacking - T1574.006"
+    },
+    {
+      "id": "5.15",
+      "domainId": "5",
+      "text": "Return Address Hijacking - T1574"
+    },
+    {
+      "id": "5.16",
+      "domainId": "5",
+      "text": "Global Offset Table (GOT) Hijacking - T1574"
+    },
+    {
+      "id": "5.17",
+      "domainId": "5",
+      "text": "Procedure Linkage Table (PLT) Hijacking - T1574"
+    },
+    {
+      "id": "5.18",
+      "domainId": "5",
+      "text": "PLT & GOT Hijacking - Detection with Ptrace"
+    },
+    {
+      "id": "5.19",
+      "domainId": "5",
+      "text": "Virtual Dynamic Shared Object (vDSO) Hijacking - T1055.014"
+    },
+    {
+      "id": "5.20",
+      "domainId": "5",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Introduction"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Windows Portable Executable (PE) Format"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "The Win32 API/Call Chain"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Process/Thread Creation & Runtime Structures"
+    },
+    {
+      "id": "6.5",
+      "domainId": "6",
+      "text": "Intercepting Win32 & Native APIs"
+    },
+    {
+      "id": "6.6",
+      "domainId": "6",
+      "text": "Using the YARA C API for Pattern Identification"
+    },
+    {
+      "id": "6.7",
+      "domainId": "6",
+      "text": "Detection Opportunity: Injection via APCs (T1055.004)"
+    },
+    {
+      "id": "6.8",
+      "domainId": "6",
+      "text": "Unveiling Sleep Obfuscation"
+    },
+    {
+      "id": "6.9",
+      "domainId": "6",
+      "text": "Import Address Table (IAT) Hooking"
+    },
+    {
+      "id": "6.10",
+      "domainId": "6",
+      "text": "Call Stack & Unwinding Internals"
+    },
+    {
+      "id": "6.11",
+      "domainId": "6",
+      "text": "Instrumenting Kernel Returns to User-Mode"
+    },
+    {
+      "id": "6.12",
+      "domainId": "6",
+      "text": "Inspecting Kernel Returns with YARA"
+    },
+    {
+      "id": "6.13",
+      "domainId": "6",
+      "text": "Intercepting Manual/Direct System Calls (T1106)"
+    },
+    {
+      "id": "6.14",
+      "domainId": "6",
+      "text": "Hardware Breakpoints & Vectored Exception Handling"
+    },
+    {
+      "id": "6.15",
+      "domainId": "6",
+      "text": "Detection Opportunity: Command Line Spoofing (T1564.010)"
+    },
+    {
+      "id": "6.16",
+      "domainId": "6",
+      "text": "Detection Opportunity: Indirect System Calls (T1106)"
+    },
+    {
+      "id": "6.17",
+      "domainId": "6",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "7.1",
+      "domainId": "7",
+      "text": "Introduction"
+    },
+    {
+      "id": "7.2",
+      "domainId": "7",
+      "text": "Intro to Toolset"
+    },
+    {
+      "id": "7.3",
+      "domainId": "7",
+      "text": "Windows Logon Process"
+    },
+    {
+      "id": "7.4",
+      "domainId": "7",
+      "text": "Process Internals and Protection"
+    },
+    {
+      "id": "7.5",
+      "domainId": "7",
+      "text": "Understanding Access Tokens"
+    },
+    {
+      "id": "7.6",
+      "domainId": "7",
+      "text": "Important Token Structures"
+    },
+    {
+      "id": "7.7",
+      "domainId": "7",
+      "text": "Access Checks"
+    },
+    {
+      "id": "7.8",
+      "domainId": "7",
+      "text": "Token Privileges"
+    },
+    {
+      "id": "7.9",
+      "domainId": "7",
+      "text": "Token Enumeration"
+    },
+    {
+      "id": "7.10",
+      "domainId": "7",
+      "text": "Token Manipulation"
+    },
+    {
+      "id": "7.11",
+      "domainId": "7",
+      "text": "Token Theft (T1134.001)"
+    },
+    {
+      "id": "7.12",
+      "domainId": "7",
+      "text": "Token Impersonation"
+    },
+    {
+      "id": "7.13",
+      "domainId": "7",
+      "text": "Make Access Tokens"
+    },
+    {
+      "id": "7.14",
+      "domainId": "7",
+      "text": "Network Authentication"
+    },
+    {
+      "id": "7.15",
+      "domainId": "7",
+      "text": "PPID Spoofing using Access Token"
+    },
+    {
+      "id": "7.16",
+      "domainId": "7",
+      "text": "Detections Opportunities"
+    },
+    {
+      "id": "7.17",
+      "domainId": "7",
+      "text": "Skills Assessment"
+    },
+    {
+      "id": "8.1",
+      "domainId": "8",
+      "text": "Introduction to API Monitoring"
+    },
+    {
+      "id": "8.2",
+      "domainId": "8",
+      "text": "Execution of an API"
+    },
+    {
+      "id": "8.3",
+      "domainId": "8",
+      "text": "IAT Hooking"
+    },
+    {
+      "id": "8.4",
+      "domainId": "8",
+      "text": "Inline hooking and using Detours"
+    },
+    {
+      "id": "8.5",
+      "domainId": "8",
+      "text": "API Calls in Token Theft Attacks (T1134)"
+    },
+    {
+      "id": "8.6",
+      "domainId": "8",
+      "text": "Hooking DLL to Detect Access Tokens Attacks"
+    },
+    {
+      "id": "8.7",
+      "domainId": "8",
+      "text": "EDR Kernel Driver and Hooking DLL"
+    },
+    {
+      "id": "8.8",
+      "domainId": "8",
+      "text": "Demo of detection using Driver and DLL"
+    },
+    {
+      "id": "8.9",
+      "domainId": "8",
+      "text": "Log Windows API Calls with Parameters"
+    },
+    {
+      "id": "8.10",
+      "domainId": "8",
+      "text": "Implementation of an API Logger"
+    },
+    {
+      "id": "8.11",
+      "domainId": "8",
+      "text": "API Logging Demo with Return Values"
+    },
+    {
+      "id": "8.12",
+      "domainId": "8",
+      "text": "Skills Assessment - Splunk Investigation"
+    },
+    {
+      "id": "9.1",
+      "domainId": "9",
+      "text": "Introduction"
+    },
+    {
+      "id": "9.2",
+      "domainId": "9",
+      "text": "User Access Control - T1548.002"
+    },
+    {
+      "id": "9.3",
+      "domainId": "9",
+      "text": "AppInfo Service Internals - Part 1"
+    },
+    {
+      "id": "9.4",
+      "domainId": "9",
+      "text": "AppInfo Service Internals - Part 2"
+    },
+    {
+      "id": "9.5",
+      "domainId": "9",
+      "text": "Fodhelper UAC Bypass Analysis - T1548.002"
+    },
+    {
+      "id": "9.6",
+      "domainId": "9",
+      "text": "ICMLuaUtil UAC bypass Analysis - T1564.010"
+    },
+    {
+      "id": "9.7",
+      "domainId": "9",
+      "text": "Pkgmgr DISM UAC bypass Analysis - T1574.001"
+    },
+    {
+      "id": "9.8",
+      "domainId": "9",
+      "text": "UAC Bypass Techniques - Detections"
+    },
+    {
+      "id": "9.9",
+      "domainId": "9",
+      "text": "Process Access Tokens - T1134"
+    },
+    {
+      "id": "9.10",
+      "domainId": "9",
+      "text": "CVE-2024-26229 LPE Kernel Exploit Analysis - T1404"
+    },
+    {
+      "id": "9.11",
+      "domainId": "9",
+      "text": "CVE-2020-12446 LPE Kernel Exploit Analysis - T1404"
+    },
+    {
+      "id": "9.12",
+      "domainId": "9",
+      "text": "Access Token Impersonation - T1134.001"
+    },
+    {
+      "id": "9.13",
+      "domainId": "9",
+      "text": "Meterpreter GetSystem"
+    },
+    {
+      "id": "9.14",
+      "domainId": "9",
+      "text": "Access Token Abuse Techniques - Detections"
+    },
+    {
+      "id": "9.15",
+      "domainId": "9",
+      "text": "SeImpersonatePrivilege & COM Marshaling - T1134"
+    },
+    {
+      "id": "9.16",
+      "domainId": "9",
+      "text": "JuicyPotato"
+    },
+    {
+      "id": "9.17",
+      "domainId": "9",
+      "text": "RoguePotato"
+    },
+    {
+      "id": "9.18",
+      "domainId": "9",
+      "text": "RogueWinRM"
+    },
+    {
+      "id": "9.19",
+      "domainId": "9",
+      "text": "Abusing RPC & PrintSpoofer - T1134"
+    },
+    {
+      "id": "9.20",
+      "domainId": "9",
+      "text": "PetitPotato"
+    },
+    {
+      "id": "9.21",
+      "domainId": "9",
+      "text": "Service Account Privilege Escalation - Detections"
+    },
+    {
+      "id": "9.22",
+      "domainId": "9",
+      "text": "Skills Assessment - Part 1"
+    },
+    {
+      "id": "9.23",
+      "domainId": "9",
+      "text": "Skills Assessment - Part 2"
+    },
+    {
+      "id": "9.24",
+      "domainId": "9",
+      "text": "Skills Assessment - Part 3"
+    },
+    {
+      "id": "10.1",
+      "domainId": "10",
+      "text": "Introduction to Persistence"
+    },
+    {
+      "id": "10.2",
+      "domainId": "10",
+      "text": "Scheduled Tasks Creation Internals"
+    },
+    {
+      "id": "10.3",
+      "domainId": "10",
+      "text": "Register a Scheduled Task Using PowerShell"
+    },
+    {
+      "id": "10.4",
+      "domainId": "10",
+      "text": "COM-Based Scheduled Task Persistence"
+    },
+    {
+      "id": "10.5",
+      "domainId": "10",
+      "text": "Lateral Movement via a Scheduled Task"
+    },
+    {
+      "id": "10.6",
+      "domainId": "10",
+      "text": "Hidden and Direct Scheduled Tasks"
+    },
+    {
+      "id": "10.7",
+      "domainId": "10",
+      "text": "Detection of Scheduled Task Persistence"
+    },
+    {
+      "id": "10.8",
+      "domainId": "10",
+      "text": "Windows Service Creation Internals"
+    },
+    {
+      "id": "10.9",
+      "domainId": "10",
+      "text": "Service Creation using PowerShell, WMI, RPC, and Registry"
+    },
+    {
+      "id": "10.10",
+      "domainId": "10",
+      "text": "Standalone and Shared Services"
+    },
+    {
+      "id": "10.11",
+      "domainId": "10",
+      "text": "Detection of Service Persistence"
+    },
+    {
+      "id": "10.12",
+      "domainId": "10",
+      "text": "Registry Persistence Techniques"
+    },
+    {
+      "id": "10.13",
+      "domainId": "10",
+      "text": "Execution Flow of Explorer.exe"
+    },
+    {
+      "id": "10.14",
+      "domainId": "10",
+      "text": "WinLogon (T1547.004)"
+    },
+    {
+      "id": "10.15",
+      "domainId": "10",
+      "text": "UserInit.exe (T1037.001, T1547.004)"
+    },
+    {
+      "id": "10.16",
+      "domainId": "10",
+      "text": "Detection of Registry Persistence"
+    },
+    {
+      "id": "10.17",
+      "domainId": "10",
+      "text": "Scheduled Tasks Persistence Assessment"
+    },
+    {
+      "id": "10.18",
+      "domainId": "10",
+      "text": "Services and Registry Persistence Assessment"
+    },
+    {
+      "id": "11.1",
+      "domainId": "11",
+      "text": "Introduction to WMI"
+    },
+    {
+      "id": "11.2",
+      "domainId": "11",
+      "text": "WMI Execution"
+    },
+    {
+      "id": "11.3",
+      "domainId": "11",
+      "text": "WMI Execution Detection"
+    },
+    {
+      "id": "11.4",
+      "domainId": "11",
+      "text": "WMI Lateral Movement"
+    },
+    {
+      "id": "11.5",
+      "domainId": "11",
+      "text": "Windows Remote Management (WinRM)"
+    },
+    {
+      "id": "11.6",
+      "domainId": "11",
+      "text": "Impacket wmiexec.py"
+    },
+    {
+      "id": "11.7",
+      "domainId": "11",
+      "text": "WMI Lateral Movement Detection"
+    },
+    {
+      "id": "11.8",
+      "domainId": "11",
+      "text": "WMI Event Subscription"
+    },
+    {
+      "id": "11.9",
+      "domainId": "11",
+      "text": "Malicious WMI Event Subscription Detection"
+    },
+    {
+      "id": "11.10",
+      "domainId": "11",
+      "text": "Malicious WMI Provider"
+    },
+    {
+      "id": "11.11",
+      "domainId": "11",
+      "text": "Malicious WMI Provider Detection"
+    },
+    {
+      "id": "11.12",
+      "domainId": "11",
+      "text": "Practical Exercises on Splunk"
+    },
+    {
+      "id": "12.1",
+      "domainId": "12",
+      "text": "Introduction"
+    },
+    {
+      "id": "12.2",
+      "domainId": "12",
+      "text": "Windows Logon Internals"
+    },
+    {
+      "id": "12.3",
+      "domainId": "12",
+      "text": "NTLM"
+    },
+    {
+      "id": "12.4",
+      "domainId": "12",
+      "text": "NTLM Credentials Attacks & Detections"
+    },
+    {
+      "id": "12.5",
+      "domainId": "12",
+      "text": "Kerberos Internals - Part 1"
+    },
+    {
+      "id": "12.6",
+      "domainId": "12",
+      "text": "Kerberos Internals - Part 2"
+    },
+    {
+      "id": "12.7",
+      "domainId": "12",
+      "text": "NTDS Attacks & Detections"
+    },
+    {
+      "id": "12.8",
+      "domainId": "12",
+      "text": "LSA Credentials Internals"
+    },
+    {
+      "id": "12.9",
+      "domainId": "12",
+      "text": "LSA System Service Attacks & Detections"
+    },
+    {
+      "id": "12.10",
+      "domainId": "12",
+      "text": "LSA Secrets"
+    },
+    {
+      "id": "12.11",
+      "domainId": "12",
+      "text": "LSA Secrets Attacks & Detections"
+    },
+    {
+      "id": "12.12",
+      "domainId": "12",
+      "text": "Cached Domain Credentials"
+    },
+    {
+      "id": "12.13",
+      "domainId": "12",
+      "text": "Cached Domain Credentials Attacks & Detections"
+    },
+    {
+      "id": "12.14",
+      "domainId": "12",
+      "text": "Windows Credential Manager / DPAPI Attacks"
+    },
+    {
+      "id": "12.15",
+      "domainId": "12",
+      "text": "Windows Credential Manager / DPAPI Attacks Detection"
+    },
+    {
+      "id": "12.16",
+      "domainId": "12",
+      "text": "Browser-Stored Credentials Attacks"
+    },
+    {
+      "id": "12.17",
+      "domainId": "12",
+      "text": "VBS-based Mitigations: Credential Guard"
+    },
+    {
+      "id": "12.18",
+      "domainId": "12",
+      "text": "Credential Guard Attacks & Detections - Part 1"
+    },
+    {
+      "id": "12.19",
+      "domainId": "12",
+      "text": "Credential Guard Attacks & Detections - Part 2"
+    },
+    {
+      "id": "12.20",
+      "domainId": "12",
+      "text": "Skills Assessment - Part 1"
+    },
+    {
+      "id": "12.21",
+      "domainId": "12",
+      "text": "Skills Assessment - Part 2"
+    },
+    {
+      "id": "13.1",
+      "domainId": "13",
+      "text": "Introduction"
+    },
+    {
+      "id": "13.2",
+      "domainId": "13",
+      "text": "Event Tracing for Windows (ETW)"
+    },
+    {
+      "id": "13.3",
+      "domainId": "13",
+      "text": "Kernel Process Provider & Stack Tracing"
+    },
+    {
+      "id": "13.4",
+      "domainId": "13",
+      "text": "Threat Intelligence Provider (ETW-TI)"
+    },
+    {
+      "id": "13.5",
+      "domainId": "13",
+      "text": "Why is ETW-TI so Special?"
+    },
+    {
+      "id": "13.6",
+      "domainId": "13",
+      "text": "Interacting with ETW-TI"
+    },
+    {
+      "id": "13.7",
+      "domainId": "13",
+      "text": "The Windows Kernel - Lab Instructions"
+    },
+    {
+      "id": "13.8",
+      "domainId": "13",
+      "text": "The Virtual Address Descriptor (VAD) Tree"
+    },
+    {
+      "id": "13.9",
+      "domainId": "13",
+      "text": "Process Creation Notification Callback"
+    },
+    {
+      "id": "13.10",
+      "domainId": "13",
+      "text": "Hunting Ghost Processes"
+    },
+    {
+      "id": "13.11",
+      "domainId": "13",
+      "text": "Registry Operations Notification Callbacks"
+    },
+    {
+      "id": "13.12",
+      "domainId": "13",
+      "text": "Thread Creation Callback & Context Retrieval"
+    },
+    {
+      "id": "13.13",
+      "domainId": "13",
+      "text": "Detect Process Hollowing/Tampering"
+    },
+    {
+      "id": "13.14",
+      "domainId": "13",
+      "text": "Shadow Stacks against Call Stack Spoofing"
+    },
+    {
+      "id": "13.15",
+      "domainId": "13",
+      "text": "In-Memory Image Load Callback"
+    },
+    {
+      "id": "13.16",
+      "domainId": "13",
+      "text": "Object Handles Notification Callback"
+    },
+    {
+      "id": "13.17",
+      "domainId": "13",
+      "text": "Abusing Drivers to Locate Notification Callbacks"
+    },
+    {
+      "id": "13.18",
+      "domainId": "13",
+      "text": "File System (NTFS/NPFS) Minifilter Drivers"
+    },
+    {
+      "id": "13.19",
+      "domainId": "13",
+      "text": "Named Pipe Monitoring for LPE Detection"
+    },
+    {
+      "id": "13.20",
+      "domainId": "13",
+      "text": "Windows Filtering Platform (WFP)"
+    },
+    {
+      "id": "13.21",
+      "domainId": "13",
+      "text": "Network Traffic Interception & Filtering"
+    },
+    {
+      "id": "13.22",
+      "domainId": "13",
+      "text": "Kernel-Level System Call Interception"
+    },
+    {
+      "id": "13.23",
+      "domainId": "13",
+      "text": "Leveraging Alternative Syscall Handlers"
+    },
+    {
+      "id": "13.24",
+      "domainId": "13",
+      "text": "Skills Assessment: Part 1"
+    },
+    {
+      "id": "13.25",
+      "domainId": "13",
+      "text": "Skills Assessment: Part 2"
+    }
+  ]
+}

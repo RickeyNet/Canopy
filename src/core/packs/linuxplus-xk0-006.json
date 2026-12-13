@@ -1,0 +1,373 @@
+{
+  "id": "linuxplus-xk0-006",
+  "name": "CompTIA Linux+",
+  "vendor": "CompTIA",
+  "level": "associate",
+  "examCode": "XK0-006",
+  "blueprintVersion": "8",
+  "scoreScale": 900,
+  "passingScore": 720,
+  "officialUrl": "https://lecbyo.files.cmp.optimizely.com/download/90b9ac985c0e11f0b004a2a93c999a21",
+  "retrieved": "2026-12-12",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 50,
+    "note": "Earn 50 CEUs in the three years, pass the latest release of the exam, or complete CertMaster CE.",
+    "policyUrl": "https://www.comptia.org/en-us/resources/ce/learn/renewing-multiple-certifications/",
+    "retrieved": "2026-12-12"
+  },
+  "suggestedSources": [
+    {"name": "Professor Messer Linux+", "kind": "course", "url": "https://www.professormesser.com"},
+    {"name": "Jason Dion Linux+ practice exams", "kind": "practice-exam", "url": "https://www.diontraining.com"}
+  ],
+  "domains": [
+    {"id": "1", "name": "System Management", "weight": 23},
+    {"id": "2", "name": "Services and User Management", "weight": 20},
+    {"id": "3", "name": "Security", "weight": 18},
+    {"id": "4", "name": "Automation, Orchestration, and Scripting", "weight": 17},
+    {"id": "5", "name": "Troubleshooting", "weight": 22}
+  ],
+  "subtopics": [
+    {
+      "id": "1.1", "domainId": "1",
+      "text": "Explain basic Linux concepts.",
+      "details": [
+        "Basic boot process: Bootloader [Configuration files]; Kernel [Parameters]; Initial RAM [random-access memory] disk (initrd); Preboot Execution Environment (PXE)",
+        "Filesystem Hierarchy Standard (FHS): /; /bin; /boot; /dev; /etc; /home; /lib; /proc; /sbin; /tmp; /usr; /var",
+        "Server architectures: AArch64; Reduced instruction set computer, version five (RISC-V); x86; x86_64/AMD64",
+        "Distributions: RPM Package Manager (RPM)-based; Debian packet manager (dpkg)-based",
+        "Graphical User Interface (GUI): Display managers; Window managers; X Server; Wayland",
+        "Software licensing: Open-source software; Free software; Proprietary software; Copyleft"
+      ]
+    },
+    {
+      "id": "1.2", "domainId": "1",
+      "text": "Summarize Linux device management concepts and tools.",
+      "details": [
+        "Kernel modules: depmod; insmod; lsmod; modinfo; modprobe; rmmod",
+        "Device management: dmesg; dmidecode; ipmitool; lm_sensors; lscpu; lshw; lsmem; lspci; lsusb",
+        "initrd management: dracut; mkinitrd",
+        "Custom hardware: Embedded systems; Graphics Processing Unit (GPU) use cases [nvtop]"
+      ]
+    },
+    {
+      "id": "1.3", "domainId": "1",
+      "text": "Given a scenario, manage storage in a Linux system.",
+      "details": [
+        "Logical Volume Manager (LVM): Logical volume [lvchange, lvcreate, lvdisplay, lvremove, lvresize/lvextend, lvs]",
+        "Volume group: vgchange; vgcreate; vgdisplay; vgexport; vgextend; vgimport; vgremove; vgs; vgscan",
+        "Physical volume: pvcreate; pvdisplay; pvmove; pvremove; pvresize; pvs; pvscan",
+        "Partitions: blkid; fdisk/gdisk; growpart; lsblk; parted",
+        "Filesystems: Formats [xfs, ext4, btrfs, tmpfs]",
+        "Utilities: df; du; fio; fsck; mkfs; resize2fs; xfs_growfs; xfs_repair",
+        "Redundant Array of Independent Disks (RAID): /proc/mdstat; mdadm",
+        "Mounted storage: Mounting [/etc/fstab, /etc/mtab, /proc/mounts, autofs, mount, umount]; Mount options [noatime, nodev, nodiratime, noexec, nofail, nosuid, remount, ro, rw]; Network mounts [Network file system (NFS), Server Message Block (SMB) Samba]",
+        "Inodes"
+      ]
+    },
+    {
+      "id": "1.4", "domainId": "1",
+      "text": "Given a scenario, manage network services and configurations on a Linux server.",
+      "details": [
+        "Network configuration: /etc/hosts; /etc/resolv.conf; /etc/nsswitch.conf",
+        "NetworkManager: nmcli; nmconnect",
+        "Netplan: netplan apply; netplan status; netplan try [Configuration files [/etc/netplan]]",
+        "Common network tools: arp; curl; dig; ethtool; hostname; ip [ip address, ip link, ip route]; iperf3; mtr; nc; nmap; nslookup; ping/ping6; ss; tcpdump; tracepath; traceroute"
+      ]
+    },
+    {
+      "id": "1.5", "domainId": "1",
+      "text": "Given a scenario, manage a Linux system using common shell operations.",
+      "details": [
+        "Common environmental variables: DISPLAY; HOME; PATH; PS1; SHELL; USER",
+        "Paths: Absolute [~, /]",
+        "Relative: .; ..; -",
+        "Shell environment configurations: .bashrc; .bash_profile; .profile",
+        "Channel redirection: <; >; <<; >>; |; Standard output; Standard error; Standard input; Here docs [<<<]",
+        "Basic shell utilities: !; !!; alias; awk; bc; cat; cut; echo; grep; head; history; less; more; printf; sed; sort; source; tail; tee; tr; uname; uniq; wc; xargs",
+        "Text editors: vi/vim; nano"
+      ]
+    },
+    {
+      "id": "1.6", "domainId": "1",
+      "text": "Given a scenario, perform backup and restore operations for a Linux server.",
+      "details": [
+        "Archiving: cpio; tar",
+        "Compression tools: 7-Zip; bzip2; gzip; unzip; xz",
+        "Other tools: dd; ddrescue; rsync; zcat; zgrep; zless"
+      ]
+    },
+    {
+      "id": "1.7", "domainId": "1",
+      "text": "Summarize virtualization on Linux systems.",
+      "details": [
+        "Linux hypervisors: Quick Emulator (QEMU); Kernel-based Virtual Machine (KVM)",
+        "Virtual machines (VMs): Paravirtualized drivers; VirtIO; Disk image operations [Convert, Resize, Image properties]; VM states; Nested virtualization",
+        "VM operations: Resources [Storage, RAM, Central processing unit (CPU), Network]; Baseline image templates; Cloning; Migrations; Snapshots",
+        "Bare metal vs. virtual machines",
+        "Network types: Bridged; Network address translation (NAT); Host-only/isolated; Routed; Open",
+        "Virtual machine tools: libvirt; virsh; vit-manager"
+      ]
+    },
+    {
+      "id": "2.1", "domainId": "2",
+      "text": "Given a scenario, manage files and directories on a Linux system.",
+      "details": [
+        "Utilities: cd; cp; diff; file; find; ln; locate; ls; lsof; mkdir; mv; pwd; rm; rmdir; sdiff; stat; touch",
+        "Links: Symbolic link; Hard link",
+        "Device types in /dev: Block devices; Character devices; Special character devices"
+      ]
+    },
+    {
+      "id": "2.2", "domainId": "2",
+      "text": "Given a scenario, perform local account management in a Linux environment.",
+      "details": [
+        "Add: adduser; groupadd; useradd",
+        "Delete: deluser; groupdel; userdel",
+        "Modify: chsh; groupmod; passwd; usermod",
+        "Lock: chage; passwd; usermod",
+        "Expiration: Configuration files; chage",
+        "List: getent passwd; groups; id; last; lastlog; w; who; whoami",
+        "User profile templates: /etc/profile; /etc/skel",
+        "Account files: /etc/group; /etc/passwd; /etc/shadow",
+        "Attributes: Unique Identifier (UID); Group Identifier (GID); Effective User Identifier (EUID); Effective Group Identifier (EGID)",
+        "User accounts vs. system accounts vs. service accounts: UID range"
+      ]
+    },
+    {
+      "id": "2.3", "domainId": "2",
+      "text": "Given a scenario, manage processes and jobs in a Linux environment.",
+      "details": [
+        "Process verification: /proc/<PID>; atop; htop; lsof; mpstat; pidstat; ps; pstree; strace; top",
+        "Process ID: Parent Process Identification Number (PPID); Process Identification Number (PID)",
+        "Process states: Running; Blocked; Sleeping; Stopped; Zombie",
+        "Priority: nice; renice",
+        "Process limits",
+        "Job and process management: &; bg; Ctrl + c; Ctrl + d; Ctrl + z; exec; fg; jobs; kill; killall; nohup; pkill; Signals [1 HUP, 9 KILL, 15 TERM]",
+        "Scheduling: anacron; at; crontab"
+      ]
+    },
+    {
+      "id": "2.4", "domainId": "2",
+      "text": "Given a scenario, configure and manage software in a Linux environment.",
+      "details": [
+        "Installation, update, and removal: Repository; Source; Package dependencies and conflicts; Package managers; Language-specific [pip, cargo, npm]",
+        "Repository management: Enabling/disabling; Third party; Gnu’s Not Unix (GNU) Privacy Guard (GPG) signatures",
+        "Package and repository exclusions",
+        "Update alternatives",
+        "Software configuration",
+        "Sandboxed applications",
+        "Basic configurations of common services: Domain Name System (DNS) protocol; Network Time Protocol (NTP)/ Precision Time Protocol (PTP); Dynamic Host Configuration Protocol (DHCP); HyperText Transfer Protocol (HTTP) [Apache HTTP Server (httpd), Nginx]; Simple Mail Transfer Protocol (SMTP); Internet Messaging Access Protocol (IMAP4)"
+      ]
+    },
+    {
+      "id": "2.5", "domainId": "2",
+      "text": "Given a scenario, manage Linux using systemd.",
+      "details": [
+        "Systemd units: Services; Timers; Mounts; Targets",
+        "Utilities: hostnamectl; resolvectl; sysctl; systemctl; systemd-analyze; systemd-blame; systemd-resolved; timedatectl",
+        "Managing unit states: daemon-reload; disable; edit; enable; mask; reload; restart; start; status; stop; unmask"
+      ]
+    },
+    {
+      "id": "2.6", "domainId": "2",
+      "text": "Given a scenario, manage applications in a container on a Linux server.",
+      "details": [
+        "Runtimes: runC; Podman; containerd; Docker",
+        "Image operations: Pulling images; Build an image [Dockerfile [ENTRYPOINT, CMD, USER, FROM]]; Pruning; Tags; Layers",
+        "Container operations: Read container logs; Map container volumes; Start/stop containers; Inspect containers; Delete a container; Run; Exec; Pruning; Tags; Environmental variables",
+        "Volume operations: Create volume; Mapping volume; Pruning; SELinux context; Overlay",
+        "Container networks: Create network; Port mapping; Pruning; Types [macvlan, ipvlan, Host, Bridge, Overlay, None]",
+        "Privileged vs. unprivileged"
+      ]
+    },
+    {
+      "id": "3.1", "domainId": "3",
+      "text": "Summarize authorization, authentication, and accounting methods.",
+      "details": [
+        "Polkit",
+        "Pluggable Authentication Modules (PAM)",
+        "System Security Services Daemon (SSSD)/Winbind realm",
+        "Lightweight Directory Access Protocol (LDAP)",
+        "Kerberos",
+        "Samba",
+        "Logging: journalctl; rsyslog; logrotate; /var/log",
+        "System audit: audit.rules; auditd"
+      ]
+    },
+    {
+      "id": "3.2", "domainId": "3",
+      "text": "Given a scenario, configure and implement firewalls on a Linux system.",
+      "details": [
+        "firewalld: firewall-cmd; Runtime vs. permanent; Rich rules; Zones; Ports vs. services",
+        "Uncomplicated Firewall (ufw): Ports vs. services",
+        "nftables",
+        "iptables",
+        "ipset",
+        "Netfilter module",
+        "Address translation: NAT; Port Address Translation (PAT); Destination Network Address Translation (DNAT); Source Network Address Translation (SNAT)",
+        "Stateful vs. stateless",
+        "Internet rotocol (IP) forwarding: net.ipv4.ip_forward"
+      ]
+    },
+    {
+      "id": "3.3", "domainId": "3",
+      "text": "Given a scenario, apply operating system (OS) hardening techniques on a Linux system.",
+      "details": [
+        "Privilege escalation: sudo [/etc/sudoers [NOEXEC, NOPASSWD implications], /etc/sudoers.d, visudo, sudo -i, wheel group, sudo group]; su -",
+        "File attributes: chattr; lsattr [immutable, append only]",
+        "Permissions: File permissions [chgrp, chmod [Octal, Symbolic], chown]; Special permissions [Sticky bit, setuid, setgid]; Default user file-creation mode mask (umask)",
+        "Access control: Access control lists (ACLs) [setfacl, getfacl]; SELinux [restorecon, semanage, chcon, ls -Z, getenforce, setenforce, getsebool, setsebool, audit2allow, sealert, States [Enforcing, Permissive, Disabled]]",
+        "Secure remote access: Secure Shell daemon (SSHD) [Key vs. password authentication, Secure Shell (SSH) tunneling, PermitRootLogin, Disabling X forwarding, AllowUsers, AllowGroups]; SSH agent; Secure File Transfer Protocol (SFTP) [chroot]; fail2ban",
+        "Avoid the use of unsecure access services: Telnet; File Transfer Protocol (FTP); Trivial File Transfer Protocol (TFTP)",
+        "Disabling unused file systems",
+        "Removal of unnecessary Set User ID (SUID) permissions",
+        "Secure boot: Unified Extensible Firmware Interface (UEFI)"
+      ]
+    },
+    {
+      "id": "3.4", "domainId": "3",
+      "text": "Explain account hardening techniques and best practices.",
+      "details": [
+        "Passwords: Complexity; Length; Expiration; Reuse; History",
+        "Multifactor authentication (MFA)",
+        "Checking existing breach lists",
+        "Restricted shells: /sbin/nologin; /bin/rbash",
+        "pam_tally2",
+        "Avoid running as root"
+      ]
+    },
+    {
+      "id": "3.5", "domainId": "3",
+      "text": "Explain cryptographic concepts and technologies in a Linux environment.",
+      "details": [
+        "Data at rest: File encryption [GPG]; Filesystem encryption [Linux Unified Key Setup 2 (LUKS2), Argon2]",
+        "Data in transit: Open Secure Sockets Layer (OpenSSL); WireGuard; LibreSSL; Transport Layer Security (TLS) protocol versions",
+        "Hashing: SHA-256; Hashed message authentication code (HMAC)",
+        "Removal of weak algorithms",
+        "Certificate management: Trusted root certificates [No-cost, Commercial]",
+        "Avoiding self-signed certificates"
+      ]
+    },
+    {
+      "id": "3.6", "domainId": "3",
+      "text": "Explain the importance of compliance and audit procedures.",
+      "details": [
+        "Detection and response: Anti-malware; Indicators of compromise (IOC)",
+        "Vulnerability scanning: Common Vulnerabilities and Exposures (CVEs); Common Vulnerability Scoring System (CVSS); Backporting patches; Service misconfigurations; Tools [Port scanners, Protocol analyzer]",
+        "Standards and audit: Open Security Content Automation Protocol (OpenSCAP); Center for Internet Security (CIS) Benchmarks",
+        "File integrity: Advanced Intrusion Detection Environment (AIDE); Rootkit hunter (rkhunter); Signed package verification; Installed file verification",
+        "Secure data destruction: shred; badblocks -w; dd if=/dev/urandom; Cryptographic destruction",
+        "Software supply chain",
+        "Security banners: /etc/issue; /etc/issue.net; /etc/motd"
+      ]
+    },
+    {
+      "id": "4.1", "domainId": "4",
+      "text": "Summarize the use cases and techniques of automation and orchestration in a Linux environment.",
+      "details": [
+        "Infrastructure as code: Ansible [Playbooks, Inventory, Modules, Ad hoc, Collections, Facts, Agentless]; Puppet [Classes, Certificates, Modules, Facts, Agent/Agentless]; OpenTofu [Provider, Resource, State, Application programming interface (API)]",
+        "Unattended deployment: Kickstart; Cloud-init",
+        "Continuous integration/ Continuous deployment (CI/CD): Version control; Shift left testing; GitOps; Pipelines; DevSecOps",
+        "Deployment orchestration: Kubernetes [ConfigMaps, Secrets, Pods, Deployments, Volumes, Services, Variables]; Docker Swarm [Service, Nodes, Tasks, Networks, Scale]; Docker/Podman Compose [Compose file, Up/down, Logs]"
+      ]
+    },
+    {
+      "id": "4.2", "domainId": "4",
+      "text": "Given a scenario, perform automated tasks using shell scripting.",
+      "details": [
+        "Expansion: Parameter expansion [${var}]; Command substitution [$(foo), `foo`]; Subshell [(foo)]",
+        "Functions",
+        "Internal Field Separator/Output Field Separator (IFS/OFS)",
+        "Conditional statements: if; case",
+        "Looping statements: until; for; while",
+        "Interpreter directive: #!",
+        "Comparisons: Numerical [-eq, -ge, -gt, -le, -lt, -ne]; String [>, <, ==, =, = ~, ! =, <=, >=]",
+        "Regular expressions: [[ $foo =~ regex ]]",
+        "Test: !; -d; -f; -n; -z",
+        "Variables: Environmental; Arguments; Assignments [alias, export, local, set, unalias, unset]; Return codes [$?]"
+      ]
+    },
+    {
+      "id": "4.3", "domainId": "4",
+      "text": "Summarize Python basics used for Linux system administration.",
+      "details": [
+        "Setting up a virtual environment",
+        "Built-in modules",
+        "Installing dependencies",
+        "Python fundamentals: Indentations; Current versions; Data types and structures [Boolean, Dictionary, Floating point, Integer, List, String]; Extensible using modules and packages",
+        "Python Enhancement Proposal (PEP) 8 best practices"
+      ]
+    },
+    {
+      "id": "4.4", "domainId": "4",
+      "text": "Given a scenario, implement version control using Git.",
+      "details": [
+        ".gitignore",
+        "add",
+        "branch",
+        "checkout",
+        "clone",
+        "commit",
+        "config",
+        "diff",
+        "fetch",
+        "init",
+        "log",
+        "merge: squash",
+        "pull",
+        "push",
+        "rebase",
+        "reset",
+        "stash",
+        "tag"
+      ]
+    },
+    {
+      "id": "4.5", "domainId": "4",
+      "text": "Summarize best practices and responsible uses of artificial intelligence (AI).",
+      "details": [
+        "Common use cases: Generation of code; Generation of regular expressions; Generation of infrastructure as code; Document code/create documentation; Recommendations for how to improve compliance; Security review; Code optimization; Code linting",
+        "Best practices: Avoid copy/paste without review/quality assurance; Verify output; Data governance [Security of data [Large language model (LLM) training, Human review], Local models [Private vs. public]]; Adhere to corporate policy",
+        "Prompt engineering"
+      ]
+    },
+    {
+      "id": "5.1", "domainId": "5",
+      "text": "Summarize monitoring concepts and configurations in a Linux system.",
+      "details": [
+        "Service monitoring: Service-level agreement (SLA); Service-level indicator (SLI); Service-level objective (SLO)",
+        "Data acquisition methods: Simple Network Management Protocol (SNMP) [Traps, Management information bases (MIBs)]; Agent/agentless; Webhooks; Health checks; Log aggregation",
+        "Configurations: Thresholds; Alerts; Events; Notifications; Logging"
+      ]
+    },
+    {
+      "id": "5.2", "domainId": "5",
+      "text": "Given a scenario, analyze and troubleshoot hardware, storage, and Linux OS issues.",
+      "details": [
+        "Common issues: Kernel panic; Data corruption issues; Kernel corruption issues; Package dependency issues; Filesystem will not mount; Server not turning on; OS filesystem full; Server inaccessible; Device failure; Inode exhaustion; Partition not writable; Segmentation fault; Grand Unified Bootloader (GRUB) misconfiguration; Killed processes; PATH misconfiguration issues; Systemd unit failures; Missing or disabled drivers; Unresponsive process; Quota issues; Memory leaks"
+      ]
+    },
+    {
+      "id": "5.3", "domainId": "5",
+      "text": "Given a scenario, analyze and troubleshoot networking issues on a Linux system.",
+      "details": [
+        "Common issues: Misconfigured firewalls; DHCP issues; DNS issues; Interface misconfiguration [Maximum transmission unit (MTU) mismatch, Bonding, Media access control (MAC) spoofing, Subnet, Cannot ping server]; Routing issues [Gateway]; Server unreachable; IP conflicts; Dual stack issues (IPv4 and IPv6); Link down; Link negotiation issues"
+      ]
+    },
+    {
+      "id": "5.4", "domainId": "5",
+      "text": "Given a scenario, analyze and troubleshoot security issues on a Linux system.",
+      "details": [
+        "Common issues: SELinux issues [Policy, Context, Booleans]; File and directory permission issues [ACLs, Attributes]; Account access; Unpatched vulnerable systems; Exposed or misconfigured services; Remote access issues; Certificate issues; Misconfigured package repository; Use of obsolete or insecure protocols and ciphers; Cipher negotiation issues"
+      ]
+    },
+    {
+      "id": "5.5", "domainId": "5",
+      "text": "Given a scenario, analyze and troubleshoot performance issues.",
+      "details": [
+        "Common symptoms: Swapping; Out of memory; Slow application response; System unresponsiveness; High CPU usage; High load average; High context switching; High failed log-in attempts; Slow startup; High input/output (I/O) wait time; Packet drops; Jitter; Random disconnects; Random timeouts; High latency; Slow response times; High disk latency; Low throughput; Blocked processes; Hardware errors; Sluggish terminal behavior; Exceeding baselines; Slow remote storage response; CPU bottleneck"
+      ]
+    }
+  ]
+}

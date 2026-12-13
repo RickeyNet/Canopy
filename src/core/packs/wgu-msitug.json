@@ -1,0 +1,261 @@
+{
+  "kind": "degree",
+  "id": "wgu-msitug",
+  "school": "Western Governors University",
+  "name": "Bachelor of Science, Information Technology (BSIT to MSIT)",
+  "programCode": "MSITUG",
+  "catalogVersion": "202604",
+  "catalogDate": "2026-05-07",
+  "totalCUs": 110,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSITUG.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/accelerated-information-technology-bachelors-masters-program.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "E004",
+      "title": "Introduction to IT",
+      "cus": 3,
+      "term": 1,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "E005",
+      "title": "Business Productivity Software",
+      "cus": 3,
+      "term": 1,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D246",
+      "title": "Influential Communication through Visual Design and Storytelling",
+      "cus": 3,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "C458",
+      "title": "Health, Fitness, and Wellness",
+      "cus": 4,
+      "term": 1,
+      "area": "General Education"
+    },
+    {
+      "code": "D773",
+      "title": "Technology and Ethics: Emerging Trends and Society",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D265",
+      "title": "Critical Thinking: Reason and Evidence",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D336",
+      "title": "Business of IT - Applications",
+      "cus": 4,
+      "term": 2,
+      "area": "Business of IT"
+    },
+    {
+      "code": "D270",
+      "title": "Composition: Successful Self-Expression",
+      "cus": 3,
+      "term": 2,
+      "area": "General Education"
+    },
+    {
+      "code": "D459",
+      "title": "Introduction to Systems Thinking and Applications",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "E015",
+      "title": "Project Management",
+      "cus": 4,
+      "term": 3,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "C955",
+      "title": "Applied Probability and Statistics",
+      "cus": 3,
+      "term": 3,
+      "area": "General Education"
+    },
+    {
+      "code": "D685",
+      "title": "Practical Applications of Prompt",
+      "cus": 2,
+      "term": 3,
+      "area": "Computer Science"
+    },
+    {
+      "code": "D281",
+      "title": "Linux Foundations",
+      "cus": 3,
+      "term": 4,
+      "area": "Operating Systems"
+    },
+    {
+      "code": "D316",
+      "title": "IT Foundations",
+      "cus": 4,
+      "term": 4,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "C963",
+      "title": "American Politics and the US Constitution",
+      "cus": 3,
+      "term": 4,
+      "area": "General Education"
+    },
+    {
+      "code": "E006",
+      "title": "Digital Transformation in the Enterprise",
+      "cus": 2,
+      "term": 4,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D388",
+      "title": "Fundamentals of Spreadsheets and Data Presentations",
+      "cus": 3,
+      "term": 5,
+      "area": "Business Core"
+    },
+    {
+      "code": "E007",
+      "title": "Agile Methodology",
+      "cus": 3,
+      "term": 5,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D317",
+      "title": "IT Applications",
+      "cus": 4,
+      "term": 5,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "E012",
+      "title": "Information Technology Management and Leadership",
+      "cus": 3,
+      "term": 5,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "E009",
+      "title": "Web Design Fundamentals",
+      "cus": 3,
+      "term": 6,
+      "area": "Web Development"
+    },
+    {
+      "code": "D315",
+      "title": "Network and Security - Foundations",
+      "cus": 3,
+      "term": 6,
+      "area": "Network and Security"
+    },
+    {
+      "code": "C957",
+      "title": "Applied Algebra",
+      "cus": 3,
+      "term": 6,
+      "area": "General Education"
+    },
+    {
+      "code": "D318",
+      "title": "Cloud Applications",
+      "cus": 3,
+      "term": 6,
+      "area": "Network and Security"
+    },
+    {
+      "code": "D426",
+      "title": "Data Management - Foundations",
+      "cus": 3,
+      "term": 7,
+      "area": "Data Management"
+    },
+    {
+      "code": "D325",
+      "title": "Networks",
+      "cus": 4,
+      "term": 7,
+      "area": "Data Management"
+    },
+    {
+      "code": "E011",
+      "title": "Technical Communication",
+      "cus": 3,
+      "term": 7,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "C683",
+      "title": "Natural Science Lab",
+      "cus": 2,
+      "term": 7,
+      "area": "General Education"
+    },
+    {
+      "code": "D198",
+      "title": "Global Arts and Humanities",
+      "cus": 3,
+      "term": 8,
+      "area": "General Education"
+    },
+    {
+      "code": "D329",
+      "title": "Network and Security - Applications",
+      "cus": 4,
+      "term": 8,
+      "area": "Network and Security"
+    },
+    {
+      "code": "E010",
+      "title": "Foundations of Programming (Python)",
+      "cus": 3,
+      "term": 8,
+      "area": "IT Fundamentals"
+    },
+    {
+      "code": "D822",
+      "title": "Technology Governance",
+      "cus": 3,
+      "term": 8,
+      "area": "Information Technology Management"
+    },
+    {
+      "code": "D427",
+      "title": "Data Management - Applications",
+      "cus": 4,
+      "term": 9,
+      "area": "Data Management"
+    },
+    {
+      "code": "D522",
+      "title": "Python for IT Automation",
+      "cus": 3,
+      "term": 9,
+      "area": "Networking"
+    },
+    {
+      "code": "D282",
+      "title": "Cloud Foundations",
+      "cus": 3,
+      "term": 9,
+      "area": "Information Technology Management"
+    }
+  ]
+}

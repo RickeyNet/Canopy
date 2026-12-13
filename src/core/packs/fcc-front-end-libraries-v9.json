@@ -1,0 +1,98 @@
+{
+  "kind": "course",
+  "id": "fcc-front-end-libraries-v9",
+  "name": "freeCodeCamp: Front-End Development Libraries Certification",
+  "platform": "freeCodeCamp",
+  "skills": [
+    "react",
+    "typescript"
+  ],
+  "officialUrl": "https://www.freecodecamp.org/learn/front-end-development-libraries-v9/",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Front-End Development Libraries",
+      "weight": 50
+    },
+    {
+      "id": "2",
+      "name": "Front-End Development Libraries Certification Exam",
+      "weight": 50
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "React Fundamentals"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "React State, Hooks, and Routing"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Build a Currency Converter"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Build a Tic-Tac-Toe Game"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Performance"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Testing"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "CSS Libraries and Frameworks"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Design a Photography Exhibit"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "TypeScript Fundamentals"
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Build a Flashcard Quiz App"
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Build a Digital Pet Game"
+    },
+    {
+      "id": "1.12",
+      "domainId": "1",
+      "text": "Front-End Libraries Review"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Front-End Development Libraries Certification Exam"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "freeCodeCamp Front-End Development Libraries Certification",
+      "kind": "course",
+      "url": "https://www.freecodecamp.org/learn/front-end-development-libraries-v9/"
+    }
+  ]
+}

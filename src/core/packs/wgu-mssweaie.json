@@ -1,0 +1,86 @@
+{
+  "kind": "degree",
+  "id": "wgu-mssweaie",
+  "school": "Western Governors University",
+  "name": "Master of Science, Software Engineering - AI Engineering",
+  "programCode": "MSSWEAIE",
+  "catalogVersion": "202504",
+  "catalogDate": "2024-11-05",
+  "totalCUs": 30,
+  "officialUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/program-guides/information-technology/MSSWEAIE.pdf",
+  "programUrl": "https://www.wgu.edu/online-it-degrees/software-engineering-masters-program/ai-engineering.html",
+  "catalogUrl": "https://www.wgu.edu/content/dam/wgu-65-assets/western-governors/documents/institutional-catalog/2026/catalog-december-2026.pdf",
+  "retrieved": "2026-12-13",
+  "courses": [
+    {
+      "code": "D777",
+      "title": "Real Life Applications of Data Structures",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D778",
+      "title": "Advanced Software Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D779",
+      "title": "Software Product Design and Requirement Engineering",
+      "cus": 3,
+      "term": 1,
+      "area": "Software"
+    },
+    {
+      "code": "D780",
+      "title": "Software Architecture and Design",
+      "cus": 3,
+      "term": 2,
+      "area": "Software"
+    },
+    {
+      "code": "D781",
+      "title": "Software Quality Assurance and Deployment",
+      "cus": 4,
+      "term": 2,
+      "area": "Software"
+    },
+    {
+      "code": "D486",
+      "title": "Governance, Risk, and Compliance",
+      "cus": 2,
+      "term": 2,
+      "area": "Risk Management"
+    },
+    {
+      "code": "D782",
+      "title": "Network Architecture and Cloud Computing",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D789",
+      "title": "Applied Machine Learning for Business Solutions",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D790",
+      "title": "Human Centered AI",
+      "cus": 3,
+      "term": 3,
+      "area": "Software"
+    },
+    {
+      "code": "D791",
+      "title": "Integrating AI with Modern Software Applications",
+      "cus": 3,
+      "term": 4,
+      "area": "Software"
+    }
+  ]
+}

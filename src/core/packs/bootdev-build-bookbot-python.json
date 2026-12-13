@@ -1,0 +1,47 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-bookbot-python",
+  "name": "boot.dev: Build a BookBot in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "path": {
+    "id": "bootdev-backend-python-golang",
+    "name": "boot.dev Back-end Developer",
+    "order": 3
+  },
+  "officialUrl": "https://www.boot.dev/courses/build-bookbot-python",
+  "retrieved": "2026-12-12",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a BookBot in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Setup"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Data Analysis"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Report"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a BookBot in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-bookbot-python"
+    }
+  ]
+}
