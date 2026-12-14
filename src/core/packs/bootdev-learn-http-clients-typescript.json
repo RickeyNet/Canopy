@@ -1,0 +1,84 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-http-clients-typescript",
+  "name": "boot.dev: Learn HTTP Clients in TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 14
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-http-clients-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn HTTP Clients in TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Why HTTP?"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "DNS"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "URIs"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Errors"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Headers"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "JSON"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Methods"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Paths"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "HTTPS"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Runtime Validation"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn HTTP Clients in TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-http-clients-typescript"
+    }
+  ]
+}

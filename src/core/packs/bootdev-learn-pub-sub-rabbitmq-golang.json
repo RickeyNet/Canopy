@@ -6,11 +6,13 @@
   "skills": [
     "go"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 21
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 21
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-pub-sub-rabbitmq-golang",
   "retrieved": "2026-12-12",
   "domains": [

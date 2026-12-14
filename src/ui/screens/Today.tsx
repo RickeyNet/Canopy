@@ -1,6 +1,6 @@
 import type { Screen } from "../../App";
 import { listPacks } from "../../core/packs";
-import { QUEST_XP, questProgress } from "../../core/quests";
+import { examFocus, QUEST_XP, questProgress } from "../../core/quests";
 import { expiringSoon } from "../../core/renewal";
 import { isCoursePack, type Quest } from "../../core/types";
 import { nextWorkTask, taskMinutes } from "../../core/work";
@@ -23,6 +23,8 @@ export function Today({ go, startFocus, startStudy }: {
   const soon = expiringSoon(data, today);
   const certName = (id: string) => listPacks(data.customPacks).find((p) => p.id === id)?.name ?? id;
   // Today's quests of the active tracks, in the tracks' order.
+  const focus = examFocus(data, today);
+  const focusName = focus && active.find((a) => a.track.id === focus.track.id)?.pack.name;
   const quests = active.flatMap((a) => data.quests.filter((q) => q.day === today && q.trackId === a.track.id).map((q) => ({ q, ...a })));
 
   const questNote = (q: Quest, p: { value: number; done: boolean }) => {
@@ -79,6 +81,12 @@ export function Today({ go, startFocus, startStudy }: {
       {active.length > 0 && (
         <section className="card">
           <h2>Daily quests</h2>
+          {focusName && (
+            <p className="muted small">
+              {focus!.daysLeft === 0 ? `${focusName} exam today` : `${focusName} exam in ${focus!.daysLeft} day${focus!.daysLeft === 1 ? "" : "s"}`}:
+              {" "}every quest is for it until then, with longer study targets.
+            </p>
+          )}
           <ul className="quests">
             {quests.map(({ q, pack }) => {
               const p = questProgress(q, data, pack);

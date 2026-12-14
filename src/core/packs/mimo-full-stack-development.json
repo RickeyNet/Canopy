@@ -1,0 +1,2175 @@
+{
+  "kind": "course",
+  "id": "mimo-full-stack-development",
+  "name": "Mimo: Full-Stack Development",
+  "platform": "Mimo",
+  "skills": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "sql"
+  ],
+  "officialUrl": "https://mimo.org/courses/full-stack-development",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Full-Stack Development",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Intro to Web Development",
+      "details": [
+        "Create webpages using HTML and CSS"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Discovering HTML and Tags",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Structuring Text with Tags",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "HTML Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Creating Links",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Adding Images",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "HTML Basics 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "Linktree (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "1.8",
+          "title": "Boilerplate code",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.9",
+          "title": "Stylesheets & Selectors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.10",
+          "title": "Styling Text",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.11",
+          "title": "Setting Size and Borders",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.12",
+          "title": "CSS Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.13",
+          "title": "Building with the Box Model",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.14",
+          "title": "Padding Shorthand",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.15",
+          "title": "Styling Corners Shorthand",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.16",
+          "title": "CSS Basics 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.17",
+          "title": "Linktree (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Interactive Webpages",
+      "details": [
+        "Use HTML and JavaScript to create interactive webpages"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Creating Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Using Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Using True and False",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Checking Number Equality",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "JavaScript Basics",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Comparing Numbers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.7",
+          "title": "Comparing Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.8",
+          "title": "Discovering Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.9",
+          "title": "Logical Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.10",
+          "title": "Types and Comparisons",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.11",
+          "title": "Making Decisions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.12",
+          "title": "Using Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.13",
+          "title": "Coding Else Statements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.14",
+          "title": "Using Else If",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.15",
+          "title": "Conditions",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.16",
+          "title": "Reusing Code with Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.17",
+          "title": "Interacting with Webpages",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.18",
+          "title": "Unit Converter (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "2.19",
+          "title": "Accessing an Element",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.20",
+          "title": "Accessing Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.21",
+          "title": "Dynamic Webpages 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.22",
+          "title": "Building Buttons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.23",
+          "title": "Gathering Input",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.24",
+          "title": "Getting User Input",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.25",
+          "title": "HTML Intermediate",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.26",
+          "title": "Setting Attributes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.27",
+          "title": "Toggling CSS Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.28",
+          "title": "Select",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.29",
+          "title": "Dynamic Webpages 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.30",
+          "title": "Unit Converter (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "2.31",
+          "title": "Air Conditioning Program",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Intermediate HTML and CSS",
+      "details": [
+        "Dive deeper into HTML & CSS to create stunning web apps"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Grouping Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Building Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Span Element",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Styling Groups of Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Discovering Child Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.6",
+          "title": "Using Classes for Layouts",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.7",
+          "title": "CSS Intermediate 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.8",
+          "title": "Hex Colors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.9",
+          "title": "Sizes with Percentages",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.10",
+          "title": "Combining Multiple Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.11",
+          "title": "Grouping Selectors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.12",
+          "title": "CSS Intermediate 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.13",
+          "title": "Coffee shop menu (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "3.14",
+          "title": "Displaying Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.15",
+          "title": "Floating Images",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.16",
+          "title": "Relative Positioning",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.17",
+          "title": "CSS Layout Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.18",
+          "title": "Absolute Position",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.19",
+          "title": "Z-index",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.20",
+          "title": "CSS Layout Basics 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.21",
+          "title": "JavaScript Libraries",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.22",
+          "title": "Coffee shop menu (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "3.23",
+          "title": "Online Resume",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Comparisons and Loops",
+      "details": [
+        "Code conditionals to build programs that make decisions"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Self-assigning Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Assigning with Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "Stopping While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "Loops 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.6",
+          "title": "Guessing Game (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "4.7",
+          "title": "Controlling While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.8",
+          "title": "For Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.9",
+          "title": "Looping Downward",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.10",
+          "title": "Loops 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.11",
+          "title": "Guessing Game (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "4.12",
+          "title": "Ice Cream Budget",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Flexbox",
+      "details": [
+        "Design beautiful layouts using Flexbox"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Intro to Flexbox",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Using Flex Direction",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "Flexbox Axes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.4",
+          "title": "Flexbox Basics",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.5",
+          "title": "Justifying Groups of Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.6",
+          "title": "Justifying Rows and Columns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.7",
+          "title": "Aligning Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.8",
+          "title": "Flexbox Containers 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.9",
+          "title": "Wrapping Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.10",
+          "title": "Aligning Wrapped Rows",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.11",
+          "title": "Flexbox Containers 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.12",
+          "title": "Gallery (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "5.13",
+          "title": "Initial Item Size",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.14",
+          "title": "Growing Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.15",
+          "title": "Shrinking Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.16",
+          "title": "Using the Flex Shorthand",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.17",
+          "title": "Flexbox Items",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.18",
+          "title": "Gallery (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "5.19",
+          "title": "Milla's Motos",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Grid",
+      "details": [
+        "Create a CSS grid using rows and columns"
+      ],
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "Creating a CSS Grid",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.2",
+          "title": "Creating Grid Columns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.3",
+          "title": "Creating Grid Rows",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.4",
+          "title": "CSS Grid 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.5",
+          "title": "Grid Columns & Rows",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.6",
+          "title": "Business Card 1 (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "6.7",
+          "title": "Grid Gaps",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.8",
+          "title": "Defining a Grid Item's Size",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.9",
+          "title": "CSS Grid 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.10",
+          "title": "Creating Named Areas",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.11",
+          "title": "Sections Using Named Areas",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.12",
+          "title": "Aligning Grid Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.13",
+          "title": "Using CSS Grid and Flexbox",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.14",
+          "title": "CSS Grid 3",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.15",
+          "title": "Responsive Webdesign",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.16",
+          "title": "Business Card 1 (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "6.17",
+          "title": "Sudoku Puzzle",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Arrays and Functions",
+      "details": [
+        "Use arrays & functions to build sophisticated programs"
+      ],
+      "lessons": [
+        {
+          "id": "7.1",
+          "title": "Grouping Values with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.2",
+          "title": "Changing Values in Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.3",
+          "title": "Pushing and Popping Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.4",
+          "title": "Deciding with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.5",
+          "title": "Arrays",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.6",
+          "title": "Creating Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.7",
+          "title": "Returning Values",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.8",
+          "title": "Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.9",
+          "title": "Using Multiple Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.10",
+          "title": "Intro to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.11",
+          "title": "Functions 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.12",
+          "title": "Trivia Game (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "7.13",
+          "title": "Nested Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.14",
+          "title": "Conditions in Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.15",
+          "title": "Stop Functions with Return",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.16",
+          "title": "Applied Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.17",
+          "title": "Adding Loops to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.18",
+          "title": "Looping Over Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.19",
+          "title": "Applied Functions 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.20",
+          "title": "Array .map()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.21",
+          "title": "Array.filter()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.22",
+          "title": "Array.reduce()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.23",
+          "title": "Array Operations",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.24",
+          "title": "Trivia Game (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "7.25",
+          "title": "Soccer Team",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Objects and ES 6",
+      "details": [
+        "Learn how to use objects and more advanced JS functions"
+      ],
+      "lessons": [
+        {
+          "id": "8.1",
+          "title": "Creating Objects",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.2",
+          "title": "Using Object Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.3",
+          "title": "What is JSON",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.4",
+          "title": "Objects",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.5",
+          "title": "Rick and Morty (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "8.6",
+          "title": "ES6 Variables and Scope",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.7",
+          "title": "Arrow Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.8",
+          "title": "Arrow Function Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.9",
+          "title": "ES6 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.10",
+          "title": "Template Literals",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.11",
+          "title": "Destructuring",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.12",
+          "title": "ES6 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.13",
+          "title": "Rick and Morty (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "8.14",
+          "title": "Library Books",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "DOM and Events",
+      "details": [
+        "Learn about the DOM tree and node relations"
+      ],
+      "lessons": [
+        {
+          "id": "9.1",
+          "title": "DOM Tree and Nodes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.2",
+          "title": "The Document Object Model",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.3",
+          "title": "Creating Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.4",
+          "title": "Removing Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.5",
+          "title": "The Document Object Model",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "9.6",
+          "title": "Using Event Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.7",
+          "title": "Exploring Event Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.8",
+          "title": "Adding Events With Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.9",
+          "title": "Touch Events",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.10",
+          "title": "JavaScript Events",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "9.11",
+          "title": "Caesar Cipher (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "9.12",
+          "title": "Todo App",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Semantic HTML and Accessibility",
+      "details": [
+        "Learn how to create accessible webpages"
+      ],
+      "lessons": [
+        {
+          "id": "10.1",
+          "title": "Semantic Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.2",
+          "title": "Semantic page structure",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.3",
+          "title": "Look-changing elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.4",
+          "title": "Semantic HTML",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "10.5",
+          "title": "HTML Accessibility Basics",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.6",
+          "title": "Using WAI-ARIA",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.7",
+          "title": "Accessibility Basics",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "10.8",
+          "title": "Creating Forms",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.9",
+          "title": "Forms with Labels",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.10",
+          "title": "HTML Forms",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "10.11",
+          "title": "Typewriter Portfolio (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "10.12",
+          "title": "Form Validator",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Synchrony and Asynchrony in JS",
+      "details": [
+        "Learn how async JavaScript works"
+      ],
+      "lessons": [
+        {
+          "id": "11.1",
+          "title": "Synchrony & Asynchrony",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.2",
+          "title": "Comedian Bot (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "11.3",
+          "title": "Timeout and Intervals in JS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.4",
+          "title": "Waiting in JS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.5",
+          "title": "Synchrony & Asynchrony",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "11.6",
+          "title": "Comedian Bot (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "11.7",
+          "title": "Random day at work",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "JavaScript Classes",
+      "details": [
+        "Create templates for objects using classes"
+      ],
+      "lessons": [
+        {
+          "id": "12.1",
+          "title": "Using Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.2",
+          "title": "Classes with Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.3",
+          "title": "Creating Instances",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.4",
+          "title": "JavaScript Classes 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "12.5",
+          "title": "Pixel Paws (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "12.6",
+          "title": "Extending Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.7",
+          "title": "Overriding Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.8",
+          "title": "Coding Subclass Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.9",
+          "title": "JavaScript Classes 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "12.10",
+          "title": "Pixel Paws (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "12.11",
+          "title": "Desk Customization App",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Intro to React",
+      "details": [
+        "Use React to create modern web apps"
+      ],
+      "lessons": [
+        {
+          "id": "13.1",
+          "title": "Intro to React",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.2",
+          "title": "Components",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.3",
+          "title": "React Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "13.4",
+          "title": "JSX",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.5",
+          "title": "Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.6",
+          "title": "Buttons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.7",
+          "title": "State",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.8",
+          "title": "React Basics 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "13.9",
+          "title": "Score Keeper (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "13.10",
+          "title": "Using Stylesheets",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.11",
+          "title": "Using Style Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.12",
+          "title": "React Basics 3",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "13.13",
+          "title": "Score Keeper (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "React Essentials",
+      "details": [
+        "Learn essential React concepts to enhance your apps"
+      ],
+      "lessons": [
+        {
+          "id": "14.1",
+          "title": "Conditional Rendering 1",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.2",
+          "title": "Conditional Rendering 2",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.3",
+          "title": "Fragments",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.4",
+          "title": "React Essentials 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "14.5",
+          "title": "Deconstructing Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.6",
+          "title": "Default Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.7",
+          "title": "Complex Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.8",
+          "title": "Arrays in React",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.9",
+          "title": "Input",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.10",
+          "title": "Textarea",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.11",
+          "title": "Controlled Components",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.12",
+          "title": "React Essentials 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "14.13",
+          "title": "Wordle Clone (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "React Deep Dive",
+      "details": [
+        "Dive deeper into React to master single page apps"
+      ],
+      "lessons": [
+        {
+          "id": "15.1",
+          "title": "Children",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.2",
+          "title": "Passing Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.3",
+          "title": "Props Drilling",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.4",
+          "title": "React Deep Dive 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "15.5",
+          "title": "useState",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.6",
+          "title": "useEffect",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.7",
+          "title": "React Deep Dive 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "15.8",
+          "title": "Fetch",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.9",
+          "title": "Router",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.10",
+          "title": "Query Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.11",
+          "title": "React Deep Dive 3",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "15.12",
+          "title": "Pokédex (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "15.13",
+          "title": "Pokédex (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "15.14",
+          "title": "Pokédex (part 3)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "15.15",
+          "title": "Dynamic Reviews",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Express Basics",
+      "details": [
+        "Use Express to dive into backend development"
+      ],
+      "lessons": [
+        {
+          "id": "16.1",
+          "title": "Intro to Modules",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.2",
+          "title": "Intro to Node.js",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.3",
+          "title": "Modules, Libraries, and Node",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "16.4",
+          "title": "Client vs Servers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.5",
+          "title": "Calling an API",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.6",
+          "title": "HTTP Request Responses",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.7",
+          "title": "Intro to Backend 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "16.8",
+          "title": "ExpressJS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.9",
+          "title": "Request & Response",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.10",
+          "title": "Building an Express App 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "16.11",
+          "title": "Random Numbers (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "16.12",
+          "title": "Route Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.13",
+          "title": "Query Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.14",
+          "title": "Building an Express App 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "16.15",
+          "title": "POST Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.16",
+          "title": "PUT Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.17",
+          "title": "PATCH Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.18",
+          "title": "DELETE Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.19",
+          "title": "Building an Express App 3",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "16.20",
+          "title": "Random Numbers (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "16.21",
+          "title": "Calculator",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Working With Databases",
+      "details": [
+        "Learn how to work with databases & manage data in SQL"
+      ],
+      "lessons": [
+        {
+          "id": "17.1",
+          "title": "Selecting Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.2",
+          "title": "Ordering Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.3",
+          "title": "Filtering Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.4",
+          "title": "SQL Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "17.5",
+          "title": "Inequality Operator",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.6",
+          "title": "Using Comparisons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.7",
+          "title": "Aliasing",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.8",
+          "title": "SQL Basics 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "17.9",
+          "title": "Adding and Removing Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.10",
+          "title": "SQL Update",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.11",
+          "title": "SQL Table Creation",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.12",
+          "title": "SQL Table Management 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "17.13",
+          "title": "Intro to SQLite",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.14",
+          "title": "Database Setup",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.15",
+          "title": "Parameterized Queries",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.16",
+          "title": "Transactions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.17",
+          "title": "SQLite",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "17.18",
+          "title": "Structuring Endpoints",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.19",
+          "title": "Structuring Endpoints",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "17.20",
+          "title": "Task Manager (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "17.21",
+          "title": "SQL Alter",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.22",
+          "title": "Listing and Dropping Tables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "17.23",
+          "title": "SQL Table Management 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "17.24",
+          "title": "Task Manager (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "17.25",
+          "title": "Food Delivery Service",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "In-Depth SQL",
+      "details": [
+        "Gain data insights using operations and filters"
+      ],
+      "lessons": [
+        {
+          "id": "18.1",
+          "title": "Filtering With Ranges",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.2",
+          "title": "Filtering By Patterns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.3",
+          "title": "Filtering With Options",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.4",
+          "title": "SQL Filters 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "18.5",
+          "title": "Using AND",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.6",
+          "title": "Using OR",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.7",
+          "title": "Using NOT",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.8",
+          "title": "SQL Filters 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "18.9",
+          "title": "Book Keeper (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "18.10",
+          "title": "MIN, MAX, and AVG",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.11",
+          "title": "Counting and Summing Up",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.12",
+          "title": "Grouping Query Results",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.13",
+          "title": "SQL Aggregate Functions",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "18.14",
+          "title": "Introducing INNER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.15",
+          "title": "Using INNER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.16",
+          "title": "Using LEFT JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.17",
+          "title": "SQL Joins 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "18.18",
+          "title": "Using RIGHT JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.19",
+          "title": "Using FULL OUTER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.20",
+          "title": "SQL Joins 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "18.21",
+          "title": "Subqueries With Aggregates",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.22",
+          "title": "Subqueries With IN",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "18.23",
+          "title": "SQL Subqueries",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "18.24",
+          "title": "Book Keeper (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "18.25",
+          "title": "Bookstore Inventory",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Express Deep Dive",
+      "details": [
+        "Build complex server-side applications using Express"
+      ],
+      "lessons": [
+        {
+          "id": "19.1",
+          "title": "Middleware",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "19.2",
+          "title": "Intro to Express Router",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "19.3",
+          "title": "Using the Express Router",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "19.4",
+          "title": "Redirecting",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "19.5",
+          "title": "Error Handling",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "19.6",
+          "title": "Express Deep Dive",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "19.7",
+          "title": "Quiz (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "19.8",
+          "title": "Quiz (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Full-Stack",
+      "details": [
+        "Put everything together you learned so far"
+      ],
+      "lessons": [
+        {
+          "id": "20.1",
+          "title": "Your First Full-Stack App",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "20.2",
+          "title": "Around the World (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "20.3",
+          "title": "Around the World (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "20.4",
+          "title": "Around the World (part 3)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo Full-Stack Development",
+      "kind": "course",
+      "url": "https://mimo.org/web/50/section/0"
+    }
+  ]
+}

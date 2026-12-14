@@ -4,10 +4,11 @@ export const TIPS = {
   focus: "Time your study or work in rounds with breaks between. Pick what you are working on, then start the timer.",
   learn: "Everything about what you are studying. Pick a cert or course in Viewing, then use the sub-tabs.",
   /** Learn before anything is being studied: there is no Viewing list and only the skill tree. */
-  learnStart: "Everything about what you are studying. Choose a cert in the skill tree, or start a course, to begin.",
+  learnStart: "Everything about what you are studying. Open Start something, or click a cert in the skill tree, to begin.",
   /** Learn with only a degree pursued: no Viewing list. */
-  learnDegree: "Your degree plan and the skill tree. Start a cert or course on Profile to see its blueprint, sources and history here too.",
-  skills: "See your certs and coding courses in one tree. Choose a cert to study it, or a course to tick off chapters.",
+  learnDegree: "Your degree plan and the skill tree. Start a cert or course in Start something to see its blueprint, sources and history here too.",
+  skills: "See your certs and coding courses in one tree. Click a cert to study it, or a course to tick off chapters.",
+  catalog: "Find a cert, course or path and start it. Open a group, or search; what you already study opens its blueprint.",
   degree: "Follow your college degree course by course. Set each course's status, add your terms, and set a target graduation date.",
   blueprint: "See every topic on the exam, or every chapter in the course. Rate topics or tick chapters as you learn them.",
   sources: "List the courses, practice exams and labs you use. Link their sections to your topics or chapters.",

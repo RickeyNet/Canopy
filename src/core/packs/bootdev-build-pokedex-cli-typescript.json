@@ -1,0 +1,49 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-pokedex-cli-typescript",
+  "name": "boot.dev: Build a Pokedex in TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 15
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/build-pokedex-cli-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Pokedex in TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "REPL"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Cache"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Pokedex"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Pokedex in TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-pokedex-cli-typescript"
+    }
+  ]
+}

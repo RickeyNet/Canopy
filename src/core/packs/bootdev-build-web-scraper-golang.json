@@ -1,0 +1,47 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-web-scraper-golang",
+  "name": "boot.dev: Build a Web Scraper in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/build-web-scraper-golang",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Web Scraper in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Setup"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Crawling"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Concurrency"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Reporting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Web Scraper in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-web-scraper-golang"
+    }
+  ]
+}

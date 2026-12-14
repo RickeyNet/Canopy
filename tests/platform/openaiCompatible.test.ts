@@ -1,5 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { briefPrompt, COACH_SYSTEM, parseQuiz } from "../../src/core/aiContext";
+import { briefPrompt, COACH_SYSTEM } from "../../src/core/aiContext";
+import { loadPack } from "../../src/core/packs";
+import { parseTestReply } from "../../src/core/testSession";
 import { parseReportReply, REPORT_PROMPT, REPORT_SYSTEM } from "../../src/core/scoreReport";
 
 // The real `openai` SDK runs; only the network (Tauri's fetch) and the keychain are stubbed.
@@ -29,7 +31,12 @@ beforeEach(() => {
   invoke.mockImplementation(async () => "sk-saved-secret");
 });
 
-const quiz = { questions: [{ q: "Which?", choices: ["a", "b"], answer: 1, why: "because" }] };
+const quiz = { questions: [{ subtopicId: "1.1", q: "Which?", choices: ["a", "b", "c", "d"], answer: 1, explanation: "Because b.", whyWrong: { 0: "not a", 2: "not c", 3: "not d" } }] };
+const quizOk = (text: string) => {
+  const r = parseTestReply(text, loadPack("scor-350-701"), { newId: () => "q1", rand: () => 0.999999 });
+  return "questions" in r ? r.questions.map((q) => [q.q, q.choices, q.answer, q.whyWrong]) : r;
+};
+const parsedQuiz = [["Which?", ["a", "b", "c", "d"], 1, ["not a", "", "not c", "not d"]]];
 
 describe.each([
   ["openai", "https://api.openai.com/v1/responses", "gpt-6.2-sol"],
@@ -62,7 +69,7 @@ describe.each([
 
   it("builds a quiz on a typed model id", async () => {
     fetchMock.mockImplementation(async () => reply("```json\n" + JSON.stringify(quiz) + "\n```"));
-    expect(parseQuiz(await run("my-model"))).toEqual(quiz);
+    expect(quizOk(await run("my-model"))).toEqual(parsedQuiz);
     expect(sent().body.model).toBe("my-model");
   });
 

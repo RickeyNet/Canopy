@@ -8,6 +8,34 @@ export const QUEST_XP = 50;
 /** Quests a day in all, shared by the active tracks. */
 export const QUESTS_PER_DAY = 3;
 const COURSE_MINUTES = 30;
+/** A cert whose exam is this many days away or fewer takes the whole day's plan (`examFocus`). */
+export const EXAM_FOCUS_DAYS = 14;
+
+/**
+ * A cert's daily study and lab minutes, growing as its exam nears: 30 and 20 normally, 60 and 30 within
+ * EXAM_FOCUS_DAYS, 90 and 45 in the final week.
+ */
+export function certTargets(track: CertTrack, today: Day): { minutes: number; lab: number } {
+  const left = track.examDate ? daysBetween(today, track.examDate) : undefined;
+  if (left === undefined || left < 0 || left > EXAM_FOCUS_DAYS) return { minutes: 30, lab: 20 };
+  return left <= 7 ? { minutes: 90, lab: 45 } : { minutes: 60, lab: 30 };
+}
+
+/**
+ * The active cert with the nearest exam, when it is today or within EXAM_FOCUS_DAYS: it gets every quest of the day.
+ * Ties go to the one first in Today's order.
+ */
+export function examFocus(data: AppData, today: Day): { track: CertTrack; daysLeft: number } | undefined {
+  let best: { track: CertTrack; daysLeft: number } | undefined;
+  for (const id of data.profile.activeTrackIds ?? []) {
+    const track = data.tracks.find((t) => t.id === id);
+    const pack = track && findPack(track.packId, data.customPacks);
+    if (!track?.examDate || !pack || isCoursePack(pack)) continue;
+    const daysLeft = daysBetween(today, track.examDate);
+    if (daysLeft >= 0 && daysLeft <= EXAM_FOCUS_DAYS && (!best || daysLeft < best.daysLeft)) best = { track, daysLeft };
+  }
+  return best;
+}
 
 /**
  * A track's quests for the day, best first. The day's plan (`dayQuests`) takes the first one or more of them.
@@ -20,16 +48,20 @@ export function generateQuests(data: AppData, pack: Pack, track: CertTrack, toda
 function certQuests(data: AppData, pack: CertPack, track: CertTrack, today: Day): Quest[] {
   const ranked = rankSubtopics(data, pack, track, today);
   const domainOf = (id: string) => pack.subtopics.find((s) => s.id === id)!.domainId;
-  const name = (id: string) => pack.domains.find((d) => d.id === id)!.name;
   const d1 = domainOf(ranked[0].subtopicId);
   const d2 = domainOf(ranked.find((r) => domainOf(r.subtopicId) !== d1)?.subtopicId ?? ranked[0].subtopicId);
   const base = { day: today, trackId: track.id };
+  const { minutes, lab } = certTargets(track, today);
   return [
-    { ...base, id: `${today}-${track.id}-domain-minutes`, kind: "domain-minutes", domainId: d1, target: 30, label: `Study ${d1}.0 ${name(d1)} for 30 min` },
-    { ...base, id: `${today}-${track.id}-domain-lab`, kind: "domain-lab", domainId: d2, target: 20, label: `Lab 20+ min in ${d2}.0 ${name(d2)}` },
+    { ...base, id: `${today}-${track.id}-domain-minutes`, kind: "domain-minutes", domainId: d1, target: minutes, label: minutesLabel(pack, d1, minutes) },
+    { ...base, id: `${today}-${track.id}-domain-lab`, kind: "domain-lab", domainId: d2, target: lab, label: labLabel(pack, d2, lab) },
     { ...base, id: `${today}-${track.id}-raise-weak`, kind: "raise-weak", target: 1, label: "Study a weak topic (rated 0-2), then raise its rating" },
   ];
 }
+
+const domainName = (pack: CertPack, id: string) => `${id}.0 ${pack.domains.find((d) => d.id === id)?.name ?? ""}`.trim();
+const minutesLabel = (pack: CertPack, domainId: string, n: number) => `Study ${domainName(pack, domainId)} for ${n} min`;
+const labLabel = (pack: CertPack, domainId: string, n: number) => `Lab ${n}+ min in ${domainName(pack, domainId)}`;
 
 function courseQuests(pack: CoursePack, track: CertTrack, today: Day): Quest[] {
   const base = { day: today, trackId: track.id };
@@ -43,10 +75,11 @@ function courseQuests(pack: CoursePack, track: CertTrack, today: Day): Quest[] {
 /**
  * How many of the day's QUESTS_PER_DAY quests each active track gets, in Today's order: one each, round-robin.
  * One track gets all three; two get 2 and 1; with more than three, three tracks get one each, and which three
- * moves along by three each day so every track has its turn.
+ * moves along by three each day so every track has its turn. A cert in exam focus (`focusId`) gets all of them.
  */
-export function questSlots(trackIds: string[], today: Day): Map<string, number> {
+export function questSlots(trackIds: string[], today: Day, focusId?: string): Map<string, number> {
   const out = new Map<string, number>();
+  if (focusId) return out.set(focusId, QUESTS_PER_DAY);
   const n = trackIds.length;
   if (!n) return out;
   const start = n > QUESTS_PER_DAY ? (((daysBetween("2000-01-01", today) * QUESTS_PER_DAY) % n) + n) % n : 0;
@@ -63,13 +96,52 @@ export function questSlots(trackIds: string[], today: Day): Map<string, number> 
  */
 export function dayQuests(data: AppData, today: Day): Quest[] {
   const out: Quest[] = [];
-  for (const [trackId, count] of questSlots(data.profile.activeTrackIds ?? [], today)) {
+  for (const [trackId, count] of questSlots(data.profile.activeTrackIds ?? [], today, examFocus(data, today)?.track.id)) {
     const track = data.tracks.find((t) => t.id === trackId);
     const pack = track && findPack(track.packId, data.customPacks);
     if (!track || !pack || data.quests.some((q) => q.day === today && q.trackId === trackId)) continue;
     out.push(...generateQuests(data, pack, track, today).slice(0, count));
   }
   return out;
+}
+
+/**
+ * All quests with the day planned. Without exam focus that only adds what `dayQuests` gives. In exam focus the day's
+ * quests are the focused cert's: quests of other tracks with no progress yet are dropped (started ones stay), the
+ * focused cert's missing ones are added, and its unfinished ones get the day's targets. Returns `data.quests` itself
+ * when nothing changes.
+ */
+export function planDay(data: AppData, today: Day): Quest[] {
+  const focus = examFocus(data, today);
+  const add = dayQuests(data, today);
+  if (!focus) return add.length ? [...data.quests, ...add] : data.quests;
+  const pack = findPack(focus.track.packId, data.customPacks) as CertPack;
+  const fresh = generateQuests(data, pack, focus.track, today).slice(0, QUESTS_PER_DAY);
+  const { minutes, lab } = certTargets(focus.track, today);
+  let changed = false;
+  const out: Quest[] = [];
+  for (const q of data.quests) {
+    if (q.day !== today) { out.push(q); continue; }
+    if (q.trackId !== focus.track.id) {
+      const p = packOfTrack(data, q.trackId);
+      if (p && questProgress(q, data, p).value > 0) out.push(q);
+      else changed = true;
+      continue;
+    }
+    // The focused cert's own: raise the target of an unfinished one, keeping its domain and progress.
+    const target = q.kind === "domain-minutes" ? minutes : q.kind === "domain-lab" ? lab : q.target;
+    if (target > q.target && !questProgress(q, data, pack).done && q.domainId !== undefined) {
+      const label = q.kind === "domain-minutes" ? minutesLabel(pack, q.domainId, target) : labLabel(pack, q.domainId, target);
+      out.push({ ...q, target, label });
+      changed = true;
+    } else out.push(q);
+  }
+  for (const q of fresh) {
+    if (out.some((x) => x.id === q.id)) continue;
+    out.push(q);
+    changed = true;
+  }
+  return changed ? out : data.quests;
 }
 
 /** Progress of a quest. Only entries and ratings of the quest's own track count. */

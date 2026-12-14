@@ -6,11 +6,28 @@
   "skills": [
     "python"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 6
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 6
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 6
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 6
+    },
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 7
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/build-asteroids-python",
   "retrieved": "2026-12-12",
   "domains": [

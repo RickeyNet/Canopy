@@ -6,11 +6,23 @@
   "skills": [
     "python"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 7
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 7
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 7
+    },
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 8
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-functional-programming-python",
   "retrieved": "2026-12-12",
   "domains": [

@@ -13,9 +13,9 @@ npm run name-installers
 ```
 
 Names are `<App>-<version>-<os>-<arch>-installer.<ext>`, from `productName` and `version` in
-`src-tauri/tauri.conf.json`, for example `Skilltree-0.1.0-windows-x64-installer.exe` (also `.msi`),
-`Skilltree-0.1.0-macos-arm64-installer.dmg`, `Skilltree-0.1.0-macos-x64-installer.dmg` and
-`Skilltree-0.1.0-linux-x64-installer.AppImage` (also `.deb` and `.rpm`). The files are renamed in place under
+`src-tauri/tauri.conf.json`, for example `Canopy-0.1.0-windows-x64-installer.exe` (also `.msi`),
+`Canopy-0.1.0-macos-arm64-installer.dmg`, `Canopy-0.1.0-macos-x64-installer.dmg` and
+`Canopy-0.1.0-linux-x64-installer.AppImage` (also `.deb` and `.rpm`). The files are renamed in place under
 `src-tauri/target/`. Installers of another version or app name are left alone; any other unknown file there stops
 the script.
 
@@ -49,7 +49,7 @@ replaces the draft and moves the tag.
 ### In-app updates
 
 Installed copies update themselves from this repository's Releases: the app reads
-`https://github.com/RickeyNet/skilltree/releases/latest/download/latest.json`, which `release.yml` attaches to each
+`https://github.com/RickeyNet/Canopy/releases/latest/download/latest.json`, which `release.yml` attaches to each
 release together with a signature (`.sig`) for every installer and a `<App>-<version>-macos-<arch>-update.app.tar.gz` for macOS.
 
 - **A draft is invisible to the app.** `releases/latest` only points at published releases, so an update reaches
@@ -73,9 +73,9 @@ The GitHub wiki is a separate repository. Turn the wiki on in the repository set
 then copy the files over:
 
 ```sh
-git clone https://github.com/RickeyNet/skilltree.wiki.git ../skilltree.wiki
-cp docs/wiki/*.md ../skilltree.wiki/
-cd ../skilltree.wiki && git add -A && git commit -m "Update the wiki" && git push
+git clone https://github.com/RickeyNet/Canopy.wiki.git ../canopy.wiki
+cp docs/wiki/*.md ../canopy.wiki/
+cd ../canopy.wiki && git add -A && git commit -m "Update the wiki" && git push
 ```
 
 ### Unsigned builds
@@ -84,8 +84,8 @@ The Windows and macOS installers are not code signed yet (the signing steps in `
 certificate secrets exist), so the first launch is blocked:
 
 - **Windows:** SmartScreen shows "Windows protected your PC". Choose **More info**, then **Run anyway**.
-- **macOS:** it says Skilltree is damaged, or that Apple could not verify it. Drag the app to Applications, then run
-  `xattr -cr /Applications/Skilltree.app` in Terminal and open it again.
+- **macOS:** it says Canopy is damaged, or that Apple could not verify it. Drag the app to Applications, then run
+  `xattr -cr /Applications/Canopy.app` in Terminal and open it again.
 - **Linux:** no warning. Make the AppImage executable (`chmod +x`) before running it.
 
 On Linux, saved API keys last only until the computer restarts (they are kept in the kernel keyring).

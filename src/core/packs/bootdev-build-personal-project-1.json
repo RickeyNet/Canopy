@@ -6,11 +6,23 @@
   "skills": [
     "projects"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 11
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 11
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 11
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 7
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/build-personal-project-1",
   "retrieved": "2026-12-12",
   "domains": [

@@ -16,7 +16,7 @@ import { CHANGELOG, WIKI } from "../wiki";
 export const HELP_SECTIONS = { updates: "Updates", notes: "Release notes", links: "Links", guide: "Guide" } as const;
 export type HelpSection = keyof typeof HELP_SECTIONS;
 
-const REPO = "https://github.com/RickeyNet/skilltree";
+const REPO = "https://github.com/RickeyNet/Canopy";
 const LINKS: [string, string, string][] = [
   ["Open the GitHub repository", REPO, "Source code and downloads."],
   ["Report a bug", `${REPO}/issues/new?template=bug_report.yml`, "Needs a GitHub account. Have your version, system and steps ready."],
@@ -42,7 +42,8 @@ export function Help({ section, onSection, updates }: { section: HelpSection; on
   );
 }
 
-function UpdatesSection({ update, check, install, restart }: Updates) {
+/** The installed version, the update check and "Check on startup". Also Settings > Updates. */
+export function UpdatesSection({ update, check, install, restart }: Updates) {
   const { data, dispatch } = useApp();
   const [version, setVersion] = useState("");
   useEffect(() => { getVersion().then(setVersion, () => setVersion("unknown")); }, []);
@@ -68,7 +69,7 @@ function UpdatesSection({ update, check, install, restart }: Updates) {
         <div className="row">
           {update.kind === "available" && <button className="btn primary" onClick={install}>Download and install</button>}
           {update.kind === "ready" ? (
-            <button className="btn primary" onClick={restart}>Restart Skilltree</button>
+            <button className="btn primary" onClick={restart}>Restart Canopy</button>
           ) : (
             // aria-disabled, not disabled: a disabled button would drop keyboard focus.
             <button className="btn" aria-disabled={busy} onClick={() => { if (!busy) check(); }}>
@@ -76,7 +77,7 @@ function UpdatesSection({ update, check, install, restart }: Updates) {
             </button>
           )}
         </div>
-        {update.kind === "available" && <p className="muted small">Installing closes Skilltree and opens the new version. Your data stays.</p>}
+        {update.kind === "available" && <p className="muted small">Installing closes Canopy and opens the new version. Your data stays.</p>}
       </section>
       <section className="card">
         <label className="check-label">
@@ -173,7 +174,7 @@ function Guide() {
     <div className="page">
       <header className="page-head">
         <h1>Guide</h1>
-        <p className="muted">How Skilltree works. It is built in, so it works offline.</p>
+        <p className="muted">How Canopy works. It is built in, so it works offline.</p>
       </header>
       <div className="guide">
         <nav className="card guide-nav" aria-label="Guide pages">

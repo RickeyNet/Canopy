@@ -1,6 +1,6 @@
 # College degree
 
-Skilltree can follow a college degree course by course, beside your certs and coding courses. Every Western Governors University School of Technology program is built in, bachelor's and master's (AI, cloud and network engineering, computer science, cybersecurity, data analytics, information technology and software engineering), with one program for each specialization or track, read from WGU's own catalog and program guides. Any other school works as a **custom degree**.
+Canopy can follow a college degree course by course, beside your certs and coding courses. Every Western Governors University School of Technology program is built in, bachelor's and master's (AI, cloud and network engineering, computer science, cybersecurity, data analytics, information technology and software engineering), with one program for each specialization or track, read from WGU's own catalog and program guides. Any other school works as a **custom degree**.
 
 ## Starting a degree
 
@@ -12,13 +12,13 @@ A degree alone is enough to start: Today shows a degree card, and **Learn → De
 ## The degree plan (Learn → Degree)
 
 - **Progress**: CUs done (passed or transferred), CUs left and percent.
-- **Target graduation**: set a day and Skilltree works out **on-time pace**: the CUs you need to finish each term to graduate by then. WGU's minimum is 12 CUs a term.
+- **Target graduation**: set a day and Canopy works out **on-time pace**: the CUs you need to finish each term to graduate by then. WGU's minimum is 12 CUs a term.
 - **Terms**: add each six-month term with its start day and the courses you enrolled in. The current term shows CUs done, days left and the next course.
 - **Courses**: every course of the program by area of study, with its code, CUs, the guide's term and its status.
 
 ## Certs inside courses
 
-Some WGU courses are aligned with a cert (IT Foundations and IT Applications with CompTIA A+, Networks with CompTIA Network+, and so on). When you mark such a course passed, Skilltree **asks** whether you also earned the cert. It never marks a cert earned on its own.
+Some WGU courses are aligned with a cert (IT Foundations and IT Applications with CompTIA A+, Networks with CompTIA Network+, and so on). When you mark such a course passed, Canopy **asks** whether you also earned the cert. It never marks a cert earned on its own.
 
 ## Changing programs
 
@@ -41,8 +41,8 @@ Profile → **Upload your degree plan** (or the same button on the first-run Deg
 - text you paste,
 - a **PNG or JPEG** photo or screenshot (press Ctrl+V in the window to paste one).
 
-Files are read on your computer and aren't kept: only the text read from them is saved with the degree. Skilltree finds course codes (`CS 101`, `MATH-1310`, `C949`), titles, credit hours, term or semester headings, electives and the total the plan states. When it finds fewer than five courses, or for a photo, it offers **Read with** your AI provider; nothing is sent until you press that button, and the provider's answer gets the same checks (a course code that isn't in the file's text is marked).
+Files are read on your computer and aren't kept: only the text read from them is saved with the degree. Canopy finds course codes (`CS 101`, `MATH-1310`, `C949`), titles, credit hours, term or semester headings, electives and the total the plan states. When it finds fewer than five courses, or for a photo, it offers **Read with** your AI provider; nothing is sent until you press that button, and the provider's answer gets the same checks (a course code that isn't in the file's text is marked).
 
 Then check every course in the table: fix the code, title, credits, term or section and elective tick, add, remove or move rows, and name the school and program. Rows marked **[CHECK]** say what looked wrong (no credits, a course listed twice, an elective with no code). When the courses don't add up to the total the plan states, a warning says so. **Create degree** adds the program; courses under a term heading get that term's number, and every heading groups the degree plan.
 
-An uploaded degree works like any other: start it, compare and switch programs (courses match by code, then by title), and export or import it in Settings → Packs.
+An uploaded degree works like any other: start it, compare and switch programs (courses match by code, then by title), and export or import it in Settings → Study.

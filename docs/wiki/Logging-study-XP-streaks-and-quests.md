@@ -4,7 +4,7 @@
 
 Press **L** or **Log session**. Choose the track, the type, the minutes and when it happened. Adding topics or chapters makes your progress and next steps accurate. A source and a note are optional.
 
-For a practice exam you can enter the overall and per-domain scores, or import them: paste the report text, or choose a screenshot for your AI provider to read.
+For a practice exam you can enter the overall and per-domain scores, or import them: paste the report text, or choose a screenshot for your AI provider to read. Saving it checks your [exam readiness](Exam-readiness) estimate against the result.
 
 A finished study round on the focus timer logs a session for you.
 
@@ -38,4 +38,4 @@ A session dated before yesterday counts for progress and XP, but not for streaks
 
 ## Daily quests
 
-Three quests a day, shared by your active tracks. Each pays 50 XP, and at most three pay in a day. A cert quest asks for study or lab time in a domain, or for studying a weak topic and raising its rating. A course quest asks for chapters or for time on the course. A chapter counts when you log study on it and tick it the same day.
+Three quests a day, shared by your active tracks. When a cert's exam is 14 days away or less, all three are for that cert until the exam, and its study and lab targets grow: 60 and 30 minutes within two weeks, 90 and 45 in the final week (30 and 20 otherwise). Each pays 50 XP, and at most three pay in a day. A cert quest asks for study or lab time in a domain, or for studying a weak topic and raising its rating. A course quest asks for chapters or for time on the course. A chapter counts when you log study on it and tick it the same day.

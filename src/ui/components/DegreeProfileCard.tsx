@@ -12,6 +12,7 @@ import { ConfirmDialog } from "./ConfirmDialog";
 import { CustomDegreeDialog } from "./CustomDegreeDialog";
 import { DegreePlanImport } from "./DegreePlanImport";
 import { DegreeCompare, units } from "./DegreeParts";
+import { Select } from "./Select";
 
 export function DegreeProfileCard() {
   const { data, degree, dispatch } = useApp();
@@ -33,11 +34,10 @@ export function DegreeProfileCard() {
   const to = others.find((d) => d.id === target);
   const added = (pack: DegreePack) => { setQuery(""); if (!degree) setStartId(pack.id); else setTarget(pack.id); };
   const label = (d: DegreePack) => `${d.name} (${schoolLabel(d.school)}, ${d.programCode})`;
-  const options = (groups: typeof shownAll) => groups.map((g) => (
-    <optgroup key={`${g.school}|${g.level}`} label={`${schoolLabel(g.school)} · ${g.level}`}>
-      {g.programs.map((d) => <option key={d.id} value={d.id}>{label(d)}</option>)}
-    </optgroup>
-  ));
+  const options = (groups: typeof shownAll) => groups.map((g) => ({
+    label: `${schoolLabel(g.school)} · ${g.level}`,
+    options: g.programs.map((d) => ({ value: d.id, label: label(d) })),
+  }));
   const search = all.length > 6 && (
     <label>
       <span className="label">Find a program</span>
@@ -70,13 +70,8 @@ export function DegreeProfileCard() {
               <h3>Switch programs</h3>
               <div className="form-row">
                 {search}
-                <label>
-                  <span className="label">Program to switch to</span>
-                  <select value={target} onChange={(e) => setTarget(e.target.value)}>
-                    {!shownOthers.length && <option value="">No program matches</option>}
-                    {options(shownOthers)}
-                  </select>
-                </label>
+                <Select label="Program to switch to" value={target} onChange={setTarget}
+                  options={shownOthers.length ? options(shownOthers) : [{ value: "", label: "No program matches" }]} />
               </div>
               {to && <DegreeCompare from={degree.pack} track={degree.track} targets={[to]} />}
               <div className="row">
@@ -91,13 +86,8 @@ export function DegreeProfileCard() {
           <p className="muted">Track a college degree course by course: terms, CUs and on-time pace.</p>
           <div className="form-row">
             {search}
-            <label>
-              <span className="label">Degree program</span>
-              <select value={startId} onChange={(e) => setStartId(e.target.value)}>
-                <option value="">{shownAll.length ? "Choose a program…" : "No program matches"}</option>
-                {options(shownAll)}
-              </select>
-            </label>
+            <Select label="Degree program" value={startId} onChange={setStartId}
+              options={[{ value: "", label: shownAll.length ? "Choose a program…" : "No program matches" }, ...options(shownAll)]} />
             <button className="btn primary" disabled={!startId} onClick={() => dispatch({ t: "startDegree", packId: startId })}>Start degree</button>
           </div>
         </>

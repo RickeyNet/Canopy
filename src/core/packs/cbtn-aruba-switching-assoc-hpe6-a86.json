@@ -1,0 +1,167 @@
+{
+  "kind": "course",
+  "id": "cbtn-aruba-switching-assoc-hpe6-a86",
+  "name": "CBT Nuggets: HPE Aruba Networking Certified Associate (HPE6-A86)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "networking"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/aruba/hpe6-86",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "HPE Aruba Networking Certified Associate (HPE6-A86)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Understand the OSI Model"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Understand Layer 2 Fundamentals"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Understand IPv4 Addressing"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Understand IPv4 Subnetting"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Implement Variable Length Subnet Masks"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Understand IP Communication Modes"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Understand & Configure IPv6"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Understand & Configure VLANs"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Configure Trunks & Inter-VLAN Routing"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Understand Layer 2 Loop Prevention"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Understand Spanning-Tree Configurations"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Understand Link Aggregation"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Understand Link Layer Discovery"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Understand & Configure Static Routes"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Understand Routing Decisions"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Understand OSPF Basics"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Configure OSPF Networks"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Understand IPv6 Routing"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Understand First Hop Redundancy"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Understand Network Topologies"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Configure Access Control Lists"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Configure Port Security"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Configure DHCP"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Understand Device Management"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Understand DNS and SNMP"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Understand Aruba Switch Features"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Understand Quality of Service"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Understand AAA & Checkpoints"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets HPE Aruba Networking Certified Associate (HPE6-A86)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/aruba/hpe6-86"
+    }
+  ]
+}

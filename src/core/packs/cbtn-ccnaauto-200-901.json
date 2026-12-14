@@ -1,0 +1,198 @@
+{
+  "kind": "course",
+  "id": "cbtn-ccnaauto-200-901",
+  "name": "CBT Nuggets: CCNA Automation (200-901 CCNAAUTO) v1.1",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "automation",
+    "networking"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/cisco/devnet-associate",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CCNA Automation (200-901 CCNAAUTO) v1.1",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Get Going with Git"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Utilize Advanced Git Operations"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Collaborate on Code with Github"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Python3 Data Types"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Python3 Control Flow"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Functions, Methods, and Classes"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Data Serialization"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Work with APIs"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Build Your Own API with Flask"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Prep a Network Automation Homelab"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Automate IOS-XE with YANG and Netconf"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Automate IOS-XE Devices with Restconf"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Automate Nexus Devices with NX-API"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Automation with ACI"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Automation with Catalyst Center"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Automation with SD-WAN"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Automation with Cisco Meraki"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Understand Cisco Security Platform APIs"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Understand Compute and Collab APIs"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Automating Webex Tasks"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Understanding Linux and Bash Basics"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Understand Computing and Docker"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Build Your Own Containers"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Install and Configure Ansible"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Automate Networks with Ansible"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Understand NSO and Terraform"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Understand OWASP Threats and App Security"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Understand App Testing"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Understand DevOps Principles and Components"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Perform IP Subnetting"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Describe Network Addressing"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Describe Network Architecture"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Describe Network Components"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Describe Network Services"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CCNA Automation (200-901 CCNAAUTO) v1.1",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/devnet-associate"
+    }
+  ]
+}

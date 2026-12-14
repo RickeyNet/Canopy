@@ -2,7 +2,7 @@
 
 ## Studying for a cert
 
-Start a cert from the skill tree, from **Profile** (**Study another cert**) or during setup. Set the exam date and your target confidence in **Settings**. Rate topics on **Learn > Blueprint**. The card on **Today** then shows your readiness, whether you are on pace and what to study next.
+Start a cert from **Learn > Start something** (certs grouped by vendor, with a search), by clicking it in the skill tree, from **Profile** or during setup. A cert you already study says **Studying** and opens its blueprint. Set the exam date and your target confidence in **Settings > Study**. Rate topics on **Learn > Blueprint**. The card on **Today** then shows your [exam readiness](Exam-readiness), whether you are on pace and what to study next.
 
 ## When you pass
 
@@ -12,7 +12,7 @@ To add certs you held before, use **Edit earned certs** on Profile.
 
 ## Paths
 
-**Profile > Suggested next** lists certs that follow the ones you hold. The skill tree shows each vendor's certs in path order. Some sets of certs add a combined trophy, such as CCNP Security.
+**Profile > Suggested next** lists certs that follow the ones you hold. The skill tree shows each vendor's certs in path order. Some sets of certs add a combined trophy, such as CCNP Security or CCNP Enterprise (the core exam plus any one concentration). **Start something** lists these trophies under their vendor, with how to earn them and a button to start each part.
 
 ## Expiry and renewal
 
@@ -26,4 +26,4 @@ Passing another cert can renew one you hold when the vendor says so. An expired 
 
 ## Your own packs
 
-**Settings > Packs** exports any pack as a file. Change its id, name and topics, then use **Import pack**.
+**Settings > Study** exports any pack as a file. Change its id, name and topics, then use **Import pack**.

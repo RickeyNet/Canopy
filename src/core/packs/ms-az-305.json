@@ -1,0 +1,193 @@
+{
+  "id": "ms-az-305",
+  "name": "Microsoft Certified: Azure Solutions Architect Expert",
+  "vendor": "Microsoft",
+  "level": "professional",
+  "examCode": "AZ-305",
+  "blueprintVersion": "2026-04-17",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305",
+  "retrieved": "2026-12-13",
+  "note": "Skills measured as of April 17, 2026. Microsoft gives each domain a percentage range (25–30%, 20–25%, 15–20%, 30–35%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn AZ-305 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment AZ-305",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp AZ-305 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Design identity, governance, and monitoring solutions",
+      "weight": 28
+    },
+    {
+      "id": "2",
+      "name": "Design data storage solutions",
+      "weight": 23
+    },
+    {
+      "id": "3",
+      "name": "Design business continuity solutions",
+      "weight": 17
+    },
+    {
+      "id": "4",
+      "name": "Design infrastructure solutions",
+      "weight": 32
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Design solutions for logging and monitoring",
+      "details": [
+        "Recommend a logging solution",
+        "Recommend a solution for routing logs",
+        "Recommend a monitoring solution"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Design authentication and authorization solutions",
+      "details": [
+        "Recommend an authentication solution",
+        "Recommend an identity management solution",
+        "Recommend a solution for authorizing access to Azure resources",
+        "Recommend a solution for authorizing access to on-premises resources",
+        "Recommend a solution to manage secrets, certificates, and keys"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Design governance",
+      "details": [
+        "Recommend a structure for management groups, subscriptions, and resource groups, and a strategy for resource tagging",
+        "Recommend a solution for managing compliance",
+        "Recommend a solution for identity governance"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Design data storage solutions for relational data",
+      "details": [
+        "Recommend a solution for storing relational data",
+        "Recommend a database service tier and compute tier",
+        "Recommend a solution for database scalability",
+        "Recommend a solution for data protection"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Design data storage solutions for semi-structured and unstructured data",
+      "details": [
+        "Recommend a solution for storing semi-structured data",
+        "Recommend a solution for storing unstructured data",
+        "Recommend a data storage solution to balance features, performance, and costs",
+        "Recommend a data solution for protection and durability"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Design data integration",
+      "details": [
+        "Recommend a solution for data integration",
+        "Recommend a solution for data analysis"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Design solutions for backup and disaster recovery",
+      "details": [
+        "Recommend a recovery solution for Azure and hybrid workloads that meets recovery objectives",
+        "Recommend a backup and recovery solution for compute",
+        "Recommend a backup and recovery solution for databases",
+        "Recommend a backup and recovery solution for unstructured data"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Design for high availability",
+      "details": [
+        "Recommend a high availability solution for compute",
+        "Recommend a high availability solution for relational data",
+        "Recommend a high availability solution for semi-structured and unstructured data"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Design compute solutions",
+      "details": [
+        "Specify components of a compute solution based on workload requirements",
+        "Recommend a virtual machine-based solution",
+        "Recommend a container-based solution",
+        "Recommend a serverless-based solution",
+        "Recommend a compute solution for batch processing"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Design an application architecture",
+      "details": [
+        "Recommend a messaging architecture",
+        "Recommend an event-driven architecture",
+        "Recommend a solution for API integration",
+        "Recommend a caching solution for applications",
+        "Recommend an application configuration management solution",
+        "Recommend an automated deployment solution for applications"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Design migrations",
+      "details": [
+        "Evaluate a migration solution that leverages the Microsoft Cloud Adoption Framework for Azure",
+        "Evaluate on-premises servers, data, and applications for migration",
+        "Recommend a solution for migrating workloads to infrastructure as a service (IaaS) and platform as a service (PaaS)",
+        "Recommend a solution for migrating databases",
+        "Recommend a solution for migrating unstructured data"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Design network solutions",
+      "details": [
+        "Recommend a connectivity solution that connects Azure resources to the internet",
+        "Recommend a connectivity solution that connects Azure resources to on-premises networks",
+        "Recommend a solution to optimize network performance",
+        "Recommend a solution to optimize network security",
+        "Recommend a load-balancing and routing solution"
+      ]
+    }
+  ]
+}

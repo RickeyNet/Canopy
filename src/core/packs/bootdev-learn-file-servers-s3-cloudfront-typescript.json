@@ -1,0 +1,74 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-file-servers-s3-cloudfront-typescript",
+  "name": "boot.dev: Learn File Servers and CDNs with S3 and CloudFront",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 19
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-file-servers-s3-cloudfront-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn File Servers and CDNs with S3 and CloudFront",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "File Storage"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Caching"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "AWS S3"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Object Storage"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Video Streaming"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Security"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "CDNs"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Resiliency"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn File Servers and CDNs with S3 and CloudFront",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-file-servers-s3-cloudfront-typescript"
+    }
+  ]
+}

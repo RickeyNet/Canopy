@@ -69,6 +69,7 @@ const CERT_PACKS = {
   "CompTIA Server+": ["serverplus-sk0-005"],
   "CompTIA SecurityX": ["securityx-cas-005"],
   "AWS Certified Cloud Practitioner": ["aws-clf-c02"],
+  "AWS Certified AI Practitioner": ["aws-aif-c01"],
   "AWS Certified Solutions Architect - Associate": ["aws-saa-c03"],
   "Cisco Certified Network Associate (CCNA)": ["ccna-200-301"],
   "CCNA": ["ccna-200-301"],

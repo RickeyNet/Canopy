@@ -48,12 +48,13 @@ export function CoachCard() {
     return (
       <section className="card coach">
         <h2>AI coach: {pack.name}</h2>
-        <p className="muted">Add an API key or pick your Claude subscription in Settings to enable the coach. Everything else works without it.</p>
+        <p className="muted">Add an API key or pick your Claude subscription in Settings &gt; AI coach to enable the coach. Everything else works without it.</p>
       </section>
     );
   }
 
   const ctx = () => buildCoachContext(data, pack, track, today);
+  const unfinished = (data.openTests ?? []).filter((s) => s.trackId === track.id).length;
   return (
     <section className="card coach">
       <div className="row">
@@ -61,7 +62,9 @@ export function CoachCard() {
         <button className="btn" disabled={!!busy} onClick={() => run("Today's plan", briefPrompt(ctx(), pack), true)}>
           {busy === "Today's plan" ? "Thinking…" : "Plan my day"}
         </button>
-        <button className="btn" disabled={!!busy} onClick={() => setQuiz(true)}>Quiz me</button>
+        <button className="btn" disabled={!!busy} onClick={() => setQuiz(true)}>
+          {unfinished ? `Quiz me (${unfinished} unfinished)` : "Quiz me"}
+        </button>
         {recentExam && !isCoursePack(pack) && (
           <button className="btn" disabled={!!busy} onClick={() => run("Practice exam debrief", debriefPrompt(ctx()))}>
             {busy === "Practice exam debrief" ? "Thinking…" : "Debrief last exam"}
@@ -79,7 +82,7 @@ export function CoachCard() {
           <pre className="prose">{out.text}</pre>
         </div>
       )}
-      {quiz && <QuizPanel onClose={() => setQuiz(false)} />}
+      {quiz && <QuizPanel pack={pack} track={track} start={{ kind: "mixed" }} onClose={() => setQuiz(false)} />}
     </section>
   );
 }

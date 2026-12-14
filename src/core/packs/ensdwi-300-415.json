@@ -1,0 +1,285 @@
+{
+  "id": "ensdwi-300-415",
+  "name": "CCNP Enterprise: SD-WAN Solutions (ENSDWI)",
+  "vendor": "Cisco",
+  "level": "professional",
+  "examCode": "300-415",
+  "blueprintVersion": "1.2",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/300-415-ENSDWI-v1.2.pdf",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 40,
+    "renewedBy": [
+      "scor-350-701",
+      "encor-350-401",
+      "sncf-300-710",
+      "sise-300-715",
+      "ssca-300-740",
+      "sdsi-300-745",
+      "enarsi-300-410",
+      "ensld-300-420",
+      "enauto-300-435",
+      "encc-300-440",
+      "enna-300-445"
+    ],
+    "note": "Counted at the Specialist level: earn 40 CE credits, or pass a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets ENSDWI practice exam",
+      "kind": "practice-exam",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/ensdwi-300-415"
+    },
+    {
+      "name": "CBT Nuggets ENSDWI",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/ensdwi-300-415"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Architecture",
+      "weight": 20
+    },
+    {
+      "id": "2",
+      "name": "Controller Deployment",
+      "weight": 15
+    },
+    {
+      "id": "3",
+      "name": "Router Deployment",
+      "weight": 20
+    },
+    {
+      "id": "4",
+      "name": "Policies",
+      "weight": 20
+    },
+    {
+      "id": "5",
+      "name": "Security and Quality of Service",
+      "weight": 15
+    },
+    {
+      "id": "6",
+      "name": "Management and Operations",
+      "weight": 10
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe Cisco SD-WAN architecture and components",
+      "details": [
+        "Orchestration plane (vBond, NAT)",
+        "Management plane (vManage)",
+        "Control plane (vSmart, OMP)",
+        "(i) TLOC",
+        "(ii) vRoute",
+        "Data plane (WAN Edge)",
+        "(i) IPsec and GRE",
+        "(ii) BFD",
+        "Multi-Region Fabric"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Describe Cisco SD-WAN Edge platforms and capabilities"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Describe Cisco SD-WAN Cloud OnRamp",
+      "details": [
+        "SaaS",
+        "IaaS",
+        "Colocation",
+        "Multicloud (Cloud and Interconnect)"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Describe controller cloud deployment"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Describe controller on-premises deployment",
+      "details": [
+        "Hosting platforms (Public and Private)",
+        "Installing controllers",
+        "Scalability and redundancy"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Configure certificates and device lists"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Troubleshoot control plane connectivity"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Describe WAN Edge deployment",
+      "details": [
+        "On-boarding (ZTP and Bootstrap)",
+        "Data center and regional hub deployments"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Configure Cisco SD-WAN data plane",
+      "details": [
+        "Circuit termination and TLOC-extension",
+        "Dynamic tunnels",
+        "Underlay-overlay connectivity"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Configure OMP"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Configure TLOCs"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Configure CLI and vManage feature configuration templates",
+      "details": [
+        "VRRP",
+        "OSPF",
+        "BGP",
+        "EIGRP"
+      ]
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Describe multicast support in Cisco SD-WAN"
+    },
+    {
+      "id": "3.7",
+      "domainId": "3",
+      "text": "Describe configuration groups, feature profiles, and workflows"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure control policies"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Configure data policies"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Configure end-to-end segmentation",
+      "details": [
+        "VPN segmentation",
+        "Topologies"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Configure Cisco SD-WAN application-aware routing"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Configure direct Internet access"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Configure service insertion"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Describe Cisco SD-WAN security features",
+      "details": [
+        "Application-aware enterprise firewall",
+        "IPS",
+        "URL filtering",
+        "AMP",
+        "SSL and TLS proxy",
+        "TrustSec"
+      ]
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Describe Cloud security integration",
+      "details": [
+        "DNS security",
+        "Secure Internet Gateway (SIG)"
+      ]
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Configure QoS treatment on WAN Edge routers",
+      "details": [
+        "Scheduling",
+        "Queuing",
+        "Shaping",
+        "Policing",
+        "Marking",
+        "Per-tunnel and adaptive QoS"
+      ]
+    },
+    {
+      "id": "5.5",
+      "domainId": "5",
+      "text": "Describe Application Quality of Experience (App-QoE)",
+      "details": [
+        "TCP optimization",
+        "Data Redundancy elimination (DRE)",
+        "Packet duplication",
+        "Forward error correction (FEC)",
+        "AppNav"
+      ]
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Describe authentication, monitoring, and reporting from vManage"
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Configure authentication, monitoring, and reporting"
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Describe REST API monitoring"
+    },
+    {
+      "id": "6.4",
+      "domainId": "6",
+      "text": "Describe software image management from vManage"
+    }
+  ]
+}

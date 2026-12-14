@@ -32,7 +32,7 @@ describe("onboarding: nothing is picked by default", () => {
 
   it("offers every vendor and platform that has a pack, in list order", () => {
     const o = pursuitOptions(packs);
-    expect(o.vendors).toEqual(VENDORS.filter((v) => ["CompTIA", "Cisco", "AWS", "Palo Alto Networks", "HPE Aruba Networking", "Hack The Box"].includes(v)));
+    expect(o.vendors).toEqual(VENDORS.filter((v) => ["CompTIA", "Cisco", "AWS", "Microsoft", "Palo Alto Networks", "HPE Aruba Networking", "Hack The Box"].includes(v)));
     expect(o.vendors).toEqual(VENDORS);
     expect(o.platforms).toEqual(COURSE_PLATFORMS.filter((p) => p !== "Custom"));
   });

@@ -1,4 +1,4 @@
-//! Skilltree native shell. App logic lives in TypeScript (src/core); this file
+//! Canopy native shell. App logic lives in TypeScript (src/core); this file
 //! only registers plugins, stores the AI API keys in the OS keychain, runs the
 //! `claude` CLI (claude_code.rs) and runs the focus timer's notification clock. Updates come from
 //! GitHub Releases through the updater plugin (src/platform/updater.ts).
@@ -140,8 +140,27 @@ fn set_square_corners(window: tauri::WebviewWindow, square: bool) {
     let _ = (window, square);
 }
 
+/// The installer's shortcuts carry the bundle identifier as their AppUserModelID. The process must claim the same id
+/// before it opens a window, or Windows treats the window and the pinned shortcut as two apps: the window gets a
+/// button of its own, apart from the pin, and the pin's icon can go blank. Dev builds keep their own id.
+fn set_app_id() {
+    #[cfg(all(windows, not(debug_assertions)))]
+    {
+        #[link(name = "shell32")]
+        unsafe extern "system" {
+            fn SetCurrentProcessExplicitAppUserModelID(app_id: *const u16) -> i32;
+        }
+        let id: Vec<u16> = "com.skilltree.app".encode_utf16().chain([0]).collect();
+        // SAFETY: a NUL-terminated UTF-16 string that outlives the call.
+        unsafe {
+            SetCurrentProcessExplicitAppUserModelID(id.as_ptr());
+        }
+    }
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+    set_app_id();
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_fs::init())

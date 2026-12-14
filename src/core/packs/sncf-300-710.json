@@ -15,7 +15,14 @@
       "scor-350-701",
       "encor-350-401",
       "sise-300-715",
-      "ssca-300-740"
+      "ssca-300-740",
+      "sdsi-300-745",
+      "enarsi-300-410",
+      "ensdwi-300-415",
+      "ensld-300-420",
+      "enauto-300-435",
+      "encc-300-440",
+      "enna-300-445"
     ],
     "note": "Counted at the Specialist level: earn 40 CE credits, or pass a Professional concentration (40) or core (80) exam.",
     "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",

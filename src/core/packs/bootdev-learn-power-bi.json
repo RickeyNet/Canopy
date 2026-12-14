@@ -1,0 +1,79 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-power-bi",
+  "name": "boot.dev: Learn Power BI",
+  "platform": "boot.dev",
+  "skills": [
+    "power-bi"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 13
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-power-bi",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Power BI",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Data Sources"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Basic Charts"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Color"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Data Preparation"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Data Modeling"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "DAX"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "More Charts"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Dashboards"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Collaboration"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Power BI",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-power-bi"
+    }
+  ]
+}

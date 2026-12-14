@@ -1,18 +1,18 @@
 ---
-name: run-skilltree
-description: Use when launching Skilltree to see a change working, taking a screenshot of the app, or driving it from the keyboard for a check.
+name: run-canopy
+description: Use when launching Canopy to see a change working, taking a screenshot of the app, or driving it from the keyboard for a check.
 ---
 
-# Run Skilltree and verify a change
+# Run Canopy and verify a change
 
 1. Launch (PowerShell, run in background; first build ~2 min, later ~10 s):
    `$env:Path += ";$env:USERPROFILE\.cargo\bin"; Set-Location <repo>; npm run tauri dev`
-   Ready when the output shows `Running \`target\debug\skilltree.exe\``. Frontend edits hot-reload; Rust edits rebuild.
+   Ready when the output shows `Running \`target\debug\canopy.exe\``. Frontend edits hot-reload; Rust edits rebuild.
 2. Screenshot the window (save to the session scratchpad, then Read the PNG):
    ```powershell
    Add-Type -AssemblyName System.Drawing
    Add-Type 'using System;using System.Runtime.InteropServices;public class W{[DllImport("user32.dll")]public static extern bool SetForegroundWindow(IntPtr h);[DllImport("user32.dll")]public static extern bool GetWindowRect(IntPtr h,out RECT r);public struct RECT{public int L,T,R,B;}}'
-   $p = Get-Process skilltree | ? { $_.MainWindowHandle -ne 0 } | select -First 1
+   $p = Get-Process canopy | ? { $_.MainWindowHandle -ne 0 } | select -First 1
    [W]::SetForegroundWindow($p.MainWindowHandle) | Out-Null; Start-Sleep -m 500
    $r = New-Object W+RECT; [W]::GetWindowRect($p.MainWindowHandle,[ref]$r) | Out-Null
    $b = New-Object System.Drawing.Bitmap ($r.R-$r.L),($r.B-$r.T)

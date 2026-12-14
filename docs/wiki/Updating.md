@@ -4,7 +4,7 @@ Open Help with **?** or F1 and choose **Updates**. It shows your version.
 
 1. Press **Check for updates**.
 2. If a new version is available, read its notes.
-3. Press **Download and install**. Skilltree downloads it, installs it and opens the new version. Your data stays.
+3. Press **Download and install**. Canopy downloads it, installs it and opens the new version. Your data stays.
 
 Nothing is installed unless you press that button. Each download's signature is checked first.
 
@@ -14,8 +14,8 @@ Nothing is installed unless you press that button. Each download's signature is 
 
 ## Installing by hand
 
-Download the installer from the [releases page](https://github.com/RickeyNet/skilltree/releases). The installers are not code signed yet:
+Download the installer from the [releases page](https://github.com/RickeyNet/Canopy/releases). The installers are not code signed yet:
 
 - **Windows**: at "Windows protected your PC", choose **More info**, then **Run anyway**.
-- **macOS**: drag the app to Applications, then run `xattr -cr /Applications/Skilltree.app` in Terminal.
+- **macOS**: drag the app to Applications, then run `xattr -cr /Applications/Canopy.app` in Terminal.
 - **Linux**: make the AppImage executable before running it.

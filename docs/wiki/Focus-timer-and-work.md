@@ -10,11 +10,11 @@ Before starting, say what the round is for:
 - **Work task**: the minutes count on the task and in today's work focus. No XP.
 - **Nothing in particular**: just the timer.
 
-**Space** starts, pauses and resumes. **Skip to break** and **Stop timer** end a round early; an unfinished round logs nothing. Skilltree shows a notification when a round or break ends, so you can minimise it.
+**Space** starts, pauses and resumes. **Skip to break** and **Stop timer** end a round early; an unfinished round logs nothing. Canopy shows a notification when a round or break ends, so you can minimise it.
 
 ## Break prompts
 
-Breaks take turns asking for pushups, dips or pullups, and add a glass of water on long breaks or after an hour of focus without one. Press **Did it** or **Skip**. Turn exercises off or change the reps in Settings.
+Breaks take turns asking for pushups, dips or pullups, and add a glass of water on long breaks or after an hour of focus without one. Press **Did it** or **Skip**. Turn exercises off or change the reps in **Settings > Focus timer**.
 
 ## Work tasks
 

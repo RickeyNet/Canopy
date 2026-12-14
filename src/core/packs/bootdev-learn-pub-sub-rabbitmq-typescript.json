@@ -1,0 +1,69 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-pub-sub-rabbitmq-typescript",
+  "name": "boot.dev: Learn Pub/Sub in RabbitMQ and TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 22
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-pub-sub-rabbitmq-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Pub/Sub in RabbitMQ and TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Pub/Sub Architecture"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Message Brokers"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Publishers & Queues"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Subscribers & Routing"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Delivery"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Serialization"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Scalability"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Pub/Sub in RabbitMQ and TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-pub-sub-rabbitmq-typescript"
+    }
+  ]
+}

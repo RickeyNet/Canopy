@@ -12,6 +12,7 @@ import type { AiProvider, DegreePack } from "../../core/types";
 import { aiChoice, CoachError, complete } from "../../platform/ai";
 import { PLAN_ACCEPT, readPlanFile, type PlanFile } from "../../platform/planFile";
 import { useApp } from "../state";
+import { Combobox } from "./Combobox";
 
 const PROVIDER_NAME: Record<AiProvider, string> = { anthropic: "Claude", "claude-code": "Claude Code", openai: "OpenAI", xai: "Grok" };
 
@@ -116,7 +117,6 @@ export function DegreePlanImport({ onClose, onSaved }: { onClose: () => void; on
   const statedTotal = stated.trim() && Number(stated) > 0 ? Number(stated) : undefined;
   const total = totalCheck(rows, statedTotal);
   const flagged = shown.filter((r) => r.flags.length).length;
-  const groups = [...new Set(rows.map((r) => r.group).filter(Boolean))];
 
   function create() {
     const built = buildImportedDegree(data, {
@@ -137,7 +137,7 @@ export function DegreePlanImport({ onClose, onSaved }: { onClose: () => void; on
   const onKey = (e: KeyboardEvent) => {
     if (e.key === "Escape") onClose();
     if (e.key === "Tab" && ref.current) {
-      const f = [...ref.current.querySelectorAll<HTMLElement>("button, input, textarea, select")].filter((x) => !x.hasAttribute("disabled"));
+      const f = [...ref.current.querySelectorAll<HTMLElement>("button, input, textarea")].filter((x) => !x.hasAttribute("disabled"));
       const first = f[0], last = f[f.length - 1];
       if (e.shiftKey && (document.activeElement === first || document.activeElement === ref.current.querySelector("h2"))) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
@@ -246,7 +246,9 @@ export function DegreePlanImport({ onClose, onSaved }: { onClose: () => void; on
                         </td>
                         <td><input aria-label={`Credits, row ${n}`} type="number" min={0} max={30} step="any" value={r.credits ?? ""}
                           onChange={(e) => edit(i, { credits: e.target.value === "" ? null : Number(e.target.value) })} /></td>
-                        <td><input aria-label={`Term or section, row ${n}`} list="dpi-groups" value={r.group} onChange={(e) => edit(i, { group: e.target.value })} /></td>
+                        {/* Suggests the other rows' headings, not an echo of what's being typed here. */}
+                        <td><Combobox aria-label={`Term or section, row ${n}`} listLabel="Terms and sections" value={r.group}
+                          options={rows.flatMap((x, j) => (j !== i && x.group ? [x.group] : []))} onChange={(group) => edit(i, { group })} /></td>
                         <td><input type="checkbox" aria-label={`Elective, row ${n}`} checked={r.elective} onChange={(e) => edit(i, { elective: e.target.checked })} /></td>
                         <td className="plan-row-actions">
                           <button type="button" className="btn small" aria-label={`Move row ${n} up`} title="Move up" aria-disabled={i === 0} onClick={() => setRows((rs) => moveRow(rs, i, -1))}>↑</button>
@@ -258,7 +260,6 @@ export function DegreePlanImport({ onClose, onSaved }: { onClose: () => void; on
                   })}
                 </tbody>
               </table>
-              <datalist id="dpi-groups">{groups.map((g) => <option key={g} value={g} />)}</datalist>
             </div>
             <div className="row">
               <button type="button" className="btn small" onClick={() => setRows((rs) => [...rs, blankRow()])}>Add course</button>

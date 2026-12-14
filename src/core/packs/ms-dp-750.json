@@ -1,0 +1,221 @@
+{
+  "id": "ms-dp-750",
+  "name": "Microsoft Certified: Azure Databricks Data Engineer Associate",
+  "vendor": "Microsoft",
+  "level": "associate",
+  "examCode": "DP-750",
+  "blueprintVersion": "2026-03-11",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-750",
+  "retrieved": "2026-12-13",
+  "note": "Skills measured as of March 11, 2026. Microsoft gives each domain a percentage range (15–20%, 15–20%, 30–35%, 30–35%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn DP-750 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment DP-750",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/implementing-data-engineering-solutions-using-azure-databricks/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp DP-750 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Set up and configure an Azure Databricks environment",
+      "weight": 18
+    },
+    {
+      "id": "2",
+      "name": "Secure and govern Unity Catalog objects",
+      "weight": 18
+    },
+    {
+      "id": "3",
+      "name": "Prepare and process data",
+      "weight": 32
+    },
+    {
+      "id": "4",
+      "name": "Deploy and maintain data pipelines and workloads",
+      "weight": 32
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Select and configure compute in a workspace",
+      "details": [
+        "Choose an appropriate compute type, including job compute, serverless, warehouse, classic compute, and shared compute",
+        "Configure compute performance settings, including CPU, node count, autoscaling, termination, node type, cluster size, and pooling",
+        "Configure compute feature settings, including Photon acceleration, Azure Databricks runtime/Spark version, and machine learning",
+        "Install libraries for a compute resource",
+        "Configure access permissions to a compute resource"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Create and organize objects in Unity Catalog",
+      "details": [
+        "Apply naming conventions based on requirements, including isolation, development environment, and external sharing",
+        "Create a catalog based on requirements",
+        "Create a schema based on requirements",
+        "Create volumes based on requirements",
+        "Create tables, views, and materialized views",
+        "Implement a foreign catalog by configuring connections",
+        "Implement data definition language (DDL) operations on managed and external tables",
+        "Configure AI/BI Genie instructions for data discovery"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Secure Unity Catalog objects",
+      "details": [
+        "Grant privileges to a principal (user, service principal, or group) for securable objects in Unity Catalog",
+        "Implement table- and column-level access control and row-level security",
+        "Access Azure Key Vault secrets from within Azure Databricks",
+        "Authenticate data access by using service principals",
+        "Authenticate resource access by using managed identities"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Govern Unity Catalog objects",
+      "details": [
+        "Create, implement, and preserve table and column definitions and descriptions for data discovery",
+        "Configure attribute-based access control (ABAC) by using tags and policies",
+        "Configure row filters and column masks",
+        "Apply data retention policies",
+        "Set up and manage data lineage tracking by using Catalog Explorer, including owner, history, dependencies, and lineage",
+        "Configure audit logging",
+        "Design and implement a secure strategy for Delta Sharing"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Design and implement data modeling in Unity Catalog",
+      "details": [
+        "Design logic for data ingestion and data source configuration, including extraction type and file type",
+        "Choose an appropriate data ingestion tool, including Lakeflow Connect, notebooks, and Azure Data Factory",
+        "Choose a data loading method, including batch and streaming",
+        "Choose a data table format, such as Parquet, Delta, CSV, JSON, or Iceberg",
+        "Design and implement a data partitioning scheme",
+        "Choose a slowly changing dimension (SCD) type",
+        "Choose granularity on a column or table based on requirements",
+        "Design and implement a temporal (history) table to record changes over time",
+        "Design and implement a clustering strategy, including liquid clustering, Z-ordering, and deletion vectors",
+        "Choose between managed and unmanaged tables"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Ingest data into Unity Catalog",
+      "details": [
+        "Ingest data by using Lakeflow Connect, including batch and streaming",
+        "Ingest data by using notebooks, including batch and streaming",
+        "Ingest data by using SQL methods, including CREATE TABLE … AS (CTAS), CREATE OR REPLACE TABLE, and COPY INTO",
+        "Ingest data by using a change data capture (CDC) feed",
+        "Ingest data by using Spark Structured Streaming",
+        "Ingest streaming data from Azure Event Hubs",
+        "Ingest data by using Lakeflow Spark Declarative Pipelines, including Auto Loader"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Cleanse, transform, and load data into Unity Catalog",
+      "details": [
+        "Profile data to generate summary statistics and assess data distributions",
+        "Choose appropriate column data types",
+        "Identify and resolve duplicate, missing, and null values",
+        "Transform data, including filtering, grouping, and aggregating data",
+        "Transform data by using join, union, intersect, and except operators",
+        "Transform data by denormalizing, pivoting, and unpivoting data",
+        "Load data by using merge, insert, and append operations"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Implement and manage data quality constraints in Unity Catalog",
+      "details": [
+        "Implement validation checks, including nullability, data cardinality, and range checking",
+        "Implement data type checks",
+        "Implement schema enforcement and manage schema drift",
+        "Manage data quality with pipeline expectations in Lakeflow Spark Declarative Pipelines"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Design and implement data pipelines",
+      "details": [
+        "Design order of operations for a data pipeline",
+        "Choose between notebook and Lakeflow Spark Declarative Pipelines",
+        "Design task logic for Lakeflow Jobs",
+        "Design and implement error handling in data pipelines, notebooks, and jobs",
+        "Create a data pipeline by using a notebook, including precedence constraints",
+        "Create a data pipeline by using Lakeflow Spark Declarative Pipelines"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Implement Lakeflow Jobs",
+      "details": [
+        "Create a job, including setup and configuration",
+        "Configure job triggers",
+        "Schedule a job",
+        "Configure alerts for a job",
+        "Configure automatic restarts for a job or a data pipeline"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Implement development lifecycle processes in Azure Databricks",
+      "details": [
+        "Apply version control best practices using Git",
+        "Manage branching, pull requests, and conflict resolution",
+        "Implement a testing strategy, including unit tests, integration tests, end-to-end tests, and user acceptance testing (UAT)",
+        "Configure and package Databricks Asset Bundles",
+        "Deploy a bundle by using the Azure Databricks command-line interface (CLI)",
+        "Deploy a bundle by using REST APIs"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Monitor, troubleshoot, and optimize workloads in Azure Databricks",
+      "details": [
+        "Monitor and manage cluster consumption to optimize performance and cost",
+        "Troubleshoot and repair issues in Lakeflow Jobs, including repair, restart, stop, and run functions",
+        "Troubleshoot and repair issues in Apache Spark jobs and notebooks, including performance tuning, resolving resource bottlenecks, and cluster restart",
+        "Investigate and resolve caching, skewing, spilling, and shuffle issues by using a Directed Acyclic Graph (DAG), the Spark UI, and query profile",
+        "Optimize Delta tables for performance and cost, including OPTIMIZE and VACUUM commands",
+        "Implement log streaming by using Log Analytics in Azure Monitor",
+        "Configure alerts by using Azure Monitor"
+      ]
+    }
+  ]
+}

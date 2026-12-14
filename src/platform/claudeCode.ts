@@ -12,11 +12,15 @@ const REASONS: Partial<Record<AiErrorKind, string>> = {
 
 /**
  * One reply from the user's Claude subscription, through the local `claude` CLI
- * (src-tauri/src/claude_code.rs, which also sets the 120 s timeout). "" is Claude Code's own default model.
+ * (src-tauri/src/claude_code.rs, which also sets the timeout: 120 s, or `timeoutMs` when longer, up to 600 s).
+ * "" is Claude Code's own default model.
  */
-export async function callClaudeCode(model: string, system: string, user: string, image?: AiImage): Promise<string> {
+export async function callClaudeCode(model: string, system: string, user: string, image?: AiImage, timeoutMs?: number): Promise<string> {
   try {
-    return await invoke<string>("claude_code_complete", { system, prompt: user, model: model || null, ...(image ? { image } : {}) });
+    return await invoke<string>("claude_code_complete", {
+      system, prompt: user, model: model || null, ...(image ? { image } : {}),
+      ...(timeoutMs ? { timeoutSecs: Math.ceil(timeoutMs / 1000) } : {}),
+    });
   } catch (e) {
     const { kind, detail } = (typeof e === "object" && e ? e : { detail: String(e) }) as { kind?: AiErrorKind; detail?: string };
     const reason = kind && REASONS[kind];

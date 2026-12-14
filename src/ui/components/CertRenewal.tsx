@@ -4,6 +4,7 @@ import { MAX_CE_CREDITS } from "../../core/data";
 import { expiryLabel, expiryTone, type CertExpiry } from "../../core/renewal";
 import type { CertPack, EarnedCert } from "../../core/types";
 import { useApp } from "../state";
+import { DatePicker } from "./DatePicker";
 
 /**
  * An earned cert's expiry on Profile: expires on / days left / never, CE progress, Log CE credits, Mark renewed
@@ -106,7 +107,7 @@ function RenewalDialog({ kind, cert, name, onClose }: { kind: "ce" | "renew"; ce
         <div className="renew-fields">
         <label>
           <span className="label">{ce ? "Earned on" : "Renewed on"}</span>
-          <input type="date" min="1990-01-01" max={today} value={day} onChange={(e) => { setDay(e.target.value); setErr(null); }} />
+          <DatePicker min="1990-01-01" max={today} value={day} onChange={(v) => { setDay(v); setErr(null); }} />
         </label>
         {ce && (
           <>

@@ -9,7 +9,7 @@ export interface WikiPage {
 
 /** The page list's order. A page not named here goes last. */
 export const WIKI_ORDER = [
-  "Home", "Getting-started", "Tabs-explained", "Logging-study-XP-streaks-and-quests", "Certs-paths-and-expiry",
+  "Home", "Getting-started", "Tabs-explained", "Logging-study-XP-streaks-and-quests", "Certs-paths-and-expiry", "Exam-readiness",
   "Courses-and-the-skill-tree", "College-degree", "Focus-timer-and-work", "Procedures", "AI-coach-setup", "Backups-import-and-export",
   "Updating", "FAQ-and-troubleshooting",
 ];

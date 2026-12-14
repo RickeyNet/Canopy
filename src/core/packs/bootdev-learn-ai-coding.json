@@ -6,11 +6,28 @@
   "skills": [
     "python"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 22
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 22
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 23
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 18
+    },
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 15
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-ai-coding",
   "retrieved": "2026-12-12",
   "domains": [

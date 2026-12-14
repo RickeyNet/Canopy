@@ -102,6 +102,7 @@ describe("WGU degree packs (from WGU's catalog and program guides)", () => {
     expect(msc.courses.filter((c) => c.cert).map((c) => c.cert!.name)).toEqual(["CompTIA CySA+", "CompTIA Pentest+", "CompTIA SecurityX", "ISACA CISM", "ISACA AAISM"]);
     expect(msc.courses.find((c) => c.code === "D488")!.cert).toEqual({ name: "CompTIA SecurityX", packIds: ["securityx-cas-005"] });
     const ais = findDegree("wgu-bsaisec")!;
+    expect(ais.courses.find((c) => c.code === "E172")!.cert).toEqual({ name: "AWS Certified AI Practitioner", packIds: ["aws-aif-c01"] });
     expect(ais.courses.find((c) => c.code === "D329")!.cert).toEqual({ name: "CompTIA Security+", packIds: ["secplus-sy0-801"] });
     expect(ais.courses.filter((c) => c.cert)).toHaveLength(6);
   });

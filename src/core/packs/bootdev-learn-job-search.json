@@ -6,11 +6,28 @@
   "skills": [
     "job-search"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 24
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 24
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 25
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 20
+    },
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 17
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-job-search",
   "retrieved": "2026-12-12",
   "domains": [

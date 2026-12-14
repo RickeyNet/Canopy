@@ -11,6 +11,9 @@
   "retrieved": "2026-12-11",
   "renewal": {
     "validityYears": 3,
+    "renewedBy": [
+      "aws-sap-c03"
+    ],
     "note": "Pass the latest version of this exam or the Solutions Architect - Professional exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
     "policyUrl": "https://aws.amazon.com/certification/recertification/",
     "retrieved": "2026-12-12"

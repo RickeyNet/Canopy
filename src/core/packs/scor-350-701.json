@@ -17,7 +17,14 @@
     "ceFrom": {
       "sncf-300-710": 40,
       "sise-300-715": 40,
-      "ssca-300-740": 40
+      "ssca-300-740": 40,
+      "sdsi-300-745": 40,
+      "enarsi-300-410": 40,
+      "ensdwi-300-415": 40,
+      "ensld-300-420": 40,
+      "enauto-300-435": 40,
+      "encc-300-440": 40,
+      "enna-300-445": 40
     },
     "note": "Counted at the CCNP level: earn 80 CE credits, pass a Professional core exam (80), or two concentration exams (40 each).",
     "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",

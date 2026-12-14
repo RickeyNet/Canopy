@@ -1,0 +1,97 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-c",
+  "name": "boot.dev: Learn C",
+  "platform": "boot.dev",
+  "skills": [
+    "c"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-c",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn C",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Variables and Types"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Arithmetic"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Conditionals"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Loops"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Structs"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Pointers"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Arrays"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Strings"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Enums and Bitwise Operators"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Unions"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "The Stack"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "The Heap"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Local Development"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn C",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-c"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-http-protocol-golang",
+  "name": "boot.dev: Learn the HTTP Protocol in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-http-protocol-golang",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn the HTTP Protocol in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "HTTP Streams"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "TCP"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Requests"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Request Lines"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "HTTP Headers"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "HTTP Body"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "HTTP Responses"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Chunked Encoding"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Binary Data"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn the HTTP Protocol in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-http-protocol-golang"
+    }
+  ]
+}

@@ -1,11 +1,15 @@
 import { useState } from "react";
 import {
-  NO_PROGRESS, domainRating, plannedTicks, rateDomain, scoreProblem, topicRating,
-  type CertProgress, type OnboardingPlan,
+  NO_PROGRESS, currentChapter, domainRating, doneUpTo, planLessons, plannedTicks, rateDomain, scoreProblem, setCurrentChapter,
+  setPlanLessonStep, tickPlanLesson, topicRating, type CertProgress, type OnboardingPlan,
 } from "../../core/onboarding";
 import { isCoursePack, type CertPack, type Confidence, type CoursePack, type Pack } from "../../core/types";
 import { useApp } from "../state";
-import { DoneUpTo } from "./StartTracks";
+import { Combobox } from "./Combobox";
+import { Select } from "./Select";
+import { topicOptions } from "./TopicOptions";
+import { DatePicker } from "./DatePicker";
+import { LessonList } from "./LessonList";
 
 type Update = (f: (p: OnboardingPlan) => OnboardingPlan) => void;
 
@@ -76,12 +80,12 @@ function CertFields({ pack, plan, update }: { pack: CertPack; plan: OnboardingPl
           </label>
           <label>
             <span className="label">Source</span>
-            <input value={progress.source} list="progress-sources" onChange={(e) => change((c) => ({ ...c, source: e.target.value }))} />
-            <datalist id="progress-sources">{sources.map((s) => <option key={s.name} value={s.name} />)}</datalist>
+            <Combobox listLabel="Practice exam sources" options={sources.map((s) => s.name)} value={progress.source}
+              onChange={(source) => change((c) => ({ ...c, source }))} />
           </label>
           <label>
             <span className="label">Taken on</span>
-            <input type="date" min="1990-01-01" max={today} value={progress.scoreDate} onChange={(e) => change((c) => ({ ...c, scoreDate: e.target.value }))} />
+            <DatePicker clearable min="1990-01-01" max={today} value={progress.scoreDate} onChange={(scoreDate) => change((c) => ({ ...c, scoreDate }))} />
           </label>
         </div>
         {problem && <span className="field-err" role="status">{problem}</span>}
@@ -90,8 +94,8 @@ function CertFields({ pack, plan, update }: { pack: CertPack; plan: OnboardingPl
       <div className="form-row progress-exam">
         <label>
           <span className="label">Exam date (optional)</span>
-          <input type="date" min={today} value={plan.examDates[pack.id] ?? ""}
-            onChange={(e) => update((p) => ({ ...p, examDates: { ...p.examDates, [pack.id]: e.target.value } }))} />
+          <DatePicker clearable min={today} value={plan.examDates[pack.id] ?? ""}
+            onChange={(day) => update((p) => ({ ...p, examDates: { ...p.examDates, [pack.id]: day } }))} />
         </label>
       </div>
     </>
@@ -102,8 +106,8 @@ function CourseFields({ pack, plan, update }: { pack: CoursePack; plan: Onboardi
   const [open, setOpen] = useState(false);
   const ticks = plannedTicks(pack, plan);
   const own = plan.ticked[pack.id] ?? [];
-  const upTo = plan.taking[pack.id] ?? "";
-  const upToAt = pack.subtopics.findIndex((s) => s.id === upTo);
+  const upToAt = pack.subtopics.findIndex((s) => s.id === doneUpTo(pack, plan));
+  const lessons = planLessons(pack, plan);
   const tick = (id: string, on: boolean) =>
     update((p) => {
       const list = (p.ticked[pack.id] ?? []).filter((x) => x !== id);
@@ -111,10 +115,25 @@ function CourseFields({ pack, plan, update }: { pack: CoursePack; plan: Onboardi
     });
   return (
     <>
-      <p className="muted small">Joining partway? Pick the last chapter you finished, or tick chapters one by one. Ticked chapters pay no XP.</p>
+      <p className="muted small">Earlier chapters count as done; the one you're on stays open. Or tick chapters one by one. Ticked chapters pay no XP.</p>
       <div className="form-row">
-        <DoneUpTo pack={pack} value={upTo} onChange={(id) => update((p) => ({ ...p, taking: { ...p.taking, [pack.id]: id } }))} />
+        <Select label="Which chapter are you on?" value={currentChapter(pack, plan)}
+          onChange={(id) => update((p) => setCurrentChapter(p, pack.id, id))}
+          options={[{ value: "", label: "Not started yet" }, ...topicOptions(pack)]} />
       </div>
+      {lessons && (
+        <fieldset className="setup-group">
+          <legend className="label">Lessons of {lessons.chapter.text} you've finished</legend>
+          <p className="muted small">
+            <span className="num">{lessons.ticked.size}</span> of <span className="num">{lessons.lessons.length}</span> ticked.
+            {lessons.current && lessons.current.steps > 1 ? ` Say which step of ${lessons.current.title} you're on.` : ""}
+          </p>
+          <LessonList lessons={lessons.lessons} done={(id) => lessons.ticked.has(id)}
+            onTick={(id, on) => update((p) => tickPlanLesson(p, pack.id, id, on))}
+            current={lessons.current} step={lessons.step}
+            onStep={(id, n) => update((p) => setPlanLessonStep(p, pack.id, id, n))} />
+        </fieldset>
+      )}
       <div className="row">
         <button type="button" className="btn small" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? "Hide chapters" : "Tick chapters one by one"}</button>
         <span className="muted small"><span className="num">{ticks.size}</span> of <span className="num">{pack.subtopics.length}</span> ticked</span>
@@ -124,7 +143,7 @@ function CourseFields({ pack, plan, update }: { pack: CoursePack; plan: Onboardi
           {pack.subtopics.map((s, i) => (
             <li key={s.id}>
               <label className="check-label grow">
-                {/* "Done up to" covers the earlier ones: change it to untick them. */}
+                {/* The chapter you're on covers the earlier ones: change it to untick them. */}
                 <input type="checkbox" checked={ticks.has(s.id)} disabled={i <= upToAt && !own.includes(s.id)} onChange={(e) => tick(s.id, e.target.checked)} />
                 <span>{s.text}</span>
               </label>

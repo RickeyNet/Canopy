@@ -1,0 +1,187 @@
+{
+  "kind": "course",
+  "id": "cbtn-securityx-cas-005",
+  "name": "CBT Nuggets: CompTIA SecurityX (CAS-005)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "security"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/securityx",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA SecurityX (CAS-005)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Intro to SecurityX"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Program/Project Management"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "COBIT"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "ITIL"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Configuration Management"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Governance, Risk, and Compliance (GRC)"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Data governance"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Data Life Cycle Management"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Risk Management"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Analyzing Risk"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Risk From the Outside"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Breach Response"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Threat Modeling"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Attack Methodology Frameworks"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Attack Surface"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Security Frameworks"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Cloud Capabilities"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Container Security"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Cloud Data Security"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Encryption in the Cloud"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Cloud Control Strategies"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Network Architecture"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Security Boundaries"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Deperimeterization"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Executive Security Automation"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Vulnerability Management"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Cryptographic Techniques"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Advanced Cryptography"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Monitoring and Data Analysis"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Vulnerabilities and Attack Surface"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Threat Hunting"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Incident Response"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA SecurityX (CAS-005)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/securityx"
+    }
+  ]
+}

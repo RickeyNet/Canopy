@@ -33,3 +33,25 @@ export function addMonths(d: Day, n: number): Day {
 export function today(): Day {
   return localDay(new Date());
 }
+
+/** A typed "YYYY-MM-DD" (month and day may be one digit) as a Day, or null when it isn't a real date. */
+export function parseDay(text: string): Day | null {
+  const match = /^([1-9]\d{3})-(\d{1,2})-(\d{1,2})$/.exec(text.trim());
+  if (!match) return null;
+  const [y, m, d] = [Number(match[1]), Number(match[2]), Number(match[3])];
+  const day = `${y}-${pad(m)}-${pad(d)}`;
+  return localDay(new Date(y, m - 1, d, 12)) === day ? day : null;
+}
+
+/** d, or the bound it falls outside of. */
+export function clampDay(d: Day, min?: Day, max?: Day): Day {
+  return min && d < min ? min : max && d > max ? max : d;
+}
+
+/** The six Sunday-first weeks (42 days) a calendar shows for d's month. */
+export function monthGrid(d: Day): Day[] {
+  const [y, m] = d.split("-").map(Number);
+  const first = new Date(y, m - 1, 1, 12);
+  const start = addDays(localDay(first), -first.getDay());
+  return Array.from({ length: 42 }, (_, i) => addDays(start, i));
+}

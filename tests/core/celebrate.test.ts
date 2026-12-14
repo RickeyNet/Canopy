@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { celebrationFor, SHOWS } from "../../src/core/celebrate";
 import { defaultData, migrate, reducer, type Action } from "../../src/core/data";
+import { chapterLessons, requiredLessons } from "../../src/core/courses";
 import { loadPack } from "../../src/core/packs";
 import type { AppData, LogEntry } from "../../src/core/types";
 
@@ -64,6 +65,38 @@ describe("celebrationFor", () => {
     expect(fire(one, task("a", "todo"))).toBeNull();
     expect(fire(d, task("new", "done"))).toBeNull();
     expect(fire(d, { t: "upsertProject", p: { id: "p", name: "P", archived: true } })).toBeNull();
+  });
+
+  it("celebrates a to-do being checked off, not a new, edited or unchecked one", () => {
+    const todo = (id: string, done?: string, title = id): Action => ({ t: "upsertTodo", todo: { id, title, ...(done ? { done } : {}) } });
+    const d = run(base, todo("a"));
+    expect(fire(d, todo("a", "2026-12-12"))).toBe("task");
+    const checked = run(d, todo("a", "2026-12-12"));
+    expect(fire(checked, todo("a", "2026-12-12", "renamed"))).toBeNull();
+    expect(fire(checked, todo("a"))).toBeNull();
+    expect(fire(d, todo("new", "2026-12-12"))).toBeNull();
+    expect(fire(d, todo("a", undefined, "renamed"))).toBeNull();
+  });
+
+  it("celebrates a ticked lesson, and a chapter when it was the chapter's last; not unticks", () => {
+    const first = loadPack("mimo-learn-python").subtopics[0];
+    const required = requiredLessons(first);
+    expect(required.length).toBeGreaterThan(1);
+    const tick = (lessonId: string, done = true): Action => ({ t: "tickLesson", trackId: course.id, lessonId, done, on: DAY, live: true });
+    expect(fire(base, tick(required[0].id))).toBe("step");
+    const allButLast = run(base, ...required.slice(0, -1).map((l) => tick(l.id)));
+    expect(fire(allButLast, tick(required[required.length - 1].id))).toBe("chapter");
+    expect(fire(allButLast, tick(required[0].id))).toBeNull();
+    expect(fire(allButLast, tick(required[0].id, false))).toBeNull();
+    expect(chapterLessons(first).length).toBeGreaterThanOrEqual(required.length);
+  });
+
+  it("celebrates a cert ticked as earned, not unticking it or changing its day", () => {
+    const earn = (earned: boolean, on?: string): Action => ({ t: "setEarned", packId: "scor-350-701", earned, ...(on ? { on } : {}) });
+    expect(fire(base, earn(true))).toBe("passed");
+    const held = run(base, earn(true));
+    expect(fire(held, earn(true, DAY))).toBeNull();
+    expect(fire(held, earn(false))).toBeNull();
   });
 
   it("celebrates a finished focus round and an exercise done, not skips or rounds that ran out before the app started", () => {

@@ -1,6 +1,6 @@
 ---
 name: add-screen
-description: Use when adding or changing a Skilltree screen, dialog, card or component in src/ui.
+description: Use when adding or changing a Canopy screen, dialog, card or component in src/ui.
 ---
 
 # Add or change UI
@@ -33,4 +33,4 @@ description: Use when adding or changing a Skilltree screen, dialog, card or com
 5. UX rules: every input has a visible `<span class="label">`; buttons start with a verb; destructive actions
    confirm in a dialog naming the item; dialogs trap focus, close on Esc and restore focus (copy `LogModal.tsx`);
    keyboard shortcuts ignore typing in inputs (see `App.tsx`).
-6. `npx tsc --noEmit`, then see it running: `.claude/skills/run-skilltree/SKILL.md`. Then `npm run index`.
+6. `npx tsc --noEmit`, then see it running: `.claude/skills/run-canopy/SKILL.md`. Then `npm run index`.

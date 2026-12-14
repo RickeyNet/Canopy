@@ -108,7 +108,7 @@ export function Procedures() {
       )}
       {deleting && (
         <ConfirmDialog alert title={`Delete ${deleting.name}?`} onCancel={() => setDeleting(null)}>
-          <p>The procedure and its progress are removed from Skilltree. The file you imported is not touched.</p>
+          <p>The procedure and its progress are removed from Canopy. The file you imported is not touched.</p>
           <div className="actions">
             <button className="btn" onClick={() => setDeleting(null)}>Keep procedure</button>
             <button className="btn danger" onClick={() => {

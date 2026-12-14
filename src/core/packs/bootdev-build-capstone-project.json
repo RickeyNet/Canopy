@@ -6,11 +6,28 @@
   "skills": [
     "projects"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 23
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 23
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 24
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 19
+    },
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 16
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/build-capstone-project",
   "retrieved": "2026-12-12",
   "domains": [

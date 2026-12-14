@@ -1,0 +1,47 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-web-scraper-typescript",
+  "name": "boot.dev: Build a Web Scraper in TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/build-web-scraper-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Web Scraper in TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Setup"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Crawling"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Concurrency"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Reporting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Web Scraper in TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-web-scraper-typescript"
+    }
+  ]
+}

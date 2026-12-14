@@ -38,7 +38,7 @@
         { "url": "https://api.anthropic.com/*" },
         { "url": "https://api.openai.com/*" },
         { "url": "https://api.x.ai/*" },
-        { "url": "https://api.github.com/repos/RickeyNet/skilltree/releases" }
+        { "url": "https://api.github.com/repos/RickeyNet/Canopy/releases" }
       ]
     }
   ]

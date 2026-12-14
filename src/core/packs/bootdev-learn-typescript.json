@@ -6,6 +6,13 @@
   "skills": [
     "typescript"
   ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 13
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-typescript",
   "retrieved": "2026-12-12",
   "domains": [

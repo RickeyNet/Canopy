@@ -5,14 +5,15 @@ import { loadPack } from "../../core/packs";
 import type { ReportMatch } from "../../core/scoreReport";
 import { daysBetween, localDay } from "../../core/dates";
 import { suggestConfidence, trackSources } from "../../core/sources";
-import { ENTRY_TYPES, isCoursePack, type Confidence, type EntryType, type LogEntry } from "../../core/types";
+import { ENTRY_TYPES, isCoursePack, type Confidence, type EntryType, type LogEntry, type ReadinessCheck } from "../../core/types";
 import { xpByEntry } from "../../core/xp";
 import { currentConfidence } from "../../core/confidence";
 import { reducer } from "../../core/data";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
 import { ScoreReportImport } from "./ScoreReportImport";
-import { TopicOptions, topicName } from "./TopicOptions";
+import { Select } from "./Select";
+import { topicName, topicOptions } from "./TopicOptions";
 
 const TYPE_LABEL: Record<EntryType, string> = {
   read: "Reading", video: "Video", lab: "Lab", "practice-exam": "Practice exam", flashcards: "Flashcards", quiz: "Quiz", other: "Other",
@@ -57,8 +58,8 @@ export function LogModal() {
   const [whenErr, setWhenErr] = useState<string | null>(null);
   const closeTimer = useRef<number | undefined>(undefined);
   const isLate = !!when && !Number.isNaN(new Date(when).getTime()) && daysBetween(localDay(new Date(when)), today) > 1;
-  const [saved, setSaved] = useState<{ xp: number; suggestions: { domainId: string; pct: number; level: number }[] } | null>(null);
-  const firstRef = useRef<HTMLSelectElement>(null);
+  const [saved, setSaved] = useState<{ xp: number; suggestions: { domainId: string; pct: number; level: number }[]; check?: ReadinessCheck } | null>(null);
+  const firstRef = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
   const returnFocus = useRef<Element | null>(document.activeElement);
 
@@ -145,12 +146,16 @@ export function LogModal() {
       ...(pre.backfill || late ? { backfill: true } : {}),
     };
     const action = editing ? ({ t: "editEntry", e } as const) : ({ t: "addEntry", e } as const);
-    const xp = xpByEntry(reducer(data, action)).get(e.id) ?? 0;
+    const after = reducer(data, action);
+    const xp = xpByEntry(after).get(e.id) ?? 0;
     run(action);
     const suggestions = Object.entries(ds)
       .map(([domainId, pct]) => ({ domainId, pct, level: suggestConfidence(pct) }));
-    setSaved({ xp, suggestions });
-    if (!suggestions.length) closeTimer.current = window.setTimeout(closeLog, 900);
+    // A practice exam checks the readiness estimate: show what it predicted beside the result.
+    const check = after.tracks.find((t) => t.id === track.id)?.readinessCheck;
+    const checked = isExam && check?.entryId === e.id ? check : undefined;
+    setSaved({ xp, suggestions, ...(checked ? { check: checked } : {}) });
+    if (!suggestions.length && !checked) closeTimer.current = window.setTimeout(closeLog, 900);
   }
 
   useEffect(() => () => window.clearTimeout(closeTimer.current), []);
@@ -175,7 +180,7 @@ export function LogModal() {
   const onKey = (e: React.KeyboardEvent) => {
     if (e.key === "Escape") closeLog();
     if (e.key === "Tab" && dialogRef.current) {
-      const f = dialogRef.current.querySelectorAll<HTMLElement>("button, input, select:not(:disabled), textarea");
+      const f = dialogRef.current.querySelectorAll<HTMLElement>("button:not(:disabled), input, textarea");
       const first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
@@ -189,6 +194,15 @@ export function LogModal() {
         {saved ? (
           <div className="saved">
             <div className="xp-pop">+{saved.xp} XP</div>
+            {saved.check && (
+              <p role="status">
+                Readiness check: the estimate was <span className="num">{saved.check.predicted}%</span>, the practice exam
+                scored <span className="num">{saved.check.actual}%</span>.{" "}
+                {saved.check.offset === 0
+                  ? "Your ratings and quizzes matched it, so the estimate needs no correction."
+                  : `From now on the estimate adjusts your ratings and quiz scores ${saved.check.offset > 0 ? "up" : "down"} ${Math.abs(saved.check.offset)} points.`}
+              </p>
+            )}
             {saved.suggestions.length > 0 && (
               <>
                 <p>Apply suggested confidence from your domain scores? This sets every topic in the domain.</p>
@@ -206,21 +220,14 @@ export function LogModal() {
           </div>
         ) : (
           <form onSubmit={(e) => { e.preventDefault(); submit(); }}>
-            <label className="block">
-              <span className="label">Track</span>
-              {/* An edit keeps the track the session was logged on. */}
-              <select value={track.id} disabled={editing} onChange={(e) => changeTrack(e.target.value)}>
-                {!active.some((a) => a.track.id === track.id) && <option value={track.id}>{pack.name}</option>}
-                {active.map((a) => <option key={a.track.id} value={a.track.id}>{a.pack.name}</option>)}
-              </select>
-            </label>
+            {/* An edit keeps the track the session was logged on. */}
+            <Select label="Track" className="block" value={track.id} disabled={editing} onChange={changeTrack}
+              options={[
+                ...(active.some((a) => a.track.id === track.id) ? [] : [{ value: track.id, label: pack.name }]),
+                ...active.map((a) => ({ value: a.track.id, label: a.pack.name })),
+              ]} />
             <div className="form-row">
-              <label>
-                <span className="label">Type</span>
-                <select ref={firstRef} value={type} onChange={(e) => setType(e.target.value as EntryType)}>
-                  {types.map((t) => <option key={t} value={t}>{TYPE_LABEL[t]}</option>)}
-                </select>
-              </label>
+              <Select label="Type" ref={firstRef} value={type} onChange={setType} options={types.map((t) => ({ value: t, label: TYPE_LABEL[t] }))} />
               <label>
                 <span className="label">Minutes</span>
                 <input inputMode="numeric" value={minutes} onChange={(e) => { setMinutes(e.target.value); setMinErr(null); }} onBlur={validMinutes} aria-invalid={!!minErr} aria-describedby="min-err" />
@@ -236,13 +243,11 @@ export function LogModal() {
 
             {isCoursePack(pack) ? (
               <div>
-                <label className="block">
-                  <span className="label">Chapters</span>
-                  <select value="" onChange={(e) => e.target.value && !subs.includes(e.target.value) && setSubs([...subs, e.target.value])}>
-                    <option value="">Add a chapter</option>
-                    <TopicOptions pack={pack} note={(id) => (subs.includes(id) ? " (added)" : id === nextChapter(pack, track)?.id ? " (next)" : "")} />
-                  </select>
-                </label>
+                <Select label="Chapters" className="block" value="" onChange={(id) => id && !subs.includes(id) && setSubs([...subs, id])}
+                  options={[
+                    { value: "", label: "Add a chapter" },
+                    ...topicOptions(pack, (id) => (subs.includes(id) ? " (added)" : id === nextChapter(pack, track)?.id ? " (next)" : "")),
+                  ]} />
                 <div className="chips">
                   {subs.map((id) => (
                     <span key={id} className="chip">{topicName(pack, id)}<button type="button" aria-label={`Remove ${topicName(pack, id)}`} onClick={() => setSubs(subs.filter((x) => x !== id))}>×</button></span>
@@ -277,13 +282,8 @@ export function LogModal() {
               </>
             )}
 
-            <label className="block">
-              <span className="label">Source</span>
-              <select value={sourceId} onChange={(e) => setSourceId(e.target.value)}>
-                <option value="">None</option>
-                {sources.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
-              </select>
-            </label>
+            <Select label="Source" className="block" value={sourceId} onChange={setSourceId}
+              options={[{ value: "", label: "None" }, ...sources.map((s) => ({ value: s.id, label: s.name }))]} />
 
             {isExam && !isCoursePack(pack) && (
               <fieldset className="exam">

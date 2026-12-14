@@ -63,7 +63,7 @@ const passDays = (e: EarnedCert): Day[] => [...(e.on ? [e.on] : []), ...(e.renew
 /**
  * The expiry of one earned cert. A cycle is `validityYears` from the earned day or the latest renewal. Within a
  * cycle (from its start to its expiry) these renew it: a Mark renewed, a later pass of a pack in `renewedBy` (or of
- * a higher-level cert of the vendor with `renewedByHigher`), or CE credits reaching `ceCredits` (logged credits
+ * a higher-level cert of the vendor with `renewedByHigher`; a specialty is not a higher level), or CE credits reaching `ceCredits` (logged credits
  * plus `ceFrom` passes). A renewal by another cert counts its earned day and its own Mark renewed days.
  * Once a cert has lapsed only a Mark renewed (a retaken exam) brings it back.
  */
@@ -83,7 +83,7 @@ export function certExpiry(cert: EarnedCert, earned: EarnedCert[], catalog: Pack
     if (other.packId === packId) continue;
     const op = catalog.find((p) => p.id === other.packId);
     const full = !!r.renewedBy?.includes(other.packId) ||
-      (!!r.renewedByHigher && !!op && isCertPack(op) && op.vendor === pack.vendor && levelOf(op) > levelOf(pack));
+      (!!r.renewedByHigher && !!op && isCertPack(op) && op.vendor === pack.vendor && op.level !== "specialty" && levelOf(op) > levelOf(pack));
     const credits = r.ceFrom?.[other.packId] ?? 0;
     if (!full && !credits) continue;
     for (const on of passDays(other)) events.push({ on, full, credits, via: other.packId });

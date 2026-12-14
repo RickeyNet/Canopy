@@ -1,4 +1,4 @@
-# Skilltree
+# Canopy
 
 Read `agent-index/README.md` first: it maps tasks to files and recipes. Grep
 `agent-index/generated/` to find code before opening files. Rules and gotchas:

@@ -1,0 +1,144 @@
+{
+  "kind": "course",
+  "id": "mimo-how-ai-works",
+  "name": "Mimo: AI Fundamentals",
+  "platform": "Mimo",
+  "skills": [
+    "ai"
+  ],
+  "officialUrl": "https://mimo.org/courses/how-ai-works",
+  "retrieved": "2026-12-13",
+  "note": "3 more sections are still to come.",
+  "domains": [
+    {
+      "id": "1",
+      "name": "AI Fundamentals",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "How do LLMs Write?",
+      "details": [
+        "Learn how LLMs write, from tokens to neurons"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "How Language Models Work",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Predict What Comes Next",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Tokens",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Context",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Embeddings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Attention",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "Artificial Neurons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.8",
+          "title": "Connect the Neurons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.9",
+          "title": "Look Inside the Model",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.10",
+          "title": "Follow One Prediction",
+          "kind": "learn",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Training AI Models",
+      "details": [
+        "Use loss & gradient descent to train AI models"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "How AI Learns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Learn from Examples",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Measure the Mistake",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "From Mistake to Signal",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Gradient Descent",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Test on New Digits",
+          "kind": "learn",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo AI Fundamentals",
+      "kind": "course",
+      "url": "https://mimo.org/web/273/section/0"
+    }
+  ]
+}

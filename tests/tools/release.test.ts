@@ -83,7 +83,7 @@ describe("preparing a release", () => {
       ['version = "99.0.0"'],
       ['version = "99.0.0"'],
     ]);
-    expect(read("src-tauri/Cargo.lock")).toContain('name = "skilltree"\nversion = "99.0.0"');
+    expect(read("src-tauri/Cargo.lock")).toContain('name = "canopy"\nversion = "99.0.0"');
     expect(read("CHANGELOG.md")).toContain("## 99.0.0 - 2026-02-03");
   });
 

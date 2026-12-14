@@ -1,0 +1,54 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-web-scraper-python",
+  "name": "boot.dev: Build a Web Scraper in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 11
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/build-web-scraper-python",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Web Scraper in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Setup"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Crawling"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Concurrency"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Reporting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Web Scraper in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-web-scraper-python"
+    }
+  ]
+}

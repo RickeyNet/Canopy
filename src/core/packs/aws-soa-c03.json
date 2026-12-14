@@ -1,0 +1,211 @@
+{
+  "id": "aws-soa-c03",
+  "name": "AWS Certified CloudOps Engineer – Associate",
+  "vendor": "AWS",
+  "level": "associate",
+  "examCode": "SOA-C03",
+  "blueprintVersion": "1.2",
+  "scoreScale": 1000,
+  "passingScore": 720,
+  "officialUrl": "https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aws-dop-c02"
+    ],
+    "note": "Pass the latest version of this exam or the DevOps Engineer - Professional exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo CloudOps Engineer Associate practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill CloudOps Engineer Associate",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder CloudOps Engineer Associate",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Monitoring, Logging, Analysis, Remediation, and Performance Optimization",
+      "weight": 22
+    },
+    {
+      "id": "2",
+      "name": "Reliability and Business Continuity",
+      "weight": 22
+    },
+    {
+      "id": "3",
+      "name": "Deployment, Provisioning, and Automation",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Security and Compliance",
+      "weight": 16
+    },
+    {
+      "id": "5",
+      "name": "Networking and Content Delivery",
+      "weight": 18
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Implement metrics, alarms, and filters by using AWS monitoring and logging services.",
+      "details": [
+        "Skills in: Use AWS services (for example, Amazon CloudWatch, AWS CloudTrail, Amazon Managed Service for Prometheus) to configure monitoring and logging for workloads (for example, serverless, compute, AI).",
+        "Skills in: Configure and manage the CloudWatch agent to collect metrics and logs from EC2 instances, Amazon ECS clusters, or Amazon EKS clusters.",
+        "Skills in: Configure, identify, and troubleshoot CloudWatch alarms that can invoke AWS services directly or through Amazon EventBridge (for example, by creating composite alarms and identifying their invokable actions).",
+        "Skills in: Create, implement, and manage customizable and shareable CloudWatch dashboards that display metrics and alarms for AWS resources across multiple accounts and AWS Regions.",
+        "Skills in: Configure AWS services to send notifications to Amazon SNS and to invoke alarms that send notifications to Amazon SNS."
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Identify and remediate issues by using monitoring and availability metrics.",
+      "details": [
+        "Skills in: Analyze performance metrics and automate remediation strategies by using AWS services and functionality (for example, CloudWatch, Lambda, AWS Systems Manager, CloudTrail, Kiro, AWS DevOps Agent).",
+        "Skills in: Use EventBridge to route, enrich, and deliver events, and troubleshoot any issues with event bus rules.",
+        "Skills in: Create or run custom and predefined Systems Manager Automation runbooks (for example, by using AWS SDKs or custom scripts) to automate tasks and streamline processes on AWS."
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Implement performance optimization strategies for compute, storage, and database resources.",
+      "details": [
+        "Skills in: Optimize compute resources and remediate performance problems by using performance metrics, resource tags, and AWS tools.",
+        "Skills in: Analyze Amazon EBS performance metrics, troubleshoot issues, and optimize volume types to improve performance and reduce cost.",
+        "Skills in: Implement and optimize S3 performance strategies (for example, AWS DataSync, S3 Transfer Acceleration, multipart uploads, S3 Lifecycle policies) to enhance data transfer, storage efficiency, and access patterns.",
+        "Skills in: Evaluate and select shared storage solutions (for example, Amazon EFS, Amazon FSx, Amazon S3 Files), and optimize the solutions (for example, EFS lifecycle policies) for specific use cases and requirements.",
+        "Skills in: Monitor Amazon RDS metrics (for example, Amazon RDS Performance Insights, CloudWatch alarms) and modify configurations to increase performance efficiency (for example, Performance Insights proactive recommendations, RDS Proxy).",
+        "Skills in: Implement, monitor, and optimize EC2 instances and their associated storage and networking capabilities (for example, EC2 placement groups)."
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Implement scalability and elasticity.",
+      "details": [
+        "Skills in: Configure and manage scaling mechanisms in compute environments.",
+        "Skills in: Implement caching by using AWS services to enhance dynamic scalability (for example, Amazon CloudFront, Amazon ElastiCache).",
+        "Skills in: Configure and manage scaling in AWS managed databases (for example, Amazon RDS, DynamoDB)."
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Implement highly available and resilient environments.",
+      "details": [
+        "Skills in: Configure and troubleshoot Elastic Load Balancing (ELB) and Amazon Route 53 health checks.",
+        "Skills in: Configure fault-tolerant systems (for example, Multi-AZ deployments)."
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Implement backup and restore strategies.",
+      "details": [
+        "Skills in: Automate snapshots and backups for AWS resources (for example, EC2 instances, RDS DB instances, EBS volumes, S3 buckets, DynamoDB tables) by using AWS services (for example, AWS Backup).",
+        "Skills in: Use various methods to restore databases (for example, point-in-time restore) to meet recovery time objective (RTO), recovery point objective (RPO), and cost requirements.",
+        "Skills in: Implement versioning for storage services (for example, Amazon S3, Amazon FSx).",
+        "Skills in: Follow disaster recovery procedures and best practices (for example, backup and restore, pilot light, warm standby, active/active)."
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Provision and maintain cloud resources.",
+      "details": [
+        "Skills in: Create and manage AMIs and container images (for example, EC2 Image Builder).",
+        "Skills in: Create and manage AWS resources by using CloudFormation and the AWS CDK.",
+        "Skills in: Identify and remediate deployment issues (for example, subnet sizing issues, CloudFormation errors, permissions issues).",
+        "Skills in: Provision and share resources across multiple Regions and accounts (for example, AWS Resource Access Manager [AWS RAM], CloudFormation StackSets).",
+        "Skills in: Implement deployment strategies and services.",
+        "Skills in: Use and manage third-party tools to automate resource deployment (for example, Terraform, Git)."
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Automate the management of existing resources.",
+      "details": [
+        "Skills in: Use AWS services to automate operational processes (for example, Systems Manager).",
+        "Skills in: Implement event-driven automation by using AWS services and features (for example, Lambda, S3 Event Notifications, EventBridge, AWS DevOps Agent)."
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Implement and manage security and compliance tools and policies.",
+      "details": [
+        "Skills in: Implement IAM features (for example, password policies, multi-factor authentication [MFA], roles, federated identity, resource policies, policy conditions).",
+        "Skills in: Troubleshoot and audit access issues by using AWS tools (for example, CloudTrail, IAM Access Analyzer, IAM policy simulator).",
+        "Skills in: Implement multi-account strategies securely (for example, AWS Organizations, service control policies, IAM Identity Center).",
+        "Skills in: Implement remediation based on the results of AWS Trusted Advisor security checks.",
+        "Skills in: Enforce compliance requirements and continuous monitoring (for example, Region and service selections, AWS Config conformance packs)."
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Implement strategies to protect data and infrastructure.",
+      "details": [
+        "Skills in: Implement and enforce a data classification scheme.",
+        "Skills in: Implement, configure, and troubleshoot encryption at rest (for example, AWS KMS).",
+        "Skills in: Implement, configure, and troubleshoot encryption in transit (for example, AWS Certificate Manager [ACM]).",
+        "Skills in: Securely store secrets by using AWS services.",
+        "Skills in: Configure reports and remediate findings from AWS services (for example, AWS Security Hub, Amazon GuardDuty, AWS Config, Amazon Inspector, AWS Security Agent)."
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Implement and optimize networking features and connectivity.",
+      "details": [
+        "Skills in: Configure a VPC (for example, subnets, route tables, network ACLs, security groups, NAT gateways, internet gateway, egress-only internet gateway).",
+        "Skills in: Configure private networking connectivity (for example, VPC endpoints, AWS PrivateLink, VPC peering).",
+        "Skills in: Audit AWS network protection services (for example, Route 53 Resolver DNS Firewall, AWS WAF, AWS Shield, AWS Network Firewall) in a single account.",
+        "Skills in: Optimize the cost of network architectures."
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Configure domains, DNS services, and content delivery.",
+      "details": [
+        "Skills in: Configure DNS (for example, Route 53 Resolver).",
+        "Skills in: Implement Route 53 routing policies, configurations, and query logging.",
+        "Skills in: Configure content and service distribution (for example, CloudFront, AWS Global Accelerator)."
+      ]
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Troubleshoot network connectivity issues.",
+      "details": [
+        "Skills in: Troubleshoot VPC configurations (for example, subnets, route tables, network ACLs, security groups, transit gateways, NAT gateways).",
+        "Skills in: Collect and interpret networking logs to troubleshoot issues (for example, VPC flow logs, ELB access logs, AWS WAF web ACL logs, CloudFront logs, container logs).",
+        "Skills in: Identify and remediate CloudFront caching issues.",
+        "Skills in: Identify and troubleshoot hybrid connectivity issues and private connectivity issues.",
+        "Skills in: Configure and analyze CloudWatch network monitoring services."
+      ]
+    }
+  ]
+}

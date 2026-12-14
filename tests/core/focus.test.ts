@@ -285,7 +285,7 @@ describe("running the timer on saved data", () => {
   it("plans the break notification at endsAt and 'Back to it' when the break ends", () => {
     expect(plannedNotices(running(), at(1), settings)).toEqual([
       { id: "break-s1", at: at(25), title: "Break: 15 pushups", body: "Round 1 done. Short break, 5 min." },
-      { id: `back-${at(30)}`, at: at(30), title: "Back to it: round 2", body: "Break's over. Start the next round in Skilltree when you're ready." },
+      { id: `back-${at(30)}`, at: at(30), title: "Back to it: round 2", body: "Break's over. Start the next round in Canopy when you're ready." },
     ]);
     const inBreak = step(running(), 25);
     expect(plannedNotices(inBreak, at(26), settings).map((n) => n.title)).toEqual(["Back to it: round 2"]);

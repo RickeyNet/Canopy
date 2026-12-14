@@ -1,0 +1,79 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-http-clients-python",
+  "name": "boot.dev: Learn HTTP Clients in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 10
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-http-clients-python",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn HTTP Clients in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Why HTTP?"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "DNS"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "URIs"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Async"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Headers"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "JSON"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Methods"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Paths"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "HTTPS"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn HTTP Clients in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-http-clients-python"
+    }
+  ]
+}

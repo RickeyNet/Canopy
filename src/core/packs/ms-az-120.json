@@ -1,0 +1,203 @@
+{
+  "id": "ms-az-120",
+  "name": "Microsoft Certified: Azure for SAP Workloads Specialty",
+  "vendor": "Microsoft",
+  "level": "specialty",
+  "examCode": "AZ-120",
+  "blueprintVersion": "2027-01-12",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-120",
+  "retrieved": "2026-12-13",
+  "note": "Skills measured as of January 12, 2027. Microsoft gives each domain a percentage range (25–30%, 25–30%, 20–25%, 20–25%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn AZ-120 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-for-sap-workloads-specialty/"
+    },
+    {
+      "name": "MeasureUp AZ-120 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Migrate SAP workloads to Azure",
+      "weight": 28
+    },
+    {
+      "id": "2",
+      "name": "Design and implement an infrastructure to support SAP workloads on Azure",
+      "weight": 28
+    },
+    {
+      "id": "3",
+      "name": "Design and implement high availability and disaster recovery (HADR)",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Maintain SAP workloads on Azure",
+      "weight": 22
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Identify requirements for target infrastructure",
+      "details": [
+        "Estimate target sizing for SAP workloads",
+        "Identify supported scenarios for SAP deployments on Azure",
+        "Identify compute, storage, and network requirements for SAP workloads",
+        "Assess constraints imposed by subscription models and quota limits",
+        "Identify software licensing requirements for target workloads",
+        "Identify cost implications for target workloads",
+        "Specify an Azure support plan for the target infrastructure",
+        "Choose between lift and shift, lift-shift-migrate, and lift-shift-migrate to HANA",
+        "Choose an appropriate SAP workload migration strategy and tools"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Design and implement an Azure environment to support SAP workloads",
+      "details": [
+        "Design and implement authorization and access control for SAP workloads",
+        "Design and implement governance and compliance by using Azure Policy",
+        "Design and implement authentication for SAP workloads",
+        "Design and implement authentication for SAP software as a service (SaaS) applications",
+        "Design and implement a management hierarchy, including management groups, subscriptions, and resource groups",
+        "Design Azure landing zones for SAP"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Design and implement integration with RISE with SAP",
+      "details": [
+        "Design networking for RISE with SAP",
+        "Implement networking for RISE with SAP",
+        "Design and implement Azure compute, network, and storage services with RISE with SAP",
+        "Design and implement integration of data management services such as data archiving",
+        "Design and implement integration of identity and security services with RISE with SAP"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Design and implement a compute solution for SAP workloads",
+      "details": [
+        "Choose an SAP-certified Azure virtual machine for a given SAP workload",
+        "Configure the Azure VM extension for SAP solutions",
+        "Deploy an operating system by using a Microsoft Marketplace image",
+        "Create a custom image and deploy it to an Azure virtual machine",
+        "Automate a deployment of Azure virtual machines by using IaC, including Bicep and Azure Resource Manager (ARM) templates",
+        "Automate a deployment by using the SAP Deployment Automation Framework",
+        "Automate a deployment by using Azure Center for SAP solutions"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Design and implement networking for SAP on Azure virtual machines",
+      "details": [
+        "Design and implement virtual networks and subnets",
+        "Implement Accelerated Networking for Azure virtual machines",
+        "Design and configure proximity placement groups",
+        "Design networking to meet SAP workload latency requirements",
+        "Design and implement network flow control",
+        "Design and implement network security",
+        "Design and implement service endpoints and private endpoints for Azure Storage",
+        "Design name resolution for integration with Azure DNS",
+        "Design and configure ExpressRoute for hybrid connectivity"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Design and implement a storage solution for SAP on Azure virtual machines",
+      "details": [
+        "Choose a storage type",
+        "Specify when to use disk striping and simple volumes",
+        "Design for storage security considerations",
+        "Design and implement data protection",
+        "Design and implement caching for disks",
+        "Configure Write Accelerator",
+        "Configure encryption for storage, disks, and data",
+        "Design and implement volumes by using Azure NetApp Files",
+        "Design and implement volumes by using Azure Files"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Design and implement a high availability solution for SAP on Azure virtual machines",
+      "details": [
+        "Design for service-level agreement (SLA) considerations",
+        "Design and deploy SAP workloads into availability sets and availability zones",
+        "Design and implement load balancing for high availability",
+        "Configure clustering for HANA and SAP Central Services (SCS)",
+        "Configure clustering for SQL",
+        "Configure Pacemaker and STONITH",
+        "Configure an Azure fence agent or STONITH Block Device (SBD)",
+        "Design and configure storage-level replication for SAP workloads",
+        "Configure restart of SAP systems, instances, and HANA databases"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Design and implement a disaster recovery solution for SAP on Azure virtual machines",
+      "details": [
+        "Design and implement an Azure Site Recovery strategy for an SAP infrastructure",
+        "Design a disaster recovery solution with regional considerations",
+        "Specify network configurations for disaster recovery",
+        "Design a backup strategy to meet SLA requirements",
+        "Implement policies for backups and snapshots",
+        "Configure and validate snapshots and backups for SAP workloads",
+        "Perform backup and restore",
+        "Test disaster recovery"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Optimize performance and costs",
+      "details": [
+        "Optimize performance and costs for an SAP workload by using Azure Advisor recommendations",
+        "Analyze and optimize network performance",
+        "Optimize costs by using Azure Savings Plans or Reserved Instances for SAP virtual machines",
+        "Optimize performance and costs by resizing Azure virtual machines",
+        "Optimize storage costs",
+        "Optimize data performance by using archiving",
+        "Optimize performance and costs of SAP application servers and databases"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Monitor and maintain SAP on Azure",
+      "details": [
+        "Monitor Azure virtual machines by using Azure Monitor",
+        "Monitor high availability by using Azure Monitor",
+        "Monitor storage by using Azure Monitor",
+        "Monitor networking by using Azure Monitor and Azure Network Watcher",
+        "Configure Azure Monitor for SAP solutions",
+        "Manage backups by using Azure Backup",
+        "Start and stop SAP systems by using Azure Center for SAP solutions",
+        "Manage virtual instances by using Azure Center for SAP solutions",
+        "Implement the SAP Landscape Management (LaMa) connector for Azure"
+      ]
+    }
+  ]
+}

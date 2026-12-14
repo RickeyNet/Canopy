@@ -6,11 +6,18 @@
   "skills": [
     "go"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 12
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 12
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 8
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-golang",
   "retrieved": "2026-12-12",
   "domains": [

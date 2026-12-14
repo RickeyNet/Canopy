@@ -9,6 +9,13 @@ use std::sync::mpsc;
 use std::time::{Duration, Instant};
 
 const TIMEOUT: Duration = Duration::from_secs(120);
+/// The longest wait a caller may ask for (a 20-question practice test takes a while to write).
+const MAX_TIMEOUT: Duration = Duration::from_secs(600);
+
+/// The caller's timeout in seconds, kept between the default and MAX_TIMEOUT; none or less means the default.
+fn timeout_of(secs: Option<u64>) -> Duration {
+    secs.map(Duration::from_secs).map_or(TIMEOUT, |t| t.clamp(TIMEOUT, MAX_TIMEOUT))
+}
 
 #[derive(Debug, PartialEq, serde::Serialize)]
 pub struct Failure {
@@ -208,9 +215,9 @@ fn run(mut command: Command, input: String, timeout: Duration) -> Result<(String
     Ok((collect(out), collect(err)))
 }
 
-fn complete(cli: Option<Cli>, system: &str, prompt: String, model: Option<&str>, image: Option<&Image>) -> Result<String, Failure> {
+fn complete(cli: Option<Cli>, system: &str, prompt: String, model: Option<&str>, image: Option<&Image>, timeout: Duration) -> Result<String, Failure> {
     let cli = cli.ok_or_else(|| fail("not-installed", ""))?;
-    let dir = std::env::temp_dir().join("skilltree-claude");
+    let dir = std::env::temp_dir().join("canopy-claude");
     std::fs::create_dir_all(&dir).map_err(|e| fail("failed", &e.to_string()))?;
     let mut command = Command::new(cli.program);
     command.args(cli.lead).args(args(system, model, image.is_some())).current_dir(dir);
@@ -227,15 +234,21 @@ fn complete(cli: Option<Cli>, system: &str, prompt: String, model: Option<&str>,
         use std::os::windows::process::CommandExt;
         command.creation_flags(0x0800_0000); // CREATE_NO_WINDOW: no console flash
     }
-    let (stdout, stderr) = run(command, input(prompt, image), TIMEOUT)?;
+    let (stdout, stderr) = run(command, input(prompt, image), timeout)?;
     parse_reply(&stdout, &stderr)
 }
 
 #[tauri::command]
-pub async fn claude_code_complete(system: String, prompt: String, model: Option<String>, image: Option<Image>) -> Result<String, Failure> {
+pub async fn claude_code_complete(
+    system: String,
+    prompt: String,
+    model: Option<String>,
+    image: Option<Image>,
+    timeout_secs: Option<u64>,
+) -> Result<String, Failure> {
     tauri::async_runtime::spawn_blocking(move || {
         let cli = find_in(search_dirs(std::env::var_os("PATH"), std::env::home_dir()).into_iter());
-        complete(cli, &system, prompt, model.as_deref(), image.as_ref())
+        complete(cli, &system, prompt, model.as_deref(), image.as_ref(), timeout_of(timeout_secs))
     })
     .await
     .map_err(|e| fail("failed", &e.to_string()))?
@@ -246,7 +259,7 @@ mod tests {
     use super::*;
 
     fn scratch(name: &str) -> PathBuf {
-        let d = std::env::temp_dir().join(format!("skilltree-test-{}-{name}", std::process::id()));
+        let d = std::env::temp_dir().join(format!("canopy-test-{}-{name}", std::process::id()));
         let _ = std::fs::remove_dir_all(&d);
         std::fs::create_dir_all(&d).unwrap();
         d
@@ -256,9 +269,9 @@ mod tests {
     fn a_wrong_path_is_not_installed() {
         let dir = scratch("none");
         assert_eq!(find_in([dir.clone()].into_iter()), None);
-        assert_eq!(complete(None, "s", "p".into(), None, None).unwrap_err().kind, "not-installed");
+        assert_eq!(complete(None, "s", "p".into(), None, None, TIMEOUT).unwrap_err().kind, "not-installed");
         let gone = Cli { program: dir.join("claude.exe"), lead: vec![] };
-        assert_eq!(complete(Some(gone), "s", "p".into(), None, None).unwrap_err().kind, "not-installed");
+        assert_eq!(complete(Some(gone), "s", "p".into(), None, None, TIMEOUT).unwrap_err().kind, "not-installed");
         std::fs::remove_dir_all(dir).unwrap();
     }
 
@@ -352,5 +365,9 @@ mod tests {
         let mut slow = Command::new("ping");
         slow.args(["-n", "20", "127.0.0.1"]);
         assert_eq!(run(slow, String::new(), Duration::from_millis(300)).unwrap_err().kind, "timeout");
+        assert_eq!(timeout_of(None), TIMEOUT);
+        assert_eq!(timeout_of(Some(5)), TIMEOUT);
+        assert_eq!(timeout_of(Some(240)), Duration::from_secs(240));
+        assert_eq!(timeout_of(Some(99_999)), MAX_TIMEOUT);
     }
 }

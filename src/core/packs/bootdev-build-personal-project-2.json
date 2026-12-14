@@ -1,0 +1,32 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-personal-project-2",
+  "name": "boot.dev: Second Personal Project",
+  "platform": "boot.dev",
+  "skills": [
+    "projects"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/build-personal-project-2",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Second Personal Project",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Placeholder"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Second Personal Project",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-personal-project-2"
+    }
+  ]
+}

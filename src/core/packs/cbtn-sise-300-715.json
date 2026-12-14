@@ -1,0 +1,497 @@
+{
+  "kind": "course",
+  "id": "cbtn-sise-300-715",
+  "name": "CBT Nuggets: Cisco CCNP Implementing and Configuring Identity Services Engine (300-715 SISE) v1.2",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "security"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/cisco/sise",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Cisco CCNP Implementing and Configuring Identity Services Engine (300-715 SISE) v1.2",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Explain Network Access Control (NAC)"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Explore the Architecture of Cisco ISE"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Explore Cisco ISE Deployment Options"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Build a Cisco ISE Environment: Preparation"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Build a Cisco ISE Environment: Deploying Services"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Build a Cisco ISE Environment: DHCP and Endpoints"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Build a Cisco ISE Environment: Network Config"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Build a Cisco ISE Environment: Deploying ISE"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Explore Identities in Cisco ISE"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Integrate AD and Cisco ISE with LDAP"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Utilize the Native AD Integration in Cisco ISE"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Describe Policy Structure in Cisco ISE"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Explore the Policy Workflow in Cisco ISE"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Describe AAA Protocols"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Configure Network Devices in ISE"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Describe Port-Based Network Access Control (PNAC)"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Choose an EAP Method"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Prepare for an 802.1X Deployment"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Configure ISE for Wired 802.1X"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Configure IOS Switches for Wired 802.1X"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Implement Wireless 802.1X on Cisco WLCs"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Configure the Native Windows 802.1X Supplicant"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Enhance the Windows Native 802.1X Supplicant"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Configure Mobile 802.1X Supplicants"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Configure Additional Desktop 802.1X Supplicants"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Configure 802.1X on Cisco IP Phones"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Use Externally-Signed LSCs for Cisco Phone 802.1X"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Manage Endpoint Identities"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Create Internal Endpoint Identities"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Create Endpoint Identities in AD/LDAP"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Implement Wired and Wireless MAB"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Get Started with IBNS 2.0 for Wired 802.1X"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Examine C3PL Configuration Options"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Customize IBNS 2.0/C3PL Policies"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Prepare to Deploy Local WebAuth (LWA)"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Configure Wired Local WebAuth (LWA)"
+    },
+    {
+      "id": "37",
+      "domainId": "1",
+      "text": "Configure Wireless Local WebAuth (LWA)"
+    },
+    {
+      "id": "38",
+      "domainId": "1",
+      "text": "Describe Central WebAuth (CWA)"
+    },
+    {
+      "id": "39",
+      "domainId": "1",
+      "text": "Configure Central WebAuth (CWA) on ISE"
+    },
+    {
+      "id": "40",
+      "domainId": "1",
+      "text": "Configure Central WebAuth (CWA) on NADs"
+    },
+    {
+      "id": "41",
+      "domainId": "1",
+      "text": "Configure 3rd Party Redirection for CWA in ISE"
+    },
+    {
+      "id": "42",
+      "domainId": "1",
+      "text": "Design Guest Access with ISE"
+    },
+    {
+      "id": "43",
+      "domainId": "1",
+      "text": "Get Started with Guest Identities in ISE"
+    },
+    {
+      "id": "44",
+      "domainId": "1",
+      "text": "Customize Guest Types in ISE"
+    },
+    {
+      "id": "45",
+      "domainId": "1",
+      "text": "Configure Sponsor Groups and Other Settings"
+    },
+    {
+      "id": "46",
+      "domainId": "1",
+      "text": "Customize Basic Portal Settings in ISE"
+    },
+    {
+      "id": "47",
+      "domainId": "1",
+      "text": "Customize Portal Registration Settings in ISE"
+    },
+    {
+      "id": "48",
+      "domainId": "1",
+      "text": "Configure Advanced Portal Settings in ISE"
+    },
+    {
+      "id": "49",
+      "domainId": "1",
+      "text": "Configure Guest Portal Appearance"
+    },
+    {
+      "id": "50",
+      "domainId": "1",
+      "text": "Configure Sponsor Portal Appearance"
+    },
+    {
+      "id": "51",
+      "domainId": "1",
+      "text": "Configure Guest Portal Certificates"
+    },
+    {
+      "id": "52",
+      "domainId": "1",
+      "text": "Configure Guest Portal Notifications"
+    },
+    {
+      "id": "53",
+      "domainId": "1",
+      "text": "Configure Federated Authentication for ISE Portals"
+    },
+    {
+      "id": "54",
+      "domainId": "1",
+      "text": "Control VPN Access with ISE"
+    },
+    {
+      "id": "55",
+      "domainId": "1",
+      "text": "Integrate ISE with Duo MFA"
+    },
+    {
+      "id": "56",
+      "domainId": "1",
+      "text": "Design Device Administration AAA with ISE"
+    },
+    {
+      "id": "57",
+      "domainId": "1",
+      "text": "Configure Basic Device Admin Policies in ISE"
+    },
+    {
+      "id": "58",
+      "domainId": "1",
+      "text": "Configure Privilege Authorization in ISE"
+    },
+    {
+      "id": "59",
+      "domainId": "1",
+      "text": "Explore Additional Authorization Types in ISE"
+    },
+    {
+      "id": "60",
+      "domainId": "1",
+      "text": "Build TACACS+ Command Set Rules in ISE"
+    },
+    {
+      "id": "61",
+      "domainId": "1",
+      "text": "Configure Advanced TACACS+ Features"
+    },
+    {
+      "id": "62",
+      "domainId": "1",
+      "text": "Configure IOS Privilege Authorization with ISE"
+    },
+    {
+      "id": "63",
+      "domainId": "1",
+      "text": "Configure IOS Command Authorization with ISE"
+    },
+    {
+      "id": "64",
+      "domainId": "1",
+      "text": "Configure WLC Authentication with ISE"
+    },
+    {
+      "id": "65",
+      "domainId": "1",
+      "text": "Describe Cisco TrustSec (CTS)"
+    },
+    {
+      "id": "66",
+      "domainId": "1",
+      "text": "Explore the Phases of CTS"
+    },
+    {
+      "id": "67",
+      "domainId": "1",
+      "text": "Explore Traditional NAD Onboarding in CTS"
+    },
+    {
+      "id": "68",
+      "domainId": "1",
+      "text": "Explore Additional NAD Configurations in CTS"
+    },
+    {
+      "id": "69",
+      "domainId": "1",
+      "text": "Configure ISE for CTS NAD Onboarding"
+    },
+    {
+      "id": "70",
+      "domainId": "1",
+      "text": "Onboard IOS-XE NADs onto a CTS Domain"
+    },
+    {
+      "id": "71",
+      "domainId": "1",
+      "text": "Onboard Other NAD Types onto a CTS Domain"
+    },
+    {
+      "id": "72",
+      "domainId": "1",
+      "text": "Create TrustSec Security Groups in ISE"
+    },
+    {
+      "id": "73",
+      "domainId": "1",
+      "text": "Create TrustSec SGACL and SGFW Policies"
+    },
+    {
+      "id": "74",
+      "domainId": "1",
+      "text": "Create TrustSec SGT Mappings in ISE/IOS-XE"
+    },
+    {
+      "id": "75",
+      "domainId": "1",
+      "text": "Configure Inline Tagging on TrustSec NADs"
+    },
+    {
+      "id": "76",
+      "domainId": "1",
+      "text": "Configure TrustSec SXP in ISE"
+    },
+    {
+      "id": "77",
+      "domainId": "1",
+      "text": "Configure TrustSec SXP in the IOS-XE CLI"
+    },
+    {
+      "id": "78",
+      "domainId": "1",
+      "text": "Configure Advanced TrustSec SXP Features"
+    },
+    {
+      "id": "79",
+      "domainId": "1",
+      "text": "Tune Advanced TrustSec Settings in ISE"
+    },
+    {
+      "id": "80",
+      "domainId": "1",
+      "text": "Verify TrustSec Deployments in ISE"
+    },
+    {
+      "id": "81",
+      "domainId": "1",
+      "text": "Configuring Profiling & Anomalous Behavior"
+    },
+    {
+      "id": "82",
+      "domainId": "1",
+      "text": "RADIUS Profiling Probe & ACIDex"
+    },
+    {
+      "id": "83",
+      "domainId": "1",
+      "text": "DHCP/SPAN & SNMPTRAP Probes"
+    },
+    {
+      "id": "84",
+      "domainId": "1",
+      "text": "SNMPQUERY, NMAP & DNS Probes"
+    },
+    {
+      "id": "85",
+      "domainId": "1",
+      "text": "NetFlow, HTTP, AD and PxGride Probes"
+    },
+    {
+      "id": "86",
+      "domainId": "1",
+      "text": "Intro To ISE BYOD"
+    },
+    {
+      "id": "87",
+      "domainId": "1",
+      "text": "Configure BYOD For Wired Endpoint Pt.1"
+    },
+    {
+      "id": "88",
+      "domainId": "1",
+      "text": "Configure BYOD For Wired Endpoint Pt.2"
+    },
+    {
+      "id": "89",
+      "domainId": "1",
+      "text": "Configure Single SSID Wireless BYOD"
+    },
+    {
+      "id": "90",
+      "domainId": "1",
+      "text": "Configure Dual SSID Wireless BYOD"
+    },
+    {
+      "id": "91",
+      "domainId": "1",
+      "text": "Intro To Endpoint Compliance & Posturing"
+    },
+    {
+      "id": "92",
+      "domainId": "1",
+      "text": "Configuring Wired Posture Assessment Pt.1"
+    },
+    {
+      "id": "93",
+      "domainId": "1",
+      "text": "Configuring Wired Posture Assessment Pt.2"
+    },
+    {
+      "id": "94",
+      "domainId": "1",
+      "text": "Configuring Wireless & VPN Posture Assessment"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets Cisco CCNP Implementing and Configuring Identity Services Engine (300-715 SISE) v1.2",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/sise"
+    }
+  ]
+}

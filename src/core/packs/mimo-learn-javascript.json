@@ -1,0 +1,739 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-javascript",
+  "name": "Mimo: JavaScript",
+  "platform": "Mimo",
+  "skills": [
+    "javascript"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-javascript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "JavaScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "JavaScript Basics",
+      "details": [
+        "Create variables storing numbers, strings, and booleans"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Creating Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Using Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Using True and False",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Checking Number Equality",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "JavaScript Basics",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Types and Comparisons",
+      "details": [
+        "Store the result of comparisons in variables"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Comparing Numbers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Comparing Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Discovering Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Logical Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Types and Comparisons",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Conditionals",
+      "details": [
+        "Code conditionals to build programs that make decision"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Making Decisions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Using Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Coding Else Statements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Using Else If",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Conditions",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Loops",
+      "details": [
+        "Create loops to repeat lines of code"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Self-assigning Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Assigning with Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "Stopping While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "Loops 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.6",
+          "title": "Controlling While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.7",
+          "title": "For Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.8",
+          "title": "Looping Downward",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.9",
+          "title": "Loops 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Arrays",
+      "details": [
+        "Use arrays to store a group of values in a variable"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Grouping Values with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Changing Values in Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "Pushing and Popping Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.4",
+          "title": "Deciding with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.5",
+          "title": "Arrays",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Functions",
+      "details": [
+        "Code functions to make code reusable and easier to read"
+      ],
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "Reusing Code with Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.2",
+          "title": "Creating Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.3",
+          "title": "Returning Values",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.4",
+          "title": "Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.5",
+          "title": "Using Multiple Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.6",
+          "title": "Intro to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.7",
+          "title": "Functions 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Objects",
+      "details": [
+        "Create objects to store related values into a variable"
+      ],
+      "lessons": [
+        {
+          "id": "7.1",
+          "title": "Creating Objects",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.2",
+          "title": "Using Object Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.3",
+          "title": "What is JSON",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.4",
+          "title": "Objects",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Applied Functions",
+      "details": [
+        "Build functions that change their output based on input"
+      ],
+      "lessons": [
+        {
+          "id": "8.1",
+          "title": "Nested Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.2",
+          "title": "Conditions in Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.3",
+          "title": "Stop Functions with Return",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.4",
+          "title": "Applied Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.5",
+          "title": "Adding Loops to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.6",
+          "title": "Looping Over Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.7",
+          "title": "Applied Functions 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "ES6",
+      "details": [
+        "Learn how to use ES6 arrow functions"
+      ],
+      "lessons": [
+        {
+          "id": "9.1",
+          "title": "ES6 Variables and Scope",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.2",
+          "title": "Arrow Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.3",
+          "title": "Arrow Function Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.4",
+          "title": "ES6 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "9.5",
+          "title": "Template Literals",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.6",
+          "title": "Destructuring",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.7",
+          "title": "ES6 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Array Operations",
+      "details": [
+        "Optimize your workflow with array operations"
+      ],
+      "lessons": [
+        {
+          "id": "10.1",
+          "title": "Array .map()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.2",
+          "title": "Array.filter()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.3",
+          "title": "Array.reduce()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.4",
+          "title": "Array Operations",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Dynamic Webpages",
+      "details": [
+        "Use HTML and JavaScript to create interactive elements"
+      ],
+      "lessons": [
+        {
+          "id": "11.1",
+          "title": "Interacting with Webpages",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.2",
+          "title": "Accessing an Element",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.3",
+          "title": "Accessing Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.4",
+          "title": "Dynamic Webpages 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "11.5",
+          "title": "Getting User Input",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.6",
+          "title": "Setting Attributes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.7",
+          "title": "Toggling CSS Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.8",
+          "title": "Dynamic Webpages 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "The Document Object Model",
+      "details": [
+        "Learn about the DOM tree and position-based access"
+      ],
+      "lessons": [
+        {
+          "id": "12.1",
+          "title": "DOM Tree and Nodes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.2",
+          "title": "The Document Object Model",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.3",
+          "title": "Creating Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.4",
+          "title": "Removing Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "12.5",
+          "title": "The Document Object Model",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "JavaScript Events",
+      "details": [
+        "Use JavaScript events to make webpages react"
+      ],
+      "lessons": [
+        {
+          "id": "13.1",
+          "title": "Using Event Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.2",
+          "title": "Exploring Event Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.3",
+          "title": "Adding Events With Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.4",
+          "title": "Touch Events",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "13.5",
+          "title": "JavaScript Events",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Synchrony and Asynchrony in JS",
+      "details": [
+        "Learn how async JavaScript works"
+      ],
+      "lessons": [
+        {
+          "id": "14.1",
+          "title": "Synchrony & Asynchrony",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.2",
+          "title": "Timeout and Intervals in JS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.3",
+          "title": "Waiting in JS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "14.4",
+          "title": "Synchrony & Asynchrony",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "JavaScript Classes",
+      "details": [
+        "Create templates for objects using classes"
+      ],
+      "lessons": [
+        {
+          "id": "15.1",
+          "title": "Using Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.2",
+          "title": "Classes with Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.3",
+          "title": "Creating Instances",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.4",
+          "title": "JavaScript Classes 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "15.5",
+          "title": "Extending Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.6",
+          "title": "Overriding Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.7",
+          "title": "Coding Subclass Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "15.8",
+          "title": "JavaScript Classes 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Modules, Libraries, and Node",
+      "details": [
+        "Use code from other people and learn the basics of Node"
+      ],
+      "lessons": [
+        {
+          "id": "16.1",
+          "title": "Intro to Modules",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.2",
+          "title": "JavaScript Libraries",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.3",
+          "title": "Intro to Node.js",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "16.4",
+          "title": "Modules, Libraries, and Node",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo JavaScript",
+      "kind": "course",
+      "url": "https://mimo.org/web/197/section/0"
+    }
+  ]
+}

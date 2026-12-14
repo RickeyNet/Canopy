@@ -1,0 +1,52 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-memory-management-c",
+  "name": "boot.dev: Learn Memory Management in C",
+  "platform": "boot.dev",
+  "skills": [
+    "c"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-memory-management-c",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Memory Management in C",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Ownership"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Objects"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Arenas"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Reference Counting"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Mark and Sweep"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Memory Management in C",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-memory-management-c"
+    }
+  ]
+}

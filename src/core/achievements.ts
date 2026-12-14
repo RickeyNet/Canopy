@@ -106,7 +106,7 @@ export function achievements(data: AppData, today: Day): Achievement[] {
   return out;
 }
 
-/** Unlocked now and not in `seen`: what the unlock toast announces. */
+/** Unlocked now and not in `seen`: what the unlock popup announces. */
 export function newlyUnlocked(all: Achievement[], seen: ReadonlySet<string>): Achievement[] {
   return all.filter((a) => a.unlocked && !seen.has(a.id));
 }

@@ -8,12 +8,17 @@ import { isCertPack } from "../../core/types";
 import { topicName } from "../components/TopicOptions";
 import { useGoal } from "../state";
 import { Tip } from "../components/Tip";
+import { QuizPanel } from "../components/QuizPanel";
+import { sessionForEntry } from "../../core/testSession";
+import type { TestSession } from "../../core/types";
 
 const fmtTime = (iso: string) => new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 
 export function History() {
   const { data, track, pack, xpMap, dispatch, openLog } = useGoal();
   const [confirm, setConfirm] = useState<LogEntry | null>(null);
+  // A past practice test reopened for review.
+  const [review, setReview] = useState<TestSession | null>(null);
   const sorted = trackEntries(data, track.id).sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
   const byDay = new Map<string, LogEntry[]>();
   for (const e of sorted) {
@@ -64,6 +69,9 @@ export function History() {
                   {e.note && <div className="muted small">{e.note}</div>}
                 </span>
                 <span className="xp">+{xpMap.get(e.id) ?? 0}</span>
+                {e.type === "quiz" && sessionForEntry(data.testHistory, e.id) && (
+                  <button className="btn small" onClick={() => setReview(sessionForEntry(data.testHistory, e.id)!)}>Review test</button>
+                )}
                 <button className="btn small" onClick={() => openLog({ ...e, editing: true })}>Edit</button>
                 <button className="btn small danger" onClick={() => setConfirm(e)}>Delete</button>
               </li>
@@ -71,6 +79,8 @@ export function History() {
           </ul>
         </section>
       ))}
+
+      {review && <QuizPanel pack={pack} track={track} start={{ kind: "review", session: review }} onClose={() => setReview(null)} />}
 
       {confirm && (
         <div className="overlay">

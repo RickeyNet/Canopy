@@ -5,6 +5,8 @@ import { isCoursePack, type Source, type SourceKind, type SourceSection } from "
 import { ScoreTable, ScoreTrend } from "../components/ScoreTrend";
 import { useGoal } from "../state";
 import { Tip } from "../components/Tip";
+import { DatePicker } from "../components/DatePicker";
+import { Select } from "../components/Select";
 
 const KINDS: { id: SourceKind; label: string }[] = [
   { id: "practice-exam", label: "Practice exams" },
@@ -66,7 +68,7 @@ function SectionEditor({ source }: { source: Source }) {
           <h3>Already finished this course?</h3>
           <p className="muted small">Adds one past session per section. Marks those {course ? "chapters" : "topics"} as studied and gives one-time XP. It doesn't count toward your streak.</p>
           <div className="form-row">
-            <label><span className="label">Finished on</span><input type="date" value={bfDate} max={today} onChange={(e) => setBfDate(e.target.value)} /></label>
+            <label><span className="label">Finished on</span><DatePicker value={bfDate} max={today} onChange={setBfDate} /></label>
             <label><span className="label">Minutes per section</span><input inputMode="numeric" value={bfMin} onChange={(e) => setBfMin(e.target.value)} /></label>
             <button className="btn primary" disabled={!(Number(bfMin) > 0) || !/^\d{4}-\d{2}-\d{2}$/.test(bfDate) || bfDate > today} onClick={() => {
               dispatch({ t: "addEntries", es: backfillCourse(source, bfDate, Math.round(Number(bfMin))) });
@@ -145,11 +147,7 @@ export function Sources() {
           setName("");
         }}>
           <label><span className="label">Name</span><input value={name} onChange={(e) => setName(e.target.value)} /></label>
-          <label><span className="label">Kind</span>
-            <select value={kind} onChange={(e) => setKind(e.target.value as SourceKind)}>
-              {kinds.map((k) => <option key={k.id} value={k.id}>{k.label}</option>)}
-            </select>
-          </label>
+          <Select label="Kind" value={kind} onChange={setKind} options={kinds.map((k) => ({ value: k.id, label: k.label }))} />
           <button className="btn primary" disabled={!name.trim()}>Add source</button>
         </form>
       </section>

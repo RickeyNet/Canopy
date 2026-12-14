@@ -25,67 +25,447 @@
     {
       "id": "1.1",
       "domainId": "1",
-      "text": "React Fundamentals"
+      "text": "React Fundamentals",
+      "lessons": [
+        {
+          "id": "lecture-introduction-to-javascript-libraries-and-frameworks",
+          "title": "Introduction to JavaScript Libraries and Frameworks",
+          "kind": "lecture",
+          "steps": 6
+        },
+        {
+          "id": "workshop-reusable-mega-navbar",
+          "title": "Build a Reusable Mega Navbar",
+          "kind": "workshop",
+          "steps": 15
+        },
+        {
+          "id": "lab-reusable-footer",
+          "title": "Build a Reusable Footer",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-data-in-react",
+          "title": "Working with Data in React",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-reusable-profile-card-component",
+          "title": "Build a Reusable Profile Card Component",
+          "kind": "workshop",
+          "steps": 12
+        },
+        {
+          "id": "lab-mood-board",
+          "title": "Build a Mood Board",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-react-basics",
+          "title": "React Basics Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-react-basics",
+          "title": "React Basics Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.2",
       "domainId": "1",
-      "text": "React State, Hooks, and Routing"
+      "text": "React State, Hooks, and Routing",
+      "lessons": [
+        {
+          "id": "lecture-working-with-state-and-responding-to-events-in-react",
+          "title": "Working with State and Responding to Events in React",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "workshop-toggle-text-app",
+          "title": "Toggle Text App",
+          "kind": "workshop",
+          "steps": 13
+        },
+        {
+          "id": "lab-color-picker",
+          "title": "Build a Color Picker App",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-understanding-effects-and-referencing-values-in-react",
+          "title": "Understanding Effects and Referencing Values in React",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-fruit-search-app",
+          "title": "Build a Fruit Search App",
+          "kind": "workshop",
+          "steps": 21
+        },
+        {
+          "id": "lab-one-time-password-generator",
+          "title": "Build a One-Time Password Generator",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-react-state-and-hooks",
+          "title": "React State and Hooks Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-react-state-and-hooks",
+          "title": "React State and Hooks Quiz",
+          "kind": "quiz",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-forms-in-react",
+          "title": "Working with Forms in React",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-superhero-application-form",
+          "title": "Build a Superhero Application Form",
+          "kind": "workshop",
+          "steps": 21
+        },
+        {
+          "id": "lab-event-rsvp",
+          "title": "Build an Event RSVP",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-data-fetching-and-memoization-in-react",
+          "title": "Working with Data Fetching and Memoization in React",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-shopping-list-app",
+          "title": "Build a Shopping List App",
+          "kind": "workshop",
+          "steps": 30
+        },
+        {
+          "id": "lecture-routing-react-frameworks-and-dependency-management-tools",
+          "title": "Routing, React Frameworks, and Dependency Management Tools",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "lecture-react-strategies-and-debugging",
+          "title": "React Strategies and Debugging",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "review-react-forms-data-fetching-and-routing",
+          "title": "React Forms, Data Fetching and Routing Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-react-forms-data-fetching-and-routing",
+          "title": "React Forms, Data Fetching and Routing Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.3",
       "domainId": "1",
-      "text": "Build a Currency Converter"
+      "text": "Build a Currency Converter",
+      "lessons": [
+        {
+          "id": "lab-currency-converter",
+          "title": "Build a Currency Converter",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.4",
       "domainId": "1",
-      "text": "Build a Tic-Tac-Toe Game"
+      "text": "Build a Tic-Tac-Toe Game",
+      "lessons": [
+        {
+          "id": "lab-tic-tac-toe",
+          "title": "Build a Tic-Tac-Toe Game",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.5",
       "domainId": "1",
-      "text": "Performance"
+      "text": "Performance",
+      "lessons": [
+        {
+          "id": "lecture-understanding-performance-in-web-applications",
+          "title": "Understanding Performance in Web Applications",
+          "kind": "lecture",
+          "steps": 14
+        },
+        {
+          "id": "review-web-performance",
+          "title": "Web Performance Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-web-performance",
+          "title": "Web Performance Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.6",
       "domainId": "1",
-      "text": "Testing"
+      "text": "Testing",
+      "lessons": [
+        {
+          "id": "lecture-understanding-the-different-types-of-testing",
+          "title": "Understanding the Different Types of Testing",
+          "kind": "lecture",
+          "steps": 15
+        },
+        {
+          "id": "review-testing",
+          "title": "Testing Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-testing",
+          "title": "Testing Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.7",
       "domainId": "1",
-      "text": "CSS Libraries and Frameworks"
+      "text": "CSS Libraries and Frameworks",
+      "lessons": [
+        {
+          "id": "lecture-working-with-css-libraries-and-frameworks",
+          "title": "Working with CSS Libraries and Frameworks",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-error-message-component",
+          "title": "Build an Error Message Component",
+          "kind": "workshop",
+          "steps": 20
+        },
+        {
+          "id": "workshop-tailwind-cta-component",
+          "title": "Build a CTA Component",
+          "kind": "workshop",
+          "steps": 18
+        },
+        {
+          "id": "workshop-tailwind-pricing-component",
+          "title": "Build a Pricing Component",
+          "kind": "workshop",
+          "steps": 50
+        },
+        {
+          "id": "lab-music-shopping-cart-page",
+          "title": "Build a Music Shopping Cart Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-libraries-and-frameworks",
+          "title": "CSS Libraries and Frameworks Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-libraries-and-frameworks",
+          "title": "CSS Libraries and Frameworks Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.8",
       "domainId": "1",
-      "text": "Design a Photography Exhibit"
+      "text": "Design a Photography Exhibit",
+      "lessons": [
+        {
+          "id": "lab-photography-exhibit",
+          "title": "Design a Photography Exhibit",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.9",
       "domainId": "1",
-      "text": "TypeScript Fundamentals"
+      "text": "TypeScript Fundamentals",
+      "lessons": [
+        {
+          "id": "lecture-introduction-to-typescript",
+          "title": "Introduction to TypeScript",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-type-safe-user-profile",
+          "title": "Build a Type Safe User Profile",
+          "kind": "workshop",
+          "steps": 13
+        },
+        {
+          "id": "workshop-type-safe-math-toolkit",
+          "title": "Build a Type Safe Math Toolkit",
+          "kind": "workshop",
+          "steps": 19
+        },
+        {
+          "id": "lecture-understanding-type-composition",
+          "title": "Understanding Type Composition",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "workshop-shape-manager",
+          "title": "Build a Shape Manager",
+          "kind": "workshop",
+          "steps": 51
+        },
+        {
+          "id": "lab-motorcycle-shop",
+          "title": "Build a Motorcycle Shop",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-generics-and-type-narrowing",
+          "title": "Working with Generics and Type Narrowing",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-bug-emoji-picker",
+          "title": "Build a Bug Emoji Picker",
+          "kind": "workshop",
+          "steps": 19
+        },
+        {
+          "id": "lab-product-showcase",
+          "title": "Build a Product Showcase",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-typescript-configuration-files",
+          "title": "Working with TypeScript Configuration Files",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "workshop-fortune-teller-app",
+          "title": "Build a Fortune Telling App",
+          "kind": "workshop",
+          "steps": 53
+        },
+        {
+          "id": "workshop-build-a-football-player-card-builder",
+          "title": "Build a Football Player Card Builder",
+          "kind": "workshop",
+          "steps": 71
+        },
+        {
+          "id": "review-typescript",
+          "title": "TypeScript Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-typescript",
+          "title": "TypeScript Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.10",
       "domainId": "1",
-      "text": "Build a Flashcard Quiz App"
+      "text": "Build a Flashcard Quiz App",
+      "lessons": [
+        {
+          "id": "lab-flashcard-quiz-app",
+          "title": "Build a Flashcard Quiz App",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.11",
       "domainId": "1",
-      "text": "Build a Digital Pet Game"
+      "text": "Build a Digital Pet Game",
+      "lessons": [
+        {
+          "id": "lab-digital-pet-game",
+          "title": "Build a Digital Pet Game",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.12",
       "domainId": "1",
-      "text": "Front-End Libraries Review"
+      "text": "Front-End Libraries Review",
+      "lessons": [
+        {
+          "id": "review-front-end-libraries",
+          "title": "Front-End Libraries Review",
+          "kind": "review",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "2.1",
       "domainId": "2",
-      "text": "Front-End Development Libraries Certification Exam"
+      "text": "Front-End Development Libraries Certification Exam",
+      "lessons": [
+        {
+          "id": "exam-front-end-development-libraries-certification",
+          "title": "Front-End Development Libraries Certification Exam",
+          "kind": "exam",
+          "steps": 1
+        }
+      ]
     }
   ],
   "suggestedSources": [

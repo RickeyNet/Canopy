@@ -12,13 +12,15 @@ import { Work } from "./ui/screens/Work";
 import { Personal } from "./ui/screens/Personal";
 import { Procedures } from "./ui/screens/Procedures";
 import { Skills } from "./ui/screens/Skills";
+import { Start } from "./ui/screens/Start";
 import { Degree } from "./ui/screens/Degree";
 import { Help, type HelpSection } from "./ui/screens/Help";
 import { useFocusRunner } from "./ui/focusRunner";
 import { useUpdates } from "./ui/useUpdates";
 import { useWindowFrame, WindowFrame } from "./ui/components/WindowFrame";
-import { AchievementToast } from "./ui/components/AchievementToast";
+import { AchievementUnlocked } from "./ui/components/AchievementUnlocked";
 import { LogModal } from "./ui/components/LogModal";
+import { Select } from "./ui/components/Select";
 import { SubTabs } from "./ui/components/SubTabs";
 import { Tip } from "./ui/components/Tip";
 import { MatrixRain, usePrefersReducedMotion } from "./ui/components/MatrixRain";
@@ -28,15 +30,16 @@ import "./ui/theme.css";
 const SCREENS = { today: "Today", focus: "Focus", learn: "Learn", work: "Work", profile: "Profile", settings: "Settings" } as const;
 type Tab = keyof typeof SCREENS;
 /** The screens Learn and Work host as sub-tabs. */
-const LEARN = { skills: "Skill tree", degree: "Degree", blueprint: "Blueprint", sources: "Sources", history: "History" } as const;
+const LEARN = { skills: "Skill tree", catalog: "Start something", degree: "Degree", blueprint: "Blueprint", sources: "Sources", history: "History" } as const;
 const WORK = { tasks: "Tasks", procedures: "Procedures", personal: "Personal" } as const;
 type LearnTab = keyof typeof LEARN;
 type WorkTab = keyof typeof WORK;
 /** A screen a link can open: a tab with no sub-tabs, or a sub-tab of Learn or Work. */
 export type Screen = Exclude<Tab, "learn" | "work"> | LearnTab | WorkTab | "help";
 
-// No goal yet: setup, Focus (work and free rounds), Work, the Skill tree, Profile, Settings (import/export) and Help are reachable.
-const NO_GOAL: Screen[] = ["focus", "tasks", "procedures", "personal", "skills", "profile", "settings", "help"];
+// No goal yet: setup, Focus (work and free rounds), Work, the Skill tree, Start something, Profile, Settings (import/export)
+// and Help are reachable.
+const NO_GOAL: Screen[] = ["focus", "tasks", "procedures", "personal", "skills", "catalog", "profile", "settings", "help"];
 /** A degree alone (no cert or course active) also opens Today and Learn > Degree. */
 const DEGREE_ONLY: Screen[] = [...NO_GOAL, "today", "degree"];
 
@@ -66,7 +69,7 @@ function Shell() {
   const reachable = goal ? undefined : degree ? DEGREE_ONLY : NO_GOAL;
   const nav = (Object.keys(SCREENS) as Tab[]).filter((t) => pursuing || t !== "today");
   const showSetup = !!reachable && !reachable.includes(screen);
-  // Without a goal only the Skill tree (and a pursued degree) has anything to show; Degree only with a degree.
+  // Without a goal only the Skill tree, Start something (and a pursued degree) have anything to show; Degree only with a degree.
   const learnTabs = (Object.entries(LEARN) as [LearnTab, string][])
     .filter(([id]) => (id === "degree" ? !!degree : !reachable || reachable.includes(id)));
   const openTab = (t: Tab) => {
@@ -98,7 +101,7 @@ function Shell() {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (t.closest("input, textarea, select, [contenteditable]") || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (t.closest("input, textarea, [role=combobox], [contenteditable]") || e.ctrlKey || e.metaKey || e.altKey) return;
       if (document.querySelector("[role=dialog], [role=alertdialog]")) return;
       if (e.key.toLowerCase() === "l" && !logOpen && goal) {
         e.preventDefault();
@@ -112,7 +115,7 @@ function Shell() {
   return (
     <div className={`shell${anim ? " anim" : ""}`}>
       <nav className="sidebar" aria-label="Main">
-        <div className="brand">Skilltree</div>
+        <div className="brand">Canopy</div>
         <div className="side-stats">
           <span>Lv {level.level} · {level.title}</span>
           <span>{streak.current} day streak</span>
@@ -159,25 +162,19 @@ function Shell() {
             <div className="subnav">
               <Tip id={goal ? "learn" : degree ? "learnDegree" : "learnStart"} />
               {goal && (
-                <label className="goal-switch">
-                  <span className="label">Viewing</span>
-                  <select
-                    value={goal.track.id}
-                    onChange={(e) => {
-                      const v = e.target.value;
-                      if (v === "__more") return go("profile");
-                      dispatch({ t: "viewTrack", trackId: v });
-                    }}
-                  >
-                    {active.map(({ track, pack }) => <option key={track.id} value={track.id}>{pack.name}</option>)}
-                    <option value="__more">Manage tracks…</option>
-                  </select>
-                </label>
+                <Select label="Viewing" className="goal-switch" fit
+                  value={goal.track.id}
+                  onChange={(v) => {
+                    if (v === "__more") return go("profile");
+                    dispatch({ t: "viewTrack", trackId: v });
+                  }}
+                  options={[...active.map(({ track, pack }) => ({ value: track.id, label: pack.name })), { value: "__more", label: "Manage tracks…" }]} />
               )}
               <SubTabs label="Learn" tabs={learnTabs} current={screen as LearnTab} onSelect={go} />
             </div>
             <div id="subtab-panel" role="tabpanel" aria-labelledby={`tab-${screen}`}>
               {screen === "skills" && <Skills go={go} />}
+              {screen === "catalog" && <Start go={go} />}
               {degree && screen === "degree" && <Degree key={degree.track.id} go={go} />}
               {goal && screen === "blueprint" && <Blueprint key={goal.track.id} />}
               {goal && screen === "sources" && <Sources key={goal.track.id} />}
@@ -198,12 +195,12 @@ function Shell() {
             </div>
           </>
         )}
-        {screen === "profile" && <Profile />}
-        {screen === "settings" && <Settings go={go} />}
+        {screen === "profile" && <Profile go={go} />}
+        {screen === "settings" && <Settings go={go} updates={updates} />}
         {screen === "help" && <Help section={helpSection} onSection={setHelpSection} updates={updates} />}
       </main>
       {logOpen && goal && <LogModal />}
-      <AchievementToast />
+      <AchievementUnlocked />
     </div>
   );
 }
@@ -220,7 +217,7 @@ class Boundary extends Component<{ children: ReactNode }, { error: Error | null 
       <div className="loading" role="alert">
         <h1>Something went wrong on this screen</h1>
         <p className="mono">{this.state.error.message}</p>
-        <p>Your saved data is safe. Restart Skilltree; if it happens again, Settings → Export data and report the message above.</p>
+        <p>Your saved data is safe. Restart Canopy; if it happens again, Settings → Export data and report the message above.</p>
         <button className="btn" onClick={() => this.setState({ error: null })}>Try again</button>
       </div>
     );

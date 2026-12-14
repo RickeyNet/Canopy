@@ -1,5 +1,6 @@
 import { ACHIEVEMENT_GROUPS, type AchievementGroup } from "../../core/achievements";
 import { useApp } from "../state";
+import { AchievementIcon } from "./AchievementIcon";
 
 const GROUPS: Record<AchievementGroup, string> = { study: "Study", focus: "Focus", fitness: "Fitness", work: "Work" };
 
@@ -17,7 +18,8 @@ export function AchievementsCard() {
           <ul className="badges">
             {achievements.filter((a) => a.group === g).map((a) => (
               <li key={a.id} className={`badge${a.unlocked ? " unlocked" : ""}`}>
-                <div className="row">
+                <div className="badge-head">
+                  <AchievementIcon id={a.id} unlocked={a.unlocked} />
                   <strong className="grow">{a.name}</strong>
                   <span className="pill">{a.unlocked ? "Unlocked" : "Locked"}</span>
                 </div>

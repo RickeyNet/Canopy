@@ -1,0 +1,82 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-git-2",
+  "name": "boot.dev: Learn Git 2",
+  "platform": "boot.dev",
+  "skills": [
+    "git"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-git-2",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Git 2",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Fork"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Reflog"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Merge Conflicts"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Rebase Conflicts"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Squash"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Stash"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Revert"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Cherry Pick"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Bisect"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Worktrees"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Tags"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Git 2",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-git-2"
+    }
+  ]
+}

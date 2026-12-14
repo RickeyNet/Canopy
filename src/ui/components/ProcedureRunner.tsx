@@ -57,7 +57,7 @@ export function ProcedureRunner({ procedure: p, onBack }: { procedure: Procedure
   function onKey(e: KeyboardEvent) {
     const t = e.target as HTMLElement;
     if (e.ctrlKey || e.metaKey || e.altKey || document.querySelector("[role=dialog], [role=alertdialog]")) return;
-    if (t.closest("textarea, select, input:not([type=checkbox]), pre")) return;
+    if (t.closest("textarea, [role=combobox], input:not([type=checkbox]), pre")) return;
     const key = e.key.toLowerCase();
     // Arrows only take over inside the steps (or with nothing focused), so they still scroll elsewhere.
     const arrows = t === document.body || !!t.closest(".steps");

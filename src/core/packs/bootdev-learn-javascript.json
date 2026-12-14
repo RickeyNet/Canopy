@@ -1,0 +1,109 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-javascript",
+  "name": "boot.dev: Learn JavaScript",
+  "platform": "boot.dev",
+  "skills": [
+    "javascript"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 12
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-javascript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn JavaScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Variables"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Comparisons"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Functions"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Objects"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Classes"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Prototypes"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Loops"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Arrays"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Errors"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Sets"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Maps"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Promises"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "The Event Loop"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Runtimes"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Modules"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn JavaScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-javascript"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "enauto-300-435",
+  "name": "CCNP Enterprise: Automation and Programmability (ENAUTO)",
+  "vendor": "Cisco",
+  "level": "professional",
+  "examCode": "300-435",
+  "blueprintVersion": "2.0",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/300-435-ENAUTO_v2.0.pdf",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 40,
+    "renewedBy": [
+      "scor-350-701",
+      "encor-350-401",
+      "sncf-300-710",
+      "sise-300-715",
+      "ssca-300-740",
+      "sdsi-300-745",
+      "enarsi-300-410",
+      "ensdwi-300-415",
+      "ensld-300-420",
+      "encc-300-440",
+      "enna-300-445"
+    ],
+    "note": "Counted at the Specialist level: earn 40 CE credits, or pass a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets ENAUTO practice exam",
+      "kind": "practice-exam",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/enterprise-automating-solutions"
+    },
+    {
+      "name": "CBT Nuggets ENAUTO",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/enterprise-automating-solutions"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Network Automation Foundation",
+      "weight": 10
+    },
+    {
+      "id": "2",
+      "name": "Device-Level Network Automation",
+      "weight": 25
+    },
+    {
+      "id": "3",
+      "name": "Controller-Based Network Automation",
+      "weight": 30
+    },
+    {
+      "id": "4",
+      "name": "Operations",
+      "weight": 20
+    },
+    {
+      "id": "5",
+      "name": "AI in Automation",
+      "weight": 15
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe OpenConfig, IETF, and native YANG models"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Describe NETCONF and RESTCONF"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Construct a JSON payload based on a YANG model using tools such as YANG Suite and pyang"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Construct the XML payload based on a YANG model using tools such as YANG Suite and pyang"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Interpret a YANG module tree generated per RFC8340"
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Construct a network automation solution with Python using Netmiko to manage and monitor configurations"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Construct a network automation solution with Python using ncclient to manage and monitor configurations"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Construct a network automation solution with Python using RESTCONF to manage and monitor configurations"
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Construct a network automation solution with Ansible to manage configurations"
+    },
+    {
+      "id": "2.5",
+      "domainId": "2",
+      "text": "Construct a device-level network automation solution for Day 0 provisioning"
+    },
+    {
+      "id": "2.6",
+      "domainId": "2",
+      "text": "Troubleshoot network automation solutions based on RESTCONF, NETCONF and YANG models"
+    },
+    {
+      "id": "2.7",
+      "domainId": "2",
+      "text": "Construct on-box automations using EEM, guest shell, and on-box Python"
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Construct a controller-based network automation solution for Day-0 provisioning"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Construct a controller-based network automation solution with Python to manage and monitor configurations"
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Construct advanced network configuration templates using Jinja2 constructs such as loops, conditionals, output modifiers, and filters"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Construct a controller-based network automation solution with Ansible to manage configurations"
+    },
+    {
+      "id": "3.5",
+      "domainId": "3",
+      "text": "Construct security automation solutions such as policy enforcement, compliance monitoring, and network segmentation"
+    },
+    {
+      "id": "3.6",
+      "domainId": "3",
+      "text": "Troubleshoot network automation solutions based on REST APIs"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Describe the use of Cisco platform APIs for the testing and validation phase of a network automation solution"
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Describe the use of simulations related to enterprise operations"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Construct a controller-based network automation solution to manage device software versions"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Construct a controller-based network automation solution to monitor network health"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Configure a subscription for model driven telemetry on a Cisco IOS XE device (CLI, NETCONF, and RESTCONF)"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Implement webhook-based monitoring using controllers"
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Describe AI in controller-based platforms"
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Describe AI-assisted code development for network automation"
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Describe the security risks in a given AI-based network automation solution"
+    },
+    {
+      "id": "5.4",
+      "domainId": "5",
+      "text": "Construct an MCP server to provide network information to an AI agent using Python FastMCP"
+    }
+  ]
+}

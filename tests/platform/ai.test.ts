@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { parseQuiz } from "../../src/core/aiContext";
+import { loadPack } from "../../src/core/packs";
+import { parseTestReply } from "../../src/core/testSession";
 import { parseReportReply } from "../../src/core/scoreReport";
 
 const invoke = vi.fn(async (_cmd: string, _args?: unknown): Promise<unknown> => null);
@@ -14,7 +15,12 @@ beforeEach(() => {
   invoke.mockImplementation(async () => null);
 });
 
-const quiz = { questions: [{ q: "Which?", choices: ["a", "b"], answer: 1, why: "because" }] };
+const quiz = { questions: [{ subtopicId: "1.1", q: "Which?", choices: ["a", "b", "c", "d"], answer: 1, explanation: "Because b.", whyWrong: { 0: "not a", 2: "not c", 3: "not d" } }] };
+const quizOk = (text: string) => {
+  const r = parseTestReply(text, loadPack("scor-350-701"), { newId: () => "q1", rand: () => 0.999999 });
+  return "questions" in r ? r.questions.map((q) => [q.q, q.choices, q.answer, q.whyWrong]) : r;
+};
+const parsedQuiz = [["Which?", ["a", "b", "c", "d"], 1, ["not a", "", "not c", "not d"]]];
 const PNG = { mediaType: "image/png", data: "QUJD" } as const;
 const failure = (p: Promise<string>) => p.then(() => { throw new Error("expected a failure"); }, (e) => e as InstanceType<typeof CoachError>);
 
@@ -22,8 +28,14 @@ describe("Claude Code provider", () => {
   it("builds a quiz from the CLI's reply, sending prompt and system to the Rust command without reading any key", async () => {
     invoke.mockResolvedValueOnce("Here is your quiz:\n```json\n" + JSON.stringify(quiz) + "\n```\nGood luck!");
     const text = await complete("SYS", "PROMPT", { provider: "claude-code", model: "" });
-    expect(parseQuiz(text)).toEqual(quiz);
+    expect(quizOk(text)).toEqual(parsedQuiz);
     expect(invoke.mock.calls).toEqual([["claude_code_complete", { system: "SYS", prompt: "PROMPT", model: null }]]);
+  });
+
+  it("asks for a longer wait when the caller needs one (a practice test)", async () => {
+    invoke.mockResolvedValueOnce("ok");
+    await complete("SYS", "PROMPT", { provider: "claude-code", model: "", timeoutMs: 240_000 });
+    expect(invoke.mock.calls.at(-1)).toEqual(["claude_code_complete", { system: "SYS", prompt: "PROMPT", model: null, timeoutSecs: 240 }]);
   });
 
   it("passes a chosen model on", async () => {

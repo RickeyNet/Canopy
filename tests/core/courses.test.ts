@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import coursePackJson from "../fixtures/course-pack.json";
-import { buildCoachContext, coachSystemFor, COACH_SYSTEM, COURSE_COACH_SYSTEM, quizPrompt } from "../../src/core/aiContext";
-import { courseProgress, finishedCourses, firstUnfinishedInPath, nextChapter, nextInPath, pathCourses, pathOfferOn, ticksUpTo } from "../../src/core/courses";
+import { buildCoachContext, coachSystemFor, COACH_SYSTEM, COURSE_COACH_SYSTEM, practiceTestPrompt } from "../../src/core/aiContext";
+import {
+  courseProgress, coursePaths, finishedCourses, firstUnfinishedInPath, followedPath, nextChapter, nextInPath, pathCourses, pathOfferOn, ticksUpTo,
+} from "../../src/core/courses";
 import { activeTrack, activeTracks, defaultData, migrate, reducer } from "../../src/core/data";
 import { checkPack, listPacks, readPackFile, validatePack } from "../../src/core/packs";
 import { dayQuests, questDoneOn, questProgress, questSlots } from "../../src/core/quests";
@@ -17,11 +19,11 @@ const courseTrack = (chaptersDone: Record<string, string> = {}): CertTrack => ({
 /** Five one-part courses in one path, as custom packs. */
 const pathCourse = (order: number): CoursePack => ({
   kind: "course", id: `p${order}`, name: `Path course ${order}`, platform: "Custom", skills: ["go"], officialUrl: "", retrieved: T,
-  path: { id: "test-path", name: "Test path", order },
+  paths: [{ id: "test-path", name: "Test path", order }],
   domains: [{ id: "1", name: `Path course ${order}`, weight: 100 }],
   subtopics: [1, 2, 3].map((n) => ({ id: `p${order}-c${n}`, domainId: "1", text: `Chapter ${n}` })),
 });
-// Stored out of order: the path's order comes from `path.order`, not the list.
+// Stored out of order: the path's order comes from `paths[].order`, not the list.
 const PATH = [3, 1, 5, 2, 4].map(pathCourse);
 const pathData = (): AppData => ({ ...defaultData(), customPacks: structuredClone(PATH) });
 
@@ -105,8 +107,13 @@ describe("pack validation for both kinds", () => {
     expect(bad({ skills: [] })).toMatch(/at least one skill/);
     expect(bad({ skills: ["Python"] })).toMatch(/lower case/);
     expect(bad({ skills: ["go", "go"] })).toMatch(/listed twice/);
-    expect(bad({ path: { id: "x", name: "X", order: 0 } })).toMatch(/order 0/);
-    expect(bad({ path: { id: "", name: "X", order: 1 } })).toMatch(/path needs an id/);
+    expect(bad({ paths: [{ id: "x", name: "X", order: 0 }] })).toMatch(/order 0/);
+    expect(bad({ paths: [{ id: "", name: "X", order: 1 }] })).toMatch(/path needs an id/);
+    expect(bad({ paths: [] })).toMatch(/at least one path/);
+    expect(bad({ paths: [{ id: "x", name: "X", order: 1 }, { id: "x", name: "X", order: 2 }] })).toMatch(/path is listed twice/);
+    expect(bad({ paths: [{ id: "x", name: "X", order: 1 }, { id: "y", name: "Y", order: 7 }] })).toBe("");
+    // The single "path" is only an import form: a stored pack lists "paths".
+    expect(bad({ path: { id: "x", name: "X", order: 1 } })).toMatch(/lists its paths in "paths"/);
     expect(bad({ domains: [{ id: "1", name: "A", weight: 60 }, { id: "2", name: "B", weight: 40 }] })).toMatch(/equal weights/);
     expect(bad({ domains: [{ id: "1", name: "A", weight: 50 }, { id: "2", name: "B", weight: 40 }] })).toMatch(/sum to 90/);
     expect(bad({ examCode: "X-1", scoreScale: 100 })).toMatch(/no examCode.*no scoreScale/);
@@ -136,6 +143,18 @@ describe("pack validation for both kinds", () => {
     expect(e).toMatch(/"domains" must be a list with at least one part/);
     expect(e).toMatch(/unknown platform Nope/);
     expect(checkPack(course, [course]).errors!.join()).toMatch(/already imported/);
+  });
+
+  it("imports an older course file with one \"path\" as a list of one, and refuses both forms at once", () => {
+    const place = { id: "x", name: "X", order: 2 };
+    expect(checkPack({ ...course, path: place }, []).pack).toEqual({ ...course, paths: [place] });
+    const both = { ...course, path: place, paths: [place] };
+    expect(checkPack(both, []).errors!.join()).toMatch(/either "paths" or the older "path"/);
+    expect(checkPack({ ...course, paths: place }, []).errors!.join()).toMatch(/"paths" must be a list/);
+    expect(checkPack({ ...course, paths: [] }, []).pack).toEqual(course);
+    // Saved data from before keeps its custom path course.
+    const old = { ...defaultData(), customPacks: [{ ...course, path: place }] };
+    expect(migrate(JSON.parse(JSON.stringify(old))).customPacks).toEqual([{ ...course, paths: [place] }]);
   });
 
   it("an imported course is saved, survives a reload and works as a track", () => {
@@ -257,6 +276,59 @@ describe("course paths", () => {
   });
 });
 
+describe("a course in several paths", () => {
+  /** test-path is a, b, c; alt-path is a, x, c, y. a and c sit in both, at their own places. */
+  const mk = (id: string, places: [string, number][]): CoursePack => ({
+    ...pathCourse(1), id, name: `Course ${id}`,
+    paths: places.map(([path, order]) => ({ id: path, name: path === "test-path" ? "Test path" : "Alt path", order })),
+    subtopics: [1, 2].map((n) => ({ id: `${id}-c${n}`, domainId: "1", text: `Chapter ${n}` })),
+  });
+  const SHARED = [
+    mk("y", [["alt-path", 4]]), mk("c", [["test-path", 3], ["alt-path", 3]]), mk("x", [["alt-path", 2]]),
+    mk("b", [["test-path", 2]]), mk("a", [["test-path", 1], ["alt-path", 1]]),
+  ];
+  const shared = (): AppData => ({ ...defaultData(), customPacks: structuredClone(SHARED) });
+  const ids = (ps: CoursePack[]) => ps.map((p) => p.id);
+
+  it("lists each path with its own courses in its own order", () => {
+    expect(ids(pathCourses("test-path", SHARED))).toEqual(["a", "b", "c"]);
+    expect(ids(pathCourses("alt-path", SHARED))).toEqual(["a", "x", "c", "y"]);
+    expect(coursePaths(SHARED).map((p) => [p.id, p.name, ids(p.courses)])).toEqual([
+      ["alt-path", "Alt path", ["a", "x", "c", "y"]],
+      ["test-path", "Test path", ["a", "b", "c"]],
+    ]);
+  });
+
+  it("starting a path partway finishes only the courses before it in that path", () => {
+    const alt = reducer(shared(), { t: "startPath", pathId: "alt-path", packId: "c", on: T });
+    expect([...finishedCourses(alt)].sort()).toEqual(["a", "x"]);
+    expect(alt.profile.activeTrackIds).toEqual(["c"]);
+    const main = reducer(shared(), { t: "startPath", pathId: "test-path", packId: "c", on: T });
+    expect([...finishedCourses(main)].sort()).toEqual(["a", "b"]);
+    expect(firstUnfinishedInPath(main, "alt-path")?.id).toBe("x");
+  });
+
+  it("offers the next course in the path the user follows: most tracked courses, a tie to the first listed", () => {
+    // Only a tracked: a tie, so a's first path (test-path) offers b.
+    let d = reducer(shared(), { t: "startCourse", packId: "a", on: T });
+    expect(followedPath(d, SHARED[4])?.id).toBe("test-path");
+    expect(nextInPath(d, "a")?.id).toBe("b");
+    // x tracked too: alt-path holds more, and offers x.
+    d = reducer(d, { t: "startCourse", packId: "x", on: T });
+    expect(followedPath(d, SHARED[4])?.id).toBe("alt-path");
+    expect(nextInPath(d, "a")?.id).toBe("x");
+    // On alt-path, c (last of test-path) still leads on to y.
+    d = reducer(shared(), { t: "startPath", pathId: "alt-path", packId: "c", on: T });
+    expect(nextInPath(d, "c")?.id).toBe("y");
+    expect(followedPath(d, course)).toBeUndefined();
+  });
+
+  it("lists an offer on the finished course closest before it in the followed path", () => {
+    const d = reducer(shared(), { t: "startPath", pathId: "alt-path", packId: "c", on: T });
+    expect(["a", "x", "c"].map((id) => pathOfferOn(d, id)?.id)).toEqual([undefined, "c", undefined]);
+  });
+});
+
 describe("the course trophy", () => {
   const finishAll = (d: AppData, trackId = course.id) =>
     course.subtopics.reduce((x, s) => reducer(x, { t: "tickChapter", trackId, chapterId: s.id, done: true, on: T }), d);
@@ -347,6 +419,44 @@ describe("quests across active tracks", () => {
     expect(dayQuests(d, T)).toEqual([]);
   });
 
+  it("a cert within two weeks of its exam takes the whole day, with targets that grow as the exam nears", () => {
+    const withExam = (days: number) => {
+      const d = five();
+      const examDate = new Date(Date.parse(`${T}T12:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10);
+      return { ...d, tracks: d.tracks.map((t) => (t.id === "scor" ? { ...t, examDate } : t)) };
+    };
+    const week = questsFor(withExam(7), 5);
+    expect(week.map((q) => [q.trackId, q.kind])).toEqual([["scor", "domain-minutes"], ["scor", "domain-lab"], ["scor", "raise-weak"]]);
+    expect(week.map((q) => q.target)).toEqual([90, 45, 1]);
+    expect(week[0].label).toMatch(/for 90 min$/);
+    expect(questsFor(withExam(10), 5).map((q) => q.target)).toEqual([60, 30, 1]);
+    expect(questsFor(withExam(0), 5).every((q) => q.trackId === "scor")).toBe(true);
+    // Further off, or already past: shared as usual, at the usual targets.
+    for (const days of [20, -1]) {
+      const qs = questsFor(withExam(days), 5);
+      expect(new Set(qs.map((q) => q.trackId)).size).toBe(3);
+      expect(qs.filter((q) => q.kind === "domain-minutes").every((q) => q.target === 30)).toBe(true);
+    }
+  });
+
+  it("setting an exam date mid-day re-plans the day, keeping quests already started", () => {
+    const three = (): AppData => {
+      const d = five();
+      return { ...d, profile: { ...d.profile, activeTrackIds: d.profile.activeTrackIds.slice(0, 3) } };
+    };
+    let d = reducer(three(), { t: "ensureQuests", today: T });
+    const ccna = d.quests.find((q) => q.trackId === "ccna-200-301")!;
+    const ccnaPack = listPacks().find((p) => p.id === "ccna-200-301")!;
+    const sub = ccnaPack.subtopics.find((s) => s.domainId === ccna.domainId)!.id;
+    d = { ...d, entries: [...d.entries, entry(`${T}T09:00`, "read", 10, { trackId: "ccna-200-301", subtopicIds: [sub] })] };
+    d = { ...d, tracks: d.tracks.map((t) => (t.id === "scor" ? { ...t, examDate: "2026-12-19" } : t)) };
+    d = reducer(d, { t: "ensureQuests", today: T });
+    expect(d.quests.map((q) => [q.trackId, q.kind, q.target])).toEqual([
+      ["scor", "domain-minutes", 90], ["ccna-200-301", "domain-minutes", 30], ["scor", "domain-lab", 45], ["scor", "raise-weak", 1],
+    ]);
+    expect(reducer(d, { t: "ensureQuests", today: T })).toBe(d);
+  });
+
   it("a course's quests: a chapter needs a session on it that day, so Done-up-to ticks never count", () => {
     let d = reducer(withCourse(), { t: "startCourse", packId: course.id, doneUpTo: "c2", on: T });
     d = reducer({ ...d, profile: { ...d.profile, activeTrackIds: [course.id], viewTrackId: course.id } }, { t: "ensureQuests", today: T });
@@ -434,8 +544,10 @@ describe("AI context for a course track", () => {
   it("the coach and quiz prompts speak of a course, not an exam", () => {
     expect(coachSystemFor(course)).toBe(COURSE_COACH_SYSTEM);
     expect(coachSystemFor(scor)).toBe(COACH_SYSTEM);
-    const q = quizPrompt("CTX", course, "c2");
-    expect(q).toContain(`${course.name} course on Custom, chapter c2: "Assertions"`);
+    const d = reducer(withCourse(), { t: "startCourse", packId: course.id, doneUpTo: "c2", on: "2026-12-01" });
+    const q = practiceTestPrompt(d, course, d.tracks.find((x) => x.id === course.id)!, T, [{ subtopicId: "c2", n: 5 }]);
+    expect(q).toContain(`the ${course.name} course on Custom`);
+    expect(q).toContain('c2 "Assertions" (done): 5 questions');
     expect(q).not.toMatch(/exam/i);
   });
 });

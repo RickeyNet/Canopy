@@ -32,9 +32,11 @@ Your level, trophies, cert renewals, your degree (start, switch programs or stop
 
 ## Settings
 
-- **Exam**: exam date and target confidence for the viewed cert.
+Settings is split into tabs:
+
+- **Study**: exam date and target confidence for the viewed cert, and every exam blueprint and course (packs): export, import, or add your own course.
 - **AI coach**: provider, key and model. See [AI coach setup](AI-coach-setup).
 - **Focus timer**: round lengths and break exercises.
 - **Appearance**: theme, window frame, background animation and completion fireworks.
-- **Packs**: every exam blueprint and course. Export, import, or add your own course.
-- **Your data**: export and import. See [Backups, import and export](Backups-import-and-export).
+- **Data**: export and import. See [Backups, import and export](Backups-import-and-export).
+- **Updates**: your version, **Check for updates**, and whether to check on startup. Also under Help (**?** or F1).

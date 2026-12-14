@@ -1,0 +1,94 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-web-security-typescript",
+  "name": "boot.dev: Learn Web Security in TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 21
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-web-security-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Web Security in TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "OWASP"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Authentication"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Multi-Factor Authentication"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Authorization"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Injection"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Client-Side Security"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Data Leaks"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Infrastructure Security"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Secure Transport"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Secure Storage"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "DDoS"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Incident Response"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Web Security in TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-web-security-typescript"
+    }
+  ]
+}

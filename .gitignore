@@ -41,3 +41,4 @@ coverage/
 # Personal data exported from the app
 questlog-export*.json
 skilltree-export*.json
+canopy-export*.json

@@ -1,0 +1,89 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-aws",
+  "name": "boot.dev: Learn AWS",
+  "platform": "boot.dev",
+  "skills": [
+    "aws"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 14
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-aws",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn AWS",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Cloud Computing"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Networking - VPCs"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "EC2 - Elastic Compute Cloud"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "RDS - Relational Database Service"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "IAM - Identity and Access Management"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Monitoring - CloudWatch"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "DNS – Route 53"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "S3 - Simple Storage Service"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "CDN – CloudFront"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "ECS - Elastic Container Service"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Serverless Functions – Lambda"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn AWS",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-aws"
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+{
+  "kind": "course",
+  "id": "mimo-back-end-development",
+  "name": "Mimo: Back-End Development",
+  "platform": "Mimo",
+  "skills": [
+    "javascript",
+    "sql"
+  ],
+  "officialUrl": "https://mimo.org/courses/back-end-development",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Back-End Development",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Intro to JavaScript",
+      "details": [
+        "Dive into JavaScript and learn what the fuzz is about"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Creating Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Using Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Using True and False",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Checking Number Equality",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "JavaScript Basics",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Comparing Numbers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "Comparing Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.8",
+          "title": "Discovering Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.9",
+          "title": "Logical Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.10",
+          "title": "Types and Comparisons",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.11",
+          "title": "Light Switch 1 (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "1.12",
+          "title": "Light Switch 1 (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Program Flow",
+      "details": [
+        "Learn to"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Making Decisions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Using Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Coding Else Statements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Using Else If",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Conditions",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Odd or Even (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "2.7",
+          "title": "Self-assigning Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.8",
+          "title": "Assigning with Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.9",
+          "title": "While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.10",
+          "title": "Stopping While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.11",
+          "title": "Loops 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.12",
+          "title": "Controlling While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.13",
+          "title": "For Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.14",
+          "title": "Looping Downward",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.15",
+          "title": "Loops 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.16",
+          "title": "Odd or Even (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Arrays & Functions",
+      "details": [
+        "Use arrays & functions to build sophisticated programs"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Grouping Values with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Changing Values in Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Pushing and Popping Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Deciding with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Arrays",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.6",
+          "title": "Reusing Code with Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.7",
+          "title": "Creating Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.8",
+          "title": "Returning Values",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.9",
+          "title": "Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.10",
+          "title": "Using Multiple Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.11",
+          "title": "Intro to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.12",
+          "title": "Functions 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.13",
+          "title": "Task List (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "3.14",
+          "title": "Nested Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.15",
+          "title": "Conditions in Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.16",
+          "title": "Stop Functions with Return",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.17",
+          "title": "Applied Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.18",
+          "title": "Adding Loops to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.19",
+          "title": "Looping Over Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.20",
+          "title": "Applied Functions 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.21",
+          "title": "Array .map()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.22",
+          "title": "Array.filter()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.23",
+          "title": "Array.reduce()",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.24",
+          "title": "Array Operations",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.25",
+          "title": "Task List (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Objects & ES6",
+      "details": [
+        "Learn how to use objects and more advanced JS functions"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Creating Objects",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Using Object Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "What is JSON",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "Objects",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "ES6 Variables and Scope",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.6",
+          "title": "Arrow Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.7",
+          "title": "Arrow Function Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.8",
+          "title": "ES6 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.9",
+          "title": "Blackjack (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "4.10",
+          "title": "Template Literals",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.11",
+          "title": "Destructuring",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.12",
+          "title": "ES6 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.13",
+          "title": "Blackjack (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Express Basics",
+      "details": [
+        "Use Express to dive into backend development"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Intro to Modules",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Intro to Node.js",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "Modules, Libraries, and Node",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.4",
+          "title": "Client vs Servers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.5",
+          "title": "Calling an API",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.6",
+          "title": "HTTP Request Responses",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.7",
+          "title": "Intro to Backend 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.8",
+          "title": "ExpressJS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.9",
+          "title": "Request & Response",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.10",
+          "title": "Building an Express App 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.11",
+          "title": "Random Numbers (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "5.12",
+          "title": "Route Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.13",
+          "title": "Query Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.14",
+          "title": "Building an Express App 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.15",
+          "title": "POST Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.16",
+          "title": "PUT Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.17",
+          "title": "PATCH Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.18",
+          "title": "DELETE Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.19",
+          "title": "Building an Express App 3",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.20",
+          "title": "Random Numbers (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "5.21",
+          "title": "Calculator",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Classes & Asynchronous Patterns",
+      "details": [
+        "Learn how to use classes & async JavaScript"
+      ],
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "Synchrony & Asynchrony",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.2",
+          "title": "Timeout and Intervals in JS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.3",
+          "title": "Waiting in JS",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.4",
+          "title": "Synchrony & Asynchrony",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.5",
+          "title": "Using Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.6",
+          "title": "Classes with Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.7",
+          "title": "Creating Instances",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.8",
+          "title": "JavaScript Classes 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.9",
+          "title": "Media Library (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "6.10",
+          "title": "Extending Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.11",
+          "title": "Overriding Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.12",
+          "title": "Coding Subclass Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.13",
+          "title": "JavaScript Classes 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.14",
+          "title": "Media Library (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Working With Databases",
+      "details": [
+        "Learn how to work with databases & manage data in SQL"
+      ],
+      "lessons": [
+        {
+          "id": "7.1",
+          "title": "Selecting Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.2",
+          "title": "Ordering Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.3",
+          "title": "Filtering Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.4",
+          "title": "SQL Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.5",
+          "title": "Inequality Operator",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.6",
+          "title": "Using Comparisons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.7",
+          "title": "Aliasing",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.8",
+          "title": "SQL Basics 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.9",
+          "title": "Adding and Removing Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.10",
+          "title": "SQL Update",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.11",
+          "title": "SQL Table Creation",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.12",
+          "title": "SQL Table Management 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.13",
+          "title": "Intro to SQLite",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.14",
+          "title": "Database Setup",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.15",
+          "title": "Parameterized Queries",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.16",
+          "title": "Transactions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.17",
+          "title": "SQLite",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.18",
+          "title": "Structuring Endpoints",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.19",
+          "title": "Structuring Endpoints",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.20",
+          "title": "Task Manager (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "7.21",
+          "title": "SQL Alter",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.22",
+          "title": "Listing and Dropping Tables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.23",
+          "title": "SQL Table Management 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.24",
+          "title": "Task Manager (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "7.25",
+          "title": "Food Delivery Service",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "In-Depth SQL",
+      "details": [
+        "Gain data insights using operations and filters"
+      ],
+      "lessons": [
+        {
+          "id": "8.1",
+          "title": "Filtering With Ranges",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.2",
+          "title": "Filtering By Patterns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.3",
+          "title": "Filtering With Options",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.4",
+          "title": "SQL Filters 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.5",
+          "title": "Using AND",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.6",
+          "title": "Using OR",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.7",
+          "title": "SQL Filters 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.8",
+          "title": "Book Keeper (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "8.9",
+          "title": "MIN, MAX, and AVG",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.10",
+          "title": "Counting and Summing Up",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.11",
+          "title": "Grouping Query Results",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.12",
+          "title": "SQL Aggregate Functions",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.13",
+          "title": "Introducing INNER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.14",
+          "title": "Using INNER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.15",
+          "title": "Using LEFT JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.16",
+          "title": "SQL Joins 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.17",
+          "title": "Using RIGHT JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.18",
+          "title": "Using FULL OUTER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.19",
+          "title": "SQL Joins 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.20",
+          "title": "Subqueries With Aggregates",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.21",
+          "title": "Subqueries With IN",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.22",
+          "title": "SQL Subqueries",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.23",
+          "title": "Book Keeper (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "8.24",
+          "title": "Bookstore Inventory",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Express Deep Dive",
+      "details": [
+        "Build complex server-side applications using Express"
+      ],
+      "lessons": [
+        {
+          "id": "9.1",
+          "title": "Middleware",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.2",
+          "title": "Intro to Express Router",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.3",
+          "title": "Using the Express Router",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.4",
+          "title": "Redirecting",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.5",
+          "title": "Error Handling",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.6",
+          "title": "Express Deep Dive",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "9.7",
+          "title": "Quiz (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "9.8",
+          "title": "Quiz (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo Back-End Development",
+      "kind": "course",
+      "url": "https://mimo.org/web/236/section/0"
+    }
+  ]
+}

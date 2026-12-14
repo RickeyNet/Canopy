@@ -1,0 +1,167 @@
+{
+  "id": "ms-dp-900",
+  "name": "Microsoft Certified: Azure Data Fundamentals",
+  "vendor": "Microsoft",
+  "level": "foundational",
+  "examCode": "DP-900",
+  "blueprintVersion": "2026-07-21",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-900",
+  "retrieved": "2026-12-13",
+  "note": "Skills measured as of July 21, 2026. Microsoft gives each domain a percentage range (25–30%, 20–25%, 15–20%, 25–30%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": null,
+    "note": "Fundamentals certifications do not expire.",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn DP-900 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment DP-900",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp DP-900 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Describe core data concepts",
+      "weight": 29
+    },
+    {
+      "id": "2",
+      "name": "Identify considerations for relational data on Azure",
+      "weight": 24
+    },
+    {
+      "id": "3",
+      "name": "Describe considerations for working with non-relational data on Azure",
+      "weight": 18
+    },
+    {
+      "id": "4",
+      "name": "Describe an analytics workload",
+      "weight": 29
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Describe ways to represent data",
+      "details": [
+        "Describe the features of structured data",
+        "Describe the features of semi-structured data",
+        "Describe the features of unstructured data"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Identify options for data storage",
+      "details": [
+        "Describe common formats for data files",
+        "Describe features of common data stores including databases",
+        "Identify Azure datastores for common use cases"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Describe common data workloads",
+      "details": [
+        "Describe features of transactional workloads",
+        "Describe features of analytical workloads"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Identify roles and responsibilities for data workloads",
+      "details": [
+        "Describe responsibilities for database administrators",
+        "Describe responsibilities for data engineers",
+        "Describe responsibilities for data analysts"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Describe relational concepts",
+      "details": [
+        "Identify features of relational data",
+        "Describe normalization and why it is used",
+        "Identify common structured query language (SQL) statements",
+        "Identify common database objects"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Describe relational Azure data services",
+      "details": [
+        "Describe the Azure SQL family of products, including Azure SQL Database, Azure SQL Managed Instance, and SQL Server on Azure Virtual Machines",
+        "Identify Azure database services for open-source database systems"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Describe the capabilities of Azure storage",
+      "details": [
+        "Describe features of Azure Blob storage",
+        "Describe features of Azure Files",
+        "Describe features of Azure Table storage"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Describe the capabilities and features of Azure Cosmos DB",
+      "details": [
+        "Identify use cases for Azure Cosmos DB",
+        "Describe Azure Cosmos DB APIs"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Describe common elements of large-scale analytics",
+      "details": [
+        "Describe considerations for data ingestion and processing",
+        "Describe options for analytical data stores",
+        "Describe Microsoft cloud services for large-scale analytics, including Azure Databricks and Microsoft Fabric"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Describe considerations for real-time data analytics",
+      "details": [
+        "Describe the difference between batch and streaming data",
+        "Identify Microsoft cloud services for real-time analytics"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Describe data visualization in Microsoft Power BI",
+      "details": [
+        "Identify the capabilities of Power BI",
+        "Describe features of data models in Power BI",
+        "Identify appropriate visualizations for data"
+      ]
+    }
+  ]
+}

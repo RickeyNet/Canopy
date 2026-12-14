@@ -30,11 +30,11 @@ describe("check on startup", () => {
 });
 
 describe("parseReleases", () => {
-  const r = (tag: string, extra: object = {}) => ({ tag_name: tag, name: `Skilltree ${tag}`, body: "Notes", published_at: "2026-12-13T10:00:00Z", ...extra });
+  const r = (tag: string, extra: object = {}) => ({ tag_name: tag, name: `Canopy ${tag}`, body: "Notes", published_at: "2026-12-13T10:00:00Z", ...extra });
   it("keeps the newest published releases", () => {
     const got = parseReleases([r("v0.5.0", { draft: true }), r("v0.4.0"), r("v0.4.0-test", { prerelease: true }), r("v0.3.0"), r("v0.2.0"), r("v0.1.0")]);
     expect(got.map((x) => x.version)).toEqual(["0.4.0", "0.3.0", "0.2.0"]);
-    expect(got[0]).toEqual({ version: "0.4.0", title: "Skilltree v0.4.0", notes: "Notes", date: "2026-12-13" });
+    expect(got[0]).toEqual({ version: "0.4.0", title: "Canopy v0.4.0", notes: "Notes", date: "2026-12-13" });
   });
   it("reads nothing from an answer that isn't a list, and fills gaps", () => {
     expect(parseReleases({ message: "Not Found" })).toEqual([]);

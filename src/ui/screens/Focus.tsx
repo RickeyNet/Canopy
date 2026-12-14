@@ -8,7 +8,8 @@ import { loadPack } from "../../core/packs";
 import { isCoursePack, type AppData, type FocusKind, type FocusTarget } from "../../core/types";
 import { ensureNotifyPermission, notifyAllowed } from "../../platform/notify";
 import { TodayTotalsCard } from "../components/TodayTotalsCard";
-import { TopicOptions, topicName } from "../components/TopicOptions";
+import { Select } from "../components/Select";
+import { topicName, topicOptions } from "../components/TopicOptions";
 import { setTestRounds, testRoundsOn, timerFocus } from "../focusRunner";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
@@ -95,7 +96,7 @@ export function Focus({ taskId: picked, study }: { taskId?: string; study?: { tr
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== " " || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
       const t = e.target as HTMLElement;
-      if (t.closest("input, textarea, select, button, a, [contenteditable]")) return;
+      if (t.closest("input, textarea, button, a, [contenteditable]")) return;
       if (document.querySelector("[role=dialog], [role=alertdialog]")) return;
       e.preventDefault();
       toggle();
@@ -115,12 +116,12 @@ export function Focus({ taskId: picked, study }: { taskId?: string; study?: { tr
       <header className="page-head">
         <h1>Focus</h1>
         <Tip id="focus" />
-        <p className="muted">{focus.focusMin} min focus, {focus.shortBreakMin} min breaks, {focus.longBreakMin} min after every {focus.roundsPerLong} rounds. Change them in Settings.</p>
+        <p className="muted">{focus.focusMin} min focus, {focus.shortBreakMin} min breaks, {focus.longBreakMin} min after every {focus.roundsPerLong} rounds. Change them in Settings &gt; Focus timer.</p>
       </header>
 
       {allowed === false && (
         <div className="banner" role="status">
-          Skilltree shows a Windows notification when a round or a break ends, so you can minimise it while you work.
+          Canopy shows a Windows notification when a round or a break ends, so you can minimise it while you work.
           Windows is blocking them. <button className="link" onClick={() => ensureNotifyPermission().then(setAllowed)}>Allow notifications</button>
           {" "}or turn them on in Windows Settings → System → Notifications.
         </div>
@@ -165,29 +166,17 @@ export function Focus({ taskId: picked, study }: { taskId?: string; study?: { tr
               ))}
               {kind === "study" && studied && (
                 <>
-                  <label>
-                    <span className="label">Track</span>
-                    <select value={studied.track.id} onChange={(e) => { setPickedTrack(e.target.value); setSubId(""); }}>
-                      {active.map((a) => <option key={a.track.id} value={a.track.id}>{a.pack.name}</option>)}
-                    </select>
-                  </label>
-                  <label>
-                    <span className="label">{isCoursePack(studied.pack) ? "Chapter" : "Topic"}</span>
-                    <select value={subId} onChange={(e) => setSubId(e.target.value)}>
-                      <TopicOptions pack={studied.pack} />
-                    </select>
+                  <Select label="Track" value={studied.track.id} onChange={(v) => { setPickedTrack(v); setSubId(""); }}
+                    options={active.map((a) => ({ value: a.track.id, label: a.pack.name }))} />
+                  <Select label={isCoursePack(studied.pack) ? "Chapter" : "Topic"} value={subId} onChange={setSubId} options={topicOptions(studied.pack)}>
                     <span className="muted small">A finished round logs a read session on it and earns XP like one.</span>
-                  </label>
+                  </Select>
                 </>
               )}
               {kind === "work" && tasks.length > 0 && (
-                <label>
-                  <span className="label">Task</span>
-                  <select value={taskId} onChange={(e) => setTaskId(e.target.value)}>
-                    {tasks.map((t) => <option key={t.id} value={t.id}>{t.title}</option>)}
-                  </select>
+                <Select label="Task" value={taskId} onChange={setTaskId} options={tasks.map((t) => ({ value: t.id, label: t.title }))}>
                   <span className="muted small">Work rounds count towards today's focus time, not XP.</span>
-                </label>
+                </Select>
               )}
             </fieldset>
           ) : (

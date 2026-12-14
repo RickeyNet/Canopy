@@ -1,0 +1,355 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-swift-programming",
+  "name": "Mimo: Swift",
+  "platform": "Mimo",
+  "skills": [
+    "swift"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-swift-programming",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Swift",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Swift Basics",
+      "details": [
+        "Create variables storing numbers, strings, and booleans"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Creating Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Using Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Using True and False",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Checking Number Equality",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Swift Basics",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Types and Comparisons",
+      "details": [
+        "Store the result of comparisons in variables"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Comparing Numbers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Comparing Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Discovering Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Logical Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Types & Comparisons",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Conditionals",
+      "details": [
+        "Code conditionals to build programs that make decision"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Making Decisions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Using Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Coding Else Statements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Using Else If",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Conditions",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Loops",
+      "details": [
+        "Create loops to repeat lines of code"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Self-assigning Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Assigning with Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "Stopping While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "Loops 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.6",
+          "title": "Controlling While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.7",
+          "title": "For Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.8",
+          "title": "Loops 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Arrays",
+      "details": [
+        "Use arrays to store a group of values in a variable"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Grouping Values with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Changing Values in Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "Changing Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.4",
+          "title": "Deciding with Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.5",
+          "title": "Looping over Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.6",
+          "title": "Arrays",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Functions",
+      "details": [
+        "Code functions to make code reusable and easier to read"
+      ],
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "Reusing Code with Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.2",
+          "title": "Creating Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.3",
+          "title": "Returning Values",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.4",
+          "title": "Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.5",
+          "title": "Using Multiple Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.6",
+          "title": "Intro to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.7",
+          "title": "Functions 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Classes",
+      "details": [
+        "Create templates for objects using classes"
+      ],
+      "lessons": [
+        {
+          "id": "7.1",
+          "title": "Using Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.2",
+          "title": "Creating Instances",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.3",
+          "title": "Classes 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.4",
+          "title": "Classes with Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.5",
+          "title": "Constructors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.6",
+          "title": "Intro to Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.7",
+          "title": "Classes 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo Swift",
+      "kind": "course",
+      "url": "https://mimo.org/web/214/section/0"
+    }
+  ]
+}

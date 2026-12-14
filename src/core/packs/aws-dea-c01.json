@@ -1,0 +1,301 @@
+{
+  "id": "aws-dea-c01",
+  "name": "AWS Certified Data Engineer – Associate",
+  "vendor": "AWS",
+  "level": "associate",
+  "examCode": "DEA-C01",
+  "blueprintVersion": "1.2",
+  "scoreScale": 1000,
+  "passingScore": 720,
+  "officialUrl": "https://docs.aws.amazon.com/aws-certification/latest/data-engineer-associate-01/data-engineer-associate-01.html",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aws-aip-c01"
+    ],
+    "note": "Pass the latest version of this exam or the Generative AI Developer - Professional exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo Data Engineer Associate practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill Data Engineer Associate",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder Data Engineer Associate",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Data Ingestion and Transformation",
+      "weight": 34
+    },
+    {
+      "id": "2",
+      "name": "Data Store Management",
+      "weight": 26
+    },
+    {
+      "id": "3",
+      "name": "Data Operations and Support",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Data Security and Governance",
+      "weight": 18
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Perform data ingestion.",
+      "details": [
+        "Skills in: Read data from streaming sources (for example, Amazon Kinesis, Amazon Managed Streaming for Apache Kafka [Amazon MSK], Amazon DynamoDB Streams, AWS DMS, AWS Glue, Amazon Redshift).",
+        "Skills in: Read data from batch sources (for example, Amazon S3, AWS Glue, Amazon EMR, AWS DMS, Amazon Redshift, AWS Lambda, Amazon AppFlow).",
+        "Skills in: Implement appropriate configuration options for batch ingestion.",
+        "Skills in: Consume data APIs.",
+        "Skills in: Set up schedulers by using Amazon EventBridge, Apache Airflow, or time-based schedules for jobs and crawlers.",
+        "Skills in: Set up event triggers (for example, Amazon S3 Event Notifications, EventBridge).",
+        "Skills in: Call a Lambda function from Kinesis.",
+        "Skills in: Create allowlists for IP addresses to allow connections to data sources.",
+        "Skills in: Implement throttling and overcoming rate limits (for example, DynamoDB, Amazon RDS, Kinesis).",
+        "Skills in: Manage fan-in and fan-out for streaming data distribution.",
+        "Skills in: Describe replayability of data ingestion pipelines.",
+        "Skills in: Define stateful and stateless data transactions."
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Transform and process data.",
+      "details": [
+        "Skills in: Optimize container usage for performance needs (for example, Amazon EKS, Amazon ECS).",
+        "Skills in: Connect to different data sources (for example, Java Database Connectivity [JDBC], Open Database Connectivity [ODBC]).",
+        "Skills in: Integrate data from multiple sources.",
+        "Skills in: Optimize costs while processing data.",
+        "Skills in: Implement data transformation services based on requirements (for example, Amazon EMR, AWS Glue, Lambda, Amazon Redshift).",
+        "Skills in: Transform data between formats (for example, from .csv to Apache Parquet).",
+        "Skills in: Troubleshoot and debug common transformation failures and performance issues.",
+        "Skills in: Create data APIs to make data available to other systems by using AWS services.",
+        "Skills in: Define volume, velocity, and variety of data (for example, structured data, unstructured data).",
+        "Skills in: Integrate large language models (LLMs) for data processing."
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Orchestrate data pipelines.",
+      "details": [
+        "Skills in: Use orchestration services to build workflows for data ETL pipelines (for example, Lambda, EventBridge, Amazon Managed Workflows for Apache Airflow [Amazon MWAA], AWS Step Functions, AWS Glue workflows).",
+        "Skills in: Build data pipelines for performance, availability, scalability, resiliency, and fault tolerance.",
+        "Skills in: Implement and maintain serverless workflows.",
+        "Skills in: Use notification services to send alerts (for example, Amazon SNS, Amazon SQS)."
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Apply programming concepts.",
+      "details": [
+        "Skills in: Optimize code to reduce runtime for data ingestion and transformation.",
+        "Skills in: Configure Lambda functions to meet concurrency and performance needs.",
+        "Skills in: Use programming languages and frameworks for data engineering (for example, Python, SQL, Scala, R, Java, Bash, PowerShell).",
+        "Skills in: Use software engineering best practices for data engineering (for example, version control, testing, logging, monitoring).",
+        "Skills in: Use Infrastructure as Code (IaC) to deploy data engineering solutions.",
+        "Skills in: Use AWS SAM to package and deploy serverless data pipelines (for example, Lambda functions, Step Functions, DynamoDB tables).",
+        "Skills in: Use and mount storage volumes from within Lambda functions.",
+        "Skills in: Use infrastructure as code (IaC) for repeatable resource deployment (for example, AWS CloudFormation and AWS CDK).",
+        "Skills in: Describe continuous integration and continuous delivery (CI/CD) (implementation, testing, and deployment of data pipelines).",
+        "Skills in: Define distributed computing.",
+        "Skills in: Describe data structures and algorithms (for example, graph data structures and tree data structures)."
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Choose a data store.",
+      "details": [
+        "Skills in: Implement the appropriate storage services for specific cost and performance requirements (for example, Amazon Redshift, Amazon EMR, AWS Lake Formation, Amazon RDS, Amazon DynamoDB, Amazon Kinesis Data Streams, Amazon Managed Streaming for Apache Kafka [Amazon MSK]).",
+        "Skills in: Configure the appropriate storage services for specific access patterns and requirements (for example, Amazon Redshift, Amazon EMR, Lake Formation, Amazon RDS, DynamoDB).",
+        "Skills in: Apply storage services to appropriate use cases (for example, using indexing algorithms like Hierarchical Navigable Small Worlds [HNSW] with Amazon Aurora PostgreSQL and using Amazon MemoryDB for fast key/value pair access).",
+        "Skills in: Integrate migration tools into data processing systems (for example, AWS Transfer Family).",
+        "Skills in: Implement data migration or remote access methods (for example, Amazon Redshift federated queries, Amazon Redshift materialized views, Amazon Redshift Spectrum).",
+        "Skills in: Manage locks to prevent access to data (for example, Amazon Redshift, Amazon RDS).",
+        "Skills in: Manage open table formats (for example Apache Iceberg).",
+        "Skills in: Describe vector index types (for example, HNSW, IVF)."
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Understand data cataloging systems.",
+      "details": [
+        "Skills in: Use data catalogs to consume data from the data's source.",
+        "Skills in: Build and reference a technical data catalog (for example, AWS Glue Data Catalog, Apache Hive metastore).",
+        "Skills in: Discover schemas and use AWS Glue crawlers to populate data catalogs.",
+        "Skills in: Synchronize partitions with a data catalog.",
+        "Skills in: Create new source or target connections for cataloging (for example, AWS Glue).",
+        "Skills in: Create and manage business data catalogs (for example, Amazon SageMaker Catalog)."
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Manage the lifecycle of data.",
+      "details": [
+        "Skills in: Perform load and unload operations to move data between Amazon S3 and Amazon Redshift.",
+        "Skills in: Manage S3 Lifecycle policies to change the storage tier of S3 data.",
+        "Skills in: Expire data when it reaches a specific age by using S3 Lifecycle policies.",
+        "Skills in: Manage S3 versioning and DynamoDB TTL.",
+        "Skills in: Delete data to meet business and legal requirements.",
+        "Skills in: Protect data with appropriate resiliency and availability."
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Design data models and schema evolution.",
+      "details": [
+        "Skills in: Design schemas for Amazon Redshift, DynamoDB, and Lake Formation.",
+        "Skills in: Address changes to the characteristics of data.",
+        "Skills in: Perform schema conversion (for example, by using AWS SCT and AWS DMS Schema Conversion).",
+        "Skills in: Establish data lineage by using AWS tools (for example, Amazon SageMaker ML Lineage Tracking and Amazon SageMaker Catalog).",
+        "Skills in: Describe best practices for indexing, partitioning strategies, compression, and other data optimization techniques.",
+        "Skills in: Describe vectorization concepts (for example, Amazon Bedrock knowledge base)."
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Automate data processing by using AWS services.",
+      "details": [
+        "Skills in: Orchestrate data pipelines (for example, Amazon Managed Workflows for Apache Airflow [Amazon MWAA], AWS Step Functions).",
+        "Skills in: Troubleshoot Amazon managed workflows.",
+        "Skills in: Call SDKs to access Amazon features from code.",
+        "Skills in: Use the features of AWS services to process data (for example, Amazon EMR, Amazon Redshift, AWS Glue).",
+        "Skills in: Consume and maintain data APIs.",
+        "Skills in: Prepare data for transformation (for example, AWS Glue DataBrew and Amazon SageMaker Unified Studio).",
+        "Skills in: Query data (for example, Amazon Athena).",
+        "Skills in: Use AWS Lambda to automate data processing.",
+        "Skills in: Manage events and schedulers (for example, Amazon EventBridge)."
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Analyze data by using AWS services.",
+      "details": [
+        "Skills in: Visualize data by using AWS services and tools (for example, DataBrew, Amazon QuickSight).",
+        "Skills in: Verify and clean data (for example, Lambda, Athena, QuickSight, Jupyter Notebooks, Amazon SageMaker Data Wrangler).",
+        "Skills in: Use SQL in Amazon Redshift and Athena to query data or to create views.",
+        "Skills in: Use Athena notebooks that use Apache Spark to explore data.",
+        "Skills in: Describe tradeoffs between provisioned services and serverless services.",
+        "Skills in: Define data aggregation, rolling average, grouping, and pivoting."
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Maintain and monitor data pipelines.",
+      "details": [
+        "Skills in: Extract logs for audits.",
+        "Skills in: Deploy logging and monitoring solutions to facilitate auditing and traceability.",
+        "Skills in: Use notifications during monitoring to send alerts.",
+        "Skills in: Troubleshoot performance issues.",
+        "Skills in: Use AWS CloudTrail to track API calls.",
+        "Skills in: Troubleshoot and maintain pipelines (for example, AWS Glue, Amazon EMR).",
+        "Skills in: Use Amazon CloudWatch Logs to log application data (with a focus on configuration and automation).",
+        "Skills in: Analyze logs with AWS services (for example, Athena, Amazon EMR, Amazon OpenSearch Service, CloudWatch Logs Insights, big data application logs)."
+      ]
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Ensure data quality.",
+      "details": [
+        "Skills in: Run data quality checks while processing the data (for example, checking for empty fields).",
+        "Skills in: Define data quality rules (for example, DataBrew).",
+        "Skills in: Investigate data consistency (for example, DataBrew).",
+        "Skills in: Describe data sampling techniques.",
+        "Skills in: Implement data skew mechanisms."
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Apply authentication mechanisms.",
+      "details": [
+        "Skills in: Update VPC security groups.",
+        "Skills in: Create and update IAM groups, roles, endpoints, and services.",
+        "Skills in: Create and rotate credentials for password management (for example, AWS Secrets Manager).",
+        "Skills in: Set up IAM roles for access (for example, AWS Lambda, Amazon API Gateway, AWS CLI, AWS CloudFormation).",
+        "Skills in: Apply IAM policies to roles, endpoints, and services (for example, S3 Access Points, AWS PrivateLink).",
+        "Skills in: Describe the differences between managed services and unmanaged services.",
+        "Skills in: Use domain, domain units, and projects for SageMaker Unified Studio."
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Apply authorization mechanisms.",
+      "details": [
+        "Skills in: Create custom IAM policies when a managed policy does not meet the needs.",
+        "Skills in: Store application and database credentials (for example, Secrets Manager, AWS Systems Manager Parameter Store).",
+        "Skills in: Provide database users, groups, and roles access and authority in a database (for example, for Amazon Redshift).",
+        "Skills in: Manage permissions through AWS Lake Formation (for Amazon Redshift, Amazon EMR, Amazon Athena, and Amazon S3).",
+        "Skills in: Apply authorization methods that address business needs (role-based, tag-based, and attribute-based).",
+        "Skills in: Construct custom policies that meet the principle of least privilege."
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Ensure data encryption and masking.",
+      "details": [
+        "Skills in: Apply data masking and anonymization according to compliance laws or company policies.",
+        "Skills in: Use encryption keys to encrypt or decrypt data (for example, AWS KMS).",
+        "Skills in: Configure encryption across AWS account boundaries.",
+        "Skills in: Enable encryption in transit or before transit for data."
+      ]
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Prepare logs for audit.",
+      "details": [
+        "Skills in: Use AWS CloudTrail to track API calls.",
+        "Skills in: Use Amazon CloudWatch Logs to store application logs.",
+        "Skills in: Use AWS CloudTrail Lake for centralized logging queries.",
+        "Skills in: Analyze logs by using AWS services (for example, Athena, CloudWatch Logs Insights, Amazon OpenSearch Service).",
+        "Skills in: Integrate various AWS services to perform logging (for example, Amazon EMR in cases of large volumes of log data)."
+      ]
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Understand data privacy and governance.",
+      "details": [
+        "Skills in: Grant permissions for data sharing (for example, data sharing for Amazon Redshift).",
+        "Skills in: Implement PII identification (for example, Amazon Macie with Lake Formation).",
+        "Skills in: Implement data privacy strategies to prevent backups or replications of data to disallowed AWS Regions.",
+        "Skills in: Viewing configuration changes that have occurred in an account (for example, AWS Config).",
+        "Skills in: Maintain data sovereignty.",
+        "Skills in: Manage data access through Amazon SageMaker Catalog projects.",
+        "Skills in: Describe governance data framework and data sharing patterns."
+      ]
+    }
+  ]
+}

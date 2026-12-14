@@ -1,12 +1,14 @@
 /** Core data types. Pure data: no Tauri or React imports anywhere in src/core. */
 
+import type { OnboardingPlan, OnboardingStep } from "./onboarding";
+
 /** Local calendar day, "YYYY-MM-DD". */
 export type Day = string;
 
-export type Vendor = "CompTIA" | "Cisco" | "AWS" | "Palo Alto Networks" | "HPE Aruba Networking" | "Hack The Box";
-export const VENDORS: Vendor[] = ["CompTIA", "Cisco", "AWS", "Palo Alto Networks", "HPE Aruba Networking", "Hack The Box"];
-export type CertLevel = "foundational" | "associate" | "professional";
-export const CERT_LEVELS: CertLevel[] = ["foundational", "associate", "professional"];
+export type Vendor = "CompTIA" | "Cisco" | "AWS" | "Microsoft" | "Palo Alto Networks" | "HPE Aruba Networking" | "Hack The Box";
+export const VENDORS: Vendor[] = ["CompTIA", "Cisco", "AWS", "Microsoft", "Palo Alto Networks", "HPE Aruba Networking", "Hack The Box"];
+export type CertLevel = "foundational" | "associate" | "professional" | "specialty";
+export const CERT_LEVELS: CertLevel[] = ["foundational", "associate", "professional", "specialty"];
 
 /** A study source a pack suggests for one-click add. */
 export interface SuggestedSource {
@@ -20,14 +22,36 @@ export type PackKind = "cert" | "course";
 export const PACK_KINDS: PackKind[] = ["cert", "course"];
 
 /** Where a course is taken. "Custom" is any other place (the user's own chapter list). */
-export type CoursePlatform = "boot.dev" | "freeCodeCamp" | "Mimo" | "Custom";
-export const COURSE_PLATFORMS: CoursePlatform[] = ["boot.dev", "freeCodeCamp", "Mimo", "Custom"];
+export type CoursePlatform = "boot.dev" | "freeCodeCamp" | "Mimo" | "CBT Nuggets" | "Custom";
+export const COURSE_PLATFORMS: CoursePlatform[] = ["boot.dev", "freeCodeCamp", "Mimo", "CBT Nuggets", "Custom"];
+/** Platforms of IT certification video courses, not coding courses: onboarding lists them in their own group. */
+export const IT_TRAINING_PLATFORMS: CoursePlatform[] = ["CBT Nuggets"];
 
 /** The skills the hub is built around; a course may also name others. */
 export const SKILLS = ["python", "go", "typescript", "javascript", "react", "html", "css"];
 export const SKILL_NAME: Record<string, string> = {
   python: "Python", go: "Go", typescript: "TypeScript", javascript: "JavaScript", react: "React", html: "HTML", css: "CSS",
 };
+
+/**
+ * One lesson of a course chapter, as the platform lists it (a freeCodeCamp block: workshop, lab, lecture, review,
+ * quiz or exam; a Mimo learn, practice, guided-project or optional-project). Ids are unique in the pack. A chapter is
+ * done without its "optional-project" lessons (core/courses.ts).
+ */
+export interface Lesson {
+  id: string;
+  title: string;
+  /** The platform's label for it ("workshop", "lab"). */
+  kind: string;
+  /** How many steps it has (1 or more). */
+  steps: number;
+}
+
+/** A ticked lesson: the day, and `live` when it was ticked while studying (not entered at onboarding): only those pay XP. */
+export interface LessonTick {
+  on: Day;
+  live?: true;
+}
 
 /** What every pack has: the outline that logging, focus, history, heatmap and the coach read. */
 export interface PackBase {
@@ -41,9 +65,9 @@ export interface PackBase {
   domains: { id: string; name: string; weight: number }[];
   /**
    * Cert: leaf topics; `details` are the vendor's sub-bullets (coach and quiz prompts use them).
-   * Course: chapters, in course order.
+   * Course: chapters, in course order; `lessons` when the platform lists them (freeCodeCamp, Mimo).
    */
-  subtopics: { id: string; domainId: string; text: string; details?: string[] }[];
+  subtopics: { id: string; domainId: string; text: string; details?: string[]; lessons?: Lesson[] }[];
   suggestedSources?: SuggestedSource[];
 }
 
@@ -59,6 +83,8 @@ export interface CertPack extends PackBase {
   passingScore?: number;
   /** How the cert stays current, from the vendor's recertification policy. Bundled packs have one; custom packs may not. */
   renewal?: CertRenewal;
+  /** Something to know about the blueprint, shown on its Blueprint (how the domain weights were worked out). */
+  note?: string;
 }
 
 /**
@@ -84,7 +110,7 @@ export interface CertRenewal {
   retrieved: Day;
 }
 
-/** A course's place in an ordered path of courses (boot.dev's Back-end Developer path). */
+/** A course's place in an ordered path of courses (a boot.dev career path). */
 export interface CoursePath {
   id: string;
   name: string;
@@ -98,7 +124,10 @@ export interface CoursePack extends PackBase {
   platform: CoursePlatform;
   /** Skills it teaches, lower case ("python", "go"). The Skills screen groups courses by these. */
   skills: string[];
-  path?: CoursePath;
+  /** Every path the course is part of, each with the course's place in it. Paths share courses. */
+  paths?: CoursePath[];
+  /** Something to know about the chapter list, shown on the course's Blueprint (sections not released yet). */
+  note?: string;
 }
 
 export type Pack = CertPack | CoursePack;
@@ -216,6 +245,8 @@ export interface LogEntry {
   note?: string;
   /** Imported history: counts for coverage and XP, never for streaks or caps. */
   backfill?: boolean;
+  /** Quiz entries from a practice test: how many questions on its topic the score is from (readiness trusts more). */
+  questions?: number;
 }
 
 export type Confidence = 0 | 1 | 2 | 3 | 4 | 5;
@@ -257,6 +288,31 @@ export interface CertTrack {
   targetConfidence: number;
   /** Course tracks: chapter (subtopic id) -> the day it was ticked. Ticking pays no XP. */
   chaptersDone?: Record<string, Day>;
+  /**
+   * Course tracks with lessons: lesson id -> its tick. A chapter is ticked when all its lessons are; a ticked chapter
+   * shows all its lessons done.
+   */
+  lessonsDone?: Record<string, LessonTick>;
+  /** The lesson in progress and the step reached in it (1-based). */
+  lessonAt?: { id: string; step: number };
+  /**
+   * Cert tracks: the latest practice exam's check of the readiness estimate (core/readiness.ts); its `offset`
+   * corrects the estimate. Rewritten whenever a practice exam is logged, edited or deleted.
+   */
+  readinessCheck?: ReadinessCheck;
+}
+
+/** A practice exam set against the readiness estimate made just before it. Percentages. */
+export interface ReadinessCheck {
+  /** The practice exam's log entry. */
+  entryId: string;
+  at: string;
+  /** What the estimate said just before it. */
+  predicted: number;
+  /** What the practice exam scored. */
+  actual: number;
+  /** Points added to ratings and quiz accuracy from now on (actual minus what they alone predicted). */
+  offset: number;
 }
 
 export type QuestKind = "domain-minutes" | "domain-lab" | "raise-weak" | "course-chapter" | "course-minutes";
@@ -347,7 +403,7 @@ export type Theme = "phosphor" | "netrunner" | "redteam" | "blueteam" | "amber"
   | "synthwave" | "ghost" | "nightshift" | "daylight";
 export const THEMES: Theme[] = ["phosphor", "netrunner", "redteam", "blueteam", "amber", "synthwave", "ghost", "nightshift", "daylight"];
 
-/** "retro" draws Skilltree's own bevelled title bar and border; "standard" is the Windows one. */
+/** "retro" draws Canopy's own bevelled title bar and border; "standard" is the Windows one. */
 export type WindowFrame = "retro" | "standard";
 export const WINDOW_FRAMES: WindowFrame[] = ["retro", "standard"];
 
@@ -377,7 +433,12 @@ export interface Settings {
   checkUpdatesOnStart: boolean;
   /** Day of the last check made on opening. */
   lastUpdateCheck?: Day;
+  /** The user's own practice-test prompt templates (Settings > AI coach); a missing one uses the built-in template. */
+  quizTemplates: Partial<Record<QuizTemplateKind, string>>;
 }
+
+/** Practice-test prompt templates: one for cert topics, one for course chapters. */
+export type QuizTemplateKind = "cert" | "course";
 
 /** A cert the user already holds (never a course). Earns a trophy and EARNED_CERT_XP (derived, never stored). */
 export interface EarnedCert {
@@ -469,6 +530,54 @@ export interface Procedure {
   lastRunAt?: string;
 }
 
+/**
+ * One multiple-choice question of a practice test (core/testSession.ts). The AI writes it; the app checks it,
+ * shuffles its choices and scores it.
+ */
+export interface TestQuestion {
+  id: string;
+  /** The topic (cert) or chapter (course) it tests, on the session's pack. */
+  subtopicId: string;
+  q: string;
+  /** Exactly 4, shown as A-D. */
+  choices: string[];
+  /** Index of the right choice, 0-3. */
+  answer: number;
+  /** Why the right answer is right: teaches the concept. */
+  explanation: string;
+  /** Aligned with `choices`: why each wrong choice is wrong; the right answer's slot is "". */
+  whyWrong: string[];
+  /** Where it comes from: the blueprint id and the vendor sub-point it tests. */
+  reference?: { blueprintId: string; subPoint?: string };
+}
+
+/** A practice test being taken or taken already. Quizzes now; full practice exams later use the same engine. */
+export interface TestSession {
+  id: string;
+  trackId: string;
+  packId: string;
+  kind: "quiz" | "exam";
+  questions: TestQuestion[];
+  /** Chosen answer per question; null while unanswered. */
+  chosen: (number | null)[];
+  flagged: boolean[];
+  /** The question shown. */
+  index: number;
+  /** ISO timestamps. */
+  startedAt: string;
+  submittedAt?: string;
+  /** Slot for a timer (minutes); no timer yet. */
+  timeLimitMin?: number;
+  /** The quiz log entries made on submit, one per topic, so History can reopen the review. */
+  entryIds?: string[];
+  /** Time spent in earlier sittings of a test left and resumed (ms). Time away isn't study time. */
+  activeMs?: number;
+  /** When the current sitting began (ISO); none is `startedAt`. */
+  sittingAt?: string;
+  /** The last answer, flag or move of the current sitting (ISO): where a sitting left off ends. */
+  lastAt?: string;
+}
+
 export interface AppData {
   schemaVersion: 4;
   profile: Profile;
@@ -494,4 +603,19 @@ export interface AppData {
   degrees: DegreeTrack[];
   /** The user's own degree programs (any school), built from a pasted course list. Older files have none. */
   customDegrees: DegreePack[];
+  /** The last submitted practice tests, newest last (`MAX_TEST_HISTORY`), for History's review. Older files have none. */
+  testHistory: TestSession[];
+  /** Question stems asked per track, newest last (`MAX_STEMS`), so a new test doesn't repeat them. Older files have none. */
+  recentStems: Record<string, string[]>;
+  /** Getting started as far as it got, so closing the app partway loses nothing. Gone once it starts. Older files have none. */
+  setupDraft?: SetupDraft;
+  /** Practice tests started and not submitted, newest last (`MAX_OPEN_TESTS`), so they can be resumed. Older files have none. */
+  openTests?: TestSession[];
+}
+
+/** What getting started had picked, the step it was on and, on the progress step, which cert or course. */
+export interface SetupDraft {
+  plan: OnboardingPlan;
+  step: OnboardingStep;
+  item: number;
 }

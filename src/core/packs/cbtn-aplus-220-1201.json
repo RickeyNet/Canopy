@@ -1,0 +1,217 @@
+{
+  "kind": "course",
+  "id": "cbtn-aplus-220-1201",
+  "name": "CBT Nuggets: CompTIA A+ Core 1 (220-1201)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "it-support"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/a-plus-core-1",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA A+ Core 1 (220-1201)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Laptop Device Hardware and Replacement"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Smartphones, Tablets, and Accessories"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Mobile Data, Wi-Fi Basics, and Location"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Mobile Device Management"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Mobile Device Synchronization, Bluetooth"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Understanding Network Protocols"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Explain Wireless Networking Technologies"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Summarize Network Hosted Services"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Explain Common Network Configurations"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Identify Common Networking Devices"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Configure IPv4 Addresses"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Configure IPv6 Addresses"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Compare Network Types and Connections"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Describe Networking Tools and Their Purpose"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Graphics Cards, Intro to LCD / LED"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "LCD and LED Types, Display Attributes"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Video Cables and Connectors"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Serial, USB, and Thunderbolt"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Additional Connectors, Network Cables/Connectors"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Random Access Memory (RAM)"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Storage Devices: HDD and SSD"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Storage: Optical, Removable, Attachments, RAID"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "CPU and Motherboard Compatibility"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Motherboard, BIOS/UEFI"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Motherboard Encryption and Expansion"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Motherboard Connectors, AC/DC Power and PSUs"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "External Power Options, Cooling, and PC Build"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Printer Types, Unboxing, Testing"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Configure and Secure Printers"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Sharing and Maintaining Printers"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Explain Virtualization Concepts"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Summarize Cloud Computing Concepts"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Troubleshooting Methodology"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Troubleshoot MOBO, RAM, CPU, Power"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Troubleshoot Drive and RAID Issues"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Troubleshoot Video, Display, and Projectors"
+    },
+    {
+      "id": "37",
+      "domainId": "1",
+      "text": "Troubleshoot Network Issues"
+    },
+    {
+      "id": "38",
+      "domainId": "1",
+      "text": "Troubleshooting Printers and Mobile Devices"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA A+ Core 1 (220-1201)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/a-plus-core-1"
+    }
+  ]
+}

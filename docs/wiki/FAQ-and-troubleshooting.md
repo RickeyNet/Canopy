@@ -1,6 +1,6 @@
 # FAQ and troubleshooting
 
-## Does Skilltree need the internet?
+## Does Canopy need the internet?
 
 No. It is used to check for updates, load release notes, open links and talk to the AI coach.
 
@@ -18,7 +18,7 @@ Look on **Profile > Your tracks**. An inactive track keeps its progress; press *
 
 ## No notification when a round ends
 
-On **Focus**, press **Allow notifications**, or turn Skilltree on in your system's notification settings.
+On **Focus**, press **Allow notifications**, or turn Canopy on in your system's notification settings.
 
 ## The coach does not answer
 
@@ -28,7 +28,7 @@ In **Settings > AI coach**, press **Test connection** and read the message. For 
 
 Check your internet connection and press **Try again**. "There is no published release to update to yet" means there is nothing to download.
 
-## Skilltree couldn't open or save my data
+## Canopy couldn't open or save my data
 
 Close sync tools or antivirus programs that may be locking the data folder, then restart. See [Backups, import and export](Backups-import-and-export).
 

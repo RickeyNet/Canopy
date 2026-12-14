@@ -17,6 +17,8 @@ import { CertOfferDialog, CourseStatusField, DegreeCompare, STATUS_TEXT, units }
 import { Tip } from "../components/Tip";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
+import { DatePicker } from "../components/DatePicker";
+import { Select } from "../components/Select";
 
 const PACE_TEXT: Record<PaceStatus, string> = {
   "no-target": "No target date set",
@@ -82,8 +84,8 @@ export function Degree({ go }: { go: (s: Screen) => void }) {
           <div>
             <label>
               <span className="label">Target graduation</span>
-              <input type="date" min={today} value={track.targetDate ?? ""}
-                onChange={(e) => dispatch({ t: "setDegreeTarget", trackId: track.id, ...(e.target.value ? { targetDate: e.target.value } : {}) })} />
+              <DatePicker clearable min={today} value={track.targetDate ?? ""}
+                onChange={(day) => dispatch({ t: "setDegreeTarget", trackId: track.id, ...(day ? { targetDate: day } : {}) })} />
             </label>
             <div className={`pill ${pace.status === "on-track" ? "on-pace" : pace.status === "behind" ? "behind" : ""}`}>{PACE_TEXT[pace.status]}</div>
             {pace.perTerm !== undefined && (
@@ -140,15 +142,10 @@ export function Degree({ go }: { go: (s: Screen) => void }) {
               <div className="form-row">
                 <label>
                   <span className="label">Term start</span>
-                  <input type="date" value={term.start} onChange={(e) => e.target.value && setTerm({ ...term, start: e.target.value })} />
+                  <DatePicker value={term.start} onChange={(start) => start && setTerm({ ...term, start })} />
                 </label>
-                <label>
-                  <span className="label">Add a course to this term</span>
-                  <select value="" onChange={(e) => e.target.value && setTerm({ ...term, courses: [...term.courses, e.target.value] })}>
-                    <option value="">Choose a course…</option>
-                    {addable.map((c) => <option key={c.code} value={c.code}>{c.code} {c.title} ({c.cus})</option>)}
-                  </select>
-                </label>
+                <Select label="Add a course to this term" value="" onChange={(code) => code && setTerm({ ...term, courses: [...term.courses, code] })}
+                  options={[{ value: "", label: "Choose a course…" }, ...addable.map((c) => ({ value: c.code, label: `${c.code} ${c.title} (${c.cus})` }))]} />
                 <button className="btn" onClick={() => setRemoving(term)}>Delete term</button>
               </div>
             </div>

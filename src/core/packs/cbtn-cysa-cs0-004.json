@@ -1,0 +1,142 @@
+{
+  "kind": "course",
+  "id": "cbtn-cysa-cs0-004",
+  "name": "CBT Nuggets: CompTIA Cybersecurity Analyst CySA+ (CS0-004)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "security"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/comptia-cybersecurity-analyst-cysa-cs0-004",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA Cybersecurity Analyst CySA+ (CS0-004)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Logging Concepts and Architecture"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "OS Hardening and Virtualization"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Securing Enterprise Access and Infrastructure Pt.1"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Securing Enterprise Access and Infrastructure Pt.2"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Securing Enterprise Access and Infrastructure Pt.3"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Indicators of Malicious Activity"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Network Monitoring and Security Platforms"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Malware Analysis, Data Formats and Endpoint Protec"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Regex and Suspicious Command Analysis"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Analyzing Scripts"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Threat Intelligence and Adversary Behavior"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Threat Hunting, Modeling, and Cyber Deception"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Operational Efficiency and Process Improvement"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Security Integration and Continuous Improvement"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Artificial Intelligence In Security Operations"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Vulnerability Scanning Method"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Vulnerability Scoring"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Analyze Vulnerability Assessment Output"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Attack Methodology Frameworks"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Incident Response Process"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Incident Response Techniques"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "After Action Review"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Vulnerability Management Reporting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA Cybersecurity Analyst CySA+ (CS0-004)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/comptia-cybersecurity-analyst-cysa-cs0-004"
+    }
+  ]
+}

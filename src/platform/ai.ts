@@ -23,7 +23,7 @@ export interface AiChoice {
 export const aiChoice = (s: Settings): AiChoice => ({ provider: s.aiProvider, model: s.aiModels[s.aiProvider] });
 
 export interface CompleteOptions extends AiChoice {
-  /** API providers only; Claude Code has its own fixed timeout because it starts slowly. */
+  /** For Claude Code only a longer wait than its own 120 s counts, since it starts slowly. */
   timeoutMs?: number;
   /** Try this key instead of the saved one (Settings tests a key before saving it). */
   apiKey?: string;
@@ -34,7 +34,7 @@ export interface CompleteOptions extends AiChoice {
 export async function complete(system: string, user: string, opts: CompleteOptions): Promise<string> {
   switch (opts.provider) {
     case "claude-code":
-      return callClaudeCode(opts.model, system, user, opts.image);
+      return callClaudeCode(opts.model, system, user, opts.image, opts.timeoutMs);
     case "anthropic":
     case "openai":
     case "xai": {

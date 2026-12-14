@@ -1,0 +1,94 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-retrieval-augmented-generation",
+  "name": "boot.dev: Learn Retrieval Augmented Generation",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 14
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-retrieval-augmented-generation",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Retrieval Augmented Generation",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Preprocessing"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "TF-IDF"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Keyword Search"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Semantic Search"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Chunking"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Hybrid Search"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "LLMs"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Reranking"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Evaluation"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Augmented Generation"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Agentic"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Multimodal"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Retrieval Augmented Generation",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-retrieval-augmented-generation"
+    }
+  ]
+}

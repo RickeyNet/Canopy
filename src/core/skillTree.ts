@@ -278,26 +278,48 @@ export interface CertBranch {
 }
 
 /**
- * Every cert's place in path order: a breadth-first walk of `PATHS` from `STARTING_CERTS` (in order), then from any
- * catalog cert the walk didn't reach. Returns id -> [visit order, depth].
+ * Every cert's place in path order, depth-first: each cert is followed by the certs that follow it (and theirs) before
+ * its next sibling. Depth is the fewest steps along `PATHS` from `STARTING_CERTS` (in order), then from any catalog cert
+ * those don't reach; each cert sits once, under the last of its nearest predecessors (so SCOR sits under CCNA, not
+ * Security+, and Network+ under both A+ cores), with siblings in breadth-first order. Returns id -> [order, depth].
  */
 export function certPathOrder(catalog: string[]): Map<string, { order: number; depth: number }> {
-  const out = new Map<string, { order: number; depth: number }>();
-  const walk = (roots: string[]) => {
-    const queue = roots.filter((id) => !out.has(id));
-    for (const id of queue) out.set(id, { order: out.size, depth: 0 });
+  const seen = new Map<string, { seq: number; depth: number }>();
+  const parent = new Map<string, string>();
+  const roots: string[] = [];
+  const walk = (starts: string[]) => {
+    const queue = starts.filter((id) => !seen.has(id));
+    for (const id of queue) {
+      seen.set(id, { seq: seen.size, depth: 0 });
+      roots.push(id);
+    }
     while (queue.length) {
       const id = queue.shift()!;
-      const depth = out.get(id)!.depth + 1;
+      const depth = seen.get(id)!.depth + 1;
       for (const next of PATHS[id] ?? []) {
-        if (out.has(next)) continue;
-        out.set(next, { order: out.size, depth });
-        queue.push(next);
+        const had = seen.get(next);
+        if (!had) {
+          seen.set(next, { seq: seen.size, depth });
+          queue.push(next);
+          parent.set(next, id);
+        } else if (had.depth === depth && parent.has(next)) parent.set(next, id);
       }
     }
   };
   walk(STARTING_CERTS);
   for (const id of catalog) walk([id]);
+
+  const children = new Map<string, string[]>();
+  for (const id of seen.keys()) {
+    const p = parent.get(id);
+    if (p) children.set(p, [...(children.get(p) ?? []), id]);
+  }
+  const out = new Map<string, { order: number; depth: number }>();
+  const visit = (id: string) => {
+    out.set(id, { order: out.size, depth: seen.get(id)!.depth });
+    for (const next of children.get(id) ?? []) visit(next);
+  };
+  for (const id of roots) visit(id);
   return out;
 }
 
@@ -309,7 +331,7 @@ export function certProgress(data: AppData, pack: CertPack, track: CertTrack): {
 
 /**
  * One branch per vendor in `VENDORS` order (a vendor with no certs has an empty branch), each cert in path order and
- * each derived trophy as a capstone after its vendor's certs. State: earned beats active beats suggested.
+ * each derived trophy as a capstone right after the last of its parts. State: earned beats active beats suggested.
  */
 export function certBranches(data: AppData): CertBranch[] {
   const catalog = listPacks(data.customPacks).filter(isCertPack);
@@ -341,13 +363,15 @@ export function certBranches(data: AppData): CertBranch[] {
   };
 
   const rank = (id: string) => order.get(id)?.order ?? Number.MAX_SAFE_INTEGER;
-  return VENDORS.map((vendor) => ({
-    vendor,
-    certs: [
-      ...catalog.filter((p) => p.vendor === vendor).sort((a, b) => rank(a.id) - rank(b.id)).map(cert),
-      ...DERIVED.filter((t) => byId.get(t.from[0])?.vendor === vendor).map(capstone),
-    ],
-  }));
+  return VENDORS.map((vendor) => {
+    const certs = catalog.filter((p) => p.vendor === vendor).sort((a, b) => rank(a.id) - rank(b.id)).map(cert);
+    for (const t of DERIVED.filter((t) => byId.get(t.from[0])?.vendor === vendor)) {
+      const parts = new Set([...t.from, ...(t.anyOf ?? [])]);
+      const last = certs.reduce((at, c, i) => (parts.has(c.id) ? i : at), certs.length - 1);
+      certs.splice(last + 1, 0, capstone(t));
+    }
+    return { vendor, certs };
+  });
 }
 
 export type DomainLeafState = "done" | "next" | "dim";

@@ -6,11 +6,18 @@
   "skills": [
     "go"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 13
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 13
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 9
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-http-clients-golang",
   "retrieved": "2026-12-12",
   "domains": [

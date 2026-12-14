@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Skilltree",
+  "productName": "Canopy",
   "version": "0.1.0",
   "identifier": "com.skilltree.app",
   "build": {
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "Skilltree", "width": 1240, "height": 820, "minWidth": 900, "minHeight": 600,
+        "title": "Canopy", "width": 1240, "height": 820, "minWidth": 900, "minHeight": 600,
         "decorations": false, "shadow": false
       }
     ],
@@ -34,7 +34,7 @@
   "plugins": {
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDYzRjhFQTIzNzVEQjhGMkEKUldRcWo5dDFJK3I0WXlLWDRack5wQ2pQemFpTnZybTZxc1RTWFZMQ1JaZk5NMCtaVy9mOC9ZRHgK",
-      "endpoints": ["https://github.com/RickeyNet/skilltree/releases/latest/download/latest.json"]
+      "endpoints": ["https://github.com/RickeyNet/Canopy/releases/latest/download/latest.json"]
     }
   }
 }

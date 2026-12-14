@@ -1,0 +1,79 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-pandas",
+  "name": "boot.dev: Learn Pandas",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-data-analyst-python",
+      "name": "boot.dev Data Analyst",
+      "order": 12
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-pandas",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Pandas",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Data Manipulation"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Data Formats"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Pandas"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Filtering and Sorting"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Data Cleaning"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Merging"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Aggregation and Modeling"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Events and Cohorts"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Polars"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Pandas",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-pandas"
+    }
+  ]
+}

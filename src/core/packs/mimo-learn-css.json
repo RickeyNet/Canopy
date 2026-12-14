@@ -1,0 +1,385 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-css",
+  "name": "Mimo: CSS",
+  "platform": "Mimo",
+  "skills": [
+    "css"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-css",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CSS",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Intro to CSS",
+      "details": [
+        "Style webpages using CSS"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Stylesheets & Selectors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Styling Text",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Setting Size and Borders",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "CSS Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Building with the Box Model",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Padding Shorthand",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "Styling Corners Shorthand",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.8",
+          "title": "CSS Basics 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Intermediate CSS",
+      "details": [
+        "Dive deeper into CSS to create stunning layouts"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Styling Groups of Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Discovering Child Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Using Classes for Layouts",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "CSS Intermediate 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Hex Colors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Sizes with Percentages",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.7",
+          "title": "Combining Multiple Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.8",
+          "title": "Grouping Selectors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.9",
+          "title": "CSS Intermediate 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.10",
+          "title": "Displaying Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.11",
+          "title": "Floating Images",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.12",
+          "title": "Relative Positioning",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.13",
+          "title": "CSS Layout Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.14",
+          "title": "Absolute Position",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.15",
+          "title": "Z-index",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.16",
+          "title": "CSS Layout Basics 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Flexbox",
+      "details": [
+        "Design complex layouts using Flexbox"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Intro to Flexbox",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Using Flex Direction",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Flexbox Axes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Flexbox Basics",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Justifying Groups of Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.6",
+          "title": "Justifying Rows and Columns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.7",
+          "title": "Aligning Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.8",
+          "title": "Flexbox Containers 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.9",
+          "title": "Wrapping Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.10",
+          "title": "Aligning Wrapped Rows",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.11",
+          "title": "Flexbox Containers 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.12",
+          "title": "Initial Item Size",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.13",
+          "title": "Growing Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.14",
+          "title": "Shrinking Flex Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.15",
+          "title": "Using the Flex Shorthand",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.16",
+          "title": "Flexbox Items",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Grid",
+      "details": [
+        "Create a CSS grid using rows and columns"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Creating a CSS Grid",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Creating Grid Columns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "Creating Grid Rows",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "CSS Grid 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "Grid Columns & Rows",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.6",
+          "title": "Grid Gaps",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.7",
+          "title": "Defining a Grid Item's Size",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.8",
+          "title": "CSS Grid 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.9",
+          "title": "Creating Named Areas",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.10",
+          "title": "Sections Using Named Areas",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.11",
+          "title": "Aligning Grid Items",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.12",
+          "title": "Using CSS Grid and Flexbox",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.13",
+          "title": "CSS Grid 3",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo CSS",
+      "kind": "course",
+      "url": "https://mimo.org/web/225/section/0"
+    }
+  ]
+}

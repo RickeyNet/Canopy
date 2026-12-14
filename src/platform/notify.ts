@@ -13,7 +13,7 @@ export function scheduleNotices(notices: Notice[]): Promise<void> {
   });
 }
 
-/** Whether Windows lets Skilltree show notifications; asks once if it hasn't been decided. */
+/** Whether Windows lets Canopy show notifications; asks once if it hasn't been decided. */
 export async function ensureNotifyPermission(): Promise<boolean> {
   if (await isPermissionGranted()) return true;
   return (await requestPermission()) === "granted";

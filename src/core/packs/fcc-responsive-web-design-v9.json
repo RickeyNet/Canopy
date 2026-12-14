@@ -35,147 +35,1153 @@
     {
       "id": "1.1",
       "domainId": "1",
-      "text": "Basic HTML"
+      "text": "Basic HTML",
+      "lessons": [
+        {
+          "id": "workshop-curriculum-outline",
+          "title": "Build a Curriculum Outline",
+          "kind": "workshop",
+          "steps": 11
+        },
+        {
+          "id": "lab-debug-camperbots-profile-page",
+          "title": "Debug Camperbot's Profile Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-understanding-html-attributes",
+          "title": "Understanding HTML Attributes",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "lab-debug-pet-adoption-page",
+          "title": "Debug a Pet Adoption Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-understanding-the-html-boilerplate",
+          "title": "Understanding the HTML Boilerplate",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-cat-photo-app",
+          "title": "Build a Cat Photo App",
+          "kind": "workshop",
+          "steps": 42
+        },
+        {
+          "id": "lab-recipe-page",
+          "title": "Build a Recipe Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-html-fundamentals",
+          "title": "HTML Fundamentals",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-bookstore-page",
+          "title": "Build a Bookstore Page",
+          "kind": "workshop",
+          "steps": 19
+        },
+        {
+          "id": "lecture-understanding-how-html-affects-seo",
+          "title": "Understanding How HTML Affects SEO",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "lab-travel-agency-page",
+          "title": "Build a Travel Agency Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-audio-and-video-elements",
+          "title": "Working with Audio and Video Elements",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "workshop-html-music-player",
+          "title": "Build an HTML Music Player",
+          "kind": "workshop",
+          "steps": 9
+        },
+        {
+          "id": "workshop-html-video-player",
+          "title": "Build an HTML Video Player",
+          "kind": "workshop",
+          "steps": 13
+        },
+        {
+          "id": "lab-html-audio-and-video-player",
+          "title": "Build an HTML Audio and Video Player",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-images-and-svgs",
+          "title": "Working with Images and SVGs",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-build-a-heart-icon",
+          "title": "Build a Heart Icon",
+          "kind": "workshop",
+          "steps": 6
+        },
+        {
+          "id": "lecture-working-with-media",
+          "title": "Working with the iframe Element",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-build-a-video-display-using-iframe",
+          "title": "Build a Video Display Using iframe",
+          "kind": "workshop",
+          "steps": 8
+        },
+        {
+          "id": "lab-video-compilation-page",
+          "title": "Build a Video Compilation Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-links",
+          "title": "Working with Links",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "review-basic-html",
+          "title": "Basic HTML Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-basic-html",
+          "title": "Basic HTML Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.2",
       "domainId": "1",
-      "text": "Semantic HTML"
+      "text": "Semantic HTML",
+      "lessons": [
+        {
+          "id": "lecture-importance-of-semantic-html",
+          "title": "Importance of Semantic HTML",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "lecture-understanding-nuanced-semantic-elements",
+          "title": "Understanding Nuanced Semantic Elements",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-major-browsers-list",
+          "title": "Build a List of Major Web Browsers",
+          "kind": "workshop",
+          "steps": 7
+        },
+        {
+          "id": "lecture-working-with-text-and-time-semantic-elements",
+          "title": "Working with Text and Time Semantic Elements ",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-quincys-job-tips",
+          "title": "Build Quincy's Job Tips Page",
+          "kind": "workshop",
+          "steps": 13
+        },
+        {
+          "id": "lecture-working-with-specialized-semantic-elements",
+          "title": "Working with Specialized Semantic Elements",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-blog-page",
+          "title": "Build a Cat Blog Page",
+          "kind": "workshop",
+          "steps": 19
+        },
+        {
+          "id": "lab-event-hub",
+          "title": "Build an Event Hub",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-semantic-html",
+          "title": "Semantic HTML Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-semantic-html",
+          "title": "Semantic HTML Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.3",
       "domainId": "1",
-      "text": "Forms and Tables"
+      "text": "Forms and Tables",
+      "lessons": [
+        {
+          "id": "lecture-working-with-forms",
+          "title": "Working with Forms",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-hotel-feedback-form",
+          "title": "Build a Hotel Feedback Form",
+          "kind": "workshop",
+          "steps": 33
+        },
+        {
+          "id": "lecture-working-with-tables",
+          "title": "Working with Tables",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "workshop-final-exams-table",
+          "title": "Build a Final Exams Table",
+          "kind": "workshop",
+          "steps": 10
+        },
+        {
+          "id": "lab-book-catalog-table",
+          "title": "Build a Book Catalog Table",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-html-tools",
+          "title": "Working with HTML Tools",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "review-html-tables-and-forms",
+          "title": "HTML Tables and Forms Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-html-tables-and-forms",
+          "title": "HTML Tables and Forms Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.4",
       "domainId": "1",
-      "text": "Build a Survey Form"
+      "text": "Build a Survey Form",
+      "lessons": [
+        {
+          "id": "lab-survey-form",
+          "title": "Build a Survey Form",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.5",
       "domainId": "1",
-      "text": "Accessibility"
+      "text": "Accessibility",
+      "lessons": [
+        {
+          "id": "lecture-importance-of-accessibility-and-good-html-structure",
+          "title": "Importance of Accessibility and Good HTML Structure",
+          "kind": "lecture",
+          "steps": 8
+        },
+        {
+          "id": "workshop-debug-coding-journey-blog-page",
+          "title": "Debug a Coding Journey Blog Page",
+          "kind": "workshop",
+          "steps": 9
+        },
+        {
+          "id": "lecture-accessible-tables-forms",
+          "title": "Working with Accessible Tables and Forms",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-tech-conference-schedule",
+          "title": "Build a Tech Conference Schedule Table",
+          "kind": "workshop",
+          "steps": 14
+        },
+        {
+          "id": "lab-debug-donation-form",
+          "title": "Debug a Donation Form",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-introduction-to-aria",
+          "title": "Introduction to ARIA",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "workshop-accessible-audio-controller",
+          "title": "Build an Accessible Audio Controller",
+          "kind": "workshop",
+          "steps": 7
+        },
+        {
+          "id": "lecture-accessible-media-elements",
+          "title": "Working with Accessible Media Elements",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "lab-checkout-page",
+          "title": "Build a Checkout Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lab-movie-review-page",
+          "title": "Design a Movie Review Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lab-multimedia-player",
+          "title": "Build a Multimedia Player",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-html-accessibility",
+          "title": "HTML Accessibility Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-html-accessibility",
+          "title": "HTML Accessibility Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.6",
       "domainId": "1",
-      "text": "HTML Review"
+      "text": "HTML Review",
+      "lessons": [
+        {
+          "id": "review-html",
+          "title": "HTML Review",
+          "kind": "review",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "2.1",
       "domainId": "2",
-      "text": "Computer Basics"
+      "text": "Computer Basics",
+      "lessons": [
+        {
+          "id": "lecture-understanding-computer-internet-and-tooling-basics",
+          "title": "Understanding Computer, Internet, and Tooling Basics",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "lecture-working-with-file-systems",
+          "title": "Working with File Systems",
+          "kind": "lecture",
+          "steps": 6
+        },
+        {
+          "id": "lecture-browsing-the-web-effectively",
+          "title": "Browsing the Web Effectively",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "review-computer-basics",
+          "title": "Computer Basics Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-computer-basics",
+          "title": "Computer Basics Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.1",
       "domainId": "3",
-      "text": "Basic CSS"
+      "text": "Basic CSS",
+      "lessons": [
+        {
+          "id": "lecture-what-is-css",
+          "title": "What Is CSS?",
+          "kind": "lecture",
+          "steps": 10
+        },
+        {
+          "id": "workshop-cafe-menu",
+          "title": "Design a Cafe Menu",
+          "kind": "workshop",
+          "steps": 89
+        },
+        {
+          "id": "lab-business-card",
+          "title": "Design a Business Card",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-css-specificity-the-cascade-algorithm-and-inheritance",
+          "title": "CSS Specificity, the Cascade Algorithm, and Inheritance",
+          "kind": "lecture",
+          "steps": 8
+        },
+        {
+          "id": "review-basic-css",
+          "title": "CSS Fundamentals Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-basic-css",
+          "title": "CSS Fundamentals Quiz",
+          "kind": "quiz",
+          "steps": 1
+        },
+        {
+          "id": "lecture-styling-lists-and-links",
+          "title": "Styling Lists and Links",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "lab-stylized-to-do-list",
+          "title": "Build a Stylized To-Do List",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-backgrounds-and-borders",
+          "title": "Working with Backgrounds and Borders",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "lab-blog-post-card",
+          "title": "Design a Blog Post Card",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-backgrounds-and-borders",
+          "title": "Lists, Links, Backgrounds and Borders Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-backgrounds-and-borders",
+          "title": "CSS Backgrounds and Borders Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.2",
       "domainId": "3",
-      "text": "Design"
+      "text": "Design",
+      "lessons": [
+        {
+          "id": "lecture-user-interface-design-fundamentals",
+          "title": "User Interface Design Fundamentals",
+          "kind": "lecture",
+          "steps": 8
+        },
+        {
+          "id": "lecture-user-centered-design",
+          "title": "User-Centered Design",
+          "kind": "lecture",
+          "steps": 11
+        },
+        {
+          "id": "lecture-common-design-tools",
+          "title": "Common Design Tools",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "review-design-fundamentals",
+          "title": "Design Fundamentals Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-design-fundamentals",
+          "title": "Design Fundamentals Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.3",
       "domainId": "3",
-      "text": "Absolute and Relative Units"
+      "text": "Absolute and Relative Units",
+      "lessons": [
+        {
+          "id": "lecture-working-with-relative-and-absolute-units",
+          "title": "Working with Relative and Absolute Units",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "lab-event-flyer-page",
+          "title": "Build an Event Flyer Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-relative-and-absolute-units",
+          "title": "CSS Relative and Absolute Units Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-relative-and-absolute-units",
+          "title": "CSS Relative and Absolute Units Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.4",
       "domainId": "3",
-      "text": "Pseudo Classes and Elements"
+      "text": "Pseudo Classes and Elements",
+      "lessons": [
+        {
+          "id": "lecture-working-with-pseudo-classes-and-pseudo-elements-in-css",
+          "title": "Working with Pseudo-Classes and Pseudo-Elements in CSS",
+          "kind": "lecture",
+          "steps": 7
+        },
+        {
+          "id": "workshop-greeting-card",
+          "title": "Design a Greeting Card",
+          "kind": "workshop",
+          "steps": 27
+        },
+        {
+          "id": "workshop-parent-teacher-conference-form",
+          "title": "Design a Parent Teacher Conference Form",
+          "kind": "workshop",
+          "steps": 37
+        },
+        {
+          "id": "lab-job-application-form",
+          "title": "Build a Job Application Form",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-pseudo-classes",
+          "title": "CSS Pseudo-classes Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-pseudo-classes",
+          "title": "CSS Pseudo-classes Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.5",
       "domainId": "3",
-      "text": "Colors"
+      "text": "Colors",
+      "lessons": [
+        {
+          "id": "lecture-working-with-colors-in-css",
+          "title": "Working with Colors in CSS",
+          "kind": "lecture",
+          "steps": 6
+        },
+        {
+          "id": "workshop-colored-markers",
+          "title": "Build a Set of Colored Markers",
+          "kind": "workshop",
+          "steps": 89
+        },
+        {
+          "id": "lab-colored-boxes",
+          "title": "Design a Set of Colored Boxes",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-colors",
+          "title": "CSS Colors Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-colors",
+          "title": "CSS Colors Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.6",
       "domainId": "3",
-      "text": "Styling Forms"
+      "text": "Styling Forms",
+      "lessons": [
+        {
+          "id": "lecture-best-practices-for-styling-forms",
+          "title": "Best Practices for Styling Forms",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-registration-form",
+          "title": "Design a Registration Form",
+          "kind": "workshop",
+          "steps": 61
+        },
+        {
+          "id": "lab-contact-form",
+          "title": "Design a Contact Form",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "workshop-game-settings-panel",
+          "title": "Build a Game Settings Panel",
+          "kind": "workshop",
+          "steps": 16
+        },
+        {
+          "id": "lab-feature-selection",
+          "title": "Design a Feature Selection Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-styling-forms",
+          "title": "Styling Forms Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-styling-forms",
+          "title": "Styling Forms Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.7",
       "domainId": "3",
-      "text": "The Box Model"
+      "text": "The Box Model",
+      "lessons": [
+        {
+          "id": "lecture-working-with-css-transforms-overflow-and-filters",
+          "title": "Working with CSS Transforms, Overflow, and Filters",
+          "kind": "lecture",
+          "steps": 7
+        },
+        {
+          "id": "workshop-rothko-painting",
+          "title": "Design a Rothko Painting",
+          "kind": "workshop",
+          "steps": 44
+        },
+        {
+          "id": "lab-confidential-email-page",
+          "title": "Build a Confidential Email Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-layout-and-effects",
+          "title": "CSS Layouts and Effects Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-layout-and-effects",
+          "title": "CSS Layout and Effects Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.8",
       "domainId": "3",
-      "text": "Flexbox"
+      "text": "Flexbox",
+      "lessons": [
+        {
+          "id": "lecture-working-with-css-flexbox",
+          "title": "Working with CSS Flexbox",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-flexbox-photo-gallery",
+          "title": "Build a Flexbox Photo Gallery",
+          "kind": "workshop",
+          "steps": 22
+        },
+        {
+          "id": "workshop-colorful-boxes",
+          "title": "Design a Set of Colorful Boxes",
+          "kind": "workshop",
+          "steps": 43
+        },
+        {
+          "id": "lab-pricing-plans-layout",
+          "title": "Design a Pricing Plans Layout Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-flexbox",
+          "title": "CSS Flexbox Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-flexbox",
+          "title": "CSS Flexbox Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.9",
       "domainId": "3",
-      "text": "Build a Page of Playing Cards"
+      "text": "Build a Page of Playing Cards",
+      "lessons": [
+        {
+          "id": "lab-page-of-playing-cards",
+          "title": "Build a Page of Playing Cards",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.10",
       "domainId": "3",
-      "text": "Typography"
+      "text": "Typography",
+      "lessons": [
+        {
+          "id": "lecture-working-with-css-fonts",
+          "title": "Working with CSS Fonts",
+          "kind": "lecture",
+          "steps": 7
+        },
+        {
+          "id": "workshop-nutritional-label",
+          "title": "Build a Nutritional Label",
+          "kind": "workshop",
+          "steps": 68
+        },
+        {
+          "id": "lab-newspaper-article",
+          "title": "Build a Newspaper Article",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-typography",
+          "title": "CSS Typography Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-typography",
+          "title": "CSS Typography Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.11",
       "domainId": "3",
-      "text": "Accessibility"
+      "text": "Accessibility",
+      "lessons": [
+        {
+          "id": "lecture-best-practices-for-accessibility-and-css",
+          "title": "Best Practices for Accessibility and CSS",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-accessibility-quiz",
+          "title": "Build a Quiz Webpage",
+          "kind": "workshop",
+          "steps": 67
+        },
+        {
+          "id": "lab-tribute-page",
+          "title": "Build a Tribute Page",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-accessibility",
+          "title": "CSS Accessibility Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-accessibility",
+          "title": "CSS Accessibility Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.12",
       "domainId": "3",
-      "text": "Positioning"
+      "text": "Positioning",
+      "lessons": [
+        {
+          "id": "lecture-understanding-how-to-work-with-floats-and-positioning-in-css",
+          "title": "Understanding How to Work with Floats and Positioning in CSS",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "workshop-cat-painting",
+          "title": "Build a Cat Painting",
+          "kind": "workshop",
+          "steps": 80
+        },
+        {
+          "id": "lab-house-painting",
+          "title": "Build a House Painting",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-positioning",
+          "title": "CSS Positioning Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-positioning",
+          "title": "CSS Positioning Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.13",
       "domainId": "3",
-      "text": "Attribute Selectors"
+      "text": "Attribute Selectors",
+      "lessons": [
+        {
+          "id": "lecture-working-with-attribute-selectors",
+          "title": "Working with Attribute Selectors",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-balance-sheet",
+          "title": "Build a Balance Sheet",
+          "kind": "workshop",
+          "steps": 66
+        },
+        {
+          "id": "review-css-attribute-selectors",
+          "title": "CSS Attribute Selectors Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-attribute-selectors",
+          "title": "CSS Attribute Selectors Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.14",
       "domainId": "3",
-      "text": "Build a Book Inventory App"
+      "text": "Build a Book Inventory App",
+      "lessons": [
+        {
+          "id": "lab-book-inventory-app",
+          "title": "Build a Book Inventory App",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.15",
       "domainId": "3",
-      "text": "Responsive Design"
+      "text": "Responsive Design",
+      "lessons": [
+        {
+          "id": "lecture-best-practices-for-responsive-web-design",
+          "title": "Best Practices for Responsive Web Design",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-piano",
+          "title": "Design a Piano",
+          "kind": "workshop",
+          "steps": 31
+        },
+        {
+          "id": "review-responsive-web-design",
+          "title": "Responsive Web Design Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-responsive-web-design",
+          "title": "Responsive Web Design Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.16",
       "domainId": "3",
-      "text": "Build a Technical Documentation Page"
+      "text": "Build a Technical Documentation Page",
+      "lessons": [
+        {
+          "id": "lab-technical-documentation-page",
+          "title": "Build a Technical Documentation Page",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.17",
       "domainId": "3",
-      "text": "Variables"
+      "text": "Variables",
+      "lessons": [
+        {
+          "id": "lecture-working-with-css-variables",
+          "title": "Working with CSS Variables",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-city-skyline",
+          "title": "Build a City Skyline",
+          "kind": "workshop",
+          "steps": 115
+        },
+        {
+          "id": "lab-availability-table",
+          "title": "Build an Availability Table",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-variables",
+          "title": "CSS Variables Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-variables",
+          "title": "CSS Variables Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.18",
       "domainId": "3",
-      "text": "Grid"
+      "text": "Grid",
+      "lessons": [
+        {
+          "id": "lecture-working-with-css-grid",
+          "title": "Working with CSS Grid",
+          "kind": "lecture",
+          "steps": 8
+        },
+        {
+          "id": "workshop-magazine",
+          "title": "Build a Magazine",
+          "kind": "workshop",
+          "steps": 79
+        },
+        {
+          "id": "lab-newspaper-layout",
+          "title": "Design a Newspaper Layout",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-debugging-css",
+          "title": "Debugging CSS",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "review-css-grid",
+          "title": "CSS Grid Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-grid",
+          "title": "CSS Grid Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.19",
       "domainId": "3",
-      "text": "Build a Product Landing Page"
+      "text": "Build a Product Landing Page",
+      "lessons": [
+        {
+          "id": "lab-product-landing-page",
+          "title": "Build a Product Landing Page",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.20",
       "domainId": "3",
-      "text": "Animations"
+      "text": "Animations",
+      "lessons": [
+        {
+          "id": "lecture-animations-and-accessibility",
+          "title": "Animations and Accessibility",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-ferris-wheel",
+          "title": "Build an Animated Ferris Wheel",
+          "kind": "workshop",
+          "steps": 29
+        },
+        {
+          "id": "lab-moon-orbit",
+          "title": "Build a Moon Orbit",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "workshop-flappy-penguin",
+          "title": "Build a Flappy Penguin",
+          "kind": "workshop",
+          "steps": 104
+        },
+        {
+          "id": "lab-personal-portfolio",
+          "title": "Build a Personal Portfolio",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-css-animations",
+          "title": "CSS Animations Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-css-animations",
+          "title": "CSS Animations Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "3.21",
       "domainId": "3",
-      "text": "CSS Review"
+      "text": "CSS Review",
+      "lessons": [
+        {
+          "id": "review-css",
+          "title": "CSS Review",
+          "kind": "review",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "4.1",
       "domainId": "4",
-      "text": "Responsive Web Design Certification Exam"
+      "text": "Responsive Web Design Certification Exam",
+      "lessons": [
+        {
+          "id": "exam-responsive-web-design-certification",
+          "title": "Responsive Web Design Certification Exam",
+          "kind": "exam",
+          "steps": 1
+        }
+      ]
     }
   ],
   "suggestedSources": [

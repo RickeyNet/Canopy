@@ -1,6 +1,6 @@
 # Home
 
-Skilltree is a desktop app that turns studying for IT certifications, coding courses and a college degree into a game. You log study time, earn XP and levels, keep a streak, and see what to study next. It also keeps your work tasks, written procedures and home to-dos.
+Canopy is a desktop app that turns studying for IT certifications, coding courses and a college degree into a game. You log study time, earn XP and levels, keep a streak, and see what to study next. It also keeps your work tasks, written procedures and home to-dos.
 
 Your data stays on your computer. There is no account.
 
@@ -13,6 +13,7 @@ Your data stays on your computer. There is no account.
 ## Studying
 
 - [Certs, paths and expiry](Certs-paths-and-expiry)
+- [Exam readiness](Exam-readiness): the readiness meter and practice exam suggestions.
 - [Courses and the skill tree](Courses-and-the-skill-tree)
 - [College degree](College-degree)
 - [Focus timer and work](Focus-timer-and-work)

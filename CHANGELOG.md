@@ -2,8 +2,26 @@
 
 ## Unreleased
 
-- **Onboarding**: first-run setup goes one step at a time, with nothing picked for you, and asks where you already are on each cert and course.
+- **New name**: Skilltree is now **Canopy**. Your data, settings and saved API key carry over as they are.
+- **Exam focus**: when a cert's exam is two weeks away or less, every daily quest is for it until the exam, with longer study and lab targets (60 and 30 minutes, then 90 and 45 in the final week). Setting the date re-plans the same day.
+- **Resume practice tests**: a test is saved as you take it. Leave it or close the app, then resume it later from Quiz me or a topic's Quiz; time away isn't counted as study.
+- **Achievements, front and center**: an unlocked achievement opens in the middle of the window with its own fireworks, and every achievement has a pixel-art alien or cryptid badge.
+- **Fireworks for everything you check off**: to-dos, lessons and earned certs now celebrate too.
+- **Settings tabs**: Settings is split into Study, AI coach, Focus timer, Appearance, Data and Updates, and **Check for updates** is now in Settings as well as Help.
+- **Setup keeps your place**: closing the app partway through getting started no longer loses your choices.
+- **Taskbar**: the running app now groups with its pinned taskbar shortcut on Windows.
+- **Exam readiness**: each cert shows an estimated exam score with a band (Not ready, Getting close, Likely ready) and how sure it is, built from your ratings, quiz results and practice exams, with the three topics holding it back. It suggests a full practice exam when you get close or haven't taken one in two weeks, and corrects itself from the result.
+- **Practice tests**: the coach now writes exam-style tests across your weakest topics, or on one topic from the Blueprint, with a question map, flags, a submit check and a review that explains why each wrong answer is wrong. Past tests reopen from History, and the prompts can be edited in Settings.
+- **Start something**: a new Learn tab lists every cert by vendor and every course and path by platform, with a search, so you can start one from there. Trophies such as CCNP Security show how to earn them, and certs in the skill tree now show they can be clicked to start.
+- **Every boot.dev course**: all 53 courses in boot.dev's catalog are built in, including the ones outside its career paths, such as Learn C and Learn Git 2.
+- **Mimo courses**: chapters now match the Mimo app and list every lesson to tick, with optional projects that a chapter doesn't need.
+- **Drop-down lists**: every drop-down now has the app's own look, and works from the keyboard with type-ahead.
+- **Date picker**: dates are chosen from a calendar that matches the app and works from the keyboard, or typed as YYYY-MM-DD.
+- **Onboarding**: first-run setup goes one step at a time, with nothing picked for you, and asks where you already are on each cert and course. Courses are grouped by platform and path, marked completed or in progress, and only the ones in progress ask which chapter you are on.
 - **New cert packs**: more certifications to study, from several vendors.
+- **All of AWS**: every current AWS certification is built in, foundational to specialty, with suggested next steps by role.
+- **Microsoft Azure**: every current Azure exam is built in, including the data and AI ones, from the Fundamentals to the Associate, Expert and Specialty certifications, with next steps that follow Microsoft's prerequisites and yearly renewal dates.
+- **CCNP Enterprise**: the six Enterprise concentration exams to study after the core exam, and a CCNP Enterprise trophy (+500 XP) for the core plus any one of them.
 - **Fewer tabs**: the sidebar is down to six, with Learn and Work holding sub-tabs.
 - **Certs in the skill tree**: every vendor's certs in path order, showing what you hold, study and could take next.
 - **Cert expiry**: see when each cert runs out, log continuing-education credits and mark renewals.

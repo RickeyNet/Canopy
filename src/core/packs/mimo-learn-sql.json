@@ -1,0 +1,309 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-sql",
+  "name": "Mimo: SQL",
+  "platform": "Mimo",
+  "skills": [
+    "sql"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-sql",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "SQL",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "SQL Basics",
+      "details": [
+        "Select and filter a table's data"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Selecting Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Ordering Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Filtering Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "SQL Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Inequality Operator",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Using Comparisons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "SQL Basics 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Table Management",
+      "details": [
+        "Learn how to create and manage tables in SQL"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Adding and Removing Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "SQL Update",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "SQL Table Creation",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "SQL Table Management 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "SQL Alter",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Listing and Dropping Tables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.7",
+          "title": "SQL Table Management 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Filters",
+      "details": [
+        "Use one or more advanced filters to narrow down results"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Filtering With Ranges",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Filtering By Patterns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Filtering With Options",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "SQL Filters 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Using AND",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.6",
+          "title": "Using OR",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.7",
+          "title": "Using NOT",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.8",
+          "title": "SQL Filters 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Aggregate Functions",
+      "details": [
+        "Gain data insights using mathematical operations"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Aliasing",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "MIN, MAX, and AVG",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "Counting and Summing Up",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "Grouping Query Results",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "SQL Aggregate Functions",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Joins",
+      "details": [
+        "Query data that is spread over multiple tables"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Introducing INNER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Using INNER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "Using LEFT JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.4",
+          "title": "SQL Joins 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.5",
+          "title": "Using RIGHT JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.6",
+          "title": "Using FULL OUTER JOINs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.7",
+          "title": "SQL Joins 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Subqueries",
+      "details": [
+        "Use the result of a query inside another query"
+      ],
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "Subqueries With Aggregates",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.2",
+          "title": "Subqueries With IN",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.3",
+          "title": "SQL Subqueries",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo SQL",
+      "kind": "course",
+      "url": "https://mimo.org/web/145/section/0"
+    }
+  ]
+}

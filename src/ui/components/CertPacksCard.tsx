@@ -142,7 +142,7 @@ function DeleteDialog({ name, onCancel, onConfirm }: { name: string; onCancel: (
     <div className="overlay" onMouseDown={(e) => e.target === e.currentTarget && onCancel()}>
       <div className="dialog small" role="alertdialog" aria-modal="true" aria-labelledby="dp-title" ref={ref} onKeyDown={onKey}>
         <h2 id="dp-title">Delete {name}?</h2>
-        <p>The custom pack is removed from Skilltree. To add it again you need its JSON file.</p>
+        <p>The custom pack is removed from Canopy. To add it again you need its JSON file.</p>
         <div className="actions">
           <button className="btn" onClick={onCancel}>Keep pack</button>
           <button className="btn danger" onClick={onConfirm}>Delete pack</button>

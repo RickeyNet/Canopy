@@ -17,7 +17,7 @@
   red when expired; Today's banner within `BANNER_DAYS` (90). Renewal rules come from each vendor's policy page,
   fetched by script (URLs in the packs' `renewal.policyUrl`), never memory.
 - Achievements (`core/achievements.ts`) are derived on every render, never stored, and award **no** XP; `xp.ts` never
-  imports them. The toast (`components/AchievementToast.tsx`) announces only what unlocks while the app is open.
+  imports them. The popup (`components/AchievementUnlocked.tsx`) announces only what unlocks while the app is open; each achievement's pixel creature is in `ui/achievementSprites.ts`.
 - Confidence changes award **no** XP (anti-farming). XP comes from logged minutes, finished quests and
   trophies only.
 - Onboarding progress: ratings are `ConfidenceEvent.baseline` (`computePace` doesn't count one made in the last week
@@ -48,6 +48,8 @@
   confidence, exam date or pace, and "Done up to" / a path's earlier courses tick chapters without log entries.
   A path's next course: `nextInPath` (a finished course's card); in a list of every track use `pathOfferOn`, which
   offers it on one course only.
+  Lessons of kind `optional-project` (Mimo) are never needed for a chapter and are done only when ticked themselves:
+  use `requiredLessons`, and give `lessonDone` the lesson, not its id. Mimo packs are written by `tools/mimo-packs.mjs`.
   Course chapters never get `WEAK_BONUS`. Quests: 3 a day across the active tracks (`questSlots`), a course's
   chapter quest needs a session on that chapter that day.
 - **Degrees** (`core/degree.ts`, `core/packs/degrees.ts`): `DegreePack` (`kind: "degree"`) is not a `Pack`: never put
@@ -108,6 +110,17 @@
   a `DegreeCourse` flag. Custom degrees export/import through Settings → Packs (`readAnyPackFile`, `checkDegreeFile`).
 - Score-report import (`core/scoreReport.ts`): pasted text and AI replies share one set of checks; categories match
   domains by number, never by name. `LogEntry.score` from a report is on the pack's `scoreScale`.
+- Exam readiness (`core/readiness.ts`) is derived on every render (ratings, quiz entries weighted by `LogEntry.questions`
+  and recency, the latest practice exam per domain, by domain weight). Only `CertTrack.readinessCheck` is stored: the
+  reducer rewrites it (`recheck`) when a practice exam is added, edited or deleted, from the latest scored one
+  (`latestCheck`); its `offset` shifts ratings and quiz accuracy, within `MAX_OFFSET`. Today's cert card shows it and
+  "Confidence N% of target" (the old pace readiness); the coach context has both.
+- Practice tests (`core/testSession.ts`): the AI writes questions only; `validateQuestions` drops any without 4 distinct
+  choices, a valid answer, an explanation and a `whyWrong` per wrong choice, and shuffles choices (whyWrong moves with
+  its choice). Submit dispatches `finishTest`: one quiz entry per topic (`quizEntries`), the session kept in
+  `testHistory` (last `MAX_TEST_HISTORY`, History's Review test) and its stems in `recentStems[trackId]` (left out of the
+  next prompt). Prompt templates live in `QUIZ_TEMPLATES` (`aiContext.ts`); the user's edits in `settings.quizTemplates`;
+  the reply format is always appended. Claude Code takes a longer `timeoutMs` (up to 600 s) for these.
 - AI is optional. Every AI failure is caught as `CoachError` and shown on the coach card and quiz panel (and by Test connection in Settings) only.
 - Default model `claude-opus-5-5`; Settings offers Sonnet 5.5 / Haiku 5.5. Opus/Sonnet send
   `fallbacks: "default"` (beta `server-side-fallback-2026-07-01`); Haiku does not support it.
@@ -124,6 +137,10 @@
   wraps the whole app (loading and error screens too) and calls `platform/windowFrame.ts`. Frame colours are
   `color-mix()` tokens in `theme.css`; anything `position: fixed` must stay below `--frame-top`. Tauri's `isFocused`
   and `onFocusChanged` report false while the webview has the keyboard, so focus is read from both.
+- Dropdowns, comboboxes and dates use `Select`, `Combobox` and `DatePicker` on the shared `Popover`
+  (`components/`; lists also share `Listbox`), never a native `<select>`, `<datalist>` or date input
+  (`tests/ui/nativeControls.test.ts`). A dialog's Tab trap must skip disabled buttons (`button:not(:disabled)`).
+- Date fields use `components/DatePicker.tsx` (value `YYYY-MM-DD` or `""`, `clearable` for optional ones), never a native date input.
 - Charts are hand-written SVG (no chart library), shaped by pure core functions (`examChart`, `lineRuns`):
   theme tokens only, one series per chart in `--accent`, one tab stop with arrow keys between points, and a table
   with the same numbers (`components/ScoreTrend.tsx`).
@@ -146,20 +163,23 @@
 - Copy: verb-first buttons ("Log session", "Delete session"), no "OK/Submit". Destructive actions confirm
   in a dialog that names the thing.
 
+- Starting tracks: Learn > Start something (`screens/Start.tsx`) and Profile (`components/StartTracks.tsx`) both render
+  `components/Catalog.tsx` (groups from `core/catalog.ts`, trophy how-to text in `TROPHY_HOW` in `paths.ts`); its start
+  dialogs (`StartCertDialog`, also the skill tree's) are the only ones. Collapsible groups are `components/CollapsibleGroup.tsx`.
 - Skill tree certs (`certBranches` in `core/skillTree.ts`): a branch per `VENDORS` entry, certs in breadth-first
   `PATHS` order from `STARTING_CERTS`, `DERIVED` trophies as capstones last. State: earned > active (an active track)
   > suggested (`suggestNext`, shipped) > not started; progress = topics at the track's target confidence. Only active
   certs get domain leaves, so cert positions move when a cert is started (course positions never do).
 - Navigation (`src/App.tsx`): `Screen` is what a link opens (`go(s)`), a tab or a Learn/Work sub-tab (`LEARN`, `WORK`;
   Skill tree is `"skills"`, the Work screen is `"tasks"`). Each tab's last sub-tab is React state, never saved data.
-  Without a goal only the screens in `NO_GOAL` render (others show Setup) and Learn lists only Skill tree.
+  Without a goal only the screens in `NO_GOAL` render (others show Setup) and Learn lists only Skill tree and Start something.
   Sub-tabs are `components/SubTabs.tsx`; labels are nouns.
 
 ## Gotchas
 
 - **Renaming IDs loses data.** The Tauri `identifier` (`com.skilltree.app`) names the data folder and
   `KEY_SERVICE = "skilltree"` (`src-tauri/src/lib.rs`) names the keychain entry; changing either orphans saved data
-  and API keys. App icons are generated from `public/skilltree.svg` with `npx tauri icon public/skilltree.svg`
+  and API keys, so both keep the old "skilltree" names after the rename to Canopy. App icons are generated from `public/canopy.svg` with `npx tauri icon public/canopy.svg`
   (then delete the `android/`, `ios/` and `64x64.png` outputs).
 
 - **cargo isn't on PATH in new shells** after the rustup install: prefix
@@ -168,7 +188,7 @@
 - Tauri fs access is scoped to `$APPDATA` in `src-tauri/capabilities/default.json`. Export/import paths
   come from the dialog plugin, which grants scope for the picked file. Don't widen fs scope to `**`.
 - HTTP plugin is allowed only for `https://api.anthropic.com/*`, `https://api.openai.com/*`, `https://api.x.ai/*` and
-  `https://api.github.com/repos/RickeyNet/skilltree/releases` (release notes; no query string needed).
+  `https://api.github.com/repos/RickeyNet/Canopy/releases` (release notes; no query string needed).
 - Help (`screens/Help.tsx`) is not a sidebar tab: the sidebar's ? button or F1. Its guide bundles `docs/wiki/*.md`
   (the one part of `docs/` that git keeps; page order in `core/wiki.ts`, links between pages by file name) and its
   offline release notes are the root `CHANGELOG.md`. Update both when behaviour they describe changes.
@@ -179,6 +199,10 @@
   Security domain) is not in it.
 - Cisco exam-topic PDF URLs don't follow one pattern (CCNA `200-301_CCNA_v2.0_Exam_Topics_PDF.pdf`,
   ENCOR `350-401-ENCORE-v1.2.pdf`); a missing file returns 403, not 404.
+- CCNP Enterprise concentration PDFs (read 2026-12-13): ENAUTO's current one is `300-435-ENAUTO_v2.0.pdf` (the older
+  `-v1.1` still answers 200). Some PDFs misnumber rows (ENSDWI prints 3.5 apart from its text, ENSLD puts
+  telemetry's 5.4.a/b under 5.3): keep the PDF's row order and check `pdftotext -layout`. Boson sells an ExSim only
+  for ENARSI; the others' practice exam is the one in the CBT Nuggets course.
 - CompTIA cert pages link the objectives PDF only for some exams. All of them are in CompTIA's public "Exam
   Objectives" library: POST `{"page_size":200,"collection_guids":["b9074fb6207711f08b1d2e4ad712ca04"]}` to
   `https://lecbyo.collections.cmp.optimizely.com/api/library-collection/b9074fb6207711f08b1d2e4ad712ca04/assets`

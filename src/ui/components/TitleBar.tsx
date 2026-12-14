@@ -20,7 +20,7 @@ export function TitleBar({ maximized, focused }: { maximized: boolean; focused: 
     <header className={`titlebar${focused ? "" : " inactive"}`}>
       <div className="titlebar-name" data-tauri-drag-region>
         <img src={icon} alt="" width="16" height="16" />
-        <span>Skilltree</span>
+        <span>Canopy</span>
       </div>
       <button type="button" className="titlebar-btn" aria-label="Minimise window" title="Minimise" onClick={run(() => win.minimize())}>
         <Glyph><path d="M2 8h6v2H2z" /></Glyph>

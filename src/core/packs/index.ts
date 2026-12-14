@@ -1,6 +1,6 @@
 import {
   CERT_LEVELS, COURSE_PLATFORMS, SOURCE_KINDS, VENDORS, isCoursePack, isDegreePack,
-  type AnyPack, type AppData, type CertPack, type CertRenewal, type CoursePack, type DegreePack, type Pack,
+  type AnyPack, type AppData, type CertPack, type CertRenewal, type CoursePack, type CoursePath, type DegreePack, type Pack,
 } from "../types";
 import { checkDegreeFile, degreeErrors } from "./degrees";
 import scor from "./scor-350-701.json";
@@ -21,8 +21,43 @@ import encor from "./encor-350-401.json";
 import sncf from "./sncf-300-710.json";
 import sise from "./sise-300-715.json";
 import ssca from "./ssca-300-740.json";
+import sdsi from "./sdsi-300-745.json";
+import enarsi from "./enarsi-300-410.json";
+import ensdwi from "./ensdwi-300-415.json";
+import ensld from "./ensld-300-420.json";
+import enauto from "./enauto-300-435.json";
+import encc from "./encc-300-440.json";
+import enna from "./enna-300-445.json";
 import clf from "./aws-clf-c02.json";
 import saa from "./aws-saa-c03.json";
+import aif from "./aws-aif-c01.json";
+import dva from "./aws-dva-c03.json";
+import soa from "./aws-soa-c03.json";
+import dea from "./aws-dea-c01.json";
+import mla from "./aws-mla-c02.json";
+import sap from "./aws-sap-c03.json";
+import dop from "./aws-dop-c02.json";
+import aip from "./aws-aip-c01.json";
+import scs from "./aws-scs-c03.json";
+import msAi901 from "./ms-ai-901.json";
+import msAi103 from "./ms-ai-103.json";
+import msAi200 from "./ms-ai-200.json";
+import msAi300 from "./ms-ai-300.json";
+import msAi500 from "./ms-ai-500.json";
+import msDp900 from "./ms-dp-900.json";
+import msDp300 from "./ms-dp-300.json";
+import msDp420 from "./ms-dp-420.json";
+import msDp750 from "./ms-dp-750.json";
+import msDp800 from "./ms-dp-800.json";
+import msAz900 from "./ms-az-900.json";
+import msAz104 from "./ms-az-104.json";
+import msAz700 from "./ms-az-700.json";
+import msAz802 from "./ms-az-802.json";
+import msAz305 from "./ms-az-305.json";
+import msAz400 from "./ms-az-400.json";
+import msAz401 from "./ms-az-401.json";
+import msAz140 from "./ms-az-140.json";
+import msAz120 from "./ms-az-120.json";
 import panwCyberApprentice from "./panw-cyber-apprentice.json";
 import panwCyberPractitioner from "./panw-cyber-practitioner.json";
 import panwNetsecProfessional from "./panw-netsec-professional.json";
@@ -82,8 +117,43 @@ const PACKS: Record<string, Pack> = {
   [sncf.id]: sncf as CertPack,
   [sise.id]: sise as CertPack,
   [ssca.id]: ssca as CertPack,
+  [sdsi.id]: sdsi as CertPack,
+  [enarsi.id]: enarsi as CertPack,
+  [ensdwi.id]: ensdwi as CertPack,
+  [ensld.id]: ensld as CertPack,
+  [enauto.id]: enauto as CertPack,
+  [encc.id]: encc as CertPack,
+  [enna.id]: enna as CertPack,
   [clf.id]: clf as CertPack,
   [saa.id]: saa as CertPack,
+  [aif.id]: aif as CertPack,
+  [dva.id]: dva as CertPack,
+  [soa.id]: soa as CertPack,
+  [dea.id]: dea as CertPack,
+  [mla.id]: mla as CertPack,
+  [sap.id]: sap as CertPack,
+  [dop.id]: dop as CertPack,
+  [aip.id]: aip as CertPack,
+  [scs.id]: scs as CertPack,
+  [msAz900.id]: msAz900 as CertPack,
+  [msAz104.id]: msAz104 as CertPack,
+  [msAz700.id]: msAz700 as CertPack,
+  [msAz802.id]: msAz802 as CertPack,
+  [msAz305.id]: msAz305 as CertPack,
+  [msAz400.id]: msAz400 as CertPack,
+  [msAz401.id]: msAz401 as CertPack,
+  [msAz140.id]: msAz140 as CertPack,
+  [msAz120.id]: msAz120 as CertPack,
+  [msAi901.id]: msAi901 as CertPack,
+  [msAi103.id]: msAi103 as CertPack,
+  [msAi200.id]: msAi200 as CertPack,
+  [msAi300.id]: msAi300 as CertPack,
+  [msAi500.id]: msAi500 as CertPack,
+  [msDp900.id]: msDp900 as CertPack,
+  [msDp300.id]: msDp300 as CertPack,
+  [msDp420.id]: msDp420 as CertPack,
+  [msDp750.id]: msDp750 as CertPack,
+  [msDp800.id]: msDp800 as CertPack,
   [panwCyberApprentice.id]: panwCyberApprentice as CertPack,
   [panwCyberPractitioner.id]: panwCyberPractitioner as CertPack,
   [panwNetsecProfessional.id]: panwNetsecProfessional as CertPack,
@@ -163,6 +233,20 @@ export function validatePack(p: AnyPack): string[] {
     if (domainIds.has(d.id)) errs.push(`duplicate domain id ${d.id}`);
     domainIds.add(d.id);
   }
+  const lessonIds = new Set<string>();
+  for (const s of p.subtopics) {
+    if (s.lessons === undefined) continue;
+    if (!isCoursePack(p) || !Array.isArray(s.lessons) || !s.lessons.length) {
+      errs.push(`subtopic ${s.id}: lessons are a non-empty list, on course chapters only`);
+      continue;
+    }
+    for (const l of s.lessons) {
+      if (lessonIds.has(l.id)) errs.push(`duplicate lesson id ${l.id}`);
+      lessonIds.add(l.id);
+      if (typeof l.id !== "string" || !l.id || typeof l.title !== "string" || !l.title.trim() || typeof l.kind !== "string" ||
+        !Number.isInteger(l.steps) || l.steps < 1) errs.push(`chapter ${s.id} has a lesson without an id, title, kind or steps`);
+    }
+  }
   const subIds = new Set<string>();
   for (const s of p.subtopics) {
     if (subIds.has(s.id)) errs.push(`duplicate subtopic id ${s.id}`);
@@ -186,6 +270,7 @@ function certErrors(p: CertPack): string[] {
   const sum = p.domains.reduce((s, d) => s + d.weight, 0);
   if (sum !== 100) errs.push(`domain weights sum to ${sum}, expected 100`);
   if (p.renewal !== undefined) errs.push(...renewalErrors(p.renewal as unknown, p.id));
+  if (p.note !== undefined && typeof p.note !== "string") errs.push("note must be text");
   return errs;
 }
 
@@ -236,11 +321,20 @@ function courseErrors(p: CoursePack): string[] {
     for (const k of p.skills) if (typeof k !== "string" || !SKILL_RE.test(k)) errs.push(`skill ${String(k)} must be lower case, like "python"`);
     if (new Set(p.skills).size !== p.skills.length) errs.push("a skill is listed twice");
   }
-  if (p.path !== undefined) {
-    const { id, name, order } = p.path ?? {};
-    if (typeof id !== "string" || !id.trim() || typeof name !== "string" || !name.trim()) errs.push("path needs an id and a name");
-    if (!(Number.isInteger(order) && order >= 1)) errs.push(`path order ${String(order)} must be a whole number from 1`);
+  if (p.paths !== undefined) {
+    if (!Array.isArray(p.paths) || !p.paths.length) errs.push("paths must list at least one path");
+    else {
+      for (const at of p.paths) {
+        const { id, name, order } = at ?? {};
+        if (typeof id !== "string" || !id.trim() || typeof name !== "string" || !name.trim()) errs.push("a path needs an id and a name");
+        if (!(Number.isInteger(order) && order >= 1)) errs.push(`path order ${String(order)} must be a whole number from 1`);
+      }
+      const ids = p.paths.map((at) => at?.id);
+      if (new Set(ids).size !== ids.length) errs.push("a path is listed twice");
+    }
   }
+  if ("path" in p) errs.push('a course lists its paths in "paths"');
+  if (p.note !== undefined && typeof p.note !== "string") errs.push("note must be text");
   for (const k of ["vendor", "level", "examCode", "blueprintVersion", "scoreScale", "passingScore", "renewal"]) {
     if (k in p) errs.push(`a course has no ${k}`);
   }
@@ -318,7 +412,12 @@ export function checkPack(raw: unknown, custom: Pack[]): PackRead {
   if (course) {
     if (typeof raw.officialUrl !== "string") errors.push('"officialUrl" must be text');
     if (!Array.isArray(raw.skills) || raw.skills.some((k) => typeof k !== "string")) errors.push('"skills" must be a list of text');
+    // "path" (one path) is the older form of "paths"; cleanCourse turns it into a list of one.
     if (raw.path !== undefined && !isObj(raw.path)) errors.push('"path" must be an object with an id, a name and an order');
+    if (raw.paths !== undefined && !(Array.isArray(raw.paths) && raw.paths.every(isObj))) {
+      errors.push('"paths" must be a list of objects, each with an id, a name and an order');
+    }
+    if (raw.path !== undefined && raw.paths !== undefined) errors.push('give either "paths" or the older "path", not both');
   } else {
     if (!(typeof raw.scoreScale === "number" && Number.isFinite(raw.scoreScale) && raw.scoreScale > 0)) errors.push('"scoreScale" must be a number above 0');
     if (raw.passingScore !== undefined && typeof raw.passingScore !== "number") errors.push('"passingScore" must be a number');
@@ -361,7 +460,7 @@ export function checkPack(raw: unknown, custom: Pack[]): PackRead {
     }
     return { errors: [...idErrors, ...errors] };
   }
-  const clean = course ? cleanCourse(raw as unknown as CoursePack) : cleanCert(raw as unknown as CertPack);
+  const clean = course ? cleanCourse(raw as unknown as CourseFile) : cleanCert(raw as unknown as CertPack);
   const problems = [...idErrors, ...validatePack(clean)];
   if (problems.length) return { errors: problems };
   return { pack: clean };
@@ -370,7 +469,10 @@ export function checkPack(raw: unknown, custom: Pack[]): PackRead {
 type Base = Pick<Pack, "domains" | "subtopics" | "suggestedSources">;
 const cleanLists = (p: Base): Base => ({
   domains: p.domains.map(({ id, name, weight }) => ({ id, name, weight })),
-  subtopics: p.subtopics.map(({ id, domainId, text, details }) => ({ id, domainId, text, ...(details ? { details: [...details] } : {}) })),
+  subtopics: p.subtopics.map(({ id, domainId, text, details, lessons }) => ({
+    id, domainId, text, ...(details ? { details: [...details] } : {}),
+    ...(Array.isArray(lessons) ? { lessons: lessons.map((l) => (l && typeof l === "object" ? { id: l.id, title: l.title, kind: l.kind, steps: l.steps } : l)) } : {}),
+  })),
   ...(p.suggestedSources ? { suggestedSources: p.suggestedSources.map(({ name, kind, url }) => ({ name, kind, url })) } : {}),
 });
 
@@ -380,6 +482,7 @@ function cleanCert(p: CertPack): CertPack {
     scoreScale: p.scoreScale, ...(p.passingScore !== undefined ? { passingScore: p.passingScore } : {}),
     officialUrl: p.officialUrl, retrieved: p.retrieved,
     ...(p.renewal !== undefined ? { renewal: cleanRenewal(p.renewal) } : {}),
+    ...(p.note !== undefined ? { note: p.note } : {}),
     ...cleanLists(p),
   };
 }
@@ -399,11 +502,16 @@ function cleanRenewal(r: CertRenewal): CertRenewal {
   };
 }
 
-function cleanCourse(p: CoursePack): CoursePack {
+/** A course as imported: may carry the older single `path` in place of `paths`. */
+type CourseFile = CoursePack & { path?: CoursePath };
+
+function cleanCourse(p: CourseFile): CoursePack {
+  const paths = p.paths ?? (p.path ? [p.path] : undefined);
   return {
     kind: "course", id: p.id, name: p.name, platform: p.platform, skills: [...p.skills],
-    ...(p.path ? { path: { id: p.path.id, name: p.path.name, order: p.path.order } } : {}),
+    ...(paths?.length ? { paths: paths.map(({ id, name, order }) => ({ id, name, order })) } : {}),
     officialUrl: p.officialUrl, retrieved: p.retrieved,
+    ...(p.note !== undefined ? { note: p.note } : {}),
     ...cleanLists(p),
   };
 }

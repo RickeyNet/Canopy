@@ -24,97 +24,675 @@
     {
       "id": "1.1",
       "domainId": "1",
-      "text": "Python Basics"
+      "text": "Python Basics",
+      "lessons": [
+        {
+          "id": "lecture-introduction-to-python",
+          "title": "Introduction to Python",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "lecture-understanding-variables-and-data-types",
+          "title": "Understanding Variables and Data Types",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-report-card-printer",
+          "title": "Build a Report Card Printer",
+          "kind": "workshop",
+          "steps": 10
+        },
+        {
+          "id": "lecture-introduction-to-python-strings",
+          "title": "Introduction to Strings",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-employee-profile-generator",
+          "title": "Build an Employee Profile Generator",
+          "kind": "workshop",
+          "steps": 18
+        },
+        {
+          "id": "workshop-employee-profile-validator",
+          "title": "Build an Employee Profile Validator",
+          "kind": "workshop",
+          "steps": 25
+        },
+        {
+          "id": "lecture-numbers-and-mathematical-operations",
+          "title": "Numbers and Mathematical Operations",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-bill-splitter",
+          "title": "Build a Bill Splitter",
+          "kind": "workshop",
+          "steps": 10
+        },
+        {
+          "id": "lecture-booleans-and-conditionals",
+          "title": "Booleans and Conditionals",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-movie-ticket-booking-calculator",
+          "title": "Build a Movie Ticket Booking Calculator",
+          "kind": "workshop",
+          "steps": 21
+        },
+        {
+          "id": "lab-travel-weather-planner",
+          "title": "Build a Travel Weather Planner",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-understanding-functions-and-scope",
+          "title": "Understanding Functions and Scope",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-kitchen-inventory-tracker",
+          "title": "Build a Kitchen Inventory Tracker",
+          "kind": "workshop",
+          "steps": 17
+        },
+        {
+          "id": "lab-discount-calculator",
+          "title": "Build an Apply Discount Function",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "workshop-caesar-cipher",
+          "title": "Build a Caesar Cipher",
+          "kind": "workshop",
+          "steps": 26
+        },
+        {
+          "id": "lab-rpg-character",
+          "title": "Build an RPG Character",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-python-basics",
+          "title": "Python Basics Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-python-basics",
+          "title": "Python Basics Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.2",
       "domainId": "1",
-      "text": "Install Python"
+      "text": "Install Python",
+      "lessons": [
+        {
+          "id": "lecture-python-installation",
+          "title": "Installing Python and Running Code Locally",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "review-python-installation",
+          "title": "Python Installation Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-python-installation",
+          "title": "Python Installation Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.3",
       "domainId": "1",
-      "text": "Loops and Sequences"
+      "text": "Loops and Sequences",
+      "lessons": [
+        {
+          "id": "lecture-working-with-loops-and-sequences",
+          "title": "Working with Loops and Sequences",
+          "kind": "lecture",
+          "steps": 9
+        },
+        {
+          "id": "workshop-pin-extractor",
+          "title": "Build a PIN Extractor",
+          "kind": "workshop",
+          "steps": 19
+        },
+        {
+          "id": "lab-number-pattern-generator",
+          "title": "Build a Number Pattern Generator",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-loops-and-sequences",
+          "title": "Loops and Sequences Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-loops-and-sequences",
+          "title": "Loops and Sequences Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.4",
       "domainId": "1",
-      "text": "Dictionaries and Sets"
+      "text": "Dictionaries and Sets",
+      "lessons": [
+        {
+          "id": "lecture-working-with-dictionaries-and-sets",
+          "title": "Working with Dictionaries and Sets",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "lecture-working-with-modules",
+          "title": "Working with Modules",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "lecture-working-with-regular-expressions-python",
+          "title": "Working with Regular Expressions",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-medical-data-validator",
+          "title": "Build a Medical Data Validator",
+          "kind": "workshop",
+          "steps": 44
+        },
+        {
+          "id": "review-dictionaries-and-sets",
+          "title": "Dictionaries and Sets Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-dictionaries-and-sets",
+          "title": "Dictionaries and Sets Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.5",
       "domainId": "1",
-      "text": "Build a User Configuration Manager"
+      "text": "Build a User Configuration Manager",
+      "lessons": [
+        {
+          "id": "lab-user-configuration-manager",
+          "title": "Build a User Configuration Manager",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.6",
       "domainId": "1",
-      "text": "Error Handling"
+      "text": "Error Handling",
+      "lessons": [
+        {
+          "id": "lecture-understanding-error-handling",
+          "title": "Understanding Error Handling",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "lab-isbn-validator",
+          "title": "Debug an ISBN Validator",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-error-handling",
+          "title": "Error Handling Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-error-handling",
+          "title": "Error Handling Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.7",
       "domainId": "1",
-      "text": "Classes and Objects"
+      "text": "Classes and Objects",
+      "lessons": [
+        {
+          "id": "lecture-classes-and-objects",
+          "title": "Classes and Objects",
+          "kind": "lecture",
+          "steps": 4
+        },
+        {
+          "id": "workshop-musical-instrument-inventory",
+          "title": "Build a Musical Instrument Inventory",
+          "kind": "workshop",
+          "steps": 13
+        },
+        {
+          "id": "lab-planet-class",
+          "title": "Build a Planet Class",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-formatting-python-output",
+          "title": "Formatting Python Output",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "workshop-email-simulator",
+          "title": "Build an Email Simulator",
+          "kind": "workshop",
+          "steps": 53
+        },
+        {
+          "id": "review-classes-and-objects",
+          "title": "Classes and Objects Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-classes-and-objects",
+          "title": "Classes and Objects Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.8",
       "domainId": "1",
-      "text": "Build a Budget App"
+      "text": "Build a Budget App",
+      "lessons": [
+        {
+          "id": "lab-budget-app",
+          "title": "Build a Budget App",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.9",
       "domainId": "1",
-      "text": "Object-Oriented Programming (OOP)"
+      "text": "Object-Oriented Programming (OOP)",
+      "lessons": [
+        {
+          "id": "lecture-understanding-object-oriented-programming-and-encapsulation",
+          "title": "Understanding Object-Oriented Programming and Encapsulation",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-salary-tracker",
+          "title": "Build a Salary Tracker",
+          "kind": "workshop",
+          "steps": 41
+        },
+        {
+          "id": "lab-game-character-stats",
+          "title": "Build a Game Character Stats Tracker",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lecture-understanding-inheritance-and-polymorphism",
+          "title": "Understanding Inheritance and Polymorphism",
+          "kind": "lecture",
+          "steps": 3
+        },
+        {
+          "id": "workshop-media-catalogue",
+          "title": "Build a Media Catalogue",
+          "kind": "workshop",
+          "steps": 42
+        },
+        {
+          "id": "lecture-understanding-abstraction",
+          "title": "Understanding Abstraction",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "workshop-discount-calculator",
+          "title": "Build a Discount Calculator",
+          "kind": "workshop",
+          "steps": 25
+        },
+        {
+          "id": "lab-player-interface",
+          "title": "Build a Player Interface",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-object-oriented-programming",
+          "title": "Object-Oriented Programming Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-object-oriented-programming",
+          "title": "Object-Oriented Programming Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.10",
       "domainId": "1",
-      "text": "Build a Polygon Area Calculator"
+      "text": "Build a Polygon Area Calculator",
+      "lessons": [
+        {
+          "id": "lab-polygon-area-calculator",
+          "title": "Build a Polygon Area Calculator",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.11",
       "domainId": "1",
-      "text": "Linear Data Structures"
+      "text": "Linear Data Structures",
+      "lessons": [
+        {
+          "id": "lecture-working-with-common-data-structures",
+          "title": "Working with Common Data Structures",
+          "kind": "lecture",
+          "steps": 6
+        },
+        {
+          "id": "workshop-linked-list-class",
+          "title": "Build a Linked List",
+          "kind": "workshop",
+          "steps": 24
+        },
+        {
+          "id": "review-data-structures",
+          "title": "Data Structures Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-data-structures",
+          "title": "Data Structures Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.12",
       "domainId": "1",
-      "text": "Build a Hash Table"
+      "text": "Build a Hash Table",
+      "lessons": [
+        {
+          "id": "lab-hash-table",
+          "title": "Build a Hash Table",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.13",
       "domainId": "1",
-      "text": "Recursion"
+      "text": "Recursion",
+      "lessons": [
+        {
+          "id": "lecture-understanding-recursion-and-the-call-stack-python",
+          "title": "Understanding Recursion and the Call Stack",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "workshop-countup-python",
+          "title": "Build a Countup Function",
+          "kind": "workshop",
+          "steps": 5
+        },
+        {
+          "id": "lab-range-of-numbers-python",
+          "title": "Build a Range of Numbers Generator",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-recursion-python",
+          "title": "Review Recursion",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-recursion-python",
+          "title": "Recursion Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.14",
       "domainId": "1",
-      "text": "Algorithms"
+      "text": "Algorithms",
+      "lessons": [
+        {
+          "id": "lecture-searching-and-sorting-algorithms",
+          "title": "Searching and Sorting Algorithms",
+          "kind": "lecture",
+          "steps": 2
+        },
+        {
+          "id": "workshop-binary-search",
+          "title": "Implement the Binary Search Algorithm",
+          "kind": "workshop",
+          "steps": 16
+        },
+        {
+          "id": "lab-bisection-method",
+          "title": "Implement the Bisection Method",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "workshop-merge-sort",
+          "title": "Implement the Merge Sort Algorithm",
+          "kind": "workshop",
+          "steps": 25
+        },
+        {
+          "id": "lab-quicksort",
+          "title": "Implement the Quicksort Algorithm",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lab-selection-sort",
+          "title": "Implement the Selection Sort Algorithm",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lab-luhn-algorithm",
+          "title": "Implement the Luhn Algorithm",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-searching-and-sorting-algorithms",
+          "title": "Searching and Sorting Algorithms Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-searching-and-sorting-algorithms",
+          "title": "Searching and Sorting Algorithms Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.15",
       "domainId": "1",
-      "text": "Implement the Tower of Hanoi Algorithm"
+      "text": "Implement the Tower of Hanoi Algorithm",
+      "lessons": [
+        {
+          "id": "lab-tower-of-hanoi",
+          "title": "Implement the Tower of Hanoi Algorithm",
+          "kind": "lab",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.16",
       "domainId": "1",
-      "text": "Graphs and Trees"
+      "text": "Graphs and Trees",
+      "lessons": [
+        {
+          "id": "lecture-understanding-graphs-and-trees",
+          "title": "Understanding Graphs and Trees",
+          "kind": "lecture",
+          "steps": 5
+        },
+        {
+          "id": "workshop-shortest-path-algorithm",
+          "title": "Implement the Shortest Path Algorithm",
+          "kind": "workshop",
+          "steps": 27
+        },
+        {
+          "id": "lab-adjacency-list-to-matrix-converter",
+          "title": "Build an Adjacency List to Matrix Converter",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "workshop-breadth-first-search",
+          "title": "Implement the Breadth-First Search Algorithm",
+          "kind": "workshop",
+          "steps": 14
+        },
+        {
+          "id": "lab-depth-first-search",
+          "title": "Implement the Depth-First Search Algorithm",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "lab-n-queens-problem",
+          "title": "Implement the N-Queens Algorithm",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-graphs-and-trees",
+          "title": "Graphs and Trees Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-graphs-and-trees",
+          "title": "Graphs and Trees Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.17",
       "domainId": "1",
-      "text": "Dynamic Programming"
+      "text": "Dynamic Programming",
+      "lessons": [
+        {
+          "id": "lecture-understanding-dynamic-programming",
+          "title": "Understanding Dynamic Programming",
+          "kind": "lecture",
+          "steps": 1
+        },
+        {
+          "id": "lab-nth-fibonacci-number",
+          "title": "Build an Nth Fibonacci Number Calculator",
+          "kind": "lab",
+          "steps": 1
+        },
+        {
+          "id": "review-dynamic-programming",
+          "title": "Dynamic Programming Review",
+          "kind": "review",
+          "steps": 1
+        },
+        {
+          "id": "quiz-dynamic-programming",
+          "title": "Dynamic Programming Quiz",
+          "kind": "quiz",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "1.18",
       "domainId": "1",
-      "text": "Python Review"
+      "text": "Python Review",
+      "lessons": [
+        {
+          "id": "review-python",
+          "title": "Python Review",
+          "kind": "review",
+          "steps": 1
+        }
+      ]
     },
     {
       "id": "2.1",
       "domainId": "2",
-      "text": "Python Certification Exam"
+      "text": "Python Certification Exam",
+      "lessons": [
+        {
+          "id": "exam-python-certification",
+          "title": "Python Certification Exam",
+          "kind": "exam",
+          "steps": 1
+        }
+      ]
     }
   ],
   "suggestedSources": [

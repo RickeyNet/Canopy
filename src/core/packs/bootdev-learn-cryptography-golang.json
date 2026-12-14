@@ -1,0 +1,97 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-cryptography-golang",
+  "name": "boot.dev: Learn Cryptography in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-cryptography-golang",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Cryptography in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Symmetric Encryption"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Encoding"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Brute Force"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Caesar Cipher"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "XOR"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Stream Ciphers"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Block Ciphers"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "DES"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "AES"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Asymmetric Encryption"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "RSA"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Hash Functions"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Digital Signatures"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "KDFs"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Cryptography in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-cryptography-golang"
+    }
+  ]
+}

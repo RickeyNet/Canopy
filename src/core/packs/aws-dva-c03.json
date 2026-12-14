@@ -1,0 +1,218 @@
+{
+  "id": "aws-dva-c03",
+  "name": "AWS Certified Developer – Associate",
+  "vendor": "AWS",
+  "level": "associate",
+  "examCode": "DVA-C03",
+  "blueprintVersion": "1.0",
+  "scoreScale": 1000,
+  "passingScore": 720,
+  "officialUrl": "https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "renewedBy": [
+      "aws-dop-c02"
+    ],
+    "note": "Pass the latest version of this exam or the DevOps Engineer - Professional exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo Developer Associate practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill Developer Associate",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder Developer Associate",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Development with AWS Services",
+      "weight": 30
+    },
+    {
+      "id": "2",
+      "name": "Security",
+      "weight": 26
+    },
+    {
+      "id": "3",
+      "name": "Testing and Deployment",
+      "weight": 22
+    },
+    {
+      "id": "4",
+      "name": "Troubleshooting and Optimization",
+      "weight": 22
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Develop code for applications that are hosted on AWS.",
+      "details": [
+        "Skills in: Identify tightly coupled and loosely coupled systems, and use AWS services to decouple system components.",
+        "Skills in: Choose between synchronous and asynchronous patterns (for example, Amazon API Gateway synchronous invocation, Amazon SQS based asynchronous processing, Amazon EventBridge event-driven workflows).",
+        "Skills in: Create and maintain fault-tolerant and resilient applications (for example, by configuring retry with backoff, graceful degradation).",
+        "Skills in: Create, extend, and maintain APIs (for example, configure response/request transformations, by enforcing validation rules).",
+        "Skills in: Develop code that interacts with AWS services by using APIs and AWS SDKs.",
+        "Skills in: Manage streaming data by using AWS services.",
+        "Skills in: Serialize and deserialize data to integrate application code with AWS services.",
+        "Skills in: Implement event-driven patterns (for example, by using EventBridge, Amazon S3 Event Notifications, Amazon SQS, Amazon SNS).",
+        "Skills in: Use AI-assisted development tools to generate, review, and optimize code (for example, spec-driven code generation, automated code reviews, intelligent code completion, refactoring suggestions, security scanning).",
+        "Skills in: Integrate managed AWS AI services into applications."
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Develop code for AWS Lambda.",
+      "details": [
+        "Skills in: Grant Lambda functions access to private resources in VPCs.",
+        "Skills in: Configure Lambda functions by defining environment variables and parameters (for example, memory, concurrency, timeout, runtime, handler, layers, extensions).",
+        "Skills in: Handle event lifecycles and errors (for example, by using Lambda destinations, dead-letter queues).",
+        "Skills in: Integrate Lambda functions with AWS services by using code, event source mappings, and destinations (for example, API Gateway, Amazon DynamoDB)."
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Use data stores during application development.",
+      "details": [
+        "Skills in: Manage data lifecycles (for example, by using Amazon S3 Lifecycle policies, TTL, retention periods).",
+        "Skills in: Choose AWS data stores (for example, Amazon ElastiCache, DynamoDB, Amazon S3, Amazon RDS) based on access patterns.",
+        "Skills in: Determine the appropriate caching solution based on data store selection.",
+        "Skills in: Configure DynamoDB to support applications (for example, by selecting high-cardinality partition keys, applying read consistency models, performing query and scan operations, by defining keys, attributes, and indexes)."
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Implement authentication and authorization mechanisms for applications and AWS services.",
+      "details": [
+        "Skills in: Implement identity federation.",
+        "Skills in: Implement access control (for example, fine-grained permissions, security tokens, MFA).",
+        "Skills in: Configure programmatic access to AWS.",
+        "Skills in: Use presigned URLs to provide secure, time-limited access (for example, by using Amazon S3 and Amazon CloudFront).",
+        "Skills in: Make authenticated calls to AWS services.",
+        "Skills in: Define permissions for IAM principals (for example, users, roles, services) and resources.",
+        "Skills in: Assume an IAM role."
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Implement encryption and manage sensitive data by using AWS services.",
+      "details": [
+        "Skills in: Apply encryption at rest and in transit.",
+        "Skills in: Manage certificates by using AWS services (for example, AWS Certificate Manager, AWS Private CA).",
+        "Skills in: Select and apply client-side or server-side encryption.",
+        "Skills in: Use encryption keys to encrypt and decrypt data.",
+        "Skills in: Generate certificates and SSH keys for development purposes.",
+        "Skills in: Identify, mask, and limit access to sensitive data (for example, personally identifiable information [PII], protected health information [PHI]) by using AWS services.",
+        "Skills in: Use secret management services to secure sensitive data."
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Identify and mitigate security risks associated with using and integrating AI services into application development.",
+      "details": [
+        "Skills in: Request and manage access to AI services.",
+        "Skills in: Use data privacy controls to transmit data to AI services (for example, by using VPC endpoints to establish private connectivity, ensuring that inputs and outputs are not used to train AI models).",
+        "Skills in: Filter and control AI model inputs and outputs (for example, by applying content filtering, sensitive information detection, PII/PHI redaction, denied topic policies, prompt injection and manipulation protection).",
+        "Skills in: Secure AI agent interactions (for example, by using tool-use authorization, session isolation, human-in-the-loop approval flows for sensitive actions).",
+        "Skills in: Protect sensitive content in monitoring logs during interactions with AI services."
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Prepare application artifacts to be deployed to AWS.",
+      "details": [
+        "Skills in: Manage dependencies for code modules (for example, environment variables, configuration files, container images) within packages.",
+        "Skills in: Build and manage container images for deployment (for example, by using Amazon ECR, Docker files, container image tagging, lifecycle policies).",
+        "Skills in: Use code repositories in deployment environments.",
+        "Skills in: Manage environment-specific application configuration by using AWS services (for example, AWS AppConfig, AWS Systems Manager Parameter Store, AWS Secrets Manager, Amazon API Gateway, AWS Lambda).",
+        "Skills in: Use API Gateway features and resources (for example, stage-specific URLs, endpoints)."
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Implement and automate application testing in AWS environments.",
+      "details": [
+        "Skills in: Develop and validate tests (for example, by using AWS SAM, AWS CDK, AWS CloudFormation).",
+        "Skills in: Use mock APIs for external dependencies by using AWS services and tools (for example, API Gateway).",
+        "Skills in: Create application test events (for example, by using JSON payloads to test Lambda functions and API Gateway APIs).",
+        "Skills in: Create and configure application environments (for example, Lambda aliases, container image tags, AWS Amplify branches, AWS Copilot environments, API Gateway APIs).",
+        "Skills in: Use AWS AI tools to generate tests and automate repetitive testing workflows (for example, automated test execution, test result analysis, regression testing automation, test coverage)."
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Deploy code by using AWS continuous integration and continuous delivery (CI/CD) services.",
+      "details": [
+        "Skills in: Use Lambda deployment packaging methods to optimize deployment efficiency (for example, .zip files, container images, layers).",
+        "Skills in: Deploy containerized applications by using AWS container orchestration services (for example, Amazon ECS task definitions, Amazon EKS manifests, AWS Fargate launch types, rolling updates).",
+        "Skills in: Use infrastructure as code (IaC) templates (for example, CloudFormation templates, AWS SAM templates).",
+        "Skills in: Deploy application revisions to target environments by using AWS CodeDeploy.",
+        "Skills in: Use AWS CodePipeline to orchestrate CI/CD pipelines (for example, invoke pipelines from linked code repositories, orchestrate progression through multiple environments).",
+        "Skills in: Implement deployment strategies for application releases (for example, blue/green, canary, rolling).",
+        "Skills in: Implement automatic or manual rollback by using AWS services (for example, CloudFormation, CodeDeploy).",
+        "Skills in: Use source control features to manage application versions and releases (for example, labels, branches).",
+        "Skills in: Use AWS AI tools to support CI/CD workflows (for example, automated deployment approvals, environment provisioning, post-deployment validation)."
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Assist in a root cause analysis.",
+      "details": [
+        "Skills in: Debug application code and service integration issues to identify defects.",
+        "Skills in: Interpret application metrics, logs, and traces.",
+        "Skills in: Query logs to find relevant data.",
+        "Skills in: Troubleshoot deployment failures by using output logs.",
+        "Skills in: Use AWS AI tools to analyze errors and to generate troubleshooting suggestions."
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Apply logging, monitoring, and observability best practices.",
+      "details": [
+        "Skills in: Implement effective logging strategies to record application behavior and state (for example, by using structured logging for application events and user actions).",
+        "Skills in: Implement code that emits custom metrics.",
+        "Skills in: Implement notification alerts for specific actions (for example, quota limits, deployment completions).",
+        "Skills in: Implement tracing by using AWS services and tools.",
+        "Skills in: Monitor workload health (for example, by using application health checks, liveness and readiness probes)."
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Optimize applications by using AWS services and features.",
+      "details": [
+        "Skills in: Apply concurrency concepts (for example, AWS Lambda provisioned concurrency, Amazon EC2 Auto Scaling, thread pool management, connection pooling).",
+        "Skills in: Optimize memory and compute power for an application.",
+        "Skills in: Optimize application messaging (for example, by using Amazon SQS queues, Amazon SNS fan-out patterns).",
+        "Skills in: Implement caching by using AWS services (for example, Amazon ElastiCache, Amazon DynamoDB Accelerator [DAX], Amazon CloudFront).",
+        "Skills in: Detect performance bottlenecks by using AWS services (for example, Amazon CloudWatch).",
+        "Skills in: Use AWS AI tools to identify optimization opportunities (for example, performance bottleneck detection, resource usage optimization, code efficiency improvement)."
+      ]
+    }
+  ]
+}

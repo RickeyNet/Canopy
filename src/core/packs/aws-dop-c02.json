@@ -1,0 +1,342 @@
+{
+  "id": "aws-dop-c02",
+  "name": "AWS Certified DevOps Engineer – Professional",
+  "vendor": "AWS",
+  "level": "professional",
+  "examCode": "DOP-C02",
+  "blueprintVersion": "1.6",
+  "scoreScale": 1000,
+  "passingScore": 750,
+  "officialUrl": "https://docs.aws.amazon.com/aws-certification/latest/devops-engineer-professional-02/devops-engineer-professional-02.html",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "note": "Pass the latest version of this exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo DevOps Engineer Professional practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill DevOps Engineer Professional",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder DevOps Engineer Professional",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "SDLC Automation",
+      "weight": 22
+    },
+    {
+      "id": "2",
+      "name": "Configuration Management and IaC",
+      "weight": 17
+    },
+    {
+      "id": "3",
+      "name": "Resilient Cloud Solutions",
+      "weight": 15
+    },
+    {
+      "id": "4",
+      "name": "Monitoring and Logging",
+      "weight": 15
+    },
+    {
+      "id": "5",
+      "name": "Incident and Event Response",
+      "weight": 14
+    },
+    {
+      "id": "6",
+      "name": "Security and Compliance",
+      "weight": 17
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Implement CI/CD pipelines.",
+      "details": [
+        "Knowledge of: Software development lifecycle (SDLC) concepts, phases, and models",
+        "Knowledge of: Pipeline deployment patterns for single- and multi-account environments",
+        "Skills in: Configuring code, image, and artifact repositories",
+        "Skills in: Using version control to integrate pipelines with application environments",
+        "Skills in: Setting up build processes (for example, AWS CodeBuild)",
+        "Skills in: Managing build and deployment secrets (for example, AWS Secrets Manager, AWS Systems Manager Parameter Store)",
+        "Skills in: Determining appropriate deployment strategies (for example, AWS CodeDeploy)"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Integrate automated testing into CI/CD pipelines.",
+      "details": [
+        "Knowledge of: Different types of tests (for example, unit tests, integration tests, acceptance tests, user interface tests, security scans)",
+        "Knowledge of: Reasonable use of different types of tests at different stages of the CI/CD pipeline",
+        "Skills in: Running builds or tests when generating pull requests or code merges (for example, CodeBuild)",
+        "Skills in: Running load/stress tests, performance benchmarking, and application testing at scale",
+        "Skills in: Measuring application health based on application exit codes",
+        "Skills in: Automating unit tests and code coverage",
+        "Skills in: Invoking AWS services in a pipeline for testing"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Build and manage artifacts.",
+      "details": [
+        "Knowledge of: Artifact use cases and secure management",
+        "Knowledge of: Methods to create and generate artifacts",
+        "Knowledge of: Artifact lifecycle considerations",
+        "Skills in: Creating and configuring artifact repositories (for example, AWS CodeArtifact, Amazon S3, Amazon ECR)",
+        "Skills in: Configuring build tools for generating artifacts (for example, CodeBuild, AWS Lambda)",
+        "Skills in: Automating Amazon EC2 instance and container image build processes (for example, EC2 Image Builder)"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Implement deployment strategies for instance, container, and serverless environments.",
+      "details": [
+        "Knowledge of: Deployment methodologies for various platforms (for example, Amazon EC2, Amazon ECS, Amazon EKS, Lambda)",
+        "Knowledge of: Application storage patterns (for example, Amazon EFS, Amazon S3, Amazon EBS)",
+        "Knowledge of: Mutable deployment patterns in contrast to immutable deployment patterns",
+        "Knowledge of: Tools and services available for distributing code (for example, CodeDeploy, Image Builder)",
+        "Skills in: Configuring security permissions to allow access to artifact repositories (for example, IAM, CodeArtifact)",
+        "Skills in: Configuring deployment agents (for example, CodeDeploy agent)",
+        "Skills in: Troubleshooting deployment issues",
+        "Skills in: Using different deployment methods (for example, blue/green, canary)"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Define cloud infrastructure and reusable components to provision and manage systems throughout their lifecycle.",
+      "details": [
+        "Knowledge of: Infrastructure as code (IaC) options and tools for AWS",
+        "Knowledge of: Change management processes for IaC-based platforms",
+        "Knowledge of: Configuration management services and strategies",
+        "Skills in: Composing and deploying IaC templates (for example, AWS SAM, AWS CloudFormation, AWS CDK)",
+        "Skills in: Applying CloudFormation stack sets across multiple accounts and AWS Regions",
+        "Skills in: Determining optimal configuration management services (for example, AWS OpsWorks, AWS Systems Manager, AWS Config, AWS AppConfig)",
+        "Skills in: Implementing infrastructure patterns, governance controls, and security standards into reusable IaC templates (for example, AWS Service Catalog, CloudFormation modules, AWS CDK)"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Deploy automation to create, onboard, and secure AWS accounts in a multi-account or multi-Region environment.",
+      "details": [
+        "Knowledge of: AWS account structures, best practices, and related AWS services",
+        "Skills in: Standardizing and automating account provisioning and configuration",
+        "Skills in: Creating, consolidating, and centrally managing accounts (for example, AWS Organizations, AWS Control Tower)",
+        "Skills in: Applying IAM solutions for multi-account and complex organization structures (for example, SCPs, assuming roles)",
+        "Skills in: Implementing and developing governance and security controls at scale (AWS Config, AWS Control Tower, AWS Security Hub, Amazon Detective, Amazon GuardDuty, Service Catalog, SCPs)"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Design and build automated solutions for complex tasks and large-scale environments.",
+      "details": [
+        "Knowledge of: AWS services and solutions to automate tasks and processes",
+        "Knowledge of: Methods and strategies to interact with the AWS software-defined infrastructure",
+        "Skills in: Automating system inventory, configuration, and patch management (for example, Systems Manager, AWS Config)",
+        "Skills in: Developing AWS Lambda function automations for complex scenarios (for example, AWS SDKs, Lambda, AWS Step Functions)",
+        "Skills in: Automating the configuration of software applications to the desired state (for example, OpsWorks, Systems Manager State Manager)",
+        "Skills in: Maintaining software compliance (for example, Systems Manager)"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Implement highly available solutions to meet resilience and business requirements.",
+      "details": [
+        "Knowledge of: Multi-AZ and multi-Region deployments (for example, compute layer, data layer)",
+        "Knowledge of: SLAs",
+        "Knowledge of: Replication and failover methods for stateful services",
+        "Knowledge of: Techniques to achieve high availability (for example, Multi-AZ, multi-Region)",
+        "Skills in: Translating business requirements into technical resiliency needs",
+        "Skills in: Identifying and remediating single points of failure in existing workloads",
+        "Skills in: Enabling cross-Region solutions where available (for example, Amazon DynamoDB, Amazon RDS, Amazon Route 53, Amazon S3, Amazon CloudFront)",
+        "Skills in: Configuring load balancing to support cross-AZ services",
+        "Skills in: Configuring applications and related services to support multiple Availability Zones and AWS Regions while minimizing downtime"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Implement solutions that are scalable to meet business requirements.",
+      "details": [
+        "Knowledge of: Appropriate metrics for scaling services",
+        "Knowledge of: Loosely coupled and distributed architectures",
+        "Knowledge of: Serverless architectures",
+        "Knowledge of: Container platforms",
+        "Skills in: Identifying and remediating scaling issues",
+        "Skills in: Identifying and implementing appropriate auto scaling, load balancing, and caching solutions",
+        "Skills in: Deploying container-based applications (for example, Amazon ECS, Amazon EKS)",
+        "Skills in: Deploying workloads in multiple Regions for global scalability",
+        "Skills in: Configuring serverless applications (for example, Amazon API Gateway, AWS Lambda, AWS Fargate)"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Implement automated recovery processes to meet RTO and RPO requirements.",
+      "details": [
+        "Knowledge of: Disaster recovery concepts (for example, RTO, RPO)",
+        "Knowledge of: AWS Backup and recovery strategies (for example, pilot light, warm standby)",
+        "Knowledge of: Recovery procedures",
+        "Skills in: Testing failover of Multi-AZ and multi-Region workloads (for example, Amazon RDS, Amazon Aurora, Route 53, CloudFront)",
+        "Skills in: Identifying and implementing appropriate cross-Region AWS Backup and recovery strategies (for example, AWS Backup, Amazon S3, AWS Systems Manager)",
+        "Skills in: Configuring a load balancer to recover from backend failure"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure the collection, aggregation, and storage of logs and metrics.",
+      "details": [
+        "Knowledge of: How to monitor applications and infrastructure",
+        "Knowledge of: Amazon CloudWatch metrics (for example, namespaces, metrics, dimensions, and resolution)",
+        "Knowledge of: Real-time log ingestion",
+        "Knowledge of: Encryption options for at-rest and in-transit logs and metrics (for example, client-side and server-side, AWS KMS)",
+        "Knowledge of: Security configurations (for example, IAM roles and permissions to allow for log collection)",
+        "Skills in: Securely storing and managing logs",
+        "Skills in: Creating CloudWatch metrics from log events by using metric filters",
+        "Skills in: Creating CloudWatch metric streams (for example, Amazon S3 or Amazon Kinesis Data Firehose options)",
+        "Skills in: Collecting custom metrics (for example, using the CloudWatch agent)",
+        "Skills in: Managing log storage lifecycles (for example, Amazon S3 lifecycles, CloudWatch log group retention)",
+        "Skills in: Processing log data by using CloudWatch log subscriptions (for example, Amazon Kinesis, AWS Lambda, Amazon OpenSearch Service)",
+        "Skills in: Searching log data by using filter and pattern syntax or Amazon CloudWatch Logs Insights",
+        "Skills in: Configuring encryption of log data (for example, AWS KMS)"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Audit, monitor, and analyze logs and metrics to detect issues.",
+      "details": [
+        "Knowledge of: Anomaly detection alarms (for example, CloudWatch anomaly detection)",
+        "Knowledge of: Common CloudWatch metrics and logs (for example, CPU utilization with Amazon EC2, queue length with Amazon RDS, 5xx errors with an Application Load Balancer [ALB])",
+        "Knowledge of: Amazon Inspector and common assessment templates",
+        "Knowledge of: AWS Config rules",
+        "Knowledge of: AWS CloudTrail log events",
+        "Skills in: Building CloudWatch dashboards and Amazon Quick Sight visualizations",
+        "Skills in: Associating CloudWatch alarms with CloudWatch metrics (standard and custom)",
+        "Skills in: Configuring AWS X-Ray for different services (for example, containers, Amazon API Gateway, Lambda)",
+        "Skills in: Analyzing real-time log streams (for example, using Amazon Kinesis Data Streams)",
+        "Skills in: Analyzing logs with AWS services (for example, Amazon Athena, CloudWatch Logs Insights)"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Automate monitoring and event management of complex environments.",
+      "details": [
+        "Knowledge of: Event-driven, asynchronous design patterns (for example, S3 Event Notifications or Amazon EventBridge events to Amazon SNS or Lambda)",
+        "Knowledge of: Capabilities of auto scaling for a variety of AWS services (for example, EC2 Auto Scaling groups, RDS storage auto scaling, Amazon DynamoDB, Amazon ECS capacity provider, Amazon EKS autoscalers)",
+        "Knowledge of: Alert notification and action capabilities (for example, CloudWatch alarms to Amazon SNS, Lambda, EC2 automatic recovery)",
+        "Knowledge of: Health check capabilities in AWS services (for example, ALB target groups, Amazon Route 53)",
+        "Skills in: Configuring solutions for auto scaling (for example, DynamoDB, EC2 Auto Scaling groups, RDS storage auto scaling, ECS capacity provider)",
+        "Skills in: Creating CloudWatch custom metrics and metric filters, alarms, and notifications (for example, Amazon SNS, Lambda)",
+        "Skills in: Configuring S3 events to process log files (for example, by using Lambda) and deliver log files to another destination (for example, OpenSearch Service, CloudWatch Logs)",
+        "Skills in: Configuring EventBridge to send notifications based on a particular event pattern",
+        "Skills in: Installing and configuring agents on EC2 instances (for example, AWS Systems Manager Agent [SSM Agent], CloudWatch agent)",
+        "Skills in: Configuring AWS Config rules to remediate issues",
+        "Skills in: Configuring health checks (for example, Route 53, ALB)"
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Manage event sources to process, notify, and take action in response to events.",
+      "details": [
+        "Knowledge of: AWS services that generate, capture, and process events (for example, AWS Health, Amazon EventBridge, AWS CloudTrail)",
+        "Knowledge of: Event-driven architectures (for example, fan out, event streaming, queuing)",
+        "Skills in: Integrating AWS event sources (for example, AWS Health, EventBridge, CloudTrail)",
+        "Skills in: Building event processing workflows (for example, Amazon SQS, Amazon Kinesis, Amazon SNS, AWS Lambda, AWS Step Functions)"
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Implement configuration changes in response to events.",
+      "details": [
+        "Knowledge of: Fleet management services (for example, AWS Systems Manager, AWS Auto Scaling)",
+        "Knowledge of: Configuration management services (for example, AWS Config)",
+        "Skills in: Applying configuration changes to systems",
+        "Skills in: Modifying infrastructure configurations in response to events",
+        "Skills in: Remediating a non-desired system state"
+      ]
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Troubleshoot system and application failures.",
+      "details": [
+        "Knowledge of: AWS metrics and logging services (for example, Amazon CloudWatch, AWS X-Ray)",
+        "Knowledge of: AWS service health services (for example, AWS Health, CloudWatch, Systems Manager OpsCenter)",
+        "Knowledge of: Root cause analysis",
+        "Skills in: Analyzing failed deployments (for example, AWS CodePipeline, AWS CodeBuild, AWS CodeDeploy, AWS CloudFormation, CloudWatch synthetic monitoring)",
+        "Skills in: Analyzing incidents regarding failed processes (for example, auto scaling, Amazon ECS, Amazon EKS)"
+      ]
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Implement techniques for identity and access management at scale.",
+      "details": [
+        "Knowledge of: Appropriate usage of different IAM entities for human and machine access (for example, users, groups, roles, identity providers, identity-based policies, resource-based policies, session policies)",
+        "Knowledge of: Identity federation techniques (for example, using IAM identity providers and AWS IAM Identity Center)",
+        "Knowledge of: Permission management delegation by using IAM permissions boundaries",
+        "Knowledge of: Organizational SCPs",
+        "Skills in: Designing policies to enforce least privilege access",
+        "Skills in: Implementing role-based and attribute-based access control patterns",
+        "Skills in: Automating credential rotation for machine identities (for example, AWS Secrets Manager)",
+        "Skills in: Managing permissions to control access to human and machine identities (for example, enabling multi-factor authentication [MFA], AWS STS, IAM profiles)"
+      ]
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Apply automation for security controls and data protection.",
+      "details": [
+        "Knowledge of: Network security components (for example, security groups, network ACLs, routing, AWS Network Firewall, AWS WAF, AWS Shield)",
+        "Knowledge of: Certificates and public key infrastructure (PKI)",
+        "Knowledge of: Data management (for example, data classification, encryption, key management, access controls)",
+        "Skills in: Automating the application of security controls in multi-account and multi-Region environments (for example, AWS Security Hub, AWS Organizations, AWS Control Tower, AWS Systems Manager)",
+        "Skills in: Combining security controls to apply defense in depth (for example, AWS Certificate Manager [ACM], AWS WAF, AWS Config, AWS Config rules, Security Hub, Amazon GuardDuty, security groups, network ACLs, Amazon Detective, Network Firewall)",
+        "Skills in: Automating the discovery of sensitive data at scale (for example, Amazon Macie)",
+        "Skills in: Encrypting data in transit and data at rest (for example, AWS KMS, AWS CloudHSM, ACM)"
+      ]
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Implement security monitoring and auditing solutions.",
+      "details": [
+        "Knowledge of: Security auditing services and features (for example, AWS CloudTrail, AWS Config, VPC Flow Logs, AWS CloudFormation drift detection)",
+        "Knowledge of: AWS services for identifying security vulnerabilities and events (for example, GuardDuty, Amazon Inspector, IAM Access Analyzer, AWS Config)",
+        "Knowledge of: Common cloud security threats (for example, insecure web traffic, exposed AWS access keys, S3 buckets with public access enabled or encryption disabled)",
+        "Skills in: Implementing robust security auditing",
+        "Skills in: Configuring alerting based on unexpected or anomalous security events",
+        "Skills in: Configuring service and application logging (for example, CloudTrail, Amazon CloudWatch Logs)",
+        "Skills in: Analyzing logs, metrics, and security findings"
+      ]
+    }
+  ]
+}

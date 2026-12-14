@@ -130,7 +130,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   }, []);
 
   // Today's quests, spread over the active tracks; re-checked when the active tracks change.
-  const activeKey = data.profile.activeTrackIds.join("|");
+  // Exam dates too: setting one within two weeks re-plans the day around that cert (core/quests.ts `planDay`).
+  const activeKey = data.profile.activeTrackIds.map((id) => `${id}@${data.tracks.find((t) => t.id === id)?.examDate ?? ""}`).join("|");
   useEffect(() => {
     if (loaded && activeKey) dispatch({ t: "ensureQuests", today });
   }, [loaded, today, activeKey]);
@@ -142,7 +143,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     timer.current = window.setTimeout(() => {
       storage.save(data).then(
         () => setSaveError(null),
-        (e) => setSaveError(`Couldn't save your data: ${e instanceof Error ? e.message : String(e)}. Your changes are kept in memory; try Export in Settings.`),
+        (e) => setSaveError(`Couldn't save your data: ${e instanceof Error ? e.message : String(e)}. Your changes are kept in memory; try Export in Settings > Data.`),
       );
     }, 500);
   }, [data, loaded]);
@@ -154,9 +155,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
   if (loadError) {
     return (
       <div className="loading" role="alert">
-        <h1>Skilltree couldn't open your data</h1>
+        <h1>Canopy couldn't open your data</h1>
         <p>{loadError}</p>
-        <p>Your file hasn't been changed. Close any program that may be locking it (sync tools, antivirus), then restart Skilltree.
+        <p>Your file hasn't been changed. Close any program that may be locking it (sync tools, antivirus), then restart Canopy.
           Data folder: %APPDATA%\com.skilltree.app</p>
       </div>
     );

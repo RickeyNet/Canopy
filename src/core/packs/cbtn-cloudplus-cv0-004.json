@@ -1,0 +1,132 @@
+{
+  "kind": "course",
+  "id": "cbtn-cloudplus-cv0-004",
+  "name": "CBT Nuggets: CompTIA Cloud+ (CV0-004)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "cloud"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/cloud-plus",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA Cloud+ (CV0-004)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Getting Started with Cloud+"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Cloud Catalysts"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Cloud Economics"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Identity and Access Management"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Storage Options in the Cloud"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Cloud Networking Basics"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Getting Started with Cloud Compute"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "More Cloud Networking and Services"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Scalability in the Cloud"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Containerization in the Cloud"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Serverless Cloud Options"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Database Options in the Cloud"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "ML and Analytics in the Cloud"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Resiliency in the Cloud"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Cloud Migrations"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Developing in the Cloud"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Infrastructure as Code (IaC) Basics"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Deployments in the Cloud"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Logging and Observability in the Cloud"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Data Management in the Cloud"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Security in the Cloud"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA Cloud+ (CV0-004)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/cloud-plus"
+    }
+  ]
+}

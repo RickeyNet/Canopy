@@ -1,0 +1,167 @@
+{
+  "kind": "course",
+  "id": "cbtn-dataplus-da0-002",
+  "name": "CBT Nuggets: CompTIA Data+ (DA0-002)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "data"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/data-plus",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA Data+ (DA0-002)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Explain the CompTIA Data+ Exam Roadmap"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Explain the Modern Data Analyst Role"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Apply the Data Analytics Process and Techniques"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Explore AI Automation and Data Governance"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Explain What Data and Information Mean"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Classify Common Data Types"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Identify Common Data File Formats"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Explain How Data is Stored"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Integrate Data From Multiple Sources"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Load Integrated Data Into Database Tables"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Clean and Profile Messy Datasets"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Transform Data with Core Operations"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Aggregate Data with Filters and Sorts"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Write SQL Queries on Tables"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Optimize Data Workflows for Performance"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Compute Mean Median Mode and More"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Describe Variance and Standard Deviation"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Explain Inference from Samples"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Apply Hypothesis Tests and Intervals"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Select Analysis Techniques for Questions"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Identify Tools for Data Analytics"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Translate Requirements Into Reports"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Design Effective Dashboards"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Explain Regulatory Compliance Basics"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Describe Data Governance Roles"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Describe Data Quality Control Practices"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Identify Core Data Security Concepts"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Identify Core Data Privacy Concepts"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA Data+ (DA0-002)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/data-plus"
+    }
+  ]
+}

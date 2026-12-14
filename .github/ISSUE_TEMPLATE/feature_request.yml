@@ -1,5 +1,5 @@
 name: Request a feature
-description: Suggest something Skilltree should do.
+description: Suggest something Canopy should do.
 labels: [enhancement]
 body:
   - type: textarea
@@ -11,7 +11,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Skilltree version
+      label: Canopy version
       description: Shown in the app under Help (F1) > Updates.
       placeholder: "0.1.0"
     validations:

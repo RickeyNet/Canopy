@@ -19,14 +19,14 @@ export const tauriFs: FsLike = {
   list: async (dir) => (await readDir(dir, { baseDir: BaseDirectory.AppData })).filter((e) => e.isFile).map((e) => e.name),
 };
 
-const filters = [{ name: "Skilltree data", extensions: ["json"] }];
-export const pickExportPath = () => save({ defaultPath: "skilltree-export.json", filters });
+const filters = [{ name: "Canopy data", extensions: ["json"] }];
+export const pickExportPath = () => save({ defaultPath: "canopy-export.json", filters });
 export const pickImportPath = async () => {
   const p = await open({ multiple: false, directory: false, filters });
   return typeof p === "string" ? p : null;
 };
 
-const packFilters = [{ name: "Skilltree cert pack", extensions: ["json"] }];
+const packFilters = [{ name: "Canopy cert pack", extensions: ["json"] }];
 export const pickPackExportPath = (id: string) => save({ defaultPath: `${id}.json`, filters: packFilters });
 export const pickPackImportPath = async () => {
   const p = await open({ multiple: false, directory: false, filters: packFilters });

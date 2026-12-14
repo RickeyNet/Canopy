@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { listPacks } from "../../core/packs";
 import { isCertPack } from "../../core/types";
+import { Select } from "../components/Select";
 import { useApp } from "../state";
 
 /** Shown while there's no active goal. Placeholder: CP-08 replaces it with the full first-run setup. */
@@ -17,12 +18,8 @@ export function GoalPlaceholder() {
       </header>
       <section className="card">
         <form className="form-row" onSubmit={(e) => { e.preventDefault(); if (packId) dispatch({ t: "setActiveGoal", packId }); }}>
-          <label>
-            <span className="label">Your goal</span>
-            <select value={packId} onChange={(e) => setPackId(e.target.value)} autoFocus>
-              {packs.map((p) => <option key={p.id} value={p.id}>{p.name} ({p.examCode} v{p.blueprintVersion})</option>)}
-            </select>
-          </label>
+          <Select label="Your goal" value={packId} onChange={setPackId} autoFocus
+            options={packs.map((p) => ({ value: p.id, label: `${p.name} (${p.examCode} v${p.blueprintVersion})` }))} />
           <button className="btn primary" disabled={!packId}>Start studying</button>
         </form>
       </section>

@@ -1,6 +1,6 @@
 ---
 name: change-game-rules
-description: Use when changing Skilltree XP values, level curve, streak or freeze rules, daily quests, next-step ranking, exam pace, or adding a field to saved data.
+description: Use when changing Canopy XP values, level curve, streak or freeze rules, daily quests, next-step ranking, exam pace, or adding a field to saved data.
 ---
 
 # Change game rules or saved data

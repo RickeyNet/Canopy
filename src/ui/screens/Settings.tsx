@@ -4,12 +4,21 @@ import { aiChoice, CoachError, complete } from "../../platform/ai";
 import { AI_MODELS } from "../../platform/claude";
 import { OPENAI_COMPATIBLE } from "../../platform/openaiCompatible";
 import { pickExportPath, pickImportPath } from "../../platform/tauriFs";
-import { FOCUS_LIMITS } from "../../core/data";
-import { EXERCISES, THEMES, WINDOW_FRAMES, isCertPack, type AiProvider, type AppData, type FocusSettings } from "../../core/types";
+import { FOCUS_LIMITS, MAX_TEMPLATE } from "../../core/data";
+import { EXERCISES, THEMES, WINDOW_FRAMES, isCertPack, type AiProvider, type AppData, type FocusSettings, type QuizTemplateKind } from "../../core/types";
 import { ApiKeyField } from "../components/ApiKeyField";
 import { CertPacksCard } from "../components/CertPacksCard";
 import { storage, useApp } from "../state";
 import { Tip } from "../components/Tip";
+import { DatePicker } from "../components/DatePicker";
+import { Select } from "../components/Select";
+import { SubTabs } from "../components/SubTabs";
+import type { Updates } from "../useUpdates";
+import { UpdatesSection } from "./Help";
+
+const TABS = { study: "Study", ai: "AI coach", focus: "Focus timer", appearance: "Appearance", data: "Data", updates: "Updates" } as const;
+type SettingsTab = keyof typeof TABS;
+import { QUIZ_TEMPLATES } from "../../core/aiContext";
 
 const FOCUS_FIELDS: [keyof FocusSettings, string][] = [
   ["focusMin", "Focus minutes"], ["shortBreakMin", "Short break minutes"], ["longBreakMin", "Long break minutes"],
@@ -27,7 +36,9 @@ const PROVIDERS: [AiProvider, string, string][] = [
     "Uses your own xAI API key, billed to your account. The key is kept in the OS keychain, never in your data file or exports."],
 ];
 
-export function Settings({ go }: { go: (s: Screen) => void }) {
+/** Settings, one tab at a time: study, AI coach, focus timer, appearance, data and updates. */
+export function Settings({ go, updates }: { go: (s: Screen) => void; updates: Updates }) {
+  const [tab, setTab] = useState<SettingsTab>("study");
   const { data, goal, dispatch, today } = useApp();
   const track = goal?.track;
   const [testMsg, setTestMsg] = useState<string | null>(null);
@@ -58,50 +69,51 @@ export function Settings({ go }: { go: (s: Screen) => void }) {
   const chooseModel = (value: string) => { setTestMsg(null); dispatch({ t: "setAiModel", provider, model: value }); };
 
   return (
+    <>
+      <div className="subnav">
+        <Tip id="settings" />
+        <SubTabs label="Settings" tabs={Object.entries(TABS) as [SettingsTab, string][]} current={tab} onSelect={setTab} />
+      </div>
+      <div id="subtab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
+      {tab === "updates" ? <UpdatesSection {...updates} /> : (
     <div className="page">
       <header className="page-head">
-        <h1>Settings</h1>
-        <Tip id="settings" />
+        <h1>{TABS[tab]}</h1>
       </header>
 
-      {track && goal && isCertPack(goal.pack) && <section className="card">
+      {tab === "study" && !(track && goal && isCertPack(goal.pack)) && (
+        <p className="muted">Exam settings show here while the cert you're viewing has an exam.</p>
+      )}
+      {tab === "study" && track && goal && isCertPack(goal.pack) && <section className="card">
         <h2>Exam: {goal.pack.name}</h2>
         <div className="form-row">
           <label>
             <span className="label">Exam date</span>
-            <input type="date" min={today} value={track.examDate ?? ""} onChange={(e) => dispatch({ t: "setTrack", track: { ...track, examDate: e.target.value || undefined } })} />
+            <DatePicker clearable min={today} value={track.examDate ?? ""} onChange={(day) => dispatch({ t: "setTrack", track: { ...track, examDate: day || undefined } })} />
           </label>
-          <label>
-            <span className="label">Target confidence per topic</span>
-            <select value={track.targetConfidence} onChange={(e) => dispatch({ t: "setTrack", track: { ...track, targetConfidence: Number(e.target.value) } })}>
-              {[1, 2, 3, 4, 5].map((n) => <option key={n} value={n}>{n} / 5</option>)}
-            </select>
-          </label>
+          <Select label="Target confidence per topic" value={String(track.targetConfidence)}
+            onChange={(v) => dispatch({ t: "setTrack", track: { ...track, targetConfidence: Number(v) } })}
+            options={[1, 2, 3, 4, 5].map((n) => ({ value: String(n), label: `${n} / 5` }))} />
         </div>
         <button className="link" onClick={() => go("sources")}>Manage study sources (Boson, CBT Nuggets…)</button>
       </section>}
 
-      <section className="card">
+      {tab === "ai" && <section className="card">
         <h2>AI coach</h2>
         <div className="form-row">
-          <label>
-            <span className="label">AI provider</span>
-            <select value={provider} disabled={testing} onChange={(e) => { setTestMsg(null); dispatch({ t: "setSettings", s: { aiProvider: e.target.value as AiProvider } }); }}>
-              {PROVIDERS.map(([id, label]) => <option key={id} value={id}>{label}</option>)}
-            </select>
-          </label>
+          <Select label="AI provider" value={provider} disabled={testing}
+            onChange={(v) => { setTestMsg(null); dispatch({ t: "setSettings", s: { aiProvider: v as AiProvider } }); }}
+            options={PROVIDERS.map(([id, label]) => ({ value: id, label }))} />
         </div>
         <p className="muted small">Optional. {note}</p>
         {provider !== "claude-code" && <ApiKeyField key={provider} provider={provider} onChange={() => setTestMsg(null)} />}
         <div className="form-row">
-          <label>
-            <span className="label">Model</span>
-            <select value={model || models[0].id} onChange={(e) => chooseModel(e.target.value)}>
-              {provider === "claude-code" && <option value="">Claude Code's default</option>}
-              {models.map((m) => <option key={m.id} value={m.id}>{m.label}</option>)}
-              {customModel && <option value={customModel}>{customModel} (other)</option>}
-            </select>
-          </label>
+          <Select label="Model" value={model || models[0].id} onChange={chooseModel}
+            options={[
+              ...(provider === "claude-code" ? [{ value: "", label: "Claude Code's default" }] : []),
+              ...models.map((m) => ({ value: m.id, label: m.label })),
+              ...(customModel ? [{ value: customModel, label: `${customModel} (other)` }] : []),
+            ]} />
           {compatible && <label>
             <span className="label">Other model id</span>
             {/* Saved on blur. Emptying a custom id goes back to the default; leaving it empty changes nothing. */}
@@ -115,9 +127,17 @@ export function Settings({ go }: { go: (s: Screen) => void }) {
           <button className="btn" disabled={testing} onClick={testConnection}>Test connection</button>
         </div>
         {testMsg && <div className="banner" role="status">{testMsg}</div>}
-      </section>
+        <h3>Practice-test prompts</h3>
+        <p className="muted small">
+          What the AI is asked when it writes a practice test. Placeholders: <code>{"{count}"}</code> questions,{" "}
+          <code>{"{subject}"}</code> the exam or course, <code>{"{topics}"}</code> the topics with their question counts,{" "}
+          <code>{"{avoid}"}</code> recently asked questions. The reply format is always added by the app.
+        </p>
+        <TemplateField kind="cert" label="Prompt for cert topics" />
+        <TemplateField kind="course" label="Prompt for course chapters" />
+      </section>}
 
-      <section className="card">
+      {tab === "focus" && <section className="card">
         <h2>Focus timer</h2>
         <div className="form-row">
           {FOCUS_FIELDS.map(([k, label]) => (
@@ -150,9 +170,9 @@ export function Settings({ go }: { go: (s: Screen) => void }) {
             </fieldset>
           ))}
         </div>
-      </section>
+      </section>}
 
-      <section className="card">
+      {tab === "appearance" && <section className="card">
         <h2>Appearance</h2>
         <fieldset className="setup-group theme-picker">
           <legend>Theme</legend>
@@ -188,12 +208,12 @@ export function Settings({ go }: { go: (s: Screen) => void }) {
           <input type="checkbox" checked={data.settings.celebrate} onChange={(e) => dispatch({ t: "setSettings", s: { celebrate: e.target.checked } })} />
           Celebrate completions
         </label>
-        <p className="muted small">Full-window fireworks when you finish something: a logged session, a focus round, a task, a break exercise, a chapter, a daily quest, a procedure step or a passed cert. When Windows asks apps to reduce motion, a brief glow instead.</p>
-      </section>
+        <p className="muted small">Full-window fireworks when you check something off: a logged session, a focus round, a task or to-do, a break exercise, a lesson or chapter, a daily quest, a procedure step, an earned cert or an unlocked achievement. When Windows asks apps to reduce motion, a brief glow instead.</p>
+      </section>}
 
-      <CertPacksCard />
+      {tab === "study" && <CertPacksCard />}
 
-      <section className="card">
+      {tab === "data" && <section className="card">
         <h2>Your data</h2>
         <p className="muted small">Saved automatically, with a daily backup kept for 7 days. Export a copy to move to another computer.</p>
         <div className="row">
@@ -207,11 +227,11 @@ export function Settings({ go }: { go: (s: Screen) => void }) {
             const p = await pickImportPath();
             if (!p) return;
             try { setPendingImport(await storage.importFrom(p)); }
-            catch (e) { setIoMsg(`That file couldn't be read as Skilltree data (${e instanceof Error ? e.message : e}). Nothing was changed.`); }
+            catch (e) { setIoMsg(`That file couldn't be read as Canopy data (${e instanceof Error ? e.message : e}). Nothing was changed.`); }
           }}>Import data</button>
         </div>
         {ioMsg && <div className="banner" role="status">{ioMsg}</div>}
-      </section>
+      </section>}
 
       {pendingImport && (
         <div className="overlay">
@@ -234,6 +254,33 @@ export function Settings({ go }: { go: (s: Screen) => void }) {
           </div>
         </div>
       )}
+    </div>
+      )}
+      </div>
+    </>
+  );
+}
+
+/** One editable practice-test prompt template, saved on blur; Reset to default goes back to the built-in one. */
+function TemplateField({ kind, label }: { kind: QuizTemplateKind; label: string }) {
+  const { data, dispatch } = useApp();
+  const own = data.settings.quizTemplates[kind];
+  const value = own ?? QUIZ_TEMPLATES[kind];
+  const save = (text: string | undefined) => {
+    const next = { ...data.settings.quizTemplates };
+    if (text === undefined || text.trim() === "" || text === QUIZ_TEMPLATES[kind]) delete next[kind];
+    else next[kind] = text;
+    dispatch({ t: "setSettings", s: { quizTemplates: next } });
+  };
+  return (
+    <div className="template-field">
+      <label>
+        <span className="label">{label}{own !== undefined ? " (yours)" : " (built-in)"}</span>
+        {/* The key resets the field to the saved text after Reset to default. */}
+        <textarea key={`${kind}-${value}`} rows={6} maxLength={MAX_TEMPLATE} defaultValue={value} spellCheck={false}
+          onBlur={(e) => e.target.value !== value && save(e.target.value)} />
+      </label>
+      <button className="btn small" disabled={own === undefined} onClick={() => save(undefined)}>Reset to default</button>
     </div>
   );
 }

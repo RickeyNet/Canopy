@@ -1,0 +1,67 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-data-structures-and-algorithms-python-2",
+  "name": "boot.dev: Learn Data Structures and Algorithms 2 in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-data-structures-and-algorithms-python-2",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Data Structures and Algorithms 2 in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Dijkstra's"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Bellman-Ford"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Heaps"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "A* Search"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "N Queens"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Dynamic Programming"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Edit Distance"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Linear Programming"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Data Structures and Algorithms 2 in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-data-structures-and-algorithms-python-2"
+    }
+  ]
+}

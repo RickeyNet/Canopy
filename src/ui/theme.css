@@ -108,7 +108,7 @@
 }
 /* daylight: the light theme. Grey canvas, lighter cards, dark text, dark green accent. */
 :root[data-theme="daylight"], .swatch[data-theme="daylight"] {
-  color-scheme: light; /* native controls, scrollbars and date pickers */
+  color-scheme: light; /* native controls and scrollbars */
   --bg: #e9ebee; --surface: #f7f8f9; --surface-2: #e1e4e8;
   --border: #cbd0d6; --border-strong: #6f7883;
   --text: #1b2025; --muted: #4c555f;
@@ -297,6 +297,14 @@ kbd { font-family: var(--font-mono); font-size: 12px; border: 1px solid currentC
 .banner.warn { border-color: var(--warn); }
 .main > .banner { margin: var(--s4) var(--s6) 0; }
 
+/* Exam readiness (components/Readiness.tsx): the meter has marks at the bands' edges (60% and 75%). */
+.bar.meter { position: relative; }
+.bar.meter .mark { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--border-strong); }
+.pill.band-ready { color: var(--good); }
+.exam-suggest p { margin: var(--s1) 0; }
+.suggest-steps { margin: var(--s2) 0; padding-left: var(--s5); }
+.suggest-steps li { margin-bottom: var(--s1); }
+
 .quests, .next, .entries, .subs, .suggest, .matches { list-style: none; margin: 0; padding: 0; }
 .quests li { display: flex; gap: var(--s3); align-items: center; padding: var(--s2) 0; border-bottom: 1px solid var(--border); }
 .quests li:last-child { border-bottom: 0; }
@@ -331,10 +339,10 @@ kbd { font-family: var(--font-mono); font-size: 12px; border: 1px solid currentC
 
 form { display: flex; flex-direction: column; gap: var(--s3); }
 .form-row { display: flex; gap: var(--s3); flex-wrap: wrap; align-items: flex-end; flex-direction: row; }
-.form-row > label { flex: 1; min-width: 140px; }
-label.block { display: block; }
-input, select, textarea { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 6px var(--s2); min-height: 32px; }
-input[type="number"], input[type="date"], input[type="time"] { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.form-row > label, .form-row > .field { flex: 1; min-width: 140px; }
+label.block, .field.block { display: block; }
+input, .select-btn, textarea { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 6px var(--s2); min-height: 32px; }
+input[type="number"], input[type="time"], .date-picker > input { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 input[type="checkbox"], input[type="radio"] { accent-color: var(--accent); }
 input[aria-invalid="true"] { border-color: var(--bad); }
 input[type="checkbox"], input[type="radio"] { width: auto; min-height: 0; }
@@ -369,11 +377,50 @@ th { color: var(--muted); font-family: var(--font-mono); font-size: 12px; font-w
 td.low { color: var(--bad); }
 td.high { color: var(--good); }
 
-.quiz { margin-top: var(--s4); border-top: 1px solid var(--border); padding-top: var(--s4); display: flex; flex-direction: column; gap: var(--s3); }
-.questions { margin: 0; padding-left: var(--s5); display: flex; flex-direction: column; gap: var(--s4); }
-.choice { display: flex; gap: var(--s2); align-items: flex-start; padding: var(--s1) var(--s2); border-radius: var(--radius); cursor: pointer; }
-.choice.right { background: color-mix(in srgb, var(--good) 15%, transparent); }
-.choice.wrong { background: color-mix(in srgb, var(--bad) 15%, transparent); }
+/* Practice test (components/QuizPanel.tsx): an exam-style screen over the whole window. */
+.test-dialog { width: min(920px, calc(100vw - 32px)); min-height: min(640px, calc(100vh - 48px - var(--frame-top, 0px))); display: flex; flex-direction: column; gap: var(--s3); }
+.test-top h2 { margin: 0; }
+.test-timer:empty { display: none; }
+.test-body, .test-setup { display: flex; flex-direction: column; gap: var(--s3); }
+.test-progress .bar { margin: var(--s1) 0 0; }
+.test-q { font-size: 18px; line-height: 1.5; margin: 0; white-space: pre-wrap; }
+.test-plan { list-style: none; margin: var(--s1) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--s1); }
+.test-plan li { display: flex; gap: var(--s3); padding: var(--s1) 0; border-bottom: 1px solid var(--border); }
+.answers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s2); }
+.answer { display: flex; align-items: flex-start; gap: var(--s3); width: 100%; text-align: left; font: inherit; color: var(--text); background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: var(--s3); min-height: 48px; line-height: 1.5; white-space: pre-wrap; }
+button.answer { cursor: pointer; }
+button.answer:hover { border-color: var(--accent); }
+.answer.on { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); }
+.answer .letter { flex: none; display: inline-grid; place-items: center; width: 28px; height: 28px; border: 1px solid var(--border-strong); border-radius: var(--radius); }
+.answer.on .letter { border-color: var(--accent); color: var(--accent); }
+.answer.right { border-color: var(--good); box-shadow: inset 3px 0 0 var(--good); }
+.answer.wrong { border-color: var(--bad); box-shadow: inset 3px 0 0 var(--bad); }
+.answer .pill { margin-left: 0; align-self: center; }
+.test-nav { margin-top: var(--s1); }
+.qmap { display: flex; flex-wrap: wrap; gap: var(--s1); padding-top: var(--s2); border-top: 1px solid var(--border); }
+.qcell { position: relative; font: inherit; min-width: 36px; height: 36px; color: var(--text); background: var(--bg); border: 1px solid var(--border-strong); border-radius: var(--radius); cursor: pointer; }
+.qcell.answered { background: var(--surface-2); border-color: var(--accent); }
+.qcell.right { border-color: var(--good); }
+.qcell.wrong { border-color: var(--bad); }
+.qcell.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+.qcell .flag { position: absolute; top: -6px; right: -6px; font-family: var(--font-mono); font-size: 12px; line-height: 1; padding: 1px 3px; background: var(--surface); color: var(--warn); border: 1px solid var(--warn); border-radius: 2px; }
+.qlist { display: inline-flex; flex-wrap: wrap; gap: var(--s2); }
+.qlist .link { margin-top: 0; }
+.warn-text { border-left: 3px solid var(--warn); padding-left: var(--s2); }
+.test-score { margin: 0; font-size: 18px; }
+.test-score .num { font-size: 32px; font-weight: 600; color: var(--accent); }
+.test-results caption.label { display: table-caption; caption-side: top; text-align: left; padding-bottom: var(--s1); }
+.test-results td:first-child { font-family: var(--font-sans); }
+.actions.start { justify-content: flex-start; flex-wrap: wrap; }
+.test-conf p { margin: var(--s1) 0; }
+.test-conf .link { margin-top: 0; }
+.why { border: 1px solid var(--border); border-radius: var(--radius); padding: var(--s2) var(--s3); }
+.why h3 { margin: 0 0 var(--s1); font-size: 14px; }
+.why p { margin: 0; line-height: 1.5; }
+.why.mine { border-color: var(--bad); box-shadow: inset 3px 0 0 var(--bad); }
+.template-field { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s1); margin-top: var(--s3); }
+.template-field label { width: 100%; display: flex; flex-direction: column; gap: var(--s1); }
+.template-field textarea { font-family: var(--font-mono); font-size: 13px; resize: vertical; }
 .backfill { margin-top: var(--s3); }
 .sections { display: flex; flex-direction: column; gap: var(--s3); }
 
@@ -403,6 +450,37 @@ td.high { color: var(--good); }
 .progress-list li { display: flex; flex-direction: column; align-items: stretch; padding: var(--s2) 0; }
 .progress-list .subs li { flex-direction: row; align-items: center; padding-left: var(--s4); }
 .progress-exam > label { flex: 0 1 220px; }
+/* A chapter's lessons (fcc): ticks under the chapter, the step field on the lesson in progress. */
+.subs li.has-lessons { flex-wrap: wrap; }
+.subs li.has-lessons > .lessons { flex: 1 0 100%; margin: var(--s2) calc(-1 * var(--s4)) calc(-1 * var(--s2)); }
+.subs.lessons li { padding-left: var(--s6); }
+.progress-list .subs.lessons li { padding-left: 0; }
+.lesson-kind { width: 72px; flex: none; }
+.lessons.long-kinds .lesson-kind { width: 16ch; }
+.lesson-step { display: flex; align-items: center; gap: var(--s2); flex: none; }
+.lesson-step input { width: 72px; }
+
+/* The courses step: a collapsible section per platform, each course with its state beside it. */
+.course-group { border: 1px solid var(--border); border-radius: var(--radius); }
+.course-group h3, .course-group h4 { margin: 0; }
+.course-group .domain-head { padding: var(--s2) var(--s3); min-height: 40px; }
+.course-body { display: grid; gap: var(--s2); padding: var(--s2) var(--s3) var(--s3); border-top: 1px solid var(--border); }
+.course-body h4 { margin: var(--s2) 0 0; }
+.course-list { list-style: none; margin: 0; padding: 0; }
+.course-list li { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s1); padding: var(--s1) 0; border-bottom: 1px solid var(--border); }
+.course-list li:last-child { border-bottom: 0; }
+.course-row { display: flex; align-items: center; gap: var(--s3); width: 100%; }
+.course-row .select { flex: none; }
+/* The catalog (Learn > Start something, Profile): rows of name, state and action; trophies boxed above their certs. */
+.catalog { display: grid; gap: var(--s3); }
+.catalog > h3 { margin: var(--s2) 0 0; }
+.catalog-list { list-style: none; margin: 0; padding: 0; }
+.catalog-list li { padding: var(--s1) 0; border-bottom: 1px solid var(--border); }
+.catalog-list li:last-child { border-bottom: 0; }
+.catalog-row { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s2) var(--s3); }
+.catalog-trophy { display: grid; gap: var(--s1); padding: var(--s2) var(--s3); border: 1px solid var(--border); border-radius: var(--radius); }
+.catalog-trophy p { margin: 0; }
+.catalog-trophy .catalog-list { padding-left: var(--s3); }
 
 /* Practice-exam score charts: one series each, so the accent and no legend; text stays in text tokens. */
 .trend h3:first-of-type { margin-top: var(--s2); }
@@ -439,9 +517,6 @@ td.high { color: var(--good); }
 .badge.unlocked .pill { color: var(--good); }
 .badge-progress { margin-top: auto; }
 
-/* Unlock toast: above the dialog scrim, so an unlock from the log dialog is still seen. */
-.toast-region { position: fixed; right: var(--s4); bottom: var(--s4); z-index: 11; }
-.toast { display: flex; align-items: center; gap: var(--s3); width: min(360px, calc(100vw - 32px)); background: var(--surface-2); border: 1px solid var(--accent); border-radius: var(--radius); padding: var(--s3) var(--s4); box-shadow: var(--dialog-shadow); animation: fade var(--dur) ease-out; }
 
 .plain-list { list-style: none; margin: 0 0 var(--s3); padding: 0; display: flex; flex-direction: column; gap: var(--s3); }
 .goal-row { display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; }
@@ -454,7 +529,7 @@ td.high { color: var(--good); }
 .subnav > p { margin: 0; }
 .subnav { max-width: 1080px; padding: var(--s4) var(--s6) 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--s3); }
 .goal-switch { display: flex; flex-direction: column; gap: var(--s1); }
-.goal-switch select { font-size: 12px; font-family: var(--font-mono); max-width: 100%; }
+.goal-switch .select-btn, .goal-switch .select-sizer { font-size: 12px; font-family: var(--font-mono); }
 .subtabs { display: flex; flex-wrap: wrap; gap: var(--s1); align-self: stretch; border-bottom: 1px solid var(--border); }
 .subtab { background: var(--bg); border: 0; border-bottom: 2px solid transparent; color: var(--muted); padding: var(--s2) var(--s3); min-height: 32px; cursor: pointer; font-family: var(--font-mono); font-size: 14px; }
 .subtab:hover { color: var(--text); background: var(--surface-2); }
@@ -465,7 +540,7 @@ td.high { color: var(--good); }
 .countdown { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 64px; font-weight: 600; line-height: 1; color: var(--text); }
 .pill.focus { color: var(--accent); }
 .focus-target { margin: 0; }
-.focus-target label:not(.check-label) { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s2); }
+.focus-target label:not(.check-label), .focus-target .field { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s2); }
 .break-prompt { display: flex; flex-direction: column; gap: var(--s2); margin-top: var(--s3); border-top: 1px solid var(--border); padding-top: var(--s3); }
 .grid.focus-totals { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 
@@ -543,6 +618,10 @@ td.high { color: var(--good); }
 .tree-hit { fill: transparent; }
 .tree-node:hover .tree-hit { fill: var(--surface-2); }
 .tree-node:focus-visible .tree-hit { stroke: var(--text); stroke-width: 2; }
+/* A cert that can be started: an outline and underline on hover, so it reads as a button. */
+.tree-startable:hover .tree-hit { stroke: var(--accent); stroke-width: 1; }
+.tree-startable:hover text { text-decoration: underline; }
+.tree-legend .tree-hint { color: var(--text); }
 .skill-tree text { font-family: var(--font-mono); font-size: 13px; fill: var(--text); font-variant-numeric: tabular-nums; }
 .skill-tree text.tree-skill { font-size: 16px; font-weight: 600; }
 .skill-tree tspan.tree-meta { fill: var(--muted); font-size: 12px; font-weight: 400; }
@@ -591,7 +670,8 @@ td.high { color: var(--good); }
 /* Degree plan (Learn > Degree), the degree card and the program comparison. */
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .degree-status { flex-wrap: nowrap; }
-.degree-status select, .degree-status input { width: auto; }
+.degree-status input { width: auto; }
+.degree-status .select { flex: none; }
 .degree-table td, .degree-table th[scope="row"] { vertical-align: middle; }
 .degree-table th[scope="row"] { font-family: var(--font-sans); font-size: 14px; font-weight: 400; text-transform: none; color: var(--text); }
 .degree-term { border-top: 1px solid var(--border); padding-top: var(--s3); margin-top: var(--s3); }
@@ -617,4 +697,60 @@ td.high { color: var(--good); }
 .plan-flags { color: var(--muted); margin-top: 2px; }
 .plan-row-actions { white-space: nowrap; }
 .plan-row-actions .btn { min-width: 28px; }
-.dialog .form-row + .form-row, .dialog label.block + label.block { margin-top: var(--s2); }
+.dialog .form-row + .form-row, .dialog :is(label, .field).block + :is(label, .field).block { margin-top: var(--s2); }
+
+/* The popup under a field (Popover.tsx), which places it; above dialogs and sticky heads. */
+.pop { position: fixed; z-index: 20; background: var(--surface); color: var(--text); border: 1px solid var(--border-strong); border-radius: var(--radius); box-shadow: var(--dialog-shadow); }
+.pop-arrow { position: absolute; right: var(--s2); top: 50%; transform: translateY(-50%); color: var(--muted); font-size: 12px; pointer-events: none; }
+
+/* Its list of options (Listbox.tsx), for Select and Combobox. */
+.pop-list { list-style: none; margin: 0; padding: 0; overflow-y: auto; font-size: 14px; }
+.pop-list ul { list-style: none; margin: 0; padding: 0; }
+.pop-list [role="option"] { padding: var(--s1) var(--s2); min-height: 32px; display: flex; align-items: center; cursor: pointer; overflow-wrap: anywhere; }
+.pop-list [role="option"][data-active] { background: var(--surface-2); box-shadow: inset 2px 0 0 var(--accent); }
+.pop-list [role="option"][aria-disabled="true"] { color: var(--muted); cursor: default; }
+.pop-group-label { padding: var(--s2) var(--s2) var(--s1); color: var(--muted); font-family: var(--font-mono); font-size: 12px; }
+.select-list [role="option"][aria-selected="true"] { font-weight: 600; }
+
+/* Combobox (Combobox.tsx): an input with suggestions. */
+.combo { display: block; position: relative; }
+.combo > input.combo-input { padding-right: var(--s5); }
+
+/* Select (Select.tsx): a button showing the picked option. A fitted one also takes the width of its longest option. */
+.select { display: block; position: relative; min-width: 0; }
+/* Like a form control, a long pick never widens what holds it. */
+.select:not(.fit) { contain: inline-size; }
+.select-btn { display: block; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: var(--s5); cursor: pointer; }
+.select-btn:disabled { opacity: .5; cursor: default; }
+.select.fit { display: inline-grid; grid-template-columns: minmax(0, max-content); max-width: 100%; }
+.select-sizer { display: block; height: 0; overflow: hidden; visibility: hidden; white-space: nowrap; padding: 0 var(--s5) 0 var(--s2); border-inline: 1px solid transparent; }
+.select-sizer > span { display: block; }
+
+/* Date field and calendar (DatePicker.tsx). The component places the calendar, like the combobox list. Today has an
+   accent edge and underline, the chosen day an accent fill, days out of range are struck through. */
+.date-picker { display: block; position: relative; min-width: 15ch; }
+.date-picker > input { padding-right: var(--s5); }
+.date-pop { width: max-content; padding: var(--s2); font-family: var(--font-mono); font-size: 12px; font-variant-numeric: tabular-nums; }
+.date-head { display: flex; align-items: center; gap: var(--s1); margin-bottom: var(--s1); }
+.date-head .btn { min-width: 28px; font-size: 14px; }
+.date-head .btn[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+.date-month { flex: 1; text-align: center; font-size: 14px; font-weight: 600; }
+.date-pop table { width: auto; font-size: 12px; }
+.date-pop th, .date-pop td { border: 0; padding: 1px; text-align: center; text-transform: none; }
+.date-day { width: 32px; height: 28px; padding: 0; font: inherit; cursor: pointer; background: none; color: var(--text); border: 1px solid transparent; border-radius: var(--radius); }
+.date-day:hover { background: var(--surface-2); }
+.date-day.other { color: var(--muted); }
+.date-day[aria-current="date"] { border-color: var(--accent); text-decoration: underline; font-weight: 600; }
+.date-pop td[aria-selected="true"] > .date-day { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.date-day[aria-disabled="true"] { color: var(--muted); opacity: .45; text-decoration: line-through; cursor: not-allowed; background: none; }
+.date-foot { display: flex; justify-content: flex-end; margin-top: var(--s1); }
+
+/* Achievement unlocked: the creature big and centered above its name. Pixel art stays sharp at any size. */
+.ach-unlocked { display: flex; flex-direction: column; align-items: center; gap: var(--s2); text-align: center; }
+.ach-unlocked .ach-name { font-size: 20px; }
+.ach-unlocked .btn { margin-top: var(--s2); }
+.ach-icon { image-rendering: pixelated; flex: none; }
+.ach-icon.locked { color: var(--muted); opacity: 0.45; }
+.ach-unlocked .ach-icon { animation: ach-pop 400ms ease-out; }
+@keyframes ach-pop { from { transform: scale(0.4); opacity: 0; } 60% { transform: scale(1.1); } }
+.badge .badge-head { display: flex; gap: var(--s3); align-items: center; }

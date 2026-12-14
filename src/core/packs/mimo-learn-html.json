@@ -1,0 +1,209 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-html",
+  "name": "Mimo: HTML",
+  "platform": "Mimo",
+  "skills": [
+    "html"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-html",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "HTML",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "HTML Basics",
+      "details": [
+        "Create webpages using HTML tags"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Discovering HTML and Tags",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Structuring Text with Tags",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Building Buttons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "HTML Basics 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Creating Links",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Adding Images",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "HTML Basics 2",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "HTML Intermediate",
+      "details": [
+        "Link multiple HTML files to create a website"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Gathering Input",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Grouping Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Building Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Linking Webpages",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "HTML Intermediate",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Semantic HTML",
+      "details": [
+        "Use semantic elements to make your code more readable."
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Semantic Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Semantic page structure",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Look-changing elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Semantic HTML",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Accessibility Basics",
+      "details": [
+        "Learn how to create accessible webpages"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "HTML Accessibility Basics",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Using WAI-ARIA",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "Accessibility Basics",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "HTML Forms",
+      "details": [
+        "Gather user input using forms"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Creating Forms",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Forms with Labels",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "HTML Forms",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo HTML",
+      "kind": "course",
+      "url": "https://mimo.org/web/194/section/0"
+    }
+  ]
+}

@@ -6,11 +6,18 @@
   "skills": [
     "python"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 9
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 9
+    },
+    {
+      "id": "bootdev-backend-python-typescript",
+      "name": "boot.dev Backend (TypeScript)",
+      "order": 9
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-data-structures-and-algorithms-python",
   "retrieved": "2026-12-12",
   "domains": [

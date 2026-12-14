@@ -326,6 +326,7 @@ describe("schema v3", () => {
       windowFrame: "retro",
       aiProvider: "anthropic",
       aiModels: { anthropic: "claude-haiku-5-5", "claude-code": "", openai: "", xai: "" },
+      quizTemplates: {},
     });
     expect("aiModel" in m.settings).toBe(false);
   });

@@ -1,11 +1,11 @@
 name: Report a bug
-description: Something in Skilltree does not work as it should.
+description: Something in Canopy does not work as it should.
 labels: [bug]
 body:
   - type: input
     id: version
     attributes:
-      label: Skilltree version
+      label: Canopy version
       description: Shown in the app under Help (F1) > Updates.
       placeholder: "0.1.0"
     validations:

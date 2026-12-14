@@ -25,6 +25,10 @@ export const SCORE_BONUS_CAP = 50;
 export const EARNED_CERT_XP = 500;
 /** One-time award per course pack with every chapter ticked (ticking itself pays nothing). */
 export const COURSE_TROPHY_XP = 250;
+/** A course lesson ticked while studying (never one entered at onboarding): paid once per course and lesson. */
+export const LESSON_XP = 10;
+/** Lessons that pay XP per day, across courses: ticking a whole course's lessons at once can't farm XP. */
+export const MAX_LESSONS_XP_PER_DAY = 10;
 /** Degree courses: a passed course pays this much per `DEGREE_CUS_PER_AWARD` CUs, once (`degreeTrophyXp`). */
 export const DEGREE_COURSE_XP = 100;
 export const DEGREE_CUS_PER_AWARD = 3;
@@ -90,6 +94,32 @@ export function courseTrophyXp(data: AppData): number {
   return finishedCourses(data).size * COURSE_TROPHY_XP;
 }
 
+/**
+ * Lesson XP: each live-ticked lesson still ticked pays LESSON_XP once per course (however many tracks tick it), on the
+ * day it was first ticked, at most MAX_LESSONS_XP_PER_DAY a day. Derived, never stored.
+ */
+export function lessonXp(data: AppData): number {
+  const firstDay = new Map<string, string>();
+  for (const t of data.tracks) {
+    const pack = findPack(t.packId, data.customPacks);
+    if (!pack || !isCoursePack(pack) || !t.lessonsDone) continue;
+    for (const s of pack.subtopics) {
+      for (const l of s.lessons ?? []) {
+        const tick = t.lessonsDone[l.id];
+        if (!tick?.live) continue;
+        const key = `${pack.id}|${l.id}`;
+        const was = firstDay.get(key);
+        if (was === undefined || tick.on < was) firstDay.set(key, tick.on);
+      }
+    }
+  }
+  const perDay = new Map<string, number>();
+  for (const day of firstDay.values()) perDay.set(day, (perDay.get(day) ?? 0) + 1);
+  let paid = 0;
+  for (const n of perDay.values()) paid += Math.min(n, MAX_LESSONS_XP_PER_DAY);
+  return paid * LESSON_XP;
+}
+
 /** One passed degree course's trophy: 100 XP per 3 CUs, rounded (a 4-CU course pays 133). */
 export const degreeCourseXp = (cus: number) => Math.round((DEGREE_COURSE_XP * cus) / DEGREE_CUS_PER_AWARD);
 
@@ -119,7 +149,7 @@ export function degreeTrophyXp(data: AppData): number {
 export function totalXp(data: AppData): number {
   let sum = 0;
   for (const v of xpByEntry(data).values()) sum += v;
-  return sum + paidQuests(data).size * QUEST_XP + trophyXp(data.profile) + courseTrophyXp(data) + degreeTrophyXp(data);
+  return sum + paidQuests(data).size * QUEST_XP + lessonXp(data) + trophyXp(data.profile) + courseTrophyXp(data) + degreeTrophyXp(data);
 }
 
 /** Ids of finished quests that pay QUEST_XP: the first MAX_QUESTS_XP_PER_DAY finished each day, in stored order. */

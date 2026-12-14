@@ -1,0 +1,67 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-ci-cd-github-docker-typescript",
+  "name": "boot.dev: Learn CI/CD with GitHub Actions, Docker and TypeScript",
+  "platform": "boot.dev",
+  "skills": [
+    "typescript"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-ci-cd-github-docker-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn CI/CD with GitHub Actions, Docker and TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Continuous Integration"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Tests"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Formatting"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Linting"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Security"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Build"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Deploy"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Database"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn CI/CD with GitHub Actions, Docker and TypeScript",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-ci-cd-github-docker-typescript"
+    }
+  ]
+}

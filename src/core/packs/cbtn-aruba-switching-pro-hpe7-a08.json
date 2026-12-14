@@ -1,0 +1,177 @@
+{
+  "kind": "course",
+  "id": "cbtn-aruba-switching-pro-hpe7-a08",
+  "name": "CBT Nuggets: HPE Aruba Networking Certified Professional - Switching (HPE7-A08)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "networking"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/aruba/hpe7-a08",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "HPE Aruba Networking Certified Professional - Switching (HPE7-A08)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Understand Aruba Switching"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Understand Private VLANs"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Configure STP"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Optimize Layer 2 Topologies"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Configure OSPF"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Manage OSPF Networks"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Understand Multi-Area OSPF"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Configure Stub Areas"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Understand Filtering & Summarisation"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Manage OSPF Path Selection"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Understand BGP"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Understand iBGP"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Configure Weight and Local Preference"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Understand AS-Path and Origin"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Configure MED and Peer Groups"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Configure Route Reflectors"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Understand Confederations"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Understand BGP Communities"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Understand BGP Aggregation & Admin Distance"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "BGP Design and Filtering"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Understand Virtual Routing & Forwarding"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Understand Multicast"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Understand ACLs"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Understand Virtual Switching"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Understand 802.1X"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Secure Network Access"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Understand the Aruba REST API"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Understand QoS and PBR"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Understand Aruba NAE"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Implement Network Troubleshooting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets HPE Aruba Networking Certified Professional - Switching (HPE7-A08)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/aruba/hpe7-a08"
+    }
+  ]
+}

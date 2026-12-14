@@ -1,0 +1,202 @@
+{
+  "kind": "course",
+  "id": "cbtn-scor-350-701",
+  "name": "CBT Nuggets: Cisco CCNP Security Core (350-701 SCOR) v2.0",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "security"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/cisco/cisco-ccnp-security-core-350-701-scor-v2-0",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Cisco CCNP Security Core (350-701 SCOR) v2.0",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Attack Threats & The CIA Triad"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Security and AI Vulnerabilities"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Cryptography & Protecting Against Phishing"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Site-to-Site VPN's Using IPSec"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "VPN Technologies"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Additional Security Concepts"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Network Security Solutions & Deployment Models"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "L2 Segmentation and Hardening"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Active L2 Attack Prevention"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Management Options, CIS Benchmarks & AAA"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Configure Secure Network Management"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Create an FTD Lab"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Configure the FTD Data Plane"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Configure FTD Content Control"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Cisco FTD Site-to-Site VPNs"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Configure Remote Access VPNs"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Cloud Shared Responsibility Models"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Cloud Security Policies and Frameworks"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Security Solutions for Cloud Environments"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Cisco Multicloud Defense and Secure Workload"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Splunk Basics"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Application and workload security concepts"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "DevSecOps"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Configuring Secure Internet & Private Access"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Cisco Secure Internet & Private Access"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Endpoint Protection"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Endpoint device management"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Client Protection with Endpoint"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Malware Detection Events"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Email Threat Defense"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Identity, Access & ISE Concepts"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Configuring 802.1X, MAB and CoA in ISE"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Exfiltration Techniques"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Network Visibility and Enforcement"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Zero-trust Security Architecture"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets Cisco CCNP Security Core (350-701 SCOR) v2.0",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/cisco-ccnp-security-core-350-701-scor-v2-0"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "kind": "course",
+  "id": "cbtn-serverplus-sk0-005",
+  "name": "CBT Nuggets: CompTIA Server+ (SK0-005)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "it-support"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/server-plus-certification",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA Server+ (SK0-005)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Understand the Point of Servers"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Identify and Maintain Server Hardware Racking and Cabling Solutions"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Identify, Install, and Maintain Internal Server Hardware Components"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Evaluate and Deploy Server Storage Including RAID Configurations"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Install Server Operating Systems"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Configure and Maintain Server Functions and Features"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Understand the Concepts of Securing Data on Servers"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Configure Server Network Settings"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Understand Server Licensing"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Summarize the Purpose and Operation of Virtualization"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Understand Cloud Computing"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "The Fundamentals of Working with Linux"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Understand Physical Server Security Measures"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Understand Identity and Access Management"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Explain the Importance of Backups, Restores, and Disaster Recovery"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Secure the Data Center Network"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Harden a Server After Deployment"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Understand Techniques for Decommissioning a Server"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Summarize scripting basics for server administration"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Explain the Troubleshooting Theory and Methodology"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Troubleshoot Common OS Functions"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Troubleshoot Server Hardware Issues"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Troubleshoot Server Security Issues"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Troubleshooting Server Networking Issues"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA Server+ (SK0-005)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/server-plus-certification"
+    }
+  ]
+}

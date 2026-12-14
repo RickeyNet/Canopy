@@ -13,7 +13,7 @@ import {
   type CertState, type TreeCert, type TreeNode,
 } from "../../core/skillTree";
 import { isCertPack, isCoursePack, SKILL_NAME, type CertPack, type CertTrack, type CoursePack } from "../../core/types";
-import { ConfirmDialog } from "../components/ConfirmDialog";
+import { StartCertDialog } from "../components/Catalog";
 import { CourseChaptersDialog } from "../components/CourseChaptersDialog";
 import { Tip } from "../components/Tip";
 import { useApp } from "../state";
@@ -176,15 +176,8 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
 
   // One tab stop: arrows move inside the tree.
   const stop = layout.nodes.some((n) => n.id === tabAt) ? tabAt : layout.nodes[0]?.id;
-  /** Profile, at its "Start a course" card, which sits well below the fold. */
-  const startCourse = () => {
-    go("profile");
-    requestAnimationFrame(() => {
-      const card = document.getElementById("course-h")?.closest("section");
-      card?.scrollIntoView();
-      card?.querySelector<HTMLElement>("select, button")?.focus();
-    });
-  };
+  /** Learn > Start something, where every course and path is listed. */
+  const startCourse = () => go("catalog");
   /** A cert node or domain: opens the Blueprint of a cert being studied, or offers to start one. Earned: no action. */
   const certAction = (n: TreeNode): (() => void) | undefined => {
     const { cert, pack, track } = certs.get(n.certId!)!;
@@ -198,6 +191,11 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
     else if (n.kind === "sapling") startCourse();
     else if (n.trackId) setOpen({ trackId: n.trackId, chapterId: n.chapterId });
   };
+  /** A cert node that offers to start studying: drawn so it reads as clickable. */
+  const startable = (n: TreeNode) => n.kind === "cert" && !!n.vendor && !n.degreeTrackId && (() => {
+    const { cert, pack } = certs.get(n.certId!)!;
+    return !!pack && (cert.state === "suggested" || cert.state === "not-started");
+  })();
   const actionable = (n: TreeNode) => !!n.degreeTrackId || (n.kind !== "branch" && (!n.vendor || certAction(n) !== undefined));
   const onKey = (e: KeyboardEvent, n: TreeNode) => {
     if (e.ctrlKey || e.metaKey || e.altKey) return;
@@ -214,7 +212,7 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
   const node = (n: TreeNode, children: ReactNode) => (
     <g
       key={n.id}
-      className="tree-node"
+      className={`tree-node${startable(n) ? " tree-startable" : ""}`}
       ref={(el) => { if (el) refs.current.set(n.id, el); else refs.current.delete(n.id); }}
       role={actionable(n) ? "button" : "img"}
       aria-label={describe(n)}
@@ -224,6 +222,7 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
       onClick={() => act(n)}
       onKeyDown={(e) => onKey(e, n)}
     >
+      {startable(n) && <title>Click to start studying</title>}
       {children}
     </g>
   );
@@ -289,7 +288,9 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
         : cert.capstone ? (cert.state === "earned" ? "[EARNED]" : `${cert.progress!.done}/${cert.progress!.total} parts`)
         : x?.state === "expired" ? "[EXPIRED]"
         : tone === "warn" ? `[${x!.daysLeft}D LEFT]`
-        : cert.state === "earned" ? "[EARNED]" : cert.state === "suggested" ? "[NEXT]" : "";
+        : cert.state === "earned" ? "[EARNED]"
+        : shown === n.id && startable(n) ? "[START]"
+        : cert.state === "suggested" ? "[NEXT]" : "";
       const bar = cert.state === "active" ? 48 : 0;
       return node(n, (
         <>
@@ -433,6 +434,7 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
                 {CERT_STATE[state]}
               </span>
             ))}
+            <span className="tree-hint">Click a cert to start it</span>
           </div>
         )}
         <div className="skill-tree" ref={box}>
@@ -477,15 +479,7 @@ export function Skills({ go }: { go: (s: Screen) => void }) {
         </details>
       </section>
 
-      {offer && (
-        <ConfirmDialog title={offer.name} onCancel={() => setOffer(undefined)}>
-          <p>{offer.domains.length} exam domains, {offer.subtopics.length} topics. Starting adds it to your active tracks on Today; nothing else changes.</p>
-          <div className="row">
-            <button className="btn primary" onClick={() => { dispatch({ t: "startCert", packId: offer.id }); setOffer(undefined); }}>Start studying</button>
-            <button className="btn" onClick={() => setOffer(undefined)}>Cancel</button>
-          </div>
-        </ConfirmDialog>
-      )}
+      {offer && <StartCertDialog pack={offer} onClose={() => setOffer(undefined)} />}
       {opened && <CourseChaptersDialog pack={opened.pack} track={opened.track} chapterId={open.chapterId} onClose={() => setOpen(undefined)} />}
     </div>
   );

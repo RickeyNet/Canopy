@@ -1,0 +1,267 @@
+{
+  "kind": "course",
+  "id": "cbtn-linuxplus-xk0-006",
+  "name": "CBT Nuggets: CompTIA Linux+ (XK0-006)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "linux"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/linux-plus",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA Linux+ (XK0-006)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Basic Linux Concepts"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Booting Linux"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Linux Device Management"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Local Filesystems"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "LVM and RAID"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Permanent Mounts"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Network Configuration"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Working with Network Tools"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Basic Shell Utilities"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Working in the Shell"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Manipulating Text"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Backup and Restore Options"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Linux as a Virtualization Host"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Virtualization Tools"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Manage Files & Directories"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "User Account Management"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "System Accounts"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Manage Processes"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Job Scheduling"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Package Management"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Software Configuration"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Network Services"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Manage Systemd"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Manage Containerized Applications"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Authorization and Authentication"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Configuring Firewalls"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "OS Hardening"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "OS Securing"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Account Hardening"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Cryptographic Technologies"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Audits and Compliance"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Shell Scripting Fundamentals"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Understand Conditions, Tests & Regex"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Understand Loops & Functions"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Git Foundations"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Git Branching, Merging and Recovery"
+    },
+    {
+      "id": "37",
+      "domainId": "1",
+      "text": "Python for Linux Admins"
+    },
+    {
+      "id": "38",
+      "domainId": "1",
+      "text": "Ansible & Infrastructure as Code"
+    },
+    {
+      "id": "39",
+      "domainId": "1",
+      "text": "Unattended Deployments & CI/CD"
+    },
+    {
+      "id": "40",
+      "domainId": "1",
+      "text": "Deployment Orchestration"
+    },
+    {
+      "id": "41",
+      "domainId": "1",
+      "text": "Artificial Intelligence"
+    },
+    {
+      "id": "42",
+      "domainId": "1",
+      "text": "Monitoring Systems"
+    },
+    {
+      "id": "43",
+      "domainId": "1",
+      "text": "Troubleshoot Boot & Operating System Issues"
+    },
+    {
+      "id": "44",
+      "domainId": "1",
+      "text": "Troubleshooting Storage Issues"
+    },
+    {
+      "id": "45",
+      "domainId": "1",
+      "text": "Troubleshoot Network Issues"
+    },
+    {
+      "id": "46",
+      "domainId": "1",
+      "text": "Troubleshoot Security Issues"
+    },
+    {
+      "id": "47",
+      "domainId": "1",
+      "text": "Troubleshoot Performance Issues"
+    },
+    {
+      "id": "48",
+      "domainId": "1",
+      "text": "Troubleshoot Disk and Network Performance"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA Linux+ (XK0-006)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/linux-plus"
+    }
+  ]
+}

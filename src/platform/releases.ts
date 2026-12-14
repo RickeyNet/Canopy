@@ -2,7 +2,7 @@
 import { fetch } from "@tauri-apps/plugin-http";
 import { parseReleases, type Release } from "../core/releases";
 
-const URL = "https://api.github.com/repos/RickeyNet/skilltree/releases";
+const URL = "https://api.github.com/repos/RickeyNet/Canopy/releases";
 const TIMEOUT_MS = 10_000;
 
 /** Kept while the app is open: GitHub limits how often an address may ask. */

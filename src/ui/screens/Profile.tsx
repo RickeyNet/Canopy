@@ -10,12 +10,14 @@ import { AchievementsCard } from "../components/AchievementsCard";
 import { CertRenewal } from "../components/CertRenewal";
 import { DegreeProfileCard } from "../components/DegreeProfileCard";
 import { StartTracks } from "../components/StartTracks";
+import type { Screen } from "../../App";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
 import { Tip } from "../components/Tip";
+import { DatePicker } from "../components/DatePicker";
 
 /** Level and XP, trophies, every track (active or not, in Today's order), new tracks and "I passed". */
-export function Profile() {
+export function Profile({ go }: { go: (s: Screen) => void }) {
   const { data, level, xp, today, dispatch } = useApp();
   const run = useCelebrate();
   const packs = useMemo(() => listPacks(data.customPacks).filter(isCertPack), [data.customPacks]);
@@ -190,19 +192,19 @@ export function Profile() {
                     return (
                       <div key={p.id} className="row setup-cert">
                         <label className="check-label">
-                          <input type="checkbox" checked={!!e} onChange={(ev) => dispatch({ t: "setEarned", packId: p.id, earned: ev.target.checked, on: e?.on })} />
+                          <input type="checkbox" checked={!!e} onChange={(ev) => run({ t: "setEarned", packId: p.id, earned: ev.target.checked, on: e?.on })} />
                           <span>{p.name}</span>
                         </label>
                         {!isBundledPack(p.id) && <span className="pill">Custom</span>}
                         {e && (
                           <label className="check-label">
                             <span className="label">Earned on</span>
-                            <input
-                              type="date"
+                            <DatePicker
+                              clearable
                               min="1990-01-01"
                               max={today}
                               value={e.on ?? ""}
-                              onChange={(ev) => dispatch({ t: "setEarned", packId: p.id, earned: true, on: ev.target.value || undefined })}
+                              onChange={(on) => dispatch({ t: "setEarned", packId: p.id, earned: true, on: on || undefined })}
                             />
                           </label>
                         )}
@@ -246,7 +248,7 @@ export function Profile() {
         </section>
       )}
 
-      <StartTracks />
+      <StartTracks go={go} />
 
       <AchievementsCard />
 
@@ -289,7 +291,7 @@ function PassDialog(p: { name: string; day: string; setDay: (d: string) => void;
         <p>It becomes a trophy on your profile{p.alreadyEarned ? "" : ` (+${EARNED_CERT_XP} XP)`}, and it stops being an active track. Your history and progress for it stay.</p>
         <label>
           <span className="label">Passed on</span>
-          <input type="date" min="1990-01-01" max={p.today} value={p.day} onChange={(e) => p.setDay(e.target.value)} />
+          <DatePicker min="1990-01-01" max={p.today} value={p.day} onChange={p.setDay} />
         </label>
         <div className="actions">
           <button className="btn" onClick={p.onCancel}>Keep studying</button>

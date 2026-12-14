@@ -124,7 +124,7 @@ export function updateStatusText(s: UpdateState): string {
     case "installing":
       return `Installing ${s.version}…`;
     case "ready":
-      return `Skilltree ${s.version} is installed. Restart to use it.`;
+      return `Canopy ${s.version} is installed. Restart to use it.`;
     case "error":
       return s.message;
   }

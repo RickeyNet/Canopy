@@ -237,7 +237,10 @@
       "term": 8,
       "area": "Web and Cloud Security",
       "cert": {
-        "name": "AWS Certified AI Practitioner"
+        "name": "AWS Certified AI Practitioner",
+        "packIds": [
+          "aws-aif-c01"
+        ]
       }
     },
     {

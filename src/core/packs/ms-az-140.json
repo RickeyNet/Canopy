@@ -1,0 +1,222 @@
+{
+  "id": "ms-az-140",
+  "name": "Microsoft Certified: Azure Virtual Desktop Specialty",
+  "vendor": "Microsoft",
+  "level": "specialty",
+  "examCode": "AZ-140",
+  "blueprintVersion": "2026-07-20",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-140",
+  "retrieved": "2026-12-13",
+  "note": "Skills measured as of July 20, 2026. Microsoft gives each domain a percentage range (40–45%, 15–20%, 20–25%, 10–15%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn AZ-140 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment AZ-140",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-virtual-desktop-specialty/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp AZ-140 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Plan and implement an Azure Virtual Desktop infrastructure",
+      "weight": 45
+    },
+    {
+      "id": "2",
+      "name": "Plan and implement identity and security",
+      "weight": 18
+    },
+    {
+      "id": "3",
+      "name": "Plan and implement user environments and apps",
+      "weight": 24
+    },
+    {
+      "id": "4",
+      "name": "Monitor and maintain an Azure Virtual Desktop infrastructure",
+      "weight": 13
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Plan, implement, and manage networking for Azure Virtual Desktop",
+      "details": [
+        "Assess network capacity and speed requirements for Azure Virtual Desktop",
+        "Design network configuration for session hosts to meet requirements for Azure Virtual Desktop",
+        "Plan and implement Remote Desktop Protocol (RDP) Shortpath, RDP Multipath, and quality of service (QoS) policies",
+        "Plan and implement an Azure Private Link solution for Azure Virtual Desktop",
+        "Monitor and troubleshoot network connectivity"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Plan and implement storage for Azure Virtual Desktop user data",
+      "details": [
+        "Plan storage for Azure Virtual Desktop user data",
+        "Implement storage for FSLogix components",
+        "Implement storage accounts for Azure Virtual Desktop",
+        "Implement file shares for Azure Virtual Desktop",
+        "Implement Azure NetApp Files for Azure Virtual Desktop"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Plan host pools and session hosts",
+      "details": [
+        "Recommend resource groups, subscriptions, and management groups for Azure Virtual Desktop resources",
+        "Recommend an operating system (OS) for Azure Virtual Desktop session hosts",
+        "Recommend an appropriate licensing model for Azure Virtual Desktop based on requirements",
+        "Plan a host pool architecture",
+        "Design an Azure Virtual Desktop configuration for performance requirements",
+        "Design an Azure Virtual Desktop configuration for Azure Virtual Machines capacity requirements"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Implement host pools and session hosts",
+      "details": [
+        "Create host pools and session hosts by using the Azure portal",
+        "Automate creation of Azure Virtual Desktop hosts and host pools by using PowerShell, Azure CLI, Azure Resource Manager templates (ARM templates), and Bicep files",
+        "Configure host pool and session host settings",
+        "Configure licensing for session hosts, including user eligibility for Windows client access and RDS Client Access License (CAL) requirements for Windows Server"
+      ]
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Create and manage session host images",
+      "details": [
+        "Create an image manually",
+        "Create an image by using Azure VM Image Builder",
+        "Modify an image",
+        "Plan and implement lifecycle management for images",
+        "Apply OS and application updates to an image",
+        "Create a session host by using a custom image",
+        "Plan and implement image storage, including Azure Compute Gallery"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Plan and implement identity integration",
+      "details": [
+        "Select an identity scenario for Azure Virtual Desktop, including Active Directory Domain Services (AD DS), Microsoft Entra ID, and Microsoft Entra Domain Services",
+        "Specify requirements to configure the Azure Virtual Desktop session host for an identity scenario",
+        "Plan and implement Azure role-based access control (Azure RBAC) for Azure Virtual Desktop",
+        "Plan and implement Microsoft Entra Conditional Access policies for connections to Azure Virtual Desktop",
+        "Plan and implement authentication options in Azure Virtual Desktop, including passwordless, smart card, and multifactor authentication",
+        "Manage roles, groups, and rights assignments on Azure Virtual Desktop session hosts",
+        "Configure Microsoft Entra single sign-on"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Plan and implement security",
+      "details": [
+        "Plan, implement, and manage security for Azure Virtual Desktop session hosts by using Microsoft Defender for Cloud",
+        "Configure session host protection by using Microsoft Defender Antivirus",
+        "Configure session host protection by using Microsoft Defender for Endpoint, including onboarding and scanning options",
+        "Implement and manage network security for connections to Azure Virtual Desktop, including user defined routes (UDRs), network security groups (NSGs), and Azure Firewall",
+        "Configure Azure Bastion or just-in-time (JIT) VM access for administrative access to session hosts",
+        "Plan and implement Windows threat protection features on Azure Virtual Desktop session hosts, including App Control for Business and Controlled Folder Access",
+        "Plan for and implement Azure confidential VMs and Trusted Launch security features for Azure Virtual Desktop session hosts"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Plan and implement FSLogix",
+      "details": [
+        "Recommend FSLogix configuration",
+        "Configure FSLogix Profile Containers",
+        "Configure FSLogix ODFC containers",
+        "Configure FSLogix Cloud Cache",
+        "Implement FSLogix application masking"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Plan and implement user experience and client settings",
+      "details": [
+        "Choose an Azure Virtual Desktop client",
+        "Choose a deployment method for the client",
+        "Deploy and troubleshoot Azure Virtual Desktop clients",
+        "Configure device redirection",
+        "Configure multimedia redirection",
+        "Configure printing and Universal Print",
+        "Configure user settings through Microsoft Intune policies or Group Policy",
+        "Configure Remote Desktop Protocol (RDP) properties on a host pool",
+        "Configure session timeout properties",
+        "Implement the Start VM on Connect feature",
+        "Assign and unassign personal desktops to users"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Install and configure apps on a session host",
+      "details": [
+        "Choose a method for deploying an app to Azure Virtual Desktop",
+        "Create and configure an application group",
+        "Assign users to application groups",
+        "Publish an application as a RemoteApp",
+        "Implement and manage Microsoft 365 Apps on Azure Virtual Desktop session hosts",
+        "Implement and manage OneDrive, including multisession environments",
+        "Implement and manage Microsoft Teams, including the Remote Desktop WebRTC Redirector Service",
+        "Implement and manage browsers for Azure Virtual Desktop sessions",
+        "Configure dynamic application delivery by using App attach",
+        "Create an application package for App attach"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Monitor and manage Azure Virtual Desktop services",
+      "details": [
+        "Configure log collection and analysis for Azure Virtual Desktop session hosts",
+        "Monitor Azure Virtual Desktop by using Azure Monitor",
+        "Customize Azure Monitor workbooks for Azure Virtual Desktop Insights",
+        "Optimize session host capacity and performance",
+        "Implement autoscaling in host pools",
+        "Monitor and manage active sessions and application groups"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Plan and implement updates, backups, and disaster recovery",
+      "details": [
+        "Recommend an update strategy for session hosts",
+        "Plan and implement a disaster recovery plan for Azure Virtual Desktop",
+        "Plan for multi-region implementation",
+        "Design and implement a backup strategy for Azure Virtual Desktop",
+        "Configure backup and restore for FSLogix user profiles, personal desktops, and images"
+      ]
+    }
+  ]
+}

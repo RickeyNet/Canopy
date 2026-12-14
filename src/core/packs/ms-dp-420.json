@@ -1,0 +1,195 @@
+{
+  "id": "ms-dp-420",
+  "name": "Microsoft Certified: Azure Cosmos DB AI Developer Associate",
+  "vendor": "Microsoft",
+  "level": "associate",
+  "examCode": "DP-420",
+  "blueprintVersion": "2026-10-06",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-420",
+  "retrieved": "2026-12-13",
+  "note": "Skills measured as of October 6, 2026. Microsoft gives each domain a percentage range (40–45%, 30–35%, 20–25%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn DP-420 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment DP-420",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-cosmos-db-developer-specialty/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp DP-420 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Design and develop database solutions",
+      "weight": 44
+    },
+    {
+      "id": "2",
+      "name": "Secure, optimize, and deploy database solutions",
+      "weight": 33
+    },
+    {
+      "id": "3",
+      "name": "Implement AI and analytics capabilities in database solutions",
+      "weight": 23
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Evaluate resource models and SDK solutions",
+      "details": [
+        "Evaluate consistency levels",
+        "Evaluate Request Unit (RU) consumption requirements",
+        "Evaluating and configuring appropriate throughput",
+        "Configure account-level and container-level settings",
+        "Create and manage database and containers",
+        "Initialize SDK clients and connections"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Implement database operations",
+      "details": [
+        "Implement queries, parameterized queries, paging, and continuation tokens",
+        "Implement point read operations",
+        "Implement create, replace, update, patch and delete operations",
+        "Implement bulk, batch, and transactional operations",
+        "Configure Time to Live (TTL)",
+        "Implement concurrency control mechanisms"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Design and implement data models and partitioning strategies",
+      "details": [
+        "Design data models for access patterns and operational requirements",
+        "Design and select partition keys based on cardinality, access patterns, and write distribution requirements",
+        "Determine when to embed or reference related data",
+        "Evaluate the impact of partition key selection on scalability and performance",
+        "Implement hierarchical partition keys (HPKs) and multi-tenant partitioning strategies",
+        "Implement synthetic partition keys",
+        "Identify partitioning anti-patterns and partitioning issues during solution reviews",
+        "Estimate workload cost requirements"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Implement change feed",
+      "details": [
+        "Implement change feed operations",
+        "Differentiate between change feed processor and pull mode models",
+        "Configure lease containers",
+        "Implement change feed processing using latest mode or all versions and delete",
+        "Implement copy container jobs"
+      ]
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Design and implement Azure Cosmos DB solutions by using AI-assisted tools",
+      "details": [
+        "Implement Agent Kit to follow Azure Cosmos DB development recommended solutions",
+        "Implement Agent Kit to accelerate AI application development"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Implement database security controls",
+      "details": [
+        "Configure authentication mechanisms",
+        "Configure authorization controls",
+        "Configure network security",
+        "Configure dynamic data masking"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Implement availability and recovery solutions",
+      "details": [
+        "Configure backup and restore solutions",
+        "Implement multi-region read and write configurations",
+        "Configure partition failover solutions"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Optimize and remediate database performance",
+      "details": [
+        "Optimize query performance",
+        "Analyze query performance metrics",
+        "Analyze index performance metrics",
+        "Monitor end-to-end latency against service objectives",
+        "Configure Azure Monitor alerts",
+        "Analyze diagnostic logs in Log Analytics"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Implement Fleet management and monitoring across multiple accounts and subscriptions",
+      "details": [
+        "Configure Fleet level throughput management",
+        "Configure Fleet monitoring with fleet analytics"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Design and implement AI retrieval",
+      "details": [
+        "Design and implement full-text search",
+        "Design for vector data, including vector data type, vector indexes, and size",
+        "Design and implement vector partitioning and sharded DiskANN implementations",
+        "Implement vector search",
+        "Design and implement hybrid search",
+        "Optimize full-text and vector performance",
+        "Design and implement Retrieval-Augmented Generation (RAG)"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Design and implement agent memory stores",
+      "details": [
+        "Design durable memory stores",
+        "Implement conversation state",
+        "Implement semantic memory"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Design and implement operational analytics on Azure Cosmos DB",
+      "details": [
+        "Choose between Azure Cosmos DB and Cosmos DB in Microsoft Fabric",
+        "Configure and monitor data mirroring into Microsoft Fabric",
+        "Query Azure Cosmos DB mirrored JSON data in Microsoft Fabric with T-SQL and Spark",
+        "Read and write data into Azure Cosmos DB from Microsoft Fabric with Cosmos DB Spark connector"
+      ]
+    }
+  ]
+}

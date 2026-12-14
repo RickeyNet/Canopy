@@ -1,13 +1,16 @@
 /** Today's card for one active track: a cert (countdown, pace, next topics) or a course (progress, next chapter). */
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import type { Screen } from "../../App";
 import { courseFinished, courseProgress, lastTicked, nextChapter, nextInPath } from "../../core/courses";
 import { computePace, rankSubtopics } from "../../core/nextSteps";
 import { isBundledPack } from "../../core/packs";
+import { examSuggestion, readiness } from "../../core/readiness";
 import type { CertPack, CertTrack, CoursePack } from "../../core/types";
 import { COURSE_TROPHY_XP } from "../../core/xp";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
+import { QuizPanel } from "./QuizPanel";
+import { ExamSuggestionBanner, HoldingBack, ReadinessSummary } from "./Readiness";
 
 const PACE_TEXT = {
   "no-date": "No exam date set",
@@ -22,6 +25,10 @@ export function CertCard({ track, pack, view }: { track: CertTrack; pack: CertPa
   const { data, today, openLog } = useApp();
   const pace = computePace(data, pack, track, today);
   const ranked = rankSubtopics(data, pack, track, today);
+  const ready = readiness(data, pack, track, today);
+  const suggest = examSuggestion(data, pack, track, today, ready);
+  // A practice test on one topic holding readiness back (its Quiz me button).
+  const [quiz, setQuiz] = useState<string | null>(null);
   const sub = (id: string) => pack.subtopics.find((s) => s.id === id)!;
   const head = `track-${track.id}`;
 
@@ -44,17 +51,17 @@ export function CertCard({ track, pack, view }: { track: CertTrack; pack: CertPa
           ) : (
             <button className="link" aria-label={`Set exam date for ${pack.name}`} onClick={() => view("settings")}>Set exam date</button>
           )}
-        </div>
-        <div>
-          <div className="label">Readiness</div>
-          <div className="big">{Math.round(pace.readiness * 100)}%</div>
           <div className="muted small">
+            Confidence {Math.round(pace.readiness * 100)}% of target
             {pace.neededPerDay !== undefined && pace.gap > 0
-              ? `Need +${pace.neededPerDay.toFixed(1)} pts/day · last 7d +${pace.gainedPerDayLast7.toFixed(1)}/day`
-              : `Target confidence ${track.targetConfidence}/5 on every topic`}
+              ? ` · need +${pace.neededPerDay.toFixed(1)} pts/day · last 7d +${pace.gainedPerDayLast7.toFixed(1)}/day`
+              : ` (${track.targetConfidence}/5 on every topic)`}
           </div>
         </div>
+        <ReadinessSummary r={ready} track={track} pack={pack} />
       </div>
+      {suggest && <ExamSuggestionBanner s={suggest} r={ready} track={track} />}
+      <HoldingBack r={ready} pack={pack} onQuiz={setQuiz} />
       <h3>Study next</h3>
       <ol className="next">
         {ranked.slice(0, 3).map((r) => (
@@ -68,6 +75,7 @@ export function CertCard({ track, pack, view }: { track: CertTrack; pack: CertPa
         ))}
       </ol>
       <button className="link" aria-label={`See full blueprint for ${pack.name}`} onClick={() => view("blueprint")}>See full blueprint</button>
+      {quiz && <QuizPanel key={quiz} pack={pack} track={track} start={{ kind: "topic", subtopicId: quiz }} onClose={() => setQuiz(null)} />}
     </section>
   );
 }

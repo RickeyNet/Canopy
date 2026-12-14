@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildCoachContext, parseQuiz, quizPrompt } from "../../src/core/aiContext";
+import { buildCoachContext, practiceTestPrompt } from "../../src/core/aiContext";
 import { loadPack } from "../../src/core/packs";
 import type { CertTrack } from "../../src/core/types";
 import { entry, mkData, pack, track } from "./fixtures";
@@ -25,39 +25,6 @@ describe("buildCoachContext", () => {
   });
 });
 
-const q = { q: "Which?", choices: ["a", "b", "c", "d"], answer: 2, why: "because" };
-
-describe("parseQuiz", () => {
-  it("plain JSON", () => {
-    expect(parseQuiz(JSON.stringify({ questions: [q] }))).toEqual({ questions: [q] });
-  });
-  it("fenced JSON with chatter", () => {
-    expect(parseQuiz("Here you go:\n```json\n" + JSON.stringify({ questions: [q] }) + "\n```")).toEqual({ questions: [q] });
-  });
-  it("JSON wrapped in prose, with braces in the prose around it", () => {
-    expect(parseQuiz(`Using the {summary} you sent:\n${JSON.stringify({ questions: [q] })}\nAsk if {anything} is unclear.`)).toEqual({ questions: [q] });
-  });
-  it("skips an earlier code fence that isn't the quiz", () => {
-    expect(parseQuiz("Recall:\n```\nshow run\n```\n```json\n" + JSON.stringify({ questions: [q] }) + "\n```")).toEqual({ questions: [q] });
-  });
-  it("keeps backticks and braces inside a question's text", () => {
-    const tricky = { ...q, why: 'run ```show ip``` then "}" closes it' };
-    expect(parseQuiz("```json\n" + JSON.stringify({ questions: [tricky] }) + "\n```")).toEqual({ questions: [tricky] });
-  });
-  it("truncated JSON", () => {
-    expect(parseQuiz('```json\n{"questions":[{"q":"Which?"')).toHaveProperty("error");
-  });
-  it("garbage", () => {
-    expect(parseQuiz("sorry, I can't")).toHaveProperty("error");
-  });
-  it("answer out of range", () => {
-    expect(parseQuiz(JSON.stringify({ questions: [{ ...q, answer: 7 }] }))).toHaveProperty("error");
-  });
-  it("empty questions", () => {
-    expect(parseQuiz(JSON.stringify({ questions: [] }))).toHaveProperty("error");
-  });
-});
-
 describe("non-SCOR pack (Security+)", () => {
   const sec = loadPack("secplus-sy0-801");
   const secTrack: CertTrack = { id: sec.id, packId: sec.id, targetConfidence: 4, examDate: "2026-12-26" };
@@ -77,14 +44,11 @@ describe("non-SCOR pack (Security+)", () => {
     expect(c).toContain("read 20min [1.1]");
     expect(c).not.toContain("lab 45min");
   });
-  it("quiz prompt carries the pack, the objective and its details", () => {
+  it("practice-test prompt carries the pack, the topic and its sub-points", () => {
     const s = sec.subtopics.find((x) => x.details?.length)!;
-    const p = quizPrompt("CTX", sec, s.id);
+    const p = practiceTestPrompt(data, sec, secTrack, T, [{ subtopicId: s.id, n: 5 }]);
     expect(p).toContain(`${sec.name} ${sec.examCode}`);
     expect(p).toContain(s.text);
     for (const d of s.details!) expect(p).toContain(d);
-  });
-  it("quiz prompt without details has no sub-points block", () => {
-    expect(quizPrompt("CTX", pack, pack.subtopics[0].id)).not.toContain("sub-points");
   });
 });

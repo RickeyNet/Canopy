@@ -1,0 +1,272 @@
+{
+  "kind": "course",
+  "id": "cbtn-aplus-220-1202",
+  "name": "CBT Nuggets: CompTIA A+ Core 2 (220-1202)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "it-support"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/a-plus-core-2",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA A+ Core 2 (220-1202)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Mobile Operating Systems"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Workstation Operating Systems: ChromeOS and Linux"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Workstation Operating Systems: macOS and Windows"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "OS Installation Methods"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Installation Types"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Windows Editions and Recovery"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Task Manager, MMC, Performance Monitor"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Additional Windows MMC and Administrative Tools"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Additional Windows Tools"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Microsoft Command-Line Tools: Disk & File"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Microsoft Command-Line: Identification and Policy"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Microsoft Command-Line: Network Tools"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Configure Windows Settings: Part 1"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Configure Windows Settings: Part 2"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Windows Networking: IP, Workgroup, Domain"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Networking: Shares and VPN Connections"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Networking: WWAN/Cellular, Proxy, Firewall"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "macOS Overview and Features"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "macOS Preferences"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Disk Management, Terminal, System Folders"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Applications, iCloud, Apple ID, Best Practices"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Linux Features and Tools"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "More Linux Features and Tools"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Install Applications"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Cloud-Based Productivity Tools"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Physical Security and Access"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Logical Security"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Security: Antivirus, Accounts, UAC"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Login Options, Share and NTFS Permissions"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Understand Encryption and Active Directory"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Wireless Security and Authentication"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Malware Types and Detection"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Malware Tools, Methods, and Removal"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Social Engineering, Data Destruction and Disposal"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Threats and Vulnerabilities"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Workstation Security and Hardening"
+    },
+    {
+      "id": "37",
+      "domainId": "1",
+      "text": "Secure Mobile Devices"
+    },
+    {
+      "id": "38",
+      "domainId": "1",
+      "text": "Configure Wi-Fi Networks"
+    },
+    {
+      "id": "39",
+      "domainId": "1",
+      "text": "Browser Security Settings"
+    },
+    {
+      "id": "40",
+      "domainId": "1",
+      "text": "Troubleshoot Windows OS: Tools and Guidelines"
+    },
+    {
+      "id": "41",
+      "domainId": "1",
+      "text": "Troubleshoot Windows (and Mobile): Part 1"
+    },
+    {
+      "id": "42",
+      "domainId": "1",
+      "text": "Troubleshoot Windows: Part 2"
+    },
+    {
+      "id": "43",
+      "domainId": "1",
+      "text": "Documentation and Support Systems"
+    },
+    {
+      "id": "44",
+      "domainId": "1",
+      "text": "Change Management & Environmental Impacts"
+    },
+    {
+      "id": "45",
+      "domainId": "1",
+      "text": "Backup Part 1"
+    },
+    {
+      "id": "46",
+      "domainId": "1",
+      "text": "Backup Part 2 and Safety Procedures"
+    },
+    {
+      "id": "47",
+      "domainId": "1",
+      "text": "Incident Response, Privacy and Remote Access"
+    },
+    {
+      "id": "48",
+      "domainId": "1",
+      "text": "Scripting Basics and AI Concepts"
+    },
+    {
+      "id": "49",
+      "domainId": "1",
+      "text": "Communication and Professionalism"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA A+ Core 2 (220-1202)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/a-plus-core-2"
+    }
+  ]
+}

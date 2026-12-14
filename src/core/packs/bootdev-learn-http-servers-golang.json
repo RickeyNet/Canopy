@@ -6,11 +6,18 @@
   "skills": [
     "go"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 17
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 17
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 11
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-http-servers-golang",
   "retrieved": "2026-12-12",
   "domains": [

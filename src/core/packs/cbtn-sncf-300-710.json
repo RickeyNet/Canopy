@@ -1,0 +1,122 @@
+{
+  "kind": "course",
+  "id": "cbtn-sncf-300-710",
+  "name": "CBT Nuggets: Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "security"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/cisco/ccnp-security-300-710",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Build a Cisco Firepower Lab in ESXi"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Build a Cisco Firepower Lab in VMware Workstation"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Build a Cisco Firepower Lab in EVE-NG"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Getting Started with Cisco Firepower"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Cisco Firepower Access Control Policy Fundamentals"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Cisco Firepower IPS/IDS"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Cisco Firepower SSL Decryption"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Cisco Firepower Malware and File Policies"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Cisco Firepower Security Intelligence"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Cisco Firepower High Availability"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Leveraging Identity in Cisco Firepower"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Upgrading Firepower"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Cisco Firepower VPNs"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Cisco Firepower Device and Platform Settings"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Cisco Firepower Integration"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Cisco Firepower Correlation Policies"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Firepower Troubleshooting"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Firepower Dashboards and Scheduling"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Firepower Audit Logging and Reporting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets Cisco CCNP Securing Networks with Cisco Firepower (300-710 SNCF)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/ccnp-security-300-710"
+    }
+  ]
+}

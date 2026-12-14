@@ -1,19 +1,24 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  NO_PROGRESS, canStart, chosenDegree, compareOptions, courseOptions, degreeOptions, heldOptions, initialPlan, onboardingSteps,
-  planChoices, plannedTicks, progressPacks, pursuitOptions, scoreProblem, skipProgress, startActions, studyOptions, topicRating,
-  OTHER_SCHOOL, type OnboardingPlan, type OnboardingStep,
+  NO_PROGRESS, canStart, chosenDegree, compareOptions, completeEarlier, courseGroups, courseOptions, courseState, degreeOptions,
+  earlierToComplete, followPath, heldOptions, initialPlan, onboardingSteps, planChoices, plannedTicks, progressPacks, pursuitOptions,
+  scoreProblem, setCourseState, skipProgress, startActions, studyOptions, topicRating,
+  OTHER_SCHOOL, type CourseState, type OnboardingPlan, type OnboardingStep,
 } from "../../core/onboarding";
 import { isBundledPack, listPacks } from "../../core/packs";
 import { degreeSchools, groupDegrees, listDegrees, schoolLabel } from "../../core/packs/degrees";
 import { isDone } from "../../core/degree";
 import { suggestNext } from "../../core/paths";
-import { COURSE_PLATFORMS, VENDORS, isCertPack, isCoursePack, type CertPack, type CoursePack, type DegreePack, type DegreeTrack } from "../../core/types";
+import { IT_TRAINING_PLATFORMS, VENDORS, isCertPack, isCoursePack, type CertPack, type CoursePack, type DegreePack, type DegreeTrack } from "../../core/types";
+import { CollapsibleGroup, groupId } from "../components/CollapsibleGroup";
 import { ProgressStep } from "../components/ProgressStep";
 import { CourseStatusField, DegreeCompare, units } from "../components/DegreeParts";
 import { CustomDegreeDialog } from "../components/CustomDegreeDialog";
 import { DegreePlanImport } from "../components/DegreePlanImport";
 import { useApp } from "../state";
+import { COURSE_TROPHY_XP } from "../../core/xp";
+import { DatePicker } from "../components/DatePicker";
+import { Select } from "../components/Select";
 
 const STEP_NAME: Record<OnboardingStep, string> = {
   pursue: "Pursuing",
@@ -35,18 +40,29 @@ export function Setup() {
   const packs = useMemo(() => listPacks(data.customPacks), [data.customPacks]);
   const degrees = useMemo(() => listDegrees(data.customDegrees), [data.customDegrees]);
   // Earned certs from a passed goal stay ticked, so setup after "I passed" keeps them.
-  const [plan, setPlan] = useState<OnboardingPlan>(() => initialPlan(data.profile.earned, packs));
-  const [step, setStep] = useState<OnboardingStep>("pursue");
+  // A draft saved earlier (the app was closed partway) picks up where it left off.
+  const [plan, setPlan] = useState<OnboardingPlan>(() => data.setupDraft?.plan ?? initialPlan(data.profile.earned, packs));
+  const [step, setStep] = useState<OnboardingStep>(() => data.setupDraft?.step ?? "pursue");
   const steps = onboardingSteps(packs, plan, degrees);
   const at = Math.max(0, steps.indexOf(step));
   const current = steps[at];
   // The progress step shows one picked cert or course at a time.
-  const [item, setItem] = useState(0);
+  const [item, setItem] = useState(() => data.setupDraft?.item ?? 0);
   const items = progressPacks(packs, plan);
   const itemAt = Math.min(item, Math.max(0, items.length - 1));
   const shown = current === "progress" ? items[itemAt] : undefined;
   const heading = useRef<HTMLHeadingElement>(null);
   const moved = useRef(false);
+
+  // Every change is kept in the data file (autosaved), so closing the app mid-setup loses nothing.
+  const restored = useRef(true);
+  useEffect(() => {
+    if (restored.current) {
+      restored.current = false;
+      return;
+    }
+    dispatch({ t: "saveSetupDraft", draft: { plan, step, item } });
+  }, [plan, step, item, dispatch]);
 
   // Move focus to the new step's heading so keyboard and screen-reader users land on it (not on first render).
   useEffect(() => {
@@ -69,7 +85,9 @@ export function Setup() {
   };
   const update = (f: (p: OnboardingPlan) => OnboardingPlan) => setPlan((p) => f(p));
   const start = () => {
-    for (const a of startActions(packs, plan, today, data, undefined, degrees)) dispatch(a);
+    const actions = startActions(packs, plan, today, data, undefined, degrees);
+    for (const a of actions) dispatch(a);
+    if (actions.length) dispatch({ t: "saveSetupDraft", draft: null });
   };
   const badScore = !!shown && !isCoursePack(shown) && !!scoreProblem(shown, plan.progress[shown.id] ?? NO_PROGRESS, today);
   const nextBlocked = (current === "pursue" && !plan.pursuing.length) || badScore;
@@ -153,6 +171,8 @@ function toggleIn(list: string[], id: string, on: boolean): string[] {
 function PursueStep({ plan, update, heading }: StepProps) {
   const { data } = useApp();
   const { vendors, platforms } = pursuitOptions(listPacks(data.customPacks));
+  const itTraining = platforms.filter((p) => IT_TRAINING_PLATFORMS.includes(p));
+  const coding = platforms.filter((p) => !IT_TRAINING_PLATFORMS.includes(p));
   const schools = [...degreeSchools(data.customDegrees), OTHER_SCHOOL];
   const box = (name: string) => (
     <label key={name} className="check-label">
@@ -174,10 +194,16 @@ function PursueStep({ plan, update, heading }: StepProps) {
           {vendors.map(box)}
         </fieldset>
       )}
-      {platforms.length > 0 && (
+      {coding.length > 0 && (
         <fieldset className="setup-group">
           <legend className="label">Coding courses</legend>
-          {platforms.map(box)}
+          {coding.map(box)}
+        </fieldset>
+      )}
+      {itTraining.length > 0 && (
+        <fieldset className="setup-group">
+          <legend className="label">IT certification courses</legend>
+          {itTraining.map(box)}
         </fieldset>
       )}
     </>
@@ -210,8 +236,8 @@ function HeldStep({ plan, update, heading, certs }: StepProps & { certs: CertPac
                 {p.id in plan.earned && (
                   <label className="check-label">
                     <span className="label">Earned on</span>
-                    <input type="date" min="1990-01-01" max={today} value={plan.earned[p.id]}
-                      onChange={(e) => update((pl) => ({ ...pl, earned: { ...pl.earned, [p.id]: e.target.value } }))} />
+                    <DatePicker clearable min="1990-01-01" max={today} value={plan.earned[p.id]}
+                      onChange={(day) => update((pl) => ({ ...pl, earned: { ...pl.earned, [p.id]: day } }))} />
                   </label>
                 )}
               </div>
@@ -256,32 +282,74 @@ function StudyingStep({ plan, update, heading, certs, packs }: StepProps & { cer
   );
 }
 
+/** Courses by platform, each section collapsed unless it holds a choice; every course is not started, completed or in progress. */
 function CoursesStep({ plan, update, heading, courses }: StepProps & { courses: CoursePack[] }) {
+  const groups = courseGroups(courses, plan);
+  const [open, setOpen] = useState<Record<string, boolean>>(() =>
+    Object.fromEntries(groups.map((g) => [g.platform, g.completed + g.inProgress > 0 || !!g.path])));
+  // The course marked last is where "mark earlier completed" is offered.
+  const [marked, setMarked] = useState("");
+  const row = (c: CoursePack, order?: number) => (
+    <Select className="course-row" labelClassName="grow" fit value={courseState(plan, c.id)}
+      label={<>{order !== undefined && <span className="num muted">{order}. </span>}{c.name}</>}
+      onChange={(state) => {
+        setMarked(c.id);
+        update((p) => setCourseState(p, c.id, state));
+      }}
+      options={[
+        { value: "not-started", label: "Not started" },
+        { value: "completed", label: "Completed" },
+        { value: "in-progress", label: "In progress" },
+      ] satisfies { value: CourseState; label: string }[]} />
+  );
   return (
     <>
       <StepHead heading={heading} title="Courses you're taking">
-        Optional. Joining partway? The next step asks how far you are.
+        Optional. Mark what you've completed and what's in progress; the next step asks which chapter you're on.
+        Completed courses get every chapter ticked and their trophy (+{COURSE_TROPHY_XP} XP).
       </StepHead>
-      {COURSE_PLATFORMS.map((platform) => {
-        const list = courses.filter((c) => c.platform === platform);
-        if (!list.length) return null;
+      {groups.map((g) => {
+        const shown = !!open[g.platform];
+        const ordered = g.path?.courses ?? [];
+        // One offer at a time: on the course just marked, else on the furthest one marked.
+        const offers = ordered.filter((c) => earlierToComplete(plan, ordered, c.id).length);
+        const offer = offers.find((c) => c.id === marked) ?? offers[offers.length - 1];
+        const earlier = offer ? earlierToComplete(plan, ordered, offer.id).length : 0;
         return (
-          <fieldset key={platform} className="setup-group">
-            <legend className="label">{platform}</legend>
-            {list.map((c) => (
-              <div key={c.id} className="row setup-cert">
-                <label className="check-label">
-                  <input type="checkbox" checked={c.id in plan.taking} onChange={(e) => update((pl) => {
-                    const taking = { ...pl.taking };
-                    if (e.target.checked) taking[c.id] = "";
-                    else delete taking[c.id];
-                    return { ...pl, taking };
-                  })} />
-                  <span>{c.name}</span>
-                </label>
-              </div>
-            ))}
-          </fieldset>
+          <CollapsibleGroup key={g.platform} id={groupId("courses", g.platform)} title={g.platform} open={shown}
+            onToggle={() => setOpen({ ...open, [g.platform]: !shown })}
+            meta={<>
+              {g.courses.length} {g.courses.length === 1 ? "course" : "courses"}
+              {g.completed > 0 && ` · ${g.completed} completed`}
+              {g.inProgress > 0 && ` · ${g.inProgress} in progress`}
+            </>}>
+              <>
+                {g.paths.length > 0 && (
+                  <div className="form-row">
+                    <Select label="Following a path?" value={g.path?.id ?? ""} onChange={(pathId) => update((p) => followPath(p, g.platform, pathId))}
+                      options={[{ value: "", label: "No path" }, ...g.paths.map((p) => ({ value: p.id, label: `${p.name} (${p.courses.length} courses)` }))]} />
+                  </div>
+                )}
+                {g.path && (
+                  <ol className="course-list" aria-label={`${g.path.name} path`}>
+                    {ordered.map((c, i) => (
+                      <li key={c.id}>
+                        {row(c, i + 1)}
+                        {offer?.id === c.id && (
+                          <button type="button" className="btn small" onClick={() => update((p) => completeEarlier(p, ordered, c.id))}>
+                            Mark {earlier} earlier {earlier === 1 ? "course" : "courses"} completed
+                          </button>
+                        )}
+                      </li>
+                    ))}
+                  </ol>
+                )}
+                {g.paths.length > 0 && g.singles.length > 0 && <h4 className="label">Or single courses</h4>}
+                <ul className="course-list">
+                  {g.singles.map((c) => <li key={c.id}>{row(c)}</li>)}
+                </ul>
+              </>
+          </CollapsibleGroup>
         );
       })}
     </>
@@ -289,7 +357,7 @@ function CoursesStep({ plan, update, heading, courses }: StepProps & { courses: 
 }
 
 function ReviewStep({ plan, heading, packs, ready, degree }: Omit<StepProps, "update"> & { packs: ReturnType<typeof listPacks>; ready: boolean; degree?: DegreePack }) {
-  const { earned, studying, courses } = planChoices(packs, plan);
+  const { earned, studying, courses, completed } = planChoices(packs, plan);
   const name = (id: string) => packs.find((p) => p.id === id)?.name ?? id;
   /** What the progress step holds for a cert or course, "" when skipped. */
   const entered = (id: string) => {
@@ -312,7 +380,7 @@ function ReviewStep({ plan, heading, packs, ready, degree }: Omit<StepProps, "up
   return (
     <>
       <StepHead heading={heading} title="Review and start" />
-      {!ready && <p className="banner">Pick at least one cert, course or degree. Go back to choose one.</p>}
+      {!ready && <p className="banner">Pick at least one cert, course in progress or degree. Go back to choose one.</p>}
       <dl className="onboard-review">
         <dt className="label">Degree</dt>
         <dd>{degree ? (() => {
@@ -323,8 +391,10 @@ function ReviewStep({ plan, heading, packs, ready, degree }: Omit<StepProps, "up
         })() : <span className="muted">No degree</span>}</dd>
         <dt className="label">Studying</dt>
         <dd>{list(studying.map((s) => s.packId), "No cert")}</dd>
-        <dt className="label">Courses</dt>
-        <dd>{list(courses.map((c) => c.packId), "No course")}</dd>
+        <dt className="label">Courses in progress</dt>
+        <dd>{list(courses.map((c) => c.packId), "None")}</dd>
+        <dt className="label">Courses completed</dt>
+        <dd>{list(completed, "None")}</dd>
         <dt className="label">Certs held</dt>
         <dd>{earned.length ? (
           <ul>{earned.map((e) => <li key={e.packId}>{name(e.packId)}{e.on && <span className="muted"> · <span className="num">{e.on}</span></span>}</li>)}</ul>

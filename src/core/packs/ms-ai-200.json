@@ -1,0 +1,150 @@
+{
+  "id": "ms-ai-200",
+  "name": "Microsoft Certified: Azure AI Cloud Developer Associate",
+  "vendor": "Microsoft",
+  "level": "associate",
+  "examCode": "AI-200",
+  "blueprintVersion": "1.0",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-200",
+  "retrieved": "2026-12-13",
+  "note": "Microsoft gives each domain a percentage range (20–25%, 25–30%, 20–25%, 20–25%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn AI-200 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment AI-200",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-cloud-developer-associate/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp AI-200 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Develop containerized solutions on Azure",
+      "weight": 24
+    },
+    {
+      "id": "2",
+      "name": "Develop AI solutions by using Azure data management services",
+      "weight": 29
+    },
+    {
+      "id": "3",
+      "name": "Connect to and consume Azure services",
+      "weight": 24
+    },
+    {
+      "id": "4",
+      "name": "Secure, monitor, and troubleshoot Azure solutions",
+      "weight": 23
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Implement container application hosting",
+      "details": [
+        "Build, store, version, and manage container images by using Azure Container Registry",
+        "Build and run images by using Azure Container Registry Tasks",
+        "Deploy containers to Azure App Service, including configuring App Service to supply environment variables and secrets"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Implement container-orchestrated solutions",
+      "details": [
+        "Deploy applications to Azure Container Apps, including environment configuration and revision management",
+        "Implement event-driven scaling by using Kubernetes Event‑driven Autoscaling (KEDA) in Container Apps",
+        "Deploy and manage applications to Azure Kubernetes Service (AKS) by using manifest files",
+        "Monitor and troubleshoot solutions on AKS and Container Apps by inspecting logs, events, and end-to-end connectivity"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Develop AI solutions by using Azure Cosmos DB for NoSQL",
+      "details": [
+        "Connect to Azure Cosmos DB for NoSQL by using the SDK and run queries",
+        "Optimize query performance and Request Units (RUs) consumption by using indexing policies and consistency levels",
+        "Store and retrieve embeddings and execute vector similarity search for semantic retrieval",
+        "Implement a change feed processor to detect and handle new or updated items"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Develop AI solutions by using Azure Database for PostgreSQL",
+      "details": [
+        "Connect and query Azure Database for PostgreSQL by using SDKs",
+        "Model schemas and implement indexing strategies, including designing tables and choosing appropriate data types",
+        "Implement indexing strategies, including optimizing query latency and reducing pgvector compute overhead",
+        "Configure compute, memory, and storage resources to support vector workloads",
+        "Run vector similarity search, including storing embeddings, semantic retrieval, and implementing retrieval-augmented generation (RAG) patterns by using metadata filter",
+        "Implement connection optimization to improve throughput and minimize latency"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Integrate Azure Managed Redis in AI solutions",
+      "details": [
+        "Implement Azure Managed Redis data operations, including caching, expiration, and invalidation",
+        "Implement vector indexing to enable similarity search"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Develop event- and message-based AI solutions",
+      "details": [
+        "Queue and process back-end operations by using Azure Service Bus, including dead-letter queue handling, messages, topics, and subscriptions",
+        "Implement event-driven workflows by using Azure Event Grid, including filters, custom events, and retries"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Develop and implement Azure Functions",
+      "details": [
+        "Build serverless APIs, including implementing triggers and bindings",
+        "Configure and deploy function apps"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Implement secure Azure solutions",
+      "details": [
+        "Secure secrets by using Azure Key Vault, including rotation and retrieval",
+        "Store and retrieve app configuration information by using Azure App Configuration"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Monitor and troubleshoot Azure solutions",
+      "details": [
+        "Trace distributed systems by using OpenTelemetry SDKs",
+        "Write KQL queries to analyze logs and metrics"
+      ]
+    }
+  ]
+}

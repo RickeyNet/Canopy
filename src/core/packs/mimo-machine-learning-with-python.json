@@ -1,0 +1,907 @@
+{
+  "kind": "course",
+  "id": "mimo-machine-learning-with-python",
+  "name": "Mimo: Machine Learning with Python",
+  "platform": "Mimo",
+  "skills": [
+    "python",
+    "ai"
+  ],
+  "officialUrl": "https://mimo.org/courses/machine-learning-with-python",
+  "retrieved": "2026-12-13",
+  "note": "5 more sections are still to come.",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Machine Learning with Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Python Basics",
+      "details": [
+        "Create variables storing numbers, strings, and booleans"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Creating Variables (ML)",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Using Variables",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "True and False",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Checking Number Equality",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Formatting Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Python Basics",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "Bot (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "1.8",
+          "title": "Comparing Numbers",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.9",
+          "title": "Comparing Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.10",
+          "title": "Discovering Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.11",
+          "title": "Types and Comparisons",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.12",
+          "title": "Input",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.13",
+          "title": "Bot (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Flow Control",
+      "details": [
+        "Code conditionals and loops to build smart programs"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Making Decisions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Using Conditions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Conditional Statements 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Coding Else Statements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Using Elif",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Using Complex Decisions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.7",
+          "title": "Conditional Statements 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.8",
+          "title": "Rock, Paper, Scissors 1 (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "2.9",
+          "title": "Self-Assigning Operators",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.10",
+          "title": "While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.11",
+          "title": "Stopping While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.12",
+          "title": "Loops 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.13",
+          "title": "Controlling While Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.14",
+          "title": "For Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.15",
+          "title": "Loops 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.16",
+          "title": "Advanced Loop Control",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.17",
+          "title": "Loops 3",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.18",
+          "title": "Rock, Paper, Scissors 1 (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "2.19",
+          "title": "Human Resources Program",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Lists",
+      "details": [
+        "Create lists to organize groups of values"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Grouping Data in Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Changing Data in Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Updating Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Organizing Data 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Looping over Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.6",
+          "title": "Deciding with Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.7",
+          "title": "Organizing Data 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.8",
+          "title": "ToDo List (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "3.9",
+          "title": "Finding Extreme Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.10",
+          "title": "Sorting Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.11",
+          "title": "Summing Data",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.12",
+          "title": "Using Lists 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.13",
+          "title": "Joining Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.14",
+          "title": "Counting Elements",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.15",
+          "title": "Using Lists 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "3.16",
+          "title": "ToDo List (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "3.17",
+          "title": "Shopping List App",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Functions",
+      "details": [
+        "Code functions to make code reusable and easier to read"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Reusing Code with Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Creating Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.3",
+          "title": "Returning Values",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.4",
+          "title": "Using Multiple Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.5",
+          "title": "Intro to Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.6",
+          "title": "Functions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.7",
+          "title": "Food Order System (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "4.8",
+          "title": "Scope",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.9",
+          "title": "Deciding with Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.10",
+          "title": "Functions with Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.11",
+          "title": "Functions with Loops",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.12",
+          "title": "Functions 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "4.13",
+          "title": "Food Order System (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "4.14",
+          "title": "Number Analyzer",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Tuples, Dictionaries, & Sets",
+      "details": [
+        "Identify the correct data structures to store data"
+      ],
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "Creating Tuples",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.2",
+          "title": "Tuples and Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.3",
+          "title": "Returning Tuples",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.4",
+          "title": "Creating Dictionaries",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.5",
+          "title": "Using Dictionaries",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.6",
+          "title": "Collections 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.7",
+          "title": "Draw a Card (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "5.8",
+          "title": "Creating Sets",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.9",
+          "title": "Using Sets",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.10",
+          "title": "Sets and Lists",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.11",
+          "title": "Set Operations",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "5.12",
+          "title": "Collections 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "5.13",
+          "title": "Draw a Card (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "5.14",
+          "title": "Books",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Modules & Dependencies",
+      "details": [
+        "Learn about using modules and work with dependencies"
+      ],
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "Modules",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.2",
+          "title": "Modules",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "6.3",
+          "title": "Multi-File Programs",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.4",
+          "title": "Python Packages",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "6.5",
+          "title": "Installing Packages",
+          "kind": "learn",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Working With APIs",
+      "details": [
+        "Use APIs to extend your Python toolkit"
+      ],
+      "lessons": [
+        {
+          "id": "7.1",
+          "title": "Calling an API",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.2",
+          "title": "Intro to Requests",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.3",
+          "title": "Intro to APIs",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.4",
+          "title": "Query Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.5",
+          "title": "Filters Dictionary",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.6",
+          "title": "Route Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.7",
+          "title": "Request Parameters",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.8",
+          "title": "Checking the Status",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "7.9",
+          "title": "Checking API Responses",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "7.10",
+          "title": "Star Wars API (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "7.11",
+          "title": "Star Wars API (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Strings & List Operations",
+      "details": [
+        "Use methods to manipulate strings & lists"
+      ],
+      "lessons": [
+        {
+          "id": "8.1",
+          "title": "Splitting Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.2",
+          "title": "Updating Strings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.3",
+          "title": "Using Strings",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.4",
+          "title": "List Comprehensions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.5",
+          "title": "Functions as Expressions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.6",
+          "title": "Filtering with If",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.7",
+          "title": "List Comprehensions 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.8",
+          "title": "Transaction Analyzer 1 (part 1)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "8.9",
+          "title": "Indexing & Deleting",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.10",
+          "title": "Slice Notation",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "8.11",
+          "title": "List Comprehensions 2",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "8.12",
+          "title": "Transaction Analyzer 1 (part 2)",
+          "kind": "guided-project",
+          "steps": 1
+        },
+        {
+          "id": "8.13",
+          "title": "Analyzing Bank Transactions",
+          "kind": "optional-project",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Object-Oriented Programming",
+      "details": [
+        "Use object-oriented programming for sophisticated apps"
+      ],
+      "lessons": [
+        {
+          "id": "9.1",
+          "title": "Using Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.2",
+          "title": "Creating Instances",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.3",
+          "title": "Classes 1",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "9.4",
+          "title": "Classes with Methods",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.5",
+          "title": "Constructors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "9.6",
+          "title": "Intro to Classes",
+          "kind": "learn",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Intro to Machine Learning",
+      "details": [
+        "Learn how LLMs write, from tokens to neurons"
+      ],
+      "lessons": [
+        {
+          "id": "10.1",
+          "title": "How Language Models Work",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.2",
+          "title": "Predict What Comes Next",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.3",
+          "title": "Tokens",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.4",
+          "title": "Context",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.5",
+          "title": "Embeddings",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.6",
+          "title": "Attention",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.7",
+          "title": "Artificial Neurons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.8",
+          "title": "Connect the Neurons",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.9",
+          "title": "Look Inside the Model",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "10.10",
+          "title": "Follow One Prediction",
+          "kind": "learn",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "How AI Learns",
+      "details": [
+        "Use loss & gradient descent to train AI models"
+      ],
+      "lessons": [
+        {
+          "id": "11.1",
+          "title": "How AI Learns",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.2",
+          "title": "Learn from Examples",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.3",
+          "title": "Measure the Mistake",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.4",
+          "title": "From Mistake to Signal",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.5",
+          "title": "Gradient Descent",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "11.6",
+          "title": "Test on New Digits",
+          "kind": "learn",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo Machine Learning with Python",
+      "kind": "course",
+      "url": "https://mimo.org/web/277/section/0"
+    }
+  ]
+}

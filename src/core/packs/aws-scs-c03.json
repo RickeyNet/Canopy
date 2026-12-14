@@ -1,0 +1,251 @@
+{
+  "id": "aws-scs-c03",
+  "name": "AWS Certified Security – Specialty",
+  "vendor": "AWS",
+  "level": "specialty",
+  "examCode": "SCS-C03",
+  "blueprintVersion": "1.0",
+  "scoreScale": 1000,
+  "passingScore": 750,
+  "officialUrl": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/security-specialty-03.html",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "note": "Pass the latest version of this exam (3 years); maintaining it on AWS Skill Builder adds 1 year.",
+    "policyUrl": "https://aws.amazon.com/certification/recertification/",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Tutorials Dojo Security Specialty practice exams",
+      "kind": "practice-exam",
+      "url": "https://tutorialsdojo.com"
+    },
+    {
+      "name": "Adrian Cantrill Security Specialty",
+      "kind": "course",
+      "url": "https://learn.cantrill.io"
+    },
+    {
+      "name": "AWS Skill Builder Security Specialty",
+      "kind": "course",
+      "url": "https://skillbuilder.aws"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Detection",
+      "weight": 16
+    },
+    {
+      "id": "2",
+      "name": "Incident Response",
+      "weight": 14
+    },
+    {
+      "id": "3",
+      "name": "Infrastructure Security",
+      "weight": 18
+    },
+    {
+      "id": "4",
+      "name": "Identity and Access Management",
+      "weight": 20
+    },
+    {
+      "id": "5",
+      "name": "Data Protection",
+      "weight": 18
+    },
+    {
+      "id": "6",
+      "name": "Security Foundations and Governance",
+      "weight": 14
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Design and implement monitoring and alerting solutions for an AWS account or organization",
+      "details": [
+        "Skills in: Analyze workloads to determine monitoring requirements.",
+        "Skills in: Design and implement workload monitoring strategies (for example, by configuring resource health checks).",
+        "Skills in: Aggregate security and monitoring events.",
+        "Skills in: Create metrics, alerts, and dashboards to detect anomalous data and events (for example, Amazon GuardDuty, Amazon Security Lake, AWS Security Hub, Amazon Macie).",
+        "Skills in: Create and manage automations to perform regular assessments and investigations (for example, by deploying AWS Config conformance packs, Security Hub, AWS Systems Manager State Manager)."
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Design and implement logging solutions",
+      "details": [
+        "Skills in: Identify sources for log ingestion and storage based on requirements.",
+        "Skills in: Configure logging for AWS services and applications (for example, by configuring an AWS CloudTrail trail for an organization, by creating a dedicated Amazon CloudWatch logging account, by configuring the Amazon CloudWatch Logs agent).",
+        "Skills in: Implement log storage and log data lakes (for example, Security Lake) and integrate with third-party security tools.",
+        "Skills in: Use AWS services to analyze logs (for example, CloudWatch Logs Insights, Amazon Athena, Security Hub findings).",
+        "Skills in: Use AWS services to normalize, parse, and correlate logs (for example, Amazon OpenSearch Service, AWS Lambda, Amazon Managed Grafana).",
+        "Skills in: Determine and configure appropriate log sources based on network design, threats, and attacks (for example, VPC Flow Logs, transit gateway flow logs, Amazon Route 53 Resolver logs)."
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Troubleshoot security monitoring, logging, and alerting solutions",
+      "details": [
+        "Skills in: Analyze the functionality, permissions, and configuration of resources (for example, Lambda function logging, Amazon API Gateway logging, health checks, Amazon CloudFront logging).",
+        "Skills in: Remediate misconfiguration of resources (for example, by troubleshooting CloudWatch Agent configurations, troubleshooting missing logs)."
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Design and test an incident response plan",
+      "details": [
+        "Skills in: Design and implement response plans and runbooks to respond to security incidents (for example, Systems Manager OpsCenter, Amazon SageMaker AI notebooks).",
+        "Skills in: Use AWS service features and capabilities to configure services to be prepared for incidents (for example, by provisioning access, deploying security tools, minimizing the blast radius, configuring AWS Shield Advanced protections).",
+        "Skills in: Recommend procedures to test and validate the effectiveness of an incident response plan (for example, AWS Fault Injection Service, AWS Resilience Hub).",
+        "Skills in: Use AWS services to automatically remediate incidents (for example, Systems Manager, Automated Forensics Orchestrator for Amazon EC2, AWS Step Functions, Amazon Application Recovery Controller, Lambda functions)."
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Respond to security events",
+      "details": [
+        "Skills in: Capture and store relevant system and application logs as forensic artifacts.",
+        "Skills in: Search and correlate logs for security events across applications and AWS services.",
+        "Skills in: Validate findings from AWS security services to assess the scope and impact of an event.",
+        "Skills in: Respond to affected resources by containing and eradicating threats, and recover resources (for example, by implementing network containment controls, restoring backups).",
+        "Skills in: Describe methods to conduct root cause analysis (for example, Amazon Detective)."
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Design, implement, and troubleshoot security controls for network edge services",
+      "details": [
+        "Skills in: Define and select edge security strategies based on anticipated threats and attacks.",
+        "Skills in: Implement appropriate network edge protection (for example, CloudFront headers, AWS WAF, AWS IoT policies, protecting against OWASP Top 10 threats, Amazon S3 cross-origin resource sharing [CORS], Shield Advanced).",
+        "Skills in: Design and implement AWS edge controls and rules based on requirements (for example, geography, geolocation, rate limiting, client fingerprinting).",
+        "Skills in: Configure integrations with AWS edge services and third-party services (for example, by ingesting data in Open Cybersecurity Schema Framework [OCSF] format, by using third-party WAF rules)."
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Design, implement, and troubleshoot security controls for compute workloads",
+      "details": [
+        "Skills in: Design and implement hardened Amazon EC2 AMIs and container images to secure compute workloads and embed security controls (for example, Systems Manager, EC2 Image Builder).",
+        "Skills in: Apply instance profiles, service roles, and execution roles appropriately to authorize compute workloads.",
+        "Skills in: Scan compute resources for known vulnerabilities (for example, scan container images and Lambda functions by using Amazon Inspector, monitor compute runtimes by using GuardDuty).",
+        "Skills in: Deploy patches across compute resources to maintain secure and compliant environments by automating update processes and by integrating continuous validation (for example, Systems Manager Patch Manager, Amazon Inspector).",
+        "Skills in: Configure secure administrative access to compute resources (for example, Systems Manager Session Manager, EC2 Instance Connect).",
+        "Skills in: Configure security tools to discover and remediate vulnerabilities within a pipeline (for example, Amazon Q Developer, Amazon CodeGuru Security).",
+        "Skills in: Implement protections and guardrails for generative AI applications (for example, by applying GenAI OWASP Top 10 for LLM Applications protections)."
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Design and troubleshoot network security controls",
+      "details": [
+        "Skills in: Design and troubleshoot appropriate network controls to permit or prevent network traffic as required (for example, security groups, network ACLs, AWS Network Firewall).",
+        "Skills in: Design secure connectivity between hybrid and multi-cloud networks (for example, AWS Site-to-Site VPN, AWS Direct Connect, MAC Security [MACsec]).",
+        "Skills in: Determine and configure security workload requirements for communication between hybrid environments and AWS (for example, by using AWS Verified Access).",
+        "Skills in: Design network segmentation based on security requirements (for example, north/south and east/west traffic protections, isolated subnets).",
+        "Skills in: Identify unnecessary network access (for example, AWS Verified Access, Network Access Analyzer, Amazon Inspector network reachability findings)."
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Design, implement, and troubleshoot authentication strategies",
+      "details": [
+        "Skills in: Design and establish identity solutions for human, application, and system authentication (for example, AWS IAM Identity Center, Amazon Cognito, multi-factor authentication [MFA], identity provider [IdP] integration).",
+        "Skills in: Configure mechanisms to issue temporary credentials (for example, AWS STS, Amazon S3 presigned URLs).",
+        "Skills in: Troubleshooting authentication issues (for example, CloudTrail, Amazon Cognito, IAM Identity Center permission sets, AWS Directory Service)."
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Design, implement, and troubleshoot authorization strategies",
+      "details": [
+        "Skills in: Design and evaluate authorization controls for human, application, and system access (for example, Amazon Verified Permissions, IAM paths, IAM Roles Anywhere, resource policies for cross-account access, IAM role trust policies).",
+        "Skills in: Design attribute-based access control (ABAC) and role-based access control (RBAC) strategies (for example, by configuring resource access based on tags or attributes).",
+        "Skills in: Design, interpret, and implement IAM policies by following the principle of least privilege (for example, permission boundaries, session policies).",
+        "Skills in: Analyze authorization failures to determine causes or effects (for example, IAM Policy Simulator, IAM Access Analyzer).",
+        "Skills in: Investigate and correct unintended permissions, authorizations, or privileges granted to a resource, service, or entity (for example, IAM Access Analyzer)."
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Design and implement controls for data in transit",
+      "details": [
+        "Skills in: Design and configure mechanisms to require encryption when connecting to connect to resources (for example, by configuring Elastic Load Balancing [ELB] security policies, by enforcing TLS configurations).",
+        "Skills in: Design and configure mechanisms for secure and private access to resources (for example, AWS PrivateLink, VPC endpoints, AWS Client VPN, AWS Verified Access).",
+        "Skills in: Design and configure inter-resource encryption in transit (for example, inter-node encryption configurations for Amazon EMR, Amazon EKS, SageMaker AI, Nitro encryption)."
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Design and implement controls for data at rest",
+      "details": [
+        "Skills in: Design, implement, and configure data encryption at rest based on specific requirements (for example, by selecting the appropriate encryption key service such as AWS CloudHSM or AWS KMS or by selecting the appropriate encryption type such as client-side encryption or server-side encryption).",
+        "Skills in: Design and configure mechanisms to protect data integrity (for example, S3 Object Lock, S3 Glacier Vault Lock, versioning, digital code signing, file validation).",
+        "Skills in: Design automatic lifecycle management and retention solutions for data (for example, S3 Lifecycle policies, S3 Object Lock, Amazon EFS Lifecycle policies, Amazon FSx for Lustre backup policies).",
+        "Skills in: Design and configure secure data replication and backup solutions (for example, Amazon Data Lifecycle Manager, AWS Backup, ransomware protection, AWS DataSync)."
+      ]
+    },
+    {
+      "id": "5.3",
+      "domainId": "5",
+      "text": "Design and implement controls to protect confidential data, credentials, secrets, and cryptographic key materials",
+      "details": [
+        "Skills in: Design management and rotation of credentials and secrets (for example, AWS Secrets Manager).",
+        "Skills in: Manage and use imported key material (for example, by managing and rotating imported key material, by managing and configuring external key stores).",
+        "Skills in: Describe the differences between imported key material and AWS generated key material.",
+        "Skills in: Mask sensitive data (for example, CloudWatch Logs data protection policies, Amazon SNS message data protection).",
+        "Skills in: Create and manage encryption keys and certificates across a single AWS Region or multiple Regions (for example, AWS KMS customer managed AWS KMS keys, AWS Private Certificate Authority)."
+      ]
+    },
+    {
+      "id": "6.1",
+      "domainId": "6",
+      "text": "Develop a strategy to centrally deploy and manage AWS accounts",
+      "details": [
+        "Skills in: Deploy and configure organizations by using AWS Organizations.",
+        "Skills in: Implement and manage AWS Control Tower in new and existing environments, and deploy optional and custom controls.",
+        "Skills in: Implement organization policies to manage permissions (for example, SCPs, RCPs, AI service opt-out policies, declarative policies).",
+        "Skills in: Centrally manage security services (for example, delegated administrator accounts).",
+        "Skills in: Manage AWS account root user credentials (for example, by centralizing root access for member accounts, managing MFA, designing break-glass procedures)."
+      ]
+    },
+    {
+      "id": "6.2",
+      "domainId": "6",
+      "text": "Implement a secure and consistent deployment strategy for cloud resources",
+      "details": [
+        "Skills in: Use infrastructure as code (IaC) to deploy cloud resources consistently and securely across accounts (for example, CloudFormation stack sets, third-party IaC tools, CloudFormation Guard, cfn-lint).",
+        "Skills in: Use tags to organize AWS resources into groups for management (for example, by grouping by department, cost center, environment).",
+        "Skills in: Deploy and enforce policies and configurations from a central source (for example, AWS Firewall Manager).",
+        "Skills in: Securely share resources across AWS accounts (for example, AWS Service Catalog, AWS Resource Access Manager [AWS RAM])."
+      ]
+    },
+    {
+      "id": "6.3",
+      "domainId": "6",
+      "text": "Evaluate the compliance of AWS resources",
+      "details": [
+        "Skills in: Create or enable rules to detect and remediate noncompliant AWS resources and to send notifications (for example, by using AWS Config to aggregate alerts and remediate non-compliant resources, Security Hub).",
+        "Skills in: Use AWS audit services to collect and organize evidence (for example, AWS Audit Manager, AWS Artifact).",
+        "Skills in: Use AWS services to evaluate architecture for compliance with AWS security best practices (for example, AWS Well-Architected Framework tool)."
+      ]
+    }
+  ]
+}

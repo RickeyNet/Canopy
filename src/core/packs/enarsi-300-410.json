@@ -1,0 +1,230 @@
+{
+  "id": "enarsi-300-410",
+  "name": "CCNP Enterprise: Advanced Routing and Services (ENARSI)",
+  "vendor": "Cisco",
+  "level": "professional",
+  "examCode": "300-410",
+  "blueprintVersion": "1.1",
+  "scoreScale": 1000,
+  "officialUrl": "https://learningcontent.cisco.com/documents/marketing/exam-topics/300-410-ENARSI-v1.1.pdf",
+  "retrieved": "2026-12-13",
+  "renewal": {
+    "validityYears": 3,
+    "ceCredits": 40,
+    "renewedBy": [
+      "scor-350-701",
+      "encor-350-401",
+      "sncf-300-710",
+      "sise-300-715",
+      "ssca-300-740",
+      "sdsi-300-745",
+      "ensdwi-300-415",
+      "ensld-300-420",
+      "enauto-300-435",
+      "encc-300-440",
+      "enna-300-445"
+    ],
+    "note": "Counted at the Specialist level: earn 40 CE credits, or pass a Professional concentration (40) or core (80) exam.",
+    "policyUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/recertification/index.html",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Boson ExSim ENARSI",
+      "kind": "practice-exam",
+      "url": "https://boson.com/product/exsim-max-for-cisco-300-410-enarsi/"
+    },
+    {
+      "name": "CBT Nuggets ENARSI",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/ccnp-enterprise-routing"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Layer 3 Technologies",
+      "weight": 35
+    },
+    {
+      "id": "2",
+      "name": "VPN Technologies",
+      "weight": 20
+    },
+    {
+      "id": "3",
+      "name": "Infrastructure Security",
+      "weight": 20
+    },
+    {
+      "id": "4",
+      "name": "Infrastructure Services",
+      "weight": 25
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Troubleshoot administrative distance (all routing protocols)"
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Troubleshoot route map for any routing protocol (attributes, tagging, filtering)"
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Troubleshoot loop prevention mechanisms (filtering, tagging, split horizon, route poisoning)"
+    },
+    {
+      "id": "1.4",
+      "domainId": "1",
+      "text": "Troubleshoot redistribution between any routing protocols or routing sources"
+    },
+    {
+      "id": "1.5",
+      "domainId": "1",
+      "text": "Troubleshoot manual and auto-summarization with any routing protocol"
+    },
+    {
+      "id": "1.6",
+      "domainId": "1",
+      "text": "Configure and verify policy-based routing"
+    },
+    {
+      "id": "1.7",
+      "domainId": "1",
+      "text": "Configure and verify VRF-Lite"
+    },
+    {
+      "id": "1.8",
+      "domainId": "1",
+      "text": "Describe Bidirectional Forwarding Detection"
+    },
+    {
+      "id": "1.9",
+      "domainId": "1",
+      "text": "Troubleshoot EIGRP (classic and named mode; VRF and global)",
+      "details": [
+        "Address families (IPv4, IPv6)",
+        "Neighbor relationship and authentication",
+        "Loop-free path selections (RD, FD, FC, successor, feasible successor, stuck in active)",
+        "Stubs",
+        "Load balancing (equal and unequal cost)",
+        "Metrics"
+      ]
+    },
+    {
+      "id": "1.10",
+      "domainId": "1",
+      "text": "Troubleshoot OSPF (v2/v3)",
+      "details": [
+        "Address families (IPv4, IPv6)",
+        "Neighbor relationship and authentication",
+        "Network types, area types, and router types: Point-to-point, multipoint, broadcast, nonbroadcast; Area type: backbone, normal, transit, stub, NSSA, totally stub; Internal router, backbone router, ABR, ASBR; Virtual link",
+        "Path preference"
+      ]
+    },
+    {
+      "id": "1.11",
+      "domainId": "1",
+      "text": "Troubleshoot BGP (Internal and External, unicast, and VRF-Lite)",
+      "details": [
+        "Address families (IPv4, IPv6)",
+        "Neighbor relationship and authentication (next-hop, mulithop, 4-byte AS, private AS, route refresh, synchronization, operation, peer group, states and timers)",
+        "Path preference (attributes and best-path)",
+        "Route reflector (excluding multiple route reflectors, confederations, dynamic peer)",
+        "Policies (inbound/outbound filtering, path manipulation)"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Describe MPLS operations (LSR, LDP, label switching, LSP)"
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Describe MPLS Layer 3 VPN"
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Configure and verify DMVPN (single hub)",
+      "details": [
+        "GRE/mGRE",
+        "NHRP",
+        "IPsec",
+        "Dynamic neighbor",
+        "Spoke-to-spoke"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Troubleshoot device security using IOS AAA (TACACS+, RADIUS, local database)"
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Troubleshoot router security features",
+      "details": [
+        "IPv4 access control lists (standard, extended, time-based)",
+        "IPv6 traffic filter",
+        "Unicast reverse path forwarding (uRPF)"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Troubleshoot control plane policing (CoPP) (Telnet, SSH, HTTP(S), SNMP, EIGRP, OSPF, BGP)"
+    },
+    {
+      "id": "3.4",
+      "domainId": "3",
+      "text": "Describe IPv6 First Hop security features (RA guard, DHCP guard, binding table, ND inspection/snooping, source guard)"
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Troubleshoot device management",
+      "details": [
+        "Console and VTY",
+        "Telnet, HTTP, HTTPS, SSH, SCP",
+        "(T)FTP"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Troubleshoot SNMP (v2c, v3)"
+    },
+    {
+      "id": "4.3",
+      "domainId": "4",
+      "text": "Troubleshoot network problems using logging (local, syslog, debugs, conditional debugs, timestamps)"
+    },
+    {
+      "id": "4.4",
+      "domainId": "4",
+      "text": "Troubleshoot IPv4 and IPv6 DHCP (DHCP client, IOS DHCP server, DHCP relay, DHCP options)"
+    },
+    {
+      "id": "4.5",
+      "domainId": "4",
+      "text": "Troubleshoot network performance issues using IP SLA (jitter, tracking objects, delay, connectivity)"
+    },
+    {
+      "id": "4.6",
+      "domainId": "4",
+      "text": "Troubleshoot NetFlow (v5, v9, flexible NetFlow)"
+    },
+    {
+      "id": "4.7",
+      "domainId": "4",
+      "text": "Troubleshoot network problems using Cisco DNA Center assurance (connectivity, monitoring, device health, network health)"
+    }
+  ]
+}

@@ -15,7 +15,8 @@ export interface CourseDraft {
 
 /** A course pack's address must be https on these platforms, so a custom course points at the platform itself. */
 const PLATFORM_HOME: Record<CoursePlatform, string> = {
-  "boot.dev": "https://www.boot.dev", freeCodeCamp: "https://www.freecodecamp.org", Mimo: "", Custom: "",
+  "boot.dev": "https://www.boot.dev", freeCodeCamp: "https://www.freecodecamp.org", Mimo: "",
+  "CBT Nuggets": "https://www.cbtnuggets.com", Custom: "",
 };
 
 const tidy = (s: string) => s.replace(/\s+/g, " ").trim();
@@ -110,7 +111,7 @@ export function buildCustomCourse(data: AppData, draft: CourseDraft, today: Day,
     name,
     platform: draft.platform,
     skills,
-    ...(before?.path ? { path: before.path } : {}),
+    ...(before?.paths ? { paths: before.paths } : {}),
     officialUrl: before && before.platform === draft.platform ? before.officialUrl : PLATFORM_HOME[draft.platform],
     retrieved: today,
     domains: [domain],

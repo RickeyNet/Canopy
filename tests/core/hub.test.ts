@@ -85,7 +85,7 @@ describe("lastTicked", () => {
 });
 
 describe("coursePaths", () => {
-  const inPath = (id: string, order: number): CoursePack => ({ ...structuredClone(course), id, path: { id: "p", name: "A path", order } });
+  const inPath = (id: string, order: number): CoursePack => ({ ...structuredClone(course), id, paths: [{ id: "p", name: "A path", order }] });
 
   it("lists each path once with its courses in order", () => {
     expect(coursePaths([scor, course])).toEqual([]);

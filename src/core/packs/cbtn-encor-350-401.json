@@ -1,0 +1,397 @@
+{
+  "kind": "course",
+  "id": "cbtn-encor-350-401",
+  "name": "CBT Nuggets: Cisco CCNP Enterprise Core (350-401 ENCOR) v1.2",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "networking"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/cisco/ccnp-enterprise-core",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Cisco CCNP Enterprise Core (350-401 ENCOR) v1.2",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Explain The Hierarchical Network Model Components"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Explain the Campus Architectural Layers"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Explain Enterprise Network Design Options"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Explain First Hop Redundancy Protocols"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Explain FHRP Operation"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Design High-Availability Techniques"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Review LAN Design"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Describe the SD-WAN Architecture"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Explain SD-WAN Control and Data Plane"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Explain SD-WAN Benefits and Features"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Explain Cisco Software-Defined Access"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Explain SD-Access Traffic Operation"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Explain SD-Access Onboarding and Wireless"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Review Software Defined Architectures"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Describe Quality of Service"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Perform QoS Marking"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Describe QoS Queuing"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Describe QoS Packet Drop Mechanisms"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Configure QoS with Cisco MQC"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Configure Cisco QoS Parameters"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Configure Policing and Shaping with MQC"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Review Quality of Service"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Describe Switching Mechanisms"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Describe Device and Network Virtualization"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Verify Data Virtualization Technologies"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Configure Data Virtualization Technologies"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Verify Data Path Security Technologies"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Configure Data Path Security Technologies"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Describe LISP Operation"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Describe VXLAN Operation"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Review Virtualization Technologies"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Explain VLAN Topologies"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Configure VLAN Trunking"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Describe Etherchannel Technology"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Configure Static and LACP Etherchannels"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Describe 802.1D Spanning-Tree Protocol"
+    },
+    {
+      "id": "37",
+      "domainId": "1",
+      "text": "Describe 802.1D STP Operation"
+    },
+    {
+      "id": "38",
+      "domainId": "1",
+      "text": "Calculate STP Topologies"
+    },
+    {
+      "id": "39",
+      "domainId": "1",
+      "text": "Explain STP Topology Changes"
+    },
+    {
+      "id": "40",
+      "domainId": "1",
+      "text": "Configure STP Macros and Timers"
+    },
+    {
+      "id": "41",
+      "domainId": "1",
+      "text": "Configure STP Topologies"
+    },
+    {
+      "id": "42",
+      "domainId": "1",
+      "text": "Review STP Concepts and Configuration"
+    },
+    {
+      "id": "43",
+      "domainId": "1",
+      "text": "Explain STP Topology Protection Mechanisms"
+    },
+    {
+      "id": "44",
+      "domainId": "1",
+      "text": "Explain STP Loop Protection Mechanisms"
+    },
+    {
+      "id": "45",
+      "domainId": "1",
+      "text": "Explain Rapid-PVST+"
+    },
+    {
+      "id": "46",
+      "domainId": "1",
+      "text": "Explain Multiple Spanning-Tree (MST)"
+    },
+    {
+      "id": "47",
+      "domainId": "1",
+      "text": "Review STP Protection RSTP/MST"
+    },
+    {
+      "id": "48",
+      "domainId": "1",
+      "text": "Understand EIGRP"
+    },
+    {
+      "id": "49",
+      "domainId": "1",
+      "text": "Understand OSPF"
+    },
+    {
+      "id": "50",
+      "domainId": "1",
+      "text": "Summarize and Filter with IPv4 OSPF"
+    },
+    {
+      "id": "51",
+      "domainId": "1",
+      "text": "Configure OSPFv3 for IPv6"
+    },
+    {
+      "id": "52",
+      "domainId": "1",
+      "text": "Configure OSPFv3 for IPv4"
+    },
+    {
+      "id": "53",
+      "domainId": "1",
+      "text": "Configure BGP"
+    },
+    {
+      "id": "54",
+      "domainId": "1",
+      "text": "Understand Policy-Based Routing"
+    },
+    {
+      "id": "55",
+      "domainId": "1",
+      "text": "Using Time Protocols"
+    },
+    {
+      "id": "56",
+      "domainId": "1",
+      "text": "Configure IPv4 NAT & PAT"
+    },
+    {
+      "id": "57",
+      "domainId": "1",
+      "text": "Configure FHRPs"
+    },
+    {
+      "id": "58",
+      "domainId": "1",
+      "text": "Describe Multicast Protocols"
+    },
+    {
+      "id": "59",
+      "domainId": "1",
+      "text": "Describe Multicast Trees"
+    },
+    {
+      "id": "60",
+      "domainId": "1",
+      "text": "Diagnose Network Problems"
+    },
+    {
+      "id": "61",
+      "domainId": "1",
+      "text": "Configure Flexible Netflow"
+    },
+    {
+      "id": "62",
+      "domainId": "1",
+      "text": "Configure SPAN RSPAN & ERSPAN"
+    },
+    {
+      "id": "63",
+      "domainId": "1",
+      "text": "Configure and Verify IP SLAs"
+    },
+    {
+      "id": "64",
+      "domainId": "1",
+      "text": "Configure Authentication & Authorization"
+    },
+    {
+      "id": "65",
+      "domainId": "1",
+      "text": "Configure iACLs and CoPP"
+    },
+    {
+      "id": "66",
+      "domainId": "1",
+      "text": "Describe Cisco Security Design Components"
+    },
+    {
+      "id": "67",
+      "domainId": "1",
+      "text": "Interpret Basic Python Constructs"
+    },
+    {
+      "id": "68",
+      "domainId": "1",
+      "text": "Understand Data Modelling and Serialization"
+    },
+    {
+      "id": "69",
+      "domainId": "1",
+      "text": "Understand Network Automation Scripts"
+    },
+    {
+      "id": "70",
+      "domainId": "1",
+      "text": "Configure and Verify NETCONF"
+    },
+    {
+      "id": "71",
+      "domainId": "1",
+      "text": "Understand REST-based APIs"
+    },
+    {
+      "id": "72",
+      "domainId": "1",
+      "text": "Configure and Verify RESTCONF"
+    },
+    {
+      "id": "73",
+      "domainId": "1",
+      "text": "Understand Cisco APIs & EEM"
+    },
+    {
+      "id": "74",
+      "domainId": "1",
+      "text": "Understand Agentless Network Automation"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets Cisco CCNP Enterprise Core (350-401 ENCOR) v1.2",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/ccnp-enterprise-core"
+    }
+  ]
+}

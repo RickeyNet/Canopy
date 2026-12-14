@@ -1,0 +1,94 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-logging-observability-golang",
+  "name": "boot.dev: Learn Logging and Observability in Go",
+  "platform": "boot.dev",
+  "skills": [
+    "go"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 13
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-logging-observability-golang",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Logging and Observability in Go",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Observability"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Logging"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Structured Logging"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Log Strategies"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Logging Errors"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Logging Context"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Log Storage"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Log Security"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Metrics"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Alerting"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Profiling"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Tracing"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Logging and Observability in Go",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-logging-observability-golang"
+    }
+  ]
+}

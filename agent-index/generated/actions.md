@@ -4,7 +4,7 @@ Generated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:
 
 | Action | Dispatched in |
 |---|---|
-| `addEntry` | `src/ui/components/LogModal.tsx`, `src/ui/components/QuizPanel.tsx` |
+| `addEntry` | `src/ui/components/LogModal.tsx` |
 | `editEntry` | `src/ui/components/LogModal.tsx` |
 | `deleteEntry` | `src/ui/screens/History.tsx` |
 | `addEntries` | `src/ui/screens/Sources.tsx` |
@@ -21,12 +21,15 @@ Generated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:
 | `deleteCe` | `src/ui/components/CertRenewal.tsx` |
 | `setActiveGoal` | `src/ui/screens/GoalPlaceholder.tsx` |
 | `markGoalPassed` | `src/ui/screens/Profile.tsx` |
-| `startCert` | `src/ui/components/StartTracks.tsx`, `src/ui/screens/Profile.tsx`, `src/ui/screens/Skills.tsx` |
-| `startCourse` | `src/ui/components/StartTracks.tsx`, `src/ui/components/TrackCards.tsx`, `src/ui/screens/Profile.tsx` |
-| `startPath` | `src/ui/components/StartTracks.tsx` |
+| `startCert` | `src/ui/components/Catalog.tsx`, `src/ui/screens/Profile.tsx` |
+| `startCourse` | `src/ui/components/Catalog.tsx`, `src/ui/components/TrackCards.tsx`, `src/ui/screens/Profile.tsx` |
+| `startPath` | `src/ui/components/Catalog.tsx` |
+| `finishCourse` | (core only) |
 | `tickChapter` | `src/ui/components/CourseChaptersDialog.tsx`, `src/ui/components/TrackCards.tsx`, `src/ui/screens/Blueprint.tsx` |
+| `tickLesson` | `src/ui/screens/Blueprint.tsx` |
+| `setLessonStep` | `src/ui/screens/Blueprint.tsx` |
 | `setActiveTracks` | `src/ui/screens/Profile.tsx` |
-| `viewTrack` | `src/ui/screens/Skills.tsx`, `src/ui/screens/Today.tsx` |
+| `viewTrack` | `src/ui/components/Catalog.tsx`, `src/ui/screens/Skills.tsx`, `src/ui/screens/Today.tsx` |
 | `addSourceFromSuggestion` | `src/ui/screens/Sources.tsx` |
 | `upsertProject` | `src/ui/screens/Work.tsx` |
 | `upsertTask` | `src/ui/screens/Work.tsx` |
@@ -55,4 +58,8 @@ Generated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:
 | `deleteProcedure` | `src/ui/screens/Procedures.tsx` |
 | `checkStep` | `src/ui/components/ProcedureRunner.tsx` |
 | `resetProcedure` | `src/ui/components/ProcedureRunner.tsx` |
+| `finishTest` | `src/ui/components/QuizPanel.tsx` |
+| `saveSetupDraft` | `src/ui/screens/Setup.tsx` |
+| `saveOpenTest` | `src/ui/components/QuizPanel.tsx` |
+| `discardOpenTest` | `src/ui/components/QuizPanel.tsx` |
 | `replaceAll` | `src/ui/screens/Settings.tsx`, `src/ui/state.tsx` |

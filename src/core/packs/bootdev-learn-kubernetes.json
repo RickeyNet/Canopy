@@ -1,0 +1,94 @@
+{
+  "kind": "course",
+  "id": "bootdev-learn-kubernetes",
+  "name": "boot.dev: Learn Kubernetes",
+  "platform": "boot.dev",
+  "skills": [
+    "kubernetes"
+  ],
+  "paths": [
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 16
+    }
+  ],
+  "officialUrl": "https://www.boot.dev/courses/learn-kubernetes",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Learn Kubernetes",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Pods"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Pod Management"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "ConfigMaps"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Services"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Namespaces"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Resources"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Scaling"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Health Checks"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Local Cluster"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Gateway"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Jobs"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Storage"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Learn Kubernetes",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/learn-kubernetes"
+    }
+  ]
+}

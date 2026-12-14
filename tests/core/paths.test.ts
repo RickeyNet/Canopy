@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { DERIVED, derivedTrophies, KNOWN_CERTS, PATHS, STARTING_CERTS, suggestNext } from "../../src/core/paths";
-import { listPacks } from "../../src/core/packs";
-import { isCertPack } from "../../src/core/types";
+import { listPacks, loadPack } from "../../src/core/packs";
+import { CERT_LEVELS, isCertPack, type CertPack } from "../../src/core/types";
 import { trophyXp, EARNED_CERT_XP } from "../../src/core/xp";
 
 const PANW_IDS = [
@@ -17,6 +17,15 @@ const ARUBA_IDS = [
 ];
 
 const HTB_IDS = ["htb-cape", "htb-cdep", "htb-cdsa", "htb-cjca", "htb-coae", "htb-cpts", "htb-cwee", "htb-cwes", "htb-cwpe"];
+const AWS_IDS = [
+  "aws-aif-c01", "aws-aip-c01", "aws-clf-c02", "aws-dea-c01", "aws-dop-c02", "aws-dva-c03", "aws-mla-c02", "aws-saa-c03",
+  "aws-sap-c03", "aws-scs-c03", "aws-soa-c03",
+];
+const MS_IDS = [
+  "ms-ai-103", "ms-ai-200", "ms-ai-300", "ms-ai-500", "ms-ai-901",
+  "ms-az-104", "ms-az-120", "ms-az-140", "ms-az-305", "ms-az-400", "ms-az-401", "ms-az-700", "ms-az-802", "ms-az-900",
+  "ms-dp-300", "ms-dp-420", "ms-dp-750", "ms-dp-800", "ms-dp-900",
+];
 
 // Paths and suggestions are about certs; course packs have their own tests.
 const catalog = listPacks().filter(isCertPack);
@@ -27,15 +36,15 @@ describe("suggestNext", () => {
   it("nothing earned: the starting certs", () => {
     expect(ids(suggestNext([], catalog)).sort()).toEqual([
       "aplus-220-1201", "aplus-220-1202", "aruba-campus-assoc-hpe6-a85", "aruba-security-assoc-hpe6-a78",
-      "aruba-switching-assoc-hpe6-a86", "aws-clf-c02", "ccna-200-301", "ccnaauto-200-901", "dataplus-da0-002",
-      "htb-cdsa", "htb-cjca", "htb-cwes", "panw-cyber-apprentice", "panw-cyber-practitioner", "secplus-sy0-801",
+      "aruba-switching-assoc-hpe6-a86", "aws-aif-c01", "aws-clf-c02", "ccna-200-301", "ccnaauto-200-901", "dataplus-da0-002",
+      "htb-cdsa", "htb-cjca", "htb-cwes", "ms-ai-901", "ms-az-900", "ms-dp-900", "panw-cyber-apprentice", "panw-cyber-practitioner", "secplus-sy0-801",
     ]);
   });
   it("follows the paths and never suggests an earned cert", () => {
     expect(ids(suggestNext(earned("secplus-sy0-801"), catalog))).toEqual(expect.arrayContaining(["scor-350-701", "aws-clf-c02"]));
     expect(ids(suggestNext(earned("ccna-200-301"), catalog))).toEqual(expect.arrayContaining(["encor-350-401", "scor-350-701", "ccnaauto-200-901"]));
     expect(ids(suggestNext(earned("scor-350-701"), catalog))).toEqual(["sncf-300-710", "sise-300-715", "ssca-300-740", "sdsi-300-745"]);
-    expect(ids(suggestNext(earned("aws-clf-c02"), catalog))).toEqual(["aws-saa-c03"]);
+    expect(ids(suggestNext(earned("aws-clf-c02"), catalog))).toEqual(["aws-aif-c01", "aws-saa-c03", "aws-dva-c03", "aws-soa-c03"]);
     expect(ids(suggestNext(earned("secplus-sy0-801", "scor-350-701"), catalog))).not.toContain("scor-350-701");
     expect(ids(suggestNext(earned("netplus-n10-009"), catalog))).toEqual([
       "secplus-sy0-801", "cloudplus-cv0-004", "linuxplus-xk0-006", "serverplus-sk0-005",
@@ -61,8 +70,9 @@ describe("suggestNext", () => {
   it("marks certs not in the catalog as coming later, after shipped ones", () => {
     const s = suggestNext(earned("ccna-200-301"), catalog);
     expect(s.find((x) => x.id === "scor-350-701")).toMatchObject({ shipped: true, after: "ccna-200-301" });
-    const enc = suggestNext(earned("encor-350-401"), catalog);
-    expect(enc).toEqual([{ id: "ccnp-enterprise-concentration", name: "CCNP Enterprise concentration exams", shipped: false, after: "encor-350-401" }]);
+    // Every path target ships today, so leave one out of the catalog to see it as "coming later".
+    const later = suggestNext(earned("ccna-200-301"), catalog.filter((p) => p.id !== "encor-350-401"));
+    expect(later.at(-1)).toEqual({ id: "encor-350-401", name: "CCNP Enterprise Core (ENCOR)", shipped: false, after: "ccna-200-301" });
     expect(s.findIndex((x) => x.shipped)).toBe(0);
   });
   it("HPE Aruba Networking: each Associate leads to its track's Professional", () => {
@@ -80,8 +90,35 @@ describe("suggestNext", () => {
     expect(ids(suggestNext(earned("htb-cwes"), catalog))).toEqual(["htb-cwee", "htb-coae"]);
     expect(suggestNext(earned("htb-cdsa", "htb-cdep"), catalog)).toEqual([]);
   });
+  it("AWS: foundational to the role's Associate, then Professional; the specialty follows an Associate", () => {
+    expect(ids(suggestNext(earned("aws-saa-c03"), catalog))).toEqual(["aws-sap-c03", "aws-dva-c03", "aws-dea-c01", "aws-mla-c02", "aws-scs-c03"]);
+    expect(ids(suggestNext(earned("aws-dva-c03"), catalog))).toEqual(["aws-dop-c02", "aws-mla-c02"]);
+    for (const [id, tos] of Object.entries(PATHS)) {
+      if (!id.startsWith("aws-")) continue;
+      for (const to of tos) expect(CERT_LEVELS.indexOf((loadPack(to) as CertPack).level), `${id} -> ${to}`)
+        .toBeGreaterThanOrEqual(Math.min(CERT_LEVELS.indexOf((loadPack(id) as CertPack).level), CERT_LEVELS.indexOf("professional")));
+    }
+  });
+  it("Microsoft: Azure Fundamentals to the Associates; the Experts need the Azure Administrator Associate", () => {
+    expect(ids(suggestNext(earned("ms-az-900"), catalog))).toEqual(["ms-az-104", "ms-az-700", "ms-az-802"]);
+    expect(ids(suggestNext(earned("ms-az-700"), catalog))).toEqual(["ms-az-104"]);
+    expect(ids(suggestNext(earned("ms-az-104"), catalog))).toEqual(["ms-az-305", "ms-az-400", "ms-az-401", "ms-az-700", "ms-az-140", "ms-az-120"]);
+    expect(ids(suggestNext(earned("ms-az-104", "ms-az-400"), catalog))).toEqual(["ms-az-305", "ms-az-401", "ms-az-700", "ms-az-140", "ms-az-120"]);
+    // AZ-305 and AZ-400 require an Associate: nothing but AZ-104 leads to them.
+    for (const expert of ["ms-az-305", "ms-az-400"]) {
+      expect(Object.entries(PATHS).filter(([, tos]) => tos.includes(expert)).map(([from]) => from)).toEqual(["ms-az-104"]);
+    }
+    expect(suggestNext(earned(...MS_IDS), catalog)).toEqual([]);
+  });
+  it("Microsoft data and AI: each Fundamentals to its Associates; the AI Expert needs the Apps and Agents Developer", () => {
+    expect(ids(suggestNext(earned("ms-ai-901"), catalog))).toEqual(["ms-ai-103", "ms-ai-200", "ms-ai-300"]);
+    expect(ids(suggestNext(earned("ms-ai-200"), catalog))).toEqual(["ms-ai-103"]);
+    expect(ids(suggestNext(earned("ms-ai-103"), catalog))).toEqual(["ms-ai-500"]);
+    expect(ids(suggestNext(earned("ms-dp-900"), catalog))).toEqual(["ms-dp-300", "ms-dp-420", "ms-dp-750", "ms-dp-800"]);
+    expect(Object.entries(PATHS).filter(([, tos]) => tos.includes("ms-ai-500")).map(([from]) => from)).toEqual(["ms-ai-103"]);
+  });
   it("a fully walked path suggests nothing", () => {
-    expect(suggestNext(earned("aws-clf-c02", "aws-saa-c03"), catalog)).toEqual([]);
+    expect(suggestNext(earned(...AWS_IDS), catalog)).toEqual([]);
   });
 });
 
@@ -108,24 +145,38 @@ describe("catalog and paths (every shipped pack)", () => {
     "Palo Alto Networks": ["Palo Alto Networks Learning", "Palo Alto Networks practice test"],
     "HPE Aruba Networking": ["HPE Aruba Networking training", "HPE Press study guide", "HPE Press practice tests"],
     "Hack The Box": ["HTB Academy", "HTB Labs"],
+    Microsoft: ["Microsoft Learn", "Microsoft Learn practice assessment", "MeasureUp"],
   };
 
-  it("ships exactly fifty-seven cert packs", () => {
+  it("ships exactly ninety-two cert packs", () => {
     expect([...shipped].sort()).toEqual([
-      "aplus-220-1201", "aplus-220-1202", ...ARUBA_IDS, "aws-clf-c02", "aws-saa-c03", "ccna-200-301", "ccnaauto-200-901", "cloudplus-cv0-004", "cysa-cs0-004",
-      "dataplus-da0-002", "encor-350-401", ...HTB_IDS, "linuxplus-xk0-006", "netplus-n10-009",
+      "aplus-220-1201", "aplus-220-1202", ...ARUBA_IDS, ...AWS_IDS, "ccna-200-301", "ccnaauto-200-901", "cloudplus-cv0-004", "cysa-cs0-004",
+      "dataplus-da0-002", "enarsi-300-410", "enauto-300-435", "encc-300-440", "encor-350-401", "enna-300-445", "ensdwi-300-415",
+      "ensld-300-420", ...HTB_IDS, "linuxplus-xk0-006", ...MS_IDS, "netplus-n10-009",
       ...PANW_IDS,
-      "pentest-pt0-003", "scor-350-701",
+      "pentest-pt0-003", "scor-350-701", "sdsi-300-745",
       "secplus-sy0-801", "securityx-cas-005", "serverplus-sk0-005", "sise-300-715", "sncf-300-710", "ssca-300-740",
     ]);
-    expect(shipped.size).toBe(57);
+    expect(shipped.size).toBe(92);
   });
 
-  it.each(catalog.map((p) => [p.id, p] as const))("%s lists its vendor's suggested sources, each once", (_id, p) => {
+  // Boson sells no ExSim for these (Boson's CCNP catalog, 2026-12-13): their practice exam is the one in the CBT Nuggets course.
+  const noBoson = new Set(["ensdwi-300-415", "ensld-300-420", "enauto-300-435", "encc-300-440", "enna-300-445"]);
+
+  // Adrian Cantrill has no AI Practitioner course (learn.cantrill.io/courses, 2026-12-13).
+  const noCantrill = new Set(["aws-aif-c01"]);
+
+  // No practice assessment on Microsoft Learn for these (their certification pages, 2026-12-13): AZ-401 is in beta, AZ-120 and AI-500 list none.
+  const noPracticeAssessment = new Set(["ms-az-401", "ms-az-120", "ms-ai-500"]);
+
+  it.each(catalog.map((p) => [p.id, p] as const))("%s lists its vendor's suggested sources, each once", (id, p) => {
     const names = (p.suggestedSources ?? []).map((s) => s.name);
     expect(new Set(names).size).toBe(names.length);
-    for (const provider of vendorSources[p.vendor]) expect(names.some((n) => n.startsWith(provider))).toBe(true);
-    expect(names).toHaveLength(vendorSources[p.vendor].length);
+    const providers = noBoson.has(id) ? ["CBT Nuggets"] : vendorSources[p.vendor]
+      .filter((v) => v !== "Adrian Cantrill" || !noCantrill.has(id))
+      .filter((v) => v !== "Microsoft Learn practice assessment" || !noPracticeAssessment.has(id));
+    for (const provider of providers) expect(names.some((n) => n.startsWith(provider))).toBe(true);
+    expect(names).toHaveLength(noBoson.has(id) ? 2 : providers.length);
     expect(p.suggestedSources!.some((s) => s.kind === "practice-exam")).toBe(true);
   });
 
@@ -178,14 +229,37 @@ describe("catalog and paths (every shipped pack)", () => {
       { id: "sncf-300-710", shipped: true },
       { id: "sise-300-715", shipped: true },
       { id: "ssca-300-740", shipped: true },
-      { id: "sdsi-300-745", shipped: false },
+      { id: "sdsi-300-745", shipped: true },
     ],
     "sncf-300-710": [{ id: "scor-350-701", shipped: true }],
     "sise-300-715": [{ id: "scor-350-701", shipped: true }],
     "ssca-300-740": [{ id: "scor-350-701", shipped: true }],
-    "encor-350-401": [{ id: "ccnp-enterprise-concentration", shipped: false }],
-    "aws-clf-c02": [{ id: "aws-saa-c03", shipped: true }],
-    "aws-saa-c03": [],
+    "sdsi-300-745": [{ id: "scor-350-701", shipped: true }],
+    "encor-350-401": [
+      { id: "enarsi-300-410", shipped: true },
+      { id: "ensdwi-300-415", shipped: true },
+      { id: "ensld-300-420", shipped: true },
+      { id: "enauto-300-435", shipped: true },
+      { id: "encc-300-440", shipped: true },
+      { id: "enna-300-445", shipped: true },
+    ],
+    "enarsi-300-410": [{ id: "encor-350-401", shipped: true }],
+    "ensdwi-300-415": [{ id: "encor-350-401", shipped: true }],
+    "ensld-300-420": [{ id: "encor-350-401", shipped: true }],
+    "enauto-300-435": [{ id: "encor-350-401", shipped: true }],
+    "encc-300-440": [{ id: "encor-350-401", shipped: true }],
+    "enna-300-445": [{ id: "encor-350-401", shipped: true }],
+    "aws-clf-c02": [{ id: "aws-aif-c01", shipped: true }, { id: "aws-saa-c03", shipped: true }, { id: "aws-dva-c03", shipped: true }, { id: "aws-soa-c03", shipped: true }],
+    "aws-aif-c01": [{ id: "aws-saa-c03", shipped: true }, { id: "aws-dva-c03", shipped: true }, { id: "aws-soa-c03", shipped: true }, { id: "aws-mla-c02", shipped: true }],
+    "aws-saa-c03": [{ id: "aws-sap-c03", shipped: true }, { id: "aws-dva-c03", shipped: true }, { id: "aws-dea-c01", shipped: true }, { id: "aws-mla-c02", shipped: true }, { id: "aws-scs-c03", shipped: true }],
+    "aws-dva-c03": [{ id: "aws-dop-c02", shipped: true }, { id: "aws-mla-c02", shipped: true }],
+    "aws-soa-c03": [{ id: "aws-scs-c03", shipped: true }, { id: "aws-dop-c02", shipped: true }],
+    "aws-dea-c01": [{ id: "aws-mla-c02", shipped: true }, { id: "aws-scs-c03", shipped: true }],
+    "aws-mla-c02": [{ id: "aws-aip-c01", shipped: true }],
+    "aws-sap-c03": [{ id: "aws-scs-c03", shipped: true }],
+    "aws-dop-c02": [{ id: "aws-sap-c03", shipped: true }, { id: "aws-scs-c03", shipped: true }, { id: "aws-aip-c01", shipped: true }],
+    "aws-aip-c01": [],
+    "aws-scs-c03": [],
     "panw-cyber-apprentice": [{ id: "panw-cyber-practitioner", shipped: true }],
     "panw-cyber-practitioner": [{ id: "panw-netsec-professional", shipped: true }, { id: "panw-secops-professional", shipped: true }, { id: "panw-cloudsec-professional", shipped: true }, { id: "panw-iam-engineer", shipped: true }, { id: "panw-epm-engineer", shipped: true }, { id: "panw-pam-saas-engineer", shipped: true }, { id: "panw-pam-sh-analyst", shipped: true }, { id: "panw-pam-sh-engineer", shipped: true }],
     "panw-netsec-professional": [{ id: "panw-netsec-analyst", shipped: true }, { id: "panw-ngfw-engineer", shipped: true }, { id: "panw-sd-wan-engineer", shipped: true }, { id: "panw-sse-engineer", shipped: true }],
@@ -223,6 +297,28 @@ describe("catalog and paths (every shipped pack)", () => {
     "htb-cwpe": [],
     "htb-coae": [],
     "htb-cdep": [],
+    "ms-az-900": [{ id: "ms-az-104", shipped: true }, { id: "ms-az-700", shipped: true }, { id: "ms-az-802", shipped: true }],
+    "ms-az-104": [
+      { id: "ms-az-305", shipped: true }, { id: "ms-az-400", shipped: true }, { id: "ms-az-401", shipped: true },
+      { id: "ms-az-700", shipped: true }, { id: "ms-az-140", shipped: true }, { id: "ms-az-120", shipped: true },
+    ],
+    "ms-az-700": [{ id: "ms-az-104", shipped: true }],
+    "ms-az-802": [{ id: "ms-az-104", shipped: true }],
+    "ms-az-305": [],
+    "ms-az-400": [{ id: "ms-az-401", shipped: true }],
+    "ms-az-401": [],
+    "ms-az-140": [],
+    "ms-az-120": [],
+    "ms-ai-901": [{ id: "ms-ai-103", shipped: true }, { id: "ms-ai-200", shipped: true }, { id: "ms-ai-300", shipped: true }],
+    "ms-ai-103": [{ id: "ms-ai-500", shipped: true }],
+    "ms-ai-200": [{ id: "ms-ai-103", shipped: true }],
+    "ms-ai-300": [{ id: "ms-ai-103", shipped: true }],
+    "ms-ai-500": [],
+    "ms-dp-900": [{ id: "ms-dp-300", shipped: true }, { id: "ms-dp-420", shipped: true }, { id: "ms-dp-750", shipped: true }, { id: "ms-dp-800", shipped: true }],
+    "ms-dp-300": [],
+    "ms-dp-420": [],
+    "ms-dp-750": [],
+    "ms-dp-800": [],
   };
 
   it("has an expected row for every shipped pack", () => {
@@ -243,12 +339,13 @@ describe("catalog and paths (every shipped pack)", () => {
       "cysa-cs0-004", "pentest-pt0-003", "securityx-cas-005", "scor-350-701", "aws-clf-c02", "encor-350-401", "ccnaauto-200-901",
     ]);
     expect(ids(suggestNext(earned("ccna-200-301", "encor-350-401"), catalog))).toEqual([
-      "scor-350-701", "ccnaauto-200-901", "ccnp-enterprise-concentration",
+      "scor-350-701", "ccnaauto-200-901", "enarsi-300-410", "ensdwi-300-415", "ensld-300-420", "enauto-300-435", "encc-300-440",
+      "enna-300-445",
     ]);
   });
 
   it("earned with an earned date behaves the same", () => {
-    expect(ids(suggestNext([{ packId: "aws-clf-c02", on: "2026-01-02" }], catalog))).toEqual(["aws-saa-c03"]);
+    expect(ids(suggestNext([{ packId: "aws-clf-c02", on: "2026-01-02" }], catalog))).toEqual(["aws-aif-c01", "aws-saa-c03", "aws-dva-c03", "aws-soa-c03"]);
   });
 });
 
@@ -268,7 +365,7 @@ describe("CCNP Security trophy", () => {
   });
   it("every shipped concentration counts towards the trophy", () => {
     const trophy = DERIVED.find((t) => t.id === "ccnp-security")!;
-    for (const id of ["sncf-300-710", "sise-300-715", "ssca-300-740"]) {
+    for (const id of ["sncf-300-710", "sise-300-715", "ssca-300-740", "sdsi-300-745"]) {
       expect(trophy.anyOf).toContain(id);
       expect(catalog.some((p) => p.id === id)).toBe(true);
     }
@@ -288,7 +385,38 @@ describe("CCNP Security trophy", () => {
   it("once earned, the path suggests only the other concentrations", () => {
     expect(ids(suggestNext(earned("scor-350-701", "sncf-300-710"), catalog))).toEqual(["sise-300-715", "ssca-300-740", "sdsi-300-745"]);
     expect(suggestNext(earned("scor-350-701", "sncf-300-710", "sise-300-715", "ssca-300-740"), catalog)).toEqual([
-      { id: "sdsi-300-745", name: "CCNP Security: Security Infrastructure Design (SDSI)", shipped: false, after: "scor-350-701" },
+      { id: "sdsi-300-745", name: "CCNP Security: Security Infrastructure Design (SDSI)", shipped: true, after: "scor-350-701" },
+    ]);
+  });
+});
+
+describe("CCNP Enterprise trophy", () => {
+  const CONC = ["enarsi-300-410", "ensdwi-300-415", "ensld-300-420", "enauto-300-435", "encc-300-440", "enna-300-445"];
+  it.each(CONC)("ENCOR + %s = CCNP Enterprise, in either order", (conc) => {
+    expect(derivedTrophies(earned(conc))).toEqual([]);
+    expect(derivedTrophies(earned("encor-350-401"))).toEqual([]);
+    expect(derivedTrophies(earned(conc, "ccna-200-301", "encor-350-401"))).toEqual([
+      { id: "ccnp-enterprise", name: "CCNP Enterprise", from: ["encor-350-401"], anyOf: CONC },
+    ]);
+  });
+  it("every concentration is a shipped pack; the trophy pays one +500 XP bonus however many are earned", () => {
+    const trophy = DERIVED.find((t) => t.id === "ccnp-enterprise")!;
+    for (const id of trophy.anyOf!) expect(catalog.some((p) => p.id === id)).toBe(true);
+    expect(trophyXp({ earned: earned("encor-350-401", "enarsi-300-410") })).toBe(3 * EARNED_CERT_XP);
+    const all = earned("encor-350-401", ...CONC);
+    expect(derivedTrophies(all)).toHaveLength(1);
+    expect(trophyXp({ earned: all })).toBe((CONC.length + 2) * EARNED_CERT_XP);
+  });
+  it("Enterprise concentrations don't make CCNP Security, nor Security ones CCNP Enterprise", () => {
+    expect(derivedTrophies(earned("scor-350-701", "enarsi-300-410"))).toEqual([]);
+    expect(derivedTrophies(earned("encor-350-401", "sise-300-715"))).toEqual([]);
+    expect(derivedTrophies(earned("encor-350-401", "ensld-300-420", "scor-350-701", "sise-300-715")).map((t) => t.id)).toEqual([
+      "ccnp-security", "ccnp-enterprise",
+    ]);
+  });
+  it("once earned, the path suggests only the other concentrations", () => {
+    expect(ids(suggestNext(earned("encor-350-401", "enauto-300-435"), catalog))).toEqual([
+      "enarsi-300-410", "ensdwi-300-415", "ensld-300-420", "encc-300-440", "enna-300-445",
     ]);
   });
 });

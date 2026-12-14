@@ -1,0 +1,138 @@
+{
+  "kind": "course",
+  "id": "mimo-ai-agents",
+  "name": "Mimo: AI Agents",
+  "platform": "Mimo",
+  "skills": [
+    "ai"
+  ],
+  "officialUrl": "https://mimo.org/courses/ai-agents",
+  "retrieved": "2026-12-13",
+  "note": "2 more sections are still to come.",
+  "domains": [
+    {
+      "id": "1",
+      "name": "AI Agents",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Building AI Agents",
+      "details": [
+        "Learn how to build AI agents to automate tasks."
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "How AI Agents Work",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "What AI Agents Can Do",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Your First ChatGPT Task",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Connect Your Work Apps",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Find New Customers",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Research Competitors",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.7",
+          "title": "Schedule Tasks",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.8",
+          "title": "Watch Your Competitors",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "ChatGPT Work & Building with Codex",
+      "details": [
+        "Hand off big tasks to Work, and build apps with Codex."
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Meet Chat, Work & Codex",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Delegate to ChatGPT Work",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Plan a Weekend Trip",
+          "kind": "practice",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Build Software with Codex",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Pitch with a Prototype",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.6",
+          "title": "Share Your Prototype",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.7",
+          "title": "Build Meeting Bingo",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo AI Agents",
+      "kind": "course",
+      "url": "https://mimo.org/web/274/section/0"
+    }
+  ]
+}

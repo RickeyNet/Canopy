@@ -1,20 +1,23 @@
 import { IDLE, answerPrompt, runCommand, type FocusCommand } from "./focus";
-import { firstUnfinishedInPath, pathCourses, ticksUpTo } from "./courses";
+import { firstUnfinishedInPath, pathCourses, pathOrder, setLessonStep, tickChapter, tickLesson, ticksUpTo } from "./courses";
 import {
   degreeTracksOf, deleteTerm, setActiveDegree, setCourseState, setTargetDate, startDegree, switchDegree, upsertTerm,
 } from "./degree";
 import { checkPack, findPack, listPacks, loadPack, packDeleteBlock } from "./packs";
 import { cleanDegree, customDegreesOf, degreeErrors, isBundledDegree } from "./packs/degrees";
 import { proceduresOf, resetRun, setStep } from "./procedures";
-import { dayQuests, generateQuests } from "./quests";
+import { latestCheck, MAX_OFFSET } from "./readiness";
+import { addStems, MAX_OPEN_TESTS, MAX_TEST_HISTORY, openTestsOf, recentStemsOf, testHistoryOf } from "./testSession";
+import { generateQuests, planDay } from "./quests";
 import {
   AI_PROVIDERS, BREAK_KINDS, ENTRY_TYPES, EXERCISES, FOCUS_KINDS, TASK_STATUSES, THEMES, WINDOW_FRAMES, isCertPack, isCoursePack,
   type AiProvider, type AppData, type BreakEvent, type CeCredit, type CertTrack, type ConfidenceEvent, type CoursePack, type Day,
   type DegreeCourseState, type DegreePack, type DegreeTerm, type EarnedCert,
   type EntryType, type Exercise, type ExerciseSettings, type FocusRun, type FocusSession, type FocusSettings, type FocusTarget,
   type LogEntry, type Pack, type Procedure, type Profile, type Project, type Quest, type RoundState, type Settings, type Source,
-  type Todo, type WorkTask,
+  type QuizTemplateKind, type ReadinessCheck, type SetupDraft, type TestSession, type Todo, type WorkTask,
 } from "./types";
+import type { OnboardingPlan, OnboardingStep } from "./onboarding";
 
 export function newId(): string {
   return globalThis.crypto.randomUUID();
@@ -29,7 +32,10 @@ const DEFAULT_SETTINGS: Settings = {
   windowFrame: "retro",
   aiProvider: "anthropic",
   aiModels: { anthropic: "claude-opus-5-5", "claude-code": "", openai: "", xai: "" },
+  quizTemplates: {},
 };
+/** Longest practice-test prompt template the user may save. */
+export const MAX_TEMPLATE = 8000;
 /** Allowed [min, max] of each focus number. */
 export const FOCUS_LIMITS: Record<keyof FocusSettings, [number, number]> = {
   focusMin: [5, 90], shortBreakMin: [1, 30], longBreakMin: [1, 30], roundsPerLong: [2, 8],
@@ -58,6 +64,8 @@ export function defaultData(): AppData {
     procedures: [],
     degrees: [],
     customDegrees: [],
+    testHistory: [],
+    recentStems: {},
   };
 }
 
@@ -128,7 +136,48 @@ export function migrate(raw: unknown): AppData {
     procedures: proceduresOf(r.procedures),
     degrees,
     customDegrees,
+    testHistory: testHistoryOf(r.testHistory),
+    recentStems: recentStemsOf(r.recentStems),
+    ...setupDraftOf(r.setupDraft),
+    ...withOpenTests(openTestsOf(r.openTests)),
   };
+}
+
+/** `openTests` only when there are some, so files without unfinished tests stay as they were. */
+const withOpenTests = (openTests: TestSession[]): { openTests?: TestSession[] } => (openTests.length ? { openTests } : {});
+
+/** Data with these unfinished tests in place of the old ones. */
+function setOpenTests(d: AppData, openTests: TestSession[]): AppData {
+  const { openTests: _old, ...rest } = d;
+  return { ...rest, ...withOpenTests(openTests.slice(-MAX_OPEN_TESTS)) };
+}
+
+const SETUP_STEPS: OnboardingStep[] = ["pursue", "degree", "compare", "held", "studying", "courses", "progress", "review"];
+
+/**
+ * A saved getting-started draft, if it has the plan's shape (onboarding.ts reads these fields without checks). Pack ids
+ * that no longer exist are harmless: onboarding only shows what the packs offer.
+ */
+function setupDraftOf(v: unknown): { setupDraft?: SetupDraft } {
+  if (!obj(v) || !obj(v.plan)) return {};
+  const p = v.plan;
+  const strings = (x: unknown) => Array.isArray(x) && x.every((s) => typeof s === "string");
+  const record = (x: unknown, ok: (y: unknown) => boolean) => obj(x) && !Array.isArray(x) && Object.values(x).every(ok);
+  const str = (y: unknown) => typeof y === "string";
+  const progress = (y: unknown) => obj(y) && record(y.domains, (n) => typeof n === "number") && record(y.topics, (n) => typeof n === "number")
+    && str(y.score) && str(y.source) && str(y.scoreDate);
+  const optional = (x: unknown, ok: (y: unknown) => boolean) => x === undefined || ok(x);
+  const valid = strings(p.pursuing) && strings(p.studying) && record(p.earned, str) && record(p.examDates, str) && record(p.taking, str)
+    && record(p.progress, progress) && record(p.ticked, strings)
+    && optional(p.completed, strings) && optional(p.chapterOn, (x) => record(x, str)) && optional(p.paths, (x) => record(x, str))
+    && optional(p.lessonsTicked, (x) => record(x, strings))
+    && optional(p.lessonAt, (x) => record(x, (y) => obj(y) && str(y.id) && typeof y.step === "number"))
+    && optional(p.degree, (x) => obj(x) && str(x.packId) && record(x.courses, obj))
+    && optional(p.degreeCerts, (x) => record(x, str));
+  if (!valid) return {};
+  const step = SETUP_STEPS.includes(v.step as OnboardingStep) ? (v.step as OnboardingStep) : "pursue";
+  const item = typeof v.item === "number" && Number.isInteger(v.item) && v.item >= 0 ? v.item : 0;
+  return { setupDraft: { plan: p as unknown as OnboardingPlan, step, item } };
 }
 
 /**
@@ -185,6 +234,8 @@ function migrateV1(r: Record<string, unknown>): AppData {
     procedures: [],
     degrees: [],
     customDegrees: [],
+    testHistory: [],
+    recentStems: {},
   };
 }
 
@@ -208,7 +259,16 @@ function settingsOf(v: unknown): Settings {
   s.aiModels = Object.fromEntries(
     AI_PROVIDERS.map((p) => [p, typeof models[p] === "string" && models[p] ? models[p] : DEFAULT_SETTINGS.aiModels[p]]),
   ) as Record<AiProvider, string>;
+  s.quizTemplates = templatesOf(raw.quizTemplates);
   return s;
+}
+
+/** The user's own prompt templates: non-blank text only, cut to MAX_TEMPLATE. */
+function templatesOf(v: unknown): Partial<Record<QuizTemplateKind, string>> {
+  const t: Record<string, unknown> = obj(v) ? v : {};
+  const out: Partial<Record<QuizTemplateKind, string>> = {};
+  for (const k of ["cert", "course"] as const) if (nonBlank(t[k])) out[k] = (t[k] as string).slice(0, MAX_TEMPLATE);
+  return out;
 }
 
 /** A whole number within [min, max], or the fallback when v isn't a number. */
@@ -323,20 +383,39 @@ const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 
 /**
  * A bad exam date, missing target or bad chapter tick must not cost the whole track (and hide its history):
- * drop or default the field. Chapter ticks keep only text ids with a valid day.
+ * drop or default the field. Chapter ticks keep only text ids with a valid day; lesson ticks only those with a valid
+ * day (`live` kept only when true); the lesson in progress only with a whole step of 1 or more.
  */
 function normTrack(v: unknown): unknown {
   if (!obj(v)) return v;
-  const { examDate, targetConfidence, chaptersDone, ...rest } = v;
+  const { examDate, targetConfidence, chaptersDone, lessonsDone, lessonAt, readinessCheck, ...rest } = v;
   const ticks = obj(chaptersDone) && !Array.isArray(chaptersDone)
     ? { chaptersDone: Object.fromEntries(Object.entries(chaptersDone).filter(([, d]) => typeof d === "string" && DAY_RE.test(d))) }
+    : {};
+  const lessons = obj(lessonsDone) && !Array.isArray(lessonsDone)
+    ? {
+      lessonsDone: Object.fromEntries(Object.entries(lessonsDone).flatMap(([id, t]) =>
+        obj(t) && typeof t.on === "string" && DAY_RE.test(t.on) ? [[id, t.live === true ? { on: t.on, live: true } : { on: t.on }]] : [])),
+    }
+    : {};
+  const at = obj(lessonAt) && typeof lessonAt.id === "string" && Number.isInteger(lessonAt.step) && (lessonAt.step as number) >= 1
+    ? { lessonAt: { id: lessonAt.id, step: lessonAt.step as number } }
     : {};
   return {
     ...rest,
     targetConfidence: typeof targetConfidence === "number" && Number.isFinite(targetConfidence) ? targetConfidence : DEFAULT_TARGET,
     ...(typeof examDate === "string" && DAY_RE.test(examDate) ? { examDate } : {}),
     ...ticks,
+    ...lessons,
+    ...at,
+    ...(isCheck(readinessCheck) ? { readinessCheck: readinessCheck } : {}),
   };
+}
+/** A stored readiness check: percentages, and an offset within the readiness limit. */
+function isCheck(v: unknown): v is ReadinessCheck {
+  const pct = (x: unknown) => typeof x === "number" && Number.isFinite(x) && x >= 0 && x <= 100;
+  return obj(v) && typeof v.entryId === "string" && validTime(v.at) && pct(v.predicted) && pct(v.actual) &&
+    typeof v.offset === "number" && Number.isFinite(v.offset) && Math.abs(v.offset) <= MAX_OFFSET;
 }
 function isTrack(v: unknown, custom: Pack[] = []): v is CertTrack {
   return obj(v) && typeof v.id === "string" && knownPack(v.packId, custom) &&
@@ -397,7 +476,7 @@ export type Action =
   | { t: "deleteSource"; id: string }
   | { t: "setTrack"; track: CertTrack }
   | { t: "setSettings"; s: Partial<Settings> }
-  /** Today's quests: without `trackId`, spread over the active tracks (`dayQuests`); with it, three for that track. */
+  /** Today's quests: without `trackId`, the day planned over the active tracks (`planDay`: a cert near its exam takes them all); with it, three for that track. */
   | { t: "ensureQuests"; today: Day; trackId?: string }
   | { t: "setEarned"; packId: string; earned: boolean; on?: Day }
   /** An earned cert was renewed on a day (a retaken exam, a renewal course). Pays no XP. */
@@ -423,8 +502,17 @@ export type Action =
    * every chapter ticked on `on` (so their trophies); the chosen one starts as `startCourse` does.
    */
   | { t: "startPath"; pathId: string; packId?: string; doneUpTo?: string; on: Day }
+  /** A course already completed: its track gets every chapter ticked on `on` (no XP) and doesn't join the active ones. */
+  | { t: "finishCourse"; packId: string; on: Day }
   /** Tick or untick one chapter of a course track. Ticking pays no XP. */
   | { t: "tickChapter"; trackId: string; chapterId: string; done: boolean; on: Day }
+  /**
+   * Tick or untick one lesson of a course track (`courses.ts` `tickLesson`). `live`: ticked while studying, so it pays
+   * XP; onboarding's ticks leave it out.
+   */
+  | { t: "tickLesson"; trackId: string; lessonId: string; done: boolean; on: Day; live?: boolean }
+  /** The step reached in the lesson in progress; 0 clears it. */
+  | { t: "setLessonStep"; trackId: string; lessonId: string; step: number }
   /** The active tracks in the user's order; unknown ids are dropped. */
   | { t: "setActiveTracks"; ids: string[] }
   /** Which active track Blueprint, Sources and History show. */
@@ -474,21 +562,40 @@ export type Action =
   | { t: "deleteProcedure"; id: string }
   | { t: "checkStep"; id: string; index: number; checked: boolean; at: string }
   | { t: "resetProcedure"; id: string }
+  /**
+   * A submitted practice test: its quiz entries (`quizEntries`, one per topic) are logged, the session is kept for
+   * History's review (the newest MAX_TEST_HISTORY) and its stems join the track's recent stems.
+   */
+  | { t: "finishTest"; session: TestSession; entries: LogEntry[] }
+  /** Keep getting started's choices so far; null drops them ("Start studying" does). */
+  | { t: "saveSetupDraft"; draft: SetupDraft | null }
+  /** Keep an unfinished practice test as it stands (newest last), so it can be resumed. Ignored once submitted. */
+  | { t: "saveOpenTest"; session: TestSession }
+  /** Drop an unfinished practice test ("Discard test"). */
+  | { t: "discardOpenTest"; id: string }
   | { t: "replaceAll"; data: AppData };
 
 export function reducer(d: AppData, a: Action): AppData {
   switch (a.t) {
-    case "addEntry":
-      return {
+    case "addEntry": {
+      const next = {
         ...d,
         entries: [...d.entries, a.e],
         settings: { ...d.settings, lastEntryType: a.e.type, lastMinutes: a.e.minutes, lastTrackId: a.e.trackId },
       };
-    case "editEntry":
+      return a.e.type === "practice-exam" ? recheck(next, a.e.trackId) : next;
+    }
+    case "editEntry": {
       // An edit never moves a session to another cert: it keeps the track it was logged on.
-      return { ...d, entries: d.entries.map((e) => (e.id === a.e.id ? { ...a.e, trackId: e.trackId } : e)) };
-    case "deleteEntry":
-      return { ...d, entries: d.entries.filter((e) => e.id !== a.id) };
+      const old = d.entries.find((e) => e.id === a.e.id);
+      const next = { ...d, entries: d.entries.map((e) => (e.id === a.e.id ? { ...a.e, trackId: e.trackId } : e)) };
+      return old && (old.type === "practice-exam" || a.e.type === "practice-exam") ? recheck(next, old.trackId) : next;
+    }
+    case "deleteEntry": {
+      const old = d.entries.find((e) => e.id === a.id);
+      const next = { ...d, entries: d.entries.filter((e) => e.id !== a.id) };
+      return old?.type === "practice-exam" ? recheck(next, old.trackId) : next;
+    }
     case "addEntries": {
       const ids = new Set(a.es.map((e) => e.id));
       return { ...d, entries: [...d.entries.filter((e) => !ids.has(e.id)), ...a.es] };
@@ -509,8 +616,8 @@ export function reducer(d: AppData, a: Action): AppData {
       return { ...d, settings: settingsOf({ ...d.settings, ...a.s }) };
     case "ensureQuests": {
       if (a.trackId === undefined) {
-        const add = dayQuests(d, a.today);
-        return add.length ? { ...d, quests: [...d.quests, ...add] } : d;
+        const quests = planDay(d, a.today);
+        return quests === d.quests ? d : { ...d, quests };
       }
       const track = d.tracks.find((t) => t.id === a.trackId);
       if (!track || d.quests.some((q) => q.day === a.today && q.trackId === track.id)) return d;
@@ -594,22 +701,23 @@ export function reducer(d: AppData, a: Action): AppData {
       const current = a.packId === undefined ? firstUnfinishedInPath(d, a.pathId) : courses.find((p) => p.id === a.packId);
       if (!current) return d;
       let next = d;
-      for (const earlier of courses.filter((p) => p.path!.order < current.path!.order)) {
-        const { data, track } = courseTrack(next, earlier);
-        const finished = { ...track, chaptersDone: ticksUpTo(earlier, track.chaptersDone, earlier.subtopics[earlier.subtopics.length - 1]?.id, a.on) };
-        next = { ...data, tracks: data.tracks.map((t) => (t.id === track.id ? finished : t)) };
+      const at = pathOrder(current, a.pathId)!;
+      for (const earlier of courses.filter((p) => pathOrder(p, a.pathId)! < at)) {
+        next = finishCourse(next, earlier, a.on);
       }
       return startCourse(next, current.id, a.doneUpTo, a.on);
     }
-    case "tickChapter": {
-      const track = d.tracks.find((t) => t.id === a.trackId);
-      const pack = track && knownCourse(track.packId, d.customPacks);
-      if (!track || !pack || !pack.subtopics.some((s) => s.id === a.chapterId)) return d;
-      const { [a.chapterId]: was, ...rest } = track.chaptersDone ?? {};
-      if (a.done === (was !== undefined)) return d;
-      const chaptersDone = a.done ? { ...rest, [a.chapterId]: a.on } : rest;
-      return { ...d, tracks: d.tracks.map((t) => (t.id === track.id ? { ...track, chaptersDone } : t)) };
+    case "finishCourse": {
+      const pack = knownCourse(a.packId, d.customPacks);
+      return pack ? finishCourse(d, pack, a.on) : d;
     }
+    case "tickChapter": {
+      return withCourseTrack(d, a.trackId, (pack, track) => tickChapter(pack, track, a.chapterId, a.done, a.on));
+    }
+    case "tickLesson":
+      return withCourseTrack(d, a.trackId, (pack, track) => tickLesson(pack, track, a.lessonId, a.done, a.on, a.live === true));
+    case "setLessonStep":
+      return withCourseTrack(d, a.trackId, (pack, track) => setLessonStep(pack, track, a.lessonId, a.step));
     case "setActiveTracks":
       return { ...d, profile: withActive(d.profile, [...new Set(a.ids)].filter((id) => d.tracks.some((t) => t.id === id))) };
     case "viewTrack":
@@ -687,9 +795,46 @@ export function reducer(d: AppData, a: Action): AppData {
       return withProcedure(d, a.id, (p) => setStep(p, a.index, a.checked, a.at));
     case "resetProcedure":
       return withProcedure(d, a.id, resetRun);
+    case "finishTest": {
+      if (!a.session.submittedAt || d.testHistory.some((s) => s.id === a.session.id)) return d;
+      const session = { ...a.session, entryIds: a.entries.map((e) => e.id) };
+      const last = a.entries[a.entries.length - 1];
+      return {
+        ...setOpenTests(d, (d.openTests ?? []).filter((x) => x.id !== a.session.id)),
+        entries: [...d.entries, ...a.entries],
+        testHistory: [...d.testHistory, session].slice(-MAX_TEST_HISTORY),
+        recentStems: { ...d.recentStems, [a.session.trackId]: addStems(d.recentStems[a.session.trackId] ?? [], a.session) },
+        settings: last ? { ...d.settings, lastTrackId: last.trackId } : d.settings,
+      };
+    }
+    case "saveOpenTest": {
+      const s = a.session;
+      if (s.submittedAt || d.testHistory.some((x) => x.id === s.id)) return d;
+      return setOpenTests(d, [...(d.openTests ?? []).filter((x) => x.id !== s.id), s]);
+    }
+    case "discardOpenTest":
+      return d.openTests?.some((x) => x.id === a.id) ? setOpenTests(d, d.openTests.filter((x) => x.id !== a.id)) : d;
+    case "saveSetupDraft": {
+      const { setupDraft: _old, ...rest } = d;
+      return a.draft ? { ...rest, setupDraft: a.draft } : rest;
+    }
     case "replaceAll":
       return a.data;
   }
+}
+
+/**
+ * Rewrite a cert track's readiness check from its latest scored practice exam (core/readiness.ts), after a practice
+ * exam is logged, edited or deleted. No scored exam left: the check is removed.
+ */
+function recheck(d: AppData, trackId: string): AppData {
+  const track = d.tracks.find((t) => t.id === trackId);
+  const pack = track && findPack(track.packId, d.customPacks);
+  if (!track || !pack || !isCertPack(pack)) return d;
+  const check = latestCheck(d, pack, track);
+  const { readinessCheck: _old, ...rest } = track;
+  const updated: CertTrack = check ? { ...rest, readinessCheck: check } : rest;
+  return { ...d, tracks: d.tracks.map((t) => (t.id === trackId ? updated : t)) };
 }
 
 function updateCourse(d: AppData, next: CoursePack): AppData {
@@ -704,6 +849,15 @@ function updateCourse(d: AppData, next: CoursePack): AppData {
       ? { ...t, chaptersDone: Object.fromEntries(Object.entries(t.chaptersDone).filter(([id]) => chapters.has(id))) }
       : t)),
   };
+}
+
+/** Changes one course track in place; an unknown track, a cert track or no change leaves the data as it is. */
+function withCourseTrack(d: AppData, trackId: string, change: (pack: CoursePack, track: CertTrack) => CertTrack): AppData {
+  const track = d.tracks.find((t) => t.id === trackId);
+  const pack = track && knownCourse(track.packId, d.customPacks);
+  if (!track || !pack) return d;
+  const next = change(pack, track);
+  return next === track ? d : { ...d, tracks: d.tracks.map((t) => (t.id === track.id ? next : t)) };
 }
 
 function withProcedure(d: AppData, id: string, change: (p: Procedure) => Procedure): AppData {
@@ -734,6 +888,13 @@ function courseTrack(d: AppData, pack: CoursePack): { data: AppData; track: Cert
   if (found) return { data: d, track: found };
   const track: CertTrack = { id: freeTrackId(d, pack.id), packId: pack.id, targetConfidence: DEFAULT_TARGET, chaptersDone: {} };
   return { data: { ...d, tracks: [...d.tracks, track] }, track };
+}
+
+/** Every chapter of a course ticked on its track (made if missing). Earlier ticks keep their day. */
+function finishCourse(d: AppData, pack: CoursePack, on: Day): AppData {
+  const { data, track } = courseTrack(d, pack);
+  const finished = { ...track, chaptersDone: ticksUpTo(pack, track.chaptersDone, pack.subtopics[pack.subtopics.length - 1]?.id, on) };
+  return { ...data, tracks: data.tracks.map((t) => (t.id === track.id ? finished : t)) };
 }
 
 /** Start (or pick up) a course: "Done up to" ticks, no log entries, no XP; it joins the active tracks at the end. */

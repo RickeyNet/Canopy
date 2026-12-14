@@ -139,15 +139,35 @@ describe("certBranches", () => {
     before(comptia, "aplus-220-1201", "netplus-n10-009");
     before(comptia, "netplus-n10-009", "cysa-cs0-004");
     before(comptia, "cysa-cs0-004", "securityx-cas-005");
-    expect(comptia[comptia.length - 1]).toBe("comptia-a-plus");
+    expect(comptia.slice(0, 4)).toEqual(["aplus-220-1201", "aplus-220-1202", "comptia-a-plus", "netplus-n10-009"]);
     const cisco = ids(d, "Cisco");
-    before(cisco, "ccna-200-301", "scor-350-701");
-    before(cisco, "scor-350-701", "sise-300-715");
-    expect(cisco[cisco.length - 1]).toBe("ccnp-security");
+    expect(cisco).toEqual([
+      "ccna-200-301", "scor-350-701", "sncf-300-710", "sise-300-715", "ssca-300-740", "sdsi-300-745", "ccnp-security", "encor-350-401",
+      "enarsi-300-410", "ensdwi-300-415", "ensld-300-420", "enauto-300-435", "encc-300-440", "enna-300-445", "ccnp-enterprise", "ccnaauto-200-901",
+    ]);
     expect(cert(d, "ccna-200-301").depth).toBe(0);
     expect(cert(d, "scor-350-701").depth).toBe(1);
     expect(cert(d, "sise-300-715").depth).toBe(2);
     expect(cert(d, "ccnp-security")).toMatchObject({ capstone: true, depth: 3 });
+    expect(cert(d, "enarsi-300-410").depth).toBe(2);
+    expect(cert(d, "ccnp-enterprise")).toMatchObject({ capstone: true, depth: 3 });
+  });
+
+  it("orders depth-first: SCOR, then its concentrations, then ENCOR and its concentrations", () => {
+    const order = certPathOrder([]);
+    const at = (id: string) => order.get(id)!.order;
+    const seq = ["ccna-200-301", "scor-350-701", "sncf-300-710", "sise-300-715", "ssca-300-740", "sdsi-300-745", "encor-350-401", "enarsi-300-410", "ensdwi-300-415",
+      "ensld-300-420", "enauto-300-435", "encc-300-440", "enna-300-445"];
+    for (let i = 1; i < seq.length; i++) expect(at(seq[i])).toBe(at(seq[i - 1]) + 1);
+    // Depth stays the fewest steps from a starting cert; a starting cert another one leads to stays a root.
+    expect(order.get("scor-350-701")!.depth).toBe(1);
+    expect(order.get("sise-300-715")!.depth).toBe(2);
+    expect(order.get("ccnaauto-200-901")).toMatchObject({ depth: 0 });
+    expect(at("ccnaauto-200-901")).toBeGreaterThan(at("enna-300-445"));
+    // Each cert once, under the last of its nearest predecessors: Network+ after both A+ cores, an Architect after
+    // all its track's Specialists.
+    expect(at("netplus-n10-009")).toBe(at("aplus-220-1202") + 1);
+    expect(at("panw-netsec-architect")).toBe(at("panw-sse-engineer") + 1);
   });
 
   it("walks from starting certs first, then from certs no path reaches", () => {

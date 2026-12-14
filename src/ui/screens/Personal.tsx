@@ -3,11 +3,14 @@ import { newId } from "../../core/data";
 import { splitTodos } from "../../core/personal";
 import type { Todo } from "../../core/types";
 import { useApp } from "../state";
+import { useCelebrate } from "../useCelebrate";
 import { Dialog } from "./Work";
 import { Tip } from "../components/Tip";
+import { DatePicker } from "../components/DatePicker";
 
 export function Personal() {
   const { data, dispatch, today } = useApp();
+  const run = useCelebrate();
   const [title, setTitle] = useState("");
   const [due, setDue] = useState("");
   const [editing, setEditing] = useState<Todo | null>(null);
@@ -19,7 +22,7 @@ export function Personal() {
       <label className="check-label grow">
         <input type="checkbox" checked={!!t.done} onChange={(e) => {
           const { done: _, ...rest } = t;
-          dispatch({ t: "upsertTodo", todo: e.target.checked ? { ...rest, done: today } : rest });
+          run({ t: "upsertTodo", todo: e.target.checked ? { ...rest, done: today } : rest });
         }} />
         <span>{t.title}</span>
       </label>
@@ -48,7 +51,7 @@ export function Personal() {
           setDue("");
         }}>
           <label><span className="label">To-do</span><input value={title} onChange={(e) => setTitle(e.target.value)} /></label>
-          <label className="todo-due"><span className="label">Due date (optional)</span><input type="date" value={due} onChange={(e) => setDue(e.target.value)} /></label>
+          <label className="todo-due"><span className="label">Due date (optional)</span><DatePicker clearable value={due} onChange={setDue} /></label>
           <button className="btn primary" disabled={!title.trim()}>Add to-do</button>
         </form>
       </section>
@@ -93,7 +96,7 @@ function EditDialog({ todo, onClose }: { todo: Todo; onClose: () => void }) {
         onClose();
       }}>
         <label><span className="label">To-do</span><input value={title} onChange={(e) => setTitle(e.target.value)} /></label>
-        <label><span className="label">Due date (optional)</span><input type="date" value={due} onChange={(e) => setDue(e.target.value)} /></label>
+        <label><span className="label">Due date (optional)</span><DatePicker clearable value={due} onChange={setDue} /></label>
         <div className="actions">
           <button type="button" className="btn" onClick={onClose}>Cancel</button>
           <button type="submit" className="btn primary" disabled={!title.trim()}>Save changes</button>

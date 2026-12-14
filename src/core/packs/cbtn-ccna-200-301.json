@@ -1,0 +1,317 @@
+{
+  "kind": "course",
+  "id": "cbtn-ccna-200-301",
+  "name": "CBT Nuggets: CCNA Cisco Certified Network Associate (200-301 CCNA) v2.0",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "networking"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/cisco/ccna",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CCNA Cisco Certified Network Associate (200-301 CCNA) v2.0",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Meet Your Network – Devices and Roles"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Using Network Models"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Network Topology Architectures"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Virtualization Fundamentals"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Cisco IOS CLI Fundamentals"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Testing Network Reachability"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Using CDP and LLDP"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Protocol Behavior on the Wire"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Describe Copper Cabling Fundamentals"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Describe Fiber Cabling Fundamentals"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Configure Ethernet Speed and Duplex"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Troubleshoot Interface and Cable Issues"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Ethernet Framing and Transmission"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Layer 2 Switching"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "IPv4 Fundamentals"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "IPv4 Subnetting"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "IPv4 VLSM"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Describe IPv6 Addressing"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Explain IPv6 Services and Configuration"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Multilayer Switches"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "VLAN Fundamentals"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "802.1Q Trunking"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Inter-VLAN Routing"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "EtherChannel and LACP"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Edge-Host Connectivity"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Spanning Tree Protocol"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Configure and Secure STP"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Describe Wireless Principles"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Explain Wireless Bands and Channels"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Explain Wireless Security"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Troubleshoot Wireless Client Connectivity"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Explain Wireless Network Configurations"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Configure IPv4 Static Routes"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Configure IPv6 Static Routes"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Reading the Routing Table"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Explain OSPF Fundamentals"
+    },
+    {
+      "id": "37",
+      "domainId": "1",
+      "text": "Configure Single-Area OSPFv2"
+    },
+    {
+      "id": "38",
+      "domainId": "1",
+      "text": "Configure an OSPFv2 Topology"
+    },
+    {
+      "id": "39",
+      "domainId": "1",
+      "text": "Configure Single-Area OSPFv3"
+    },
+    {
+      "id": "40",
+      "domainId": "1",
+      "text": "Troubleshoot OSPFv2 and OSPFv3"
+    },
+    {
+      "id": "41",
+      "domainId": "1",
+      "text": "Using First Hop Redundancy Protocols"
+    },
+    {
+      "id": "42",
+      "domainId": "1",
+      "text": "Using DHCP"
+    },
+    {
+      "id": "43",
+      "domainId": "1",
+      "text": "Using Address Translation"
+    },
+    {
+      "id": "44",
+      "domainId": "1",
+      "text": "Using DNS"
+    },
+    {
+      "id": "45",
+      "domainId": "1",
+      "text": "Describe Network Security Fundamentals"
+    },
+    {
+      "id": "46",
+      "domainId": "1",
+      "text": "Configure Device Access Control"
+    },
+    {
+      "id": "47",
+      "domainId": "1",
+      "text": "Secure File Transfers on IOS-XE"
+    },
+    {
+      "id": "48",
+      "domainId": "1",
+      "text": "Configure Access Control Lists"
+    },
+    {
+      "id": "49",
+      "domainId": "1",
+      "text": "Deploy Access Control Lists"
+    },
+    {
+      "id": "50",
+      "domainId": "1",
+      "text": "Describe IPsec VPN Fundamentals"
+    },
+    {
+      "id": "51",
+      "domainId": "1",
+      "text": "Configure L2 Security"
+    },
+    {
+      "id": "52",
+      "domainId": "1",
+      "text": "Describe Simple Network Management Protocol (SNMP)"
+    },
+    {
+      "id": "53",
+      "domainId": "1",
+      "text": "Interpret Syslog Messages"
+    },
+    {
+      "id": "54",
+      "domainId": "1",
+      "text": "Explain Network Management Approaches"
+    },
+    {
+      "id": "55",
+      "domainId": "1",
+      "text": "Automating Configuration with Ansible"
+    },
+    {
+      "id": "56",
+      "domainId": "1",
+      "text": "Describe Agentic AI in Network Operations"
+    },
+    {
+      "id": "57",
+      "domainId": "1",
+      "text": "CCNA L2 Troubleshooting"
+    },
+    {
+      "id": "58",
+      "domainId": "1",
+      "text": "CCNA L3 Troubleshooting"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CCNA Cisco Certified Network Associate (200-301 CCNA) v2.0",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/cisco/ccna"
+    }
+  ]
+}

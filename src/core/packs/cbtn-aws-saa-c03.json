@@ -1,0 +1,207 @@
+{
+  "kind": "course",
+  "id": "cbtn-aws-saa-c03",
+  "name": "CBT Nuggets: AWS Certified Solutions Architect – Associate (SAA-C03)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "cloud"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/aws/solutions-architect-associate",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "AWS Certified Solutions Architect – Associate (SAA-C03)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Understand AWS Accounts, Regions, and Tooling"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Understand IAM"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Understand and Launch EC2 Instances"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Monitor and Manage EC2 Instances"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Understand VPCs and Network Management"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Plan and Implement EC2 Scaling"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Configure VPC Tunnel Connectivity"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Understand and Design Web Scale Architectures"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Understand Asynchronous, Loosely Coupled Architecture"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Implement B2C Authentication with Amazon Cognito"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Understand Enterprise Authentication Options in AWS"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Understand Security Principles and Resources in AWS"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Encrypt Data in AWS"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Mitigate DDoS Attacks with AWS Shield"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Understand and Deploy AWS REST API Gateway"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Understand AWS Lambda"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Understand Caching Strategies"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Containerize an Application"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Host Containers in AWS Using ECR, ECS, and Fargate"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Understand Container Orchestration Options in AWS"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Understand Data Storage Options in AWS"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Understand and Deploy RDS"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Understand and Deploy S3"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Understand and Deploy DynamoDB"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Create an ETL Pipeline with AWS Glue"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Implement Hybrid Storage Solutions with Storage Gateway"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Leverage AWS Data Transfer and Processing Services"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Use Kinesis Firehose for Streaming Data Ingestion"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Explore Amazon Analytics Tools"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Recognize AWS Managed Machine Learning Services"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Design Application Resources for Disaster Recover in AWS"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Utilize AWS Batch for Batch Compute Operations"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Analyze Billing with AWS Cost and Usage Reports"
+    },
+    {
+      "id": "34",
+      "domainId": "1",
+      "text": "Pan for Account, Application, and Systems Logging in AWS"
+    },
+    {
+      "id": "35",
+      "domainId": "1",
+      "text": "Monitor AWS Resources with CloudWatch"
+    },
+    {
+      "id": "36",
+      "domainId": "1",
+      "text": "Plan for Account Monitoring in AWS"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets AWS Certified Solutions Architect – Associate (SAA-C03)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/aws/solutions-architect-associate"
+    }
+  ]
+}

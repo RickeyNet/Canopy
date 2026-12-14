@@ -8,6 +8,8 @@ import { findPack } from "../../core/packs";
 import type { Day, DegreeCourse, DegreeCourseState, DegreeCourseStatus, DegreePack, DegreeTrack } from "../../core/types";
 import { useApp } from "../state";
 import { ConfirmDialog } from "./ConfirmDialog";
+import { DatePicker } from "./DatePicker";
+import { Select } from "./Select";
 
 export const STATUS_TEXT: Record<DegreeCourseStatus, string> = {
   "not-started": "Not started", "in-progress": "In progress", passed: "Passed", transferred: "Transferred",
@@ -35,15 +37,13 @@ export function CourseStatusField({ course, value, today, onChange }: {
   };
   return (
     <span className="row degree-status">
-      <label className="sr-only" htmlFor={`${id}-s`}>Status of {course.code} {course.title}</label>
-      <select id={`${id}-s`} value={status} onChange={(e) => set(e.target.value as DegreeCourseStatus)}>
-        {STATUSES.map((s) => <option key={s} value={s}>{STATUS_TEXT[s]}</option>)}
-      </select>
+      <Select fit aria-label={`Status of ${course.code} ${course.title}`} value={status} onChange={set}
+        options={STATUSES.map((s) => ({ value: s, label: STATUS_TEXT[s] }))} />
       {value && isDone(value.status) && (
         <>
           <label className="sr-only" htmlFor={`${id}-d`}>{value.status === "passed" ? "Passed on" : "Transferred on"} ({course.code})</label>
-          <input id={`${id}-d`} type="date" min="1990-01-01" max={today} value={value.on ?? ""}
-            onChange={(e) => onChange({ ...value, ...(e.target.value ? { on: e.target.value } : { on: undefined }) })} />
+          <DatePicker id={`${id}-d`} clearable min="1990-01-01" max={today} value={value.on ?? ""}
+            onChange={(on) => onChange({ ...value, on: on || undefined })} />
         </>
       )}
     </span>

@@ -1,0 +1,102 @@
+{
+  "kind": "course",
+  "id": "cbtn-aws-clf-c02",
+  "name": "CBT Nuggets: AWS Certified Cloud Practitioner (CLF-C02)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "cloud"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/aws/cloud-practitioner",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "AWS Certified Cloud Practitioner (CLF-C02)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Getting Started with Amazon Web Services"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Key Cloud Enablers"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Cloud Economics"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Introduction to Networking on AWS"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "More AWS Networking Goodness"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Storage Options on AWS"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Introduction to Compute on AWS"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "More Compute Options on AWS"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Database Options on AWS"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Machine Learning and Analytics on AWS"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Data Management on AWS"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Developer Tools on AWS"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Application Integration & Business Services"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "AWS Migrations and Support Options"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Cost Management on AWS"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets AWS Certified Cloud Practitioner (CLF-C02)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/aws/cloud-practitioner"
+    }
+  ]
+}

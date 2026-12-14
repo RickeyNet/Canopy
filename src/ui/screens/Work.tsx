@@ -5,6 +5,8 @@ import { taskMinutes } from "../../core/work";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
 import { Tip } from "../components/Tip";
+import { DatePicker } from "../components/DatePicker";
+import { Select } from "../components/Select";
 
 const STATUS_LABEL: Record<TaskStatus, string> = { todo: "Todo", doing: "Doing", done: "Done" };
 
@@ -20,7 +22,7 @@ export function Dialog({ title, onClose, children }: { title: string; onClose: (
   const onKey = (e: React.KeyboardEvent) => {
     if (e.key === "Escape") onClose();
     if (e.key === "Tab" && ref.current) {
-      const f = ref.current.querySelectorAll<HTMLElement>("button:not(:disabled), input, select, textarea");
+      const f = ref.current.querySelectorAll<HTMLElement>("button:not(:disabled), input, textarea");
       const first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
@@ -58,12 +60,8 @@ function TaskDialog({ task, isNew, onClose }: { task: WorkTask; isNew: boolean; 
       }}>
         <label><span className="label">Title</span><input value={title} onChange={(e) => setTitle(e.target.value)} /></label>
         <div className="form-row">
-          <label><span className="label">Status</span>
-            <select value={status} onChange={(e) => setStatus(e.target.value as TaskStatus)}>
-              {TASK_STATUSES.map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
-            </select>
-          </label>
-          <label><span className="label">Due date (optional)</span><input type="date" value={due} onChange={(e) => setDue(e.target.value)} /></label>
+          <Select label="Status" value={status} onChange={setStatus} options={TASK_STATUSES.map((s) => ({ value: s, label: STATUS_LABEL[s] }))} />
+          <label><span className="label">Due date (optional)</span><DatePicker clearable value={due} onChange={setDue} /></label>
         </div>
         <label><span className="label">Notes (optional)</span><textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} /></label>
         <div className="actions">

@@ -38,20 +38,24 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 - **buildCoachContext**
   - includes every domain and days to exam
   - excludes notes unless enabled
-- **parseQuiz**
-  - plain JSON
-  - fenced JSON with chatter
-  - JSON wrapped in prose, with braces in the prose around it
-  - skips an earlier code fence that isn't the quiz
-  - keeps backticks and braces inside a question's text
-  - truncated JSON
-  - garbage
-  - answer out of range
-  - empty questions
 - **non-SCOR pack (Security+)**
   - coach context names the pack and every domain, none of SCOR's
-  - quiz prompt carries the pack, the objective and its details
-  - quiz prompt without details has no sub-points block
+  - practice-test prompt carries the pack, the topic and its sub-points
+
+## `tests/core/catalog.test.ts`
+
+- **matchesQuery**
+  - matches every word in any order, case ignored; empty matches all
+- **certCatalog**
+  - groups certs by vendor in VENDORS order
+  - marks studying, earned and available certs
+  - puts CCNP Security under Cisco with how to earn it and its parts, SCOR first
+  - says how to earn every derived trophy
+  - calls a trophy earned once its parts are
+  - narrows by search, keeping a trophy when one of its parts matches
+- **courseCatalog**
+  - groups courses and paths by platform and marks studying and finished courses
+  - narrows by search
 
 ## `tests/core/celebrate.test.ts`
 
@@ -61,6 +65,9 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - celebrates a degree course moving to passed, not a new day on a passed one or another status
   - celebrates each procedure step, bigger for the last, not an uncheck
   - celebrates a task moving to done, and more when it was the project's last
+  - celebrates a to-do being checked off, not a new, edited or unchecked one
+  - celebrates a ticked lesson, and a chapter when it was the chapter's last; not unticks
+  - celebrates a cert ticked as earned, not unticking it or changing its day
   - celebrates a finished focus round and an exercise done, not skips or rounds that ran out before the app started
   - uses the bigger quest show when the action finishes a daily quest
 - **the celebrate setting**
@@ -70,8 +77,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 
 - **bundled course packs**
   - ships exactly these
+  - has a lesson count for every Mimo pack
+  - number a Mimo guided project's parts
+  - list lessons only for freeCodeCamp and Mimo
   - record where and when they were read, and suggest the course page
-  - make one boot.dev path of 24 courses numbered in order
+  - make the four boot.dev paths, the Go path keeping its id
+  - have a pack for every course in boot.dev's catalog
+  - put the boot.dev courses in their paths, all but the single courses
+  - ship a CBT Nuggets course only for an exam with a bundled cert pack, named after the course
   - tags the skills they teach
 
 ## `tests/core/courses.test.ts`
@@ -88,6 +101,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - three equal parts may round to 33.34 + 33.33 + 33.33
   - a public platform's course needs an https URL; Mimo and Custom courses may have none
   - imports a course file as a clean copy, and refuses a junk kind
+  - imports an older course file with one \
   - an imported course is saved, survives a reload and works as a track
 - **course progress and next chapter**
   - counts ticked chapters and finds the first unticked one in order
@@ -103,6 +117,11 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - without a course, starts the first unfinished one
   - finishing a course offers the next unfinished one in its path
   - lists that offer on one course only: the finished one closest before it
+- **a course in several paths**
+  - lists each path with its own courses in its own order
+  - starting a path partway finishes only the courses before it in that path
+  - offers the next course in the path the user follows: most tracked courses, a tie to the first listed
+  - lists an offer on the finished course closest before it in the followed path
 - **the course trophy**
   - pays COURSE_TROPHY_XP once when every chapter is ticked, and goes with an untick
   - two finished tracks of one course still pay once; a course can't be marked earned
@@ -112,6 +131,8 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - one active cert track gets its three usual quests, as before
   - two tracks: 2 and 1; three: one each; five: three of them; quests are added once a day
   - switching goals mid-day gives the new track its quests and keeps the old ones
+  - a cert within two weeks of its exam takes the whole day, with targets that grow as the exam nears
+  - setting an exam date mid-day re-plans the day, keeping quests already started
   - a course's quests: a chapter needs a session on it that day, so Done-up-to ticks never count
 - **active and viewed tracks**
   - viewTrack picks an active track; setActiveTracks orders them and keeps a still-active view
@@ -219,6 +240,13 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - a v2 file, or a v3 file saved before the timer was kept, starts idle with no prompt
   - keeps a running round and its prompt across a save and load
   - turns a malformed round into idle, keeping the round count, and drops bad prompt items
+
+## `tests/core/dates.test.ts`
+
+- **date picker days**
+  - reads typed dates and rejects ones that don't exist
+  - keeps a day inside its bounds
+  - lays a month out in six weeks from Sunday
 
 ## `tests/core/degree.test.ts`
 
@@ -358,6 +386,34 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 - **the daily plan prompt**
   - asks about chapters for a course and keeps the exam wording for a cert
 
+## `tests/core/lessons.test.ts`
+
+- **course lessons**
+  - the fcc and Mimo packs list lessons; other courses don't
+  - a pack's lessons need unique ids, a title, a kind and whole steps; import keeps them
+  - ticking a lesson counts it; the last open one ticks its chapter
+  - a whole course ticked lesson by lesson (and c3 as a chapter) is finished
+  - a ticked chapter shows its lessons done; unticking one lesson unticks the chapter and keeps the others
+  - unticking a chapter unticks its lessons
+  - the lesson in progress is the first not done; its step is saved, clamped, and dropped once it is done
+- **lesson XP**
+  - pays LESSON_XP per lesson ticked live, once, and nothing for ticks without live
+  - a ticked chapter pays nothing for its lessons
+  - pays at most MAX_LESSONS_XP_PER_DAY lessons a day
+- **saved lessons**
+  - an old data.json without lessons loads unchanged
+  - lesson ticks and the step survive a reload; bad ones are dropped, not the track
+- **onboarding lessons**
+  - lists the lessons of the chapter the user is on, with the first open one in progress
+  - Start ticks the earlier chapters, the ticked lessons and the step, with no XP
+  - a step said for a lesson later ticked is not saved; Skip drops the lessons
+  - an fcc course in progress offers its chapter's lessons
+- **optional projects**
+  - a chapter is done without them, and they stay open until ticked
+  - ticking or unticking one leaves its chapter alone
+  - unticking a lesson or the chapter keeps their own ticks
+  - onboarding doesn't call one the lesson in progress
+
 ## `tests/core/nextSteps.test.ts`
 
 - **confidence**
@@ -399,6 +455,22 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - a degree alone can start: Start makes its track with the ticked courses, nothing else
   - marks a cert earned beside a passed course only when the user chose to
 
+## `tests/core/onboardingCourses.test.ts`
+
+- **onboarding courses: states**
+  - starts not started, and a course holds one state at a time
+  - only asks about courses in progress; completed ones are listed apart
+  - can't start on completed courses alone, and shows no progress step for them
+  - starts a completed course like a path's earlier course: all ticked, not active
+- **onboarding courses: the chapter you're on**
+  - leaves that chapter open and counts the earlier ones done
+  - ticks nothing on the first chapter, or with none picked
+  - opens a chapter ticked by hand before; skipping forgets it
+  - loads a plan of the old shape: 'Done up to' means on the chapter after it
+- **onboarding courses: platforms and paths**
+  - groups by platform with counts, and splits the followed path from single courses
+  - offers a path's earlier courses only once a course is marked, and marks them only when asked
+
 ## `tests/core/onboardingProgress.test.ts`
 
 - **onboarding progress step**
@@ -409,6 +481,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - leaves a skipped track at zero
   - works for a custom course
   - asks for a full, sensible practice-exam result or none
+
+## `tests/core/openTests.test.ts`
+
+- **unfinished practice tests**
+  - are kept with their answers across a save and reload, and survive leaving
+  - saving again replaces the earlier copy; submitting or discarding removes it
+  - keeps the newest MAX_OPEN_TESTS, and a file without any has none
+  - time away between sittings isn't study time
 
 ## `tests/core/packs.test.ts`
 
@@ -422,11 +502,15 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - bundled SNCF 300-710 v1.2 pack matches Cisco's v1.2 exam topics
   - bundled SISE 300-715 v1.2 pack matches Cisco's v1.2 exam topics
   - bundled SSCA 300-740 v2.0 pack matches Cisco's v2.0 exam topics
+  - bundled SDSI 300-745 v1.0 pack matches Cisco's v1.0 exam topics
   - bundled AWS CLF-C02 pack matches the official exam guide v1.0
   - bundled AWS SAA-C03 pack matches the official exam guide v1.1
+  - Microsoft packs keep the study guides' wording and say how the weights were worked out
+  - AWS packs keep the guides' wording: knowledge and skills where the guide splits them
   - Palo Alto Networks packs keep the datasheets' wording
   - HPE Aruba Networking packs keep the datacards' wording
   - SCOR v2.0 is Cisco's newest and its PDF has no lettered sub-items
+  - ENARSI folds the PDF's third-level items into their lettered parent; misnumbered PDF rows keep Cisco's order
   - flags bad weights, unknown domains and duplicate ids
   - SCOR has the multi-cert pack fields
   - flags bad vendor, level, URL, date, passing score and details
@@ -445,12 +529,15 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - marks certs not in the catalog as coming later, after shipped ones
   - HPE Aruba Networking: each Associate leads to its track's Professional
   - Hack The Box: CJCA leads to CPTS, then CAPE and CWEE; CWES leads to CWEE
+  - AWS: foundational to the role's Associate, then Professional; the specialty follows an Associate
+  - Microsoft: Azure Fundamentals to the Associates; the Experts need the Azure Administrator Associate
+  - Microsoft data and AI: each Fundamentals to its Associates; the AI Expert needs the Apps and Agents Developer
   - a fully walked path suggests nothing
 - **derivedTrophies**
   - SCOR + SNCF = CCNP Security
   - a derived trophy adds its own XP
 - **catalog and paths (every shipped pack)**
-  - ships exactly fifty-seven cert packs
+  - ships exactly ninety-two cert packs
   - every path id is a shipped pack or has a known name
   - every shipped pack can be reached from nothing earned
   - has an expected row for every shipped pack
@@ -462,6 +549,10 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - several concentrations still make one trophy worth one bonus
   - other cert pairs give no trophy
   - counts once even if a cert is listed twice
+  - once earned, the path suggests only the other concentrations
+- **CCNP Enterprise trophy**
+  - every concentration is a shipped pack; the trophy pays one +500 XP bonus however many are earned
+  - Enterprise concentrations don't make CCNP Security, nor Security ones CCNP Enterprise
   - once earned, the path suggests only the other concentrations
 - **CompTIA A+ trophy**
   - needs both A+ cores, in either order
@@ -515,11 +606,44 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - use the track's own pack domains and ids
   - a SCOR session does not progress a Security+ quest
 
+## `tests/core/readiness.test.ts`
+
+- **readiness bands and certainty**
+  - bands at 60 and 75
+  - certainty from the share of evidence
+  - with no evidence is a guess: 25%, not ready, low certainty and a wide margin
+- **topic mastery**
+  - a rating alone can't reach Likely ready, and is low certainty
+  - trusts quiz accuracy more the more questions it is from
+  - weights recent quizzes over old ones
+  - reads a quiz's question count from the saved test when the entry has none
+  - mixes in the latest practice exam's domain score, which fades with age
+- **readiness**
+  - weights topics by their domain's exam weight
+  - a full recent practice exam with quizzes gives high certainty and a narrow margin
+  - names the 3 topics costing the most points
+  - only counts another track's evidence on that track
+- **examPct**
+  - is the score on the pack's scale, else the domain scores by weight
+- **practice-exam check**
+  - logging a practice exam stores predicted, actual and the offset on the track
+  - the offset corrects later ratings and quizzes
+  - a later exam's prediction uses the earlier exam's correction
+  - editing or deleting the exam rewrites or removes the check; other sessions leave it
+  - an exam with no result stores nothing
+  - migrate keeps a good check and drops a malformed one
+- **practice-exam suggestion**
+  - suggests one when the estimate reaches about 75%, from the pack's Boson ExSim, with the import steps
+  - not below it, nor when the last exam already scored 75% or was days ago
+  - gives general steps for a source that isn't Boson
+- **coach context**
+  - gives the coach the readiness number
+
 ## `tests/core/renewal.test.ts`
 
 - **renewal blocks on bundled packs**
   - every bundled cert pack has a valid renewal block read from the vendor's policy
-  - validity per vendor: Cisco, CompTIA, AWS and HPE Aruba 3 years, Palo Alto Networks 2, Hack The Box never
+  - validity per vendor: Cisco, CompTIA, AWS and HPE Aruba 3 years, Palo Alto Networks 2, Microsoft 1 (Fundamentals never), Hack The Box never
   - CE credits per cert as the vendors publish them
   - validatePack reports a bad renewal block; a custom pack may leave it out
   - an imported pack keeps a valid renewal block and is refused with a bad one
@@ -529,12 +653,16 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - Cisco: passing a Professional exam while CCNA is active renews it from that day
   - Cisco: a Professional exam passed after CCNA lapsed doesn't bring it back
   - Cisco: two concentration exams (40 CE each) renew SCOR at 80; one leaves 40 to go
+  - Cisco: SDSI counts as a concentration: 40 CE toward SCOR, and passing it renews the other concentrations
+  - Cisco: CCNP Enterprise concentrations give 40 CE toward ENCOR (and SCOR), renew each other and renew CCNA
   - Cisco: logged CE credits renew once they reach the cert's total; credits from before the cycle don't count
   - CompTIA: a higher cert renews lower ones it fully renews, not the other way round
   - CompTIA: renewing the higher cert (Mark renewed) renews the lower ones too; Data+ is renewed by nothing else
-  - AWS: Cloud Practitioner is renewed by any higher AWS cert; Solutions Architect - Associate only by itself
+  - AWS: Cloud Practitioner is renewed by any Associate or Professional; an Associate by its listed Professional
+  - AWS: a Professional renews the certs AWS lists for it; the Security specialty renews nothing else
   - Palo Alto Networks: two years; a higher cert in the same track renews the lower ones, another track doesn't
   - HPE Aruba Networking: the Professional renews the Associate in its track only
+  - Microsoft: role-based and specialty certs last 1 year and renew by the free assessment; Fundamentals never expire
   - Hack The Box: never expires
   - Mark renewed starts a new cycle, even after the cert lapsed; a renewal dated after today is ignored
   - no earned day or no renewal block: no expiry
@@ -566,6 +694,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - keeps one decimal on a 100-point scale
   - rejects a category the cert has no domain for
 
+## `tests/core/setupDraft.test.ts`
+
+- **getting started draft**
+  - survives a save and reload
+  - is dropped by Start studying
+  - is ignored when malformed, and an unknown step goes back to the start
+  - is absent from older files
+
 ## `tests/core/skillTree.test.ts`
 
 - **skillBranches**
@@ -583,6 +719,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 - **certBranches**
   - has a branch per vendor in VENDORS order, with every catalog cert once under its own vendor
   - orders each vendor's certs along the paths, with derived trophies as capstones after their parts
+  - orders depth-first: SCOR, then its concentrations, then ENCOR and its concentrations
   - walks from starting certs first, then from certs no path reaches
   - marks certs earned, active, suggested or not started, earned first
   - earns a capstone only once all its parts are earned, counting the parts
@@ -622,6 +759,41 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - two missed days break the streak
   - a typo year far in the past doesn't hang
   - today not yet active keeps yesterday's chain
+
+## `tests/core/testSession.test.ts`
+
+- **test session moves**
+  - starts at question 1 with nothing answered or flagged
+  - answers the shown question and ignores a bad choice
+  - next, back and jump stay within the test
+  - flags and unflags
+  - submit freezes answers and flags and goes back to question 1
+- **score**
+  - overall, per subtopic and per domain
+  - wrong ones include unanswered
+  - logs one quiz entry per topic, its score, minutes split to add up
+  - a test under a minute still logs one minute; nothing before submit
+- **AI questions**
+  - keeps a complete question, aligned whyWrong, right answer slot empty
+  - accepts letters, an array of 3 and an array of 4 for whyWrong
+  - drops incomplete questions
+  - drops a stem repeated in the reply and topics outside the plan
+  - shuffling carries each whyWrong with its choice and moves the answer
+  - the right answer lands on different letters
+  - parses a reply in prose or a fence, and reports an unusable one
+- **saved tests**
+  - finishTest logs the entries, keeps the session for review and its stems
+  - ignores a session that wasn't submitted
+  - keeps only the last sessions and stems
+  - old data.json loads with no tests; a saved session round-trips
+  - repairs saved sessions: drops bad questions and unsubmitted ones
+  - prompt templates: blank ones fall back to the built-in, long ones are cut
+- **practice-test prompts**
+  - mixed plan: the weakest topics, rank and domain weight, adding up to the count
+  - course plan: only chapters done and the next one
+  - prompt has the topics, levels, sub-points, recent stems to avoid and the reply format
+  - a user template without placeholders still gets the topics and the format
+  - explain more carries the question, choices, the right answer and the user's
 
 ## `tests/core/update.test.ts`
 
@@ -674,6 +846,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 
 - **Claude Code provider**
   - builds a quiz from the CLI's reply, sending prompt and system to the Rust command without reading any key
+  - asks for a longer wait when the caller needs one (a practice test)
   - passes a chosen model on
   - sends a picture to the Rust command and gets the report back
   - keeps the CLI's own words for other failures
@@ -754,3 +927,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 - **preparing a release**
   - writes the version to all the project's files and nothing else
   - writes nothing when the version is refused
+
+## `tests/ui/achievementSprites.test.ts`
+
+- **achievement creatures**
+  - every achievement has its own creature
+  - each is 16x16 in palette colours
+
+## `tests/ui/nativeControls.test.ts`
+
+- **native dropdowns and date fields**
+  - src/ui uses Select, Combobox and DatePicker instead

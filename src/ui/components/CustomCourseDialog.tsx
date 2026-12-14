@@ -3,6 +3,7 @@ import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 
 import { buildCustomCourse, lostTicks } from "../../core/customCourse";
 import { COURSE_PLATFORMS, SKILL_NAME, SKILLS, type CoursePack, type CoursePlatform } from "../../core/types";
 import { useApp } from "../state";
+import { Select } from "./Select";
 
 export function CustomCourseDialog({ editing, onClose, onSaved }: {
   editing?: CoursePack; onClose: () => void; onSaved: (pack: CoursePack) => void;
@@ -40,7 +41,7 @@ export function CustomCourseDialog({ editing, onClose, onSaved }: {
   const onKey = (e: KeyboardEvent) => {
     if (e.key === "Escape") onClose();
     if (e.key === "Tab" && ref.current) {
-      const f = ref.current.querySelectorAll<HTMLElement>("button, input, select, textarea");
+      const f = ref.current.querySelectorAll<HTMLElement>("button, input, textarea");
       const first = f[0], last = f[f.length - 1];
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
@@ -57,12 +58,8 @@ export function CustomCourseDialog({ editing, onClose, onSaved }: {
               <span className="label">Course name</span>
               <input value={name} onChange={(e) => change(setName)(e.target.value)} />
             </label>
-            <label>
-              <span className="label">Platform</span>
-              <select value={platform} onChange={(e) => change(setPlatform)(e.target.value as CoursePlatform)}>
-                {COURSE_PLATFORMS.map((p) => <option key={p} value={p}>{p}</option>)}
-              </select>
-            </label>
+            <Select label="Platform" value={platform} onChange={change(setPlatform)}
+              options={COURSE_PLATFORMS.map((p) => ({ value: p, label: p }))} />
           </div>
           <fieldset className="setup-group">
             <legend className="label">Skills it teaches</legend>

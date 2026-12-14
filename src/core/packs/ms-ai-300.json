@@ -1,0 +1,221 @@
+{
+  "id": "ms-ai-300",
+  "name": "Microsoft Certified: Machine Learning Operations Engineer Associate",
+  "vendor": "Microsoft",
+  "level": "associate",
+  "examCode": "AI-300",
+  "blueprintVersion": "1.0",
+  "scoreScale": 1000,
+  "passingScore": 700,
+  "officialUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-300",
+  "retrieved": "2026-12-13",
+  "note": "Microsoft gives each domain a percentage range (15–20%, 25–30%, 20–25%, 10–15%, 10–15%); the weights here are each range's midpoint, scaled so they sum to 100.",
+  "renewal": {
+    "validityYears": 1,
+    "note": "Renew it every year for free: pass the online renewal assessment on Microsoft Learn in the six months before it expires (each pass adds one year from the expiry date).",
+    "policyUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+    "retrieved": "2026-12-13"
+  },
+  "suggestedSources": [
+    {
+      "name": "Microsoft Learn AI-300 training",
+      "kind": "course",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/"
+    },
+    {
+      "name": "Microsoft Learn practice assessment AI-300",
+      "kind": "practice-exam",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/operationalizing-machine-learning-and-generative-ai-solutions/#certification-practice-for-the-exam"
+    },
+    {
+      "name": "MeasureUp AI-300 practice test",
+      "kind": "practice-exam",
+      "url": "https://www.measureup.com"
+    }
+  ],
+  "domains": [
+    {
+      "id": "1",
+      "name": "Design and implement an MLOps infrastructure",
+      "weight": 19
+    },
+    {
+      "id": "2",
+      "name": "Implement machine learning model lifecycle and operations",
+      "weight": 30
+    },
+    {
+      "id": "3",
+      "name": "Design and implement a GenAIOps infrastructure",
+      "weight": 24
+    },
+    {
+      "id": "4",
+      "name": "Implement generative AI quality assurance and observability",
+      "weight": 14
+    },
+    {
+      "id": "5",
+      "name": "Optimize generative AI systems and model performance",
+      "weight": 13
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1.1",
+      "domainId": "1",
+      "text": "Create and manage resources in a Machine Learning workspace",
+      "details": [
+        "Create and manage a workspace",
+        "Create and manage datastores",
+        "Create and manage compute targets",
+        "Configure identity and access management for workspaces"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domainId": "1",
+      "text": "Create and manage assets in a Machine Learning workspace",
+      "details": [
+        "Create and manage data assets",
+        "Create and manage environments",
+        "Create and manage components",
+        "Share assets across workspaces by using registries"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domainId": "1",
+      "text": "Implement IaC for Machine Learning",
+      "details": [
+        "Configure GitHub integration with Machine Learning to enable secure access",
+        "Deploy Machine Learning workspaces and resources by using Bicep and Azure CLI",
+        "Automate resource provisioning by using GitHub Actions workflows",
+        "Restrict network access to Machine Learning workspaces",
+        "Manage source control for machine learning projects by using Git"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domainId": "2",
+      "text": "Orchestrate model training",
+      "details": [
+        "Configure experiment tracking with MLflow",
+        "Use automated machine learning to explore optimal models",
+        "Use notebooks for experimentation and exploration",
+        "Automate hyperparameter tuning",
+        "Run model training scripts",
+        "Manage distributed training for large and deep learning models",
+        "Implement training pipelines",
+        "Compare model performance across jobs"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domainId": "2",
+      "text": "Implement model registration and versioning",
+      "details": [
+        "Package a feature retrieval specification with the model artifact",
+        "Register an MLflow model",
+        "Evaluate a model by using responsible AI principles",
+        "Manage model lifecycle, including archiving models"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domainId": "2",
+      "text": "Deploy machine learning models for production environments",
+      "details": [
+        "Deploy models as real-time or batch endpoints with managed inference options",
+        "Test and troubleshoot model endpoints",
+        "Implement progressive rollout and safe rollback strategies"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domainId": "2",
+      "text": "Monitor and maintain machine learning models in production",
+      "details": [
+        "Detect and analyze data drift",
+        "Monitor performance metrics of models deployed to production",
+        "Configure retraining or alert triggers when thresholds are exceeded"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domainId": "3",
+      "text": "Implement Foundry environments and platform configuration",
+      "details": [
+        "Create and configure Foundry resources and project environments",
+        "Configure identity and access management with managed identities and role-based access control (RBAC)",
+        "Implement network security and private networking configurations",
+        "Deploy infrastructure using Bicep templates and Azure CLI"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domainId": "3",
+      "text": "Deploy and manage foundation models for production workloads",
+      "details": [
+        "Deploy foundation models by using serverless API endpoints and managed compute options",
+        "Select appropriate models for specific use cases",
+        "Implement model versioning and production deployment strategies",
+        "Configure provisioned throughput units for high-volume workloads"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domainId": "3",
+      "text": "Implement prompt versioning and management with source control",
+      "details": [
+        "Design and develop prompts",
+        "Create prompt variants and compare performance across different prompts",
+        "Implement version control for prompts by using Git repositories"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domainId": "4",
+      "text": "Configure evaluation and validation for generative AI applications and agents",
+      "details": [
+        "Create test datasets and data mapping for comprehensive model evaluation",
+        "Implement AI quality metrics, including groundedness, relevance, coherence, and fluency",
+        "Configure risk and safety evaluations for harmful content detection",
+        "Set up automated evaluation workflows by using built-in and custom evaluation metrics"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domainId": "4",
+      "text": "Implement observability for generative AI applications and agents",
+      "details": [
+        "Examine continuous monitoring in Foundry",
+        "Monitor performance metrics, including latency, throughput, and response times",
+        "Track and optimize cost metrics, including token consumption and resource usage",
+        "Configure detailed logging, tracing, and debugging capabilities for production troubleshooting"
+      ]
+    },
+    {
+      "id": "5.1",
+      "domainId": "5",
+      "text": "Optimize retrieval-augmented generation (RAG) performance and accuracy",
+      "details": [
+        "Optimize retrieval performance by tuning similarity thresholds, chunk sizes, and retrieval strategies",
+        "Select and fine-tune embedding models for domain-specific use cases and accuracy improvements",
+        "Implement and optimize hybrid search approaches combining semantic and keyword-based retrieval",
+        "Evaluate and improve RAG system performance by using relevance metrics and A/B testing frameworks"
+      ]
+    },
+    {
+      "id": "5.2",
+      "domainId": "5",
+      "text": "Implement advanced fine-tuning and model customization",
+      "details": [
+        "Design and implement advanced fine-tuning methods",
+        "Create and manage synthetic data for fine-tuning",
+        "Monitor and optimize fine-tuned model performance",
+        "Manage a fine-tuned model from development through production deployment"
+      ]
+    }
+  ]
+}

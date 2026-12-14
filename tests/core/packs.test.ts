@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { loadPack, validatePack } from "../../src/core/packs";
+import { loadPack, readPackFile, validatePack } from "../../src/core/packs";
 import { daysBetween, localDay } from "../../src/core/dates";
 import type { CertPack } from "../../src/core/types";
 
@@ -184,6 +184,32 @@ describe("packs", () => {
     for (const s of p.subtopics) for (const d of [s.text, ...(s.details ?? [])]) expect(d, s.id).not.toMatch(/Cisco Public|Page \d/);
   });
 
+  it("bundled SDSI 300-745 v1.0 pack matches Cisco's v1.0 exam topics", () => {
+    const p = loadPack("sdsi-300-745");
+    expect(validatePack(p)).toEqual([]);
+    expect(p).toMatchObject({ vendor: "Cisco", level: "professional", examCode: "300-745", blueprintVersion: "1.0", scoreScale: 1000 });
+    expect(p.passingScore).toBeUndefined();
+    expect(p.officialUrl).toBe("https://learningcontent.cisco.com/documents/marketing/exam-topics/300-745-SDSI-v1.0-Public.pdf");
+    expect(p.domains.map((d) => d.name)).toEqual([
+      "Secure Infrastructure", "Applications", "Risk, Events, and Requirements", "Artificial Intelligence, Automation, and DevSecOps",
+    ]);
+    expect(p.domains.map((d) => d.weight)).toEqual([30, 25, 30, 15]);
+    const perDomain = p.domains.map((d) => p.subtopics.filter((s) => s.domainId === d.id).length);
+    expect(perDomain).toEqual([5, 3, 5, 3]);
+    expect(p.subtopics.length).toBe(16);
+    expect(p.subtopics.find((s) => s.id === "1.1")?.details).toEqual([
+      "Endpoint and client devices (on-network, off-network, and remote)",
+      "Identity such as MFA, passwordless, continuous trust, and identity intelligence",
+      "Email (phishing, ransomware, business email compromise, malware, and spoofing)",
+    ]);
+    expect(p.subtopics.find((s) => s.id === "1.2")?.details).toEqual(["Hybrid workers", "IoT", "SaaS", "Applications across data center and multi-cloud"]);
+    expect(p.subtopics.find((s) => s.id === "3.4")?.text).toBe(
+      "Describe the use of frameworks such as MITRE CAPEC, NIST SP 800-37, and SAFE in the lifecycle of a security design",
+    );
+    expect(p.subtopics.filter((s) => s.details).map((s) => s.id)).toEqual(["1.1", "1.2"]);
+    for (const s of p.subtopics) for (const d of [s.text, ...(s.details ?? [])]) expect(d, s.id).not.toMatch(/Cisco Public|Cisco Confidential|Page \d/);
+  });
+
   it("bundled AWS CLF-C02 pack matches the official exam guide v1.0", () => {
     const p = loadPack("aws-clf-c02");
     expect(validatePack(p)).toEqual([]);
@@ -212,6 +238,100 @@ describe("packs", () => {
       expect(s.details?.some((d) => d.startsWith("Skills in: ")), s.id).toBe(true);
       for (const d of [s.text, ...(s.details ?? [])]) expect(d, s.id).not.toMatch(/PAGE|Version \d/);
     }
+  });
+
+  // AWS exam guides (docs.aws.amazon.com/aws-certification, 2026-12-13).
+  // [id, blueprint, level, passing score, domain weights, task statements per domain, total details].
+  const AWS: [string, string, string, number, number[], number[], number][] = [
+    ["aws-aif-c01", "1.2", "foundational", 700, [20, 24, 28, 14, 14], [3, 3, 4, 2, 2], 69],
+    ["aws-dva-c03", "1.0", "associate", 720, [30, 26, 22, 22], [3, 3, 3, 3], 72],
+    ["aws-soa-c03", "1.2", "associate", 720, [22, 22, 22, 16, 18], [3, 3, 2, 2, 3], 53],
+    ["aws-dea-c01", "1.2", "associate", 720, [34, 26, 22, 18], [4, 4, 4, 5], 120],
+    ["aws-mla-c02", "1.0", "associate", 720, [28, 24, 24, 24], [3, 3, 3, 3], 107],
+    ["aws-sap-c03", "1.0", "professional", 750, [25, 25, 15, 15, 20], [5, 5, 4, 3, 4], 115],
+    ["aws-dop-c02", "1.6", "professional", 750, [22, 17, 15, 15, 14, 17], [4, 3, 3, 3, 3, 3], 140],
+    ["aws-aip-c01", "1.0", "professional", 750, [31, 26, 20, 12, 11], [6, 5, 4, 3, 2], 98],
+    ["aws-scs-c03", "1.0", "specialty", 750, [16, 14, 18, 20, 18, 14], [3, 2, 3, 2, 3, 3], 70],
+  ];
+  it.each(AWS)("bundled AWS %s pack matches the official exam guide", (id, version, level, passing, weights, perDomain, details) => {
+    const p = loadPack(id) as CertPack;
+    expect(validatePack(p)).toEqual([]);
+    expect(p).toMatchObject({ vendor: "AWS", level, examCode: id.slice(4).toUpperCase(), blueprintVersion: version, scoreScale: 1000, passingScore: passing });
+    expect(p.officialUrl).toMatch(/^https:\/\/docs\.aws\.amazon\.com\/aws-certification\/latest\//);
+    expect(p.domains.map((d) => d.weight)).toEqual(weights);
+    expect(p.domains.map((d) => p.subtopics.filter((s) => s.domainId === d.id).length)).toEqual(perDomain);
+    expect(p.subtopics.reduce((n, s) => n + (s.details?.length ?? 0), 0)).toBe(details);
+    for (const s of p.subtopics) {
+      expect(s.details?.length, s.id).toBeGreaterThan(0);
+      for (const d of [s.text, ...(s.details ?? [])]) expect(d, s.id).not.toMatch(/\]\(|<a |\*\*|\\|Skill \d|\s{2}/);
+    }
+  });
+
+  // Microsoft Learn study guides (learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/<exam>,
+  // 2026-12-13). [id, blueprint ("Skills measured as of" day, 1.0 when undated), level, weights (range midpoints scaled
+  // to 100), skills per domain, total bullets].
+  const MICROSOFT: [string, string, string, number[], number[], number][] = [
+    ["ms-az-900", "2026-07-20", "foundational", [28, 39, 33], [3, 4, 4], 57],
+    ["ms-az-104", "2026-04-17", "associate", [24, 19, 24, 19, 14], [3, 3, 4, 3, 2], 82],
+    ["ms-az-700", "2026-07-27", "associate", [28, 23, 18, 13, 18], [4, 4, 3, 2, 3], 136],
+    ["ms-az-802", "1.0", "associate", [21, 12, 12, 12, 16, 11, 16], [4, 2, 2, 2, 3, 2, 3], 115],
+    ["ms-az-305", "2026-04-17", "professional", [28, 23, 17, 32], [3, 3, 2, 4], 49],
+    ["ms-az-400", "2026-07-27", "professional", [13, 13, 54, 13, 7], [3, 2, 6, 3, 2], 86],
+    ["ms-az-401", "1.0", "professional", [17, 12, 37, 17, 17], [3, 2, 6, 3, 3], 76],
+    ["ms-az-140", "2026-07-20", "specialty", [45, 18, 24, 13], [5, 2, 3, 2], 78],
+    ["ms-az-120", "2027-01-12", "specialty", [28, 28, 22, 22], [3, 3, 2, 2], 78],
+    ["ms-ai-901", "2026-04-15", "foundational", [43, 57], [3, 4], 29],
+    ["ms-ai-103", "2026-04-16", "associate", [28, 33, 13, 13, 13], [4, 3, 3, 2, 2], 64],
+    ["ms-ai-200", "1.0", "associate", [24, 29, 24, 23], [2, 3, 2, 2], 27],
+    ["ms-ai-300", "1.0", "associate", [19, 30, 24, 14, 13], [3, 4, 3, 2, 2], 58],
+    ["ms-ai-500", "1.0", "professional", [18, 34, 24, 24], [2, 4, 3, 3], 55],
+    ["ms-dp-900", "2026-07-21", "foundational", [29, 24, 18, 29], [4, 2, 2, 3], 30],
+    ["ms-dp-300", "2026-10-27", "associate", [17, 22, 22, 17, 22], [3, 3, 3, 3, 3], 94],
+    ["ms-dp-420", "2026-10-06", "associate", [44, 33, 23], [5, 4, 3], 56],
+    ["ms-dp-750", "2026-03-11", "associate", [18, 18, 32, 32], [2, 2, 4, 4], 77],
+    ["ms-dp-800", "2026-03-12", "associate", [37, 36, 27], [4, 4, 3], 73],
+  ];
+  it.each(MICROSOFT)("bundled Microsoft %s pack matches the official study guide", (id, version, level, weights, perDomain, details) => {
+    const p = loadPack(id) as CertPack;
+    const exam = id.slice(3);
+    expect(validatePack(p)).toEqual([]);
+    expect(p).toMatchObject({ vendor: "Microsoft", level, examCode: exam.toUpperCase(), blueprintVersion: version, scoreScale: 1000, passingScore: 700 });
+    expect(p.officialUrl).toBe(`https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/${exam}`);
+    expect(p.domains.map((d) => d.weight)).toEqual(weights);
+    expect(p.domains.map((d) => p.subtopics.filter((s) => s.domainId === d.id).length)).toEqual(perDomain);
+    expect(p.subtopics.reduce((n, s) => n + (s.details?.length ?? 0), 0)).toBe(details);
+    expect(p.note).toMatch(/each range's midpoint, scaled so they sum to 100/);
+    for (const s of p.subtopics) {
+      expect(s.details?.length, s.id).toBeGreaterThan(0);
+      for (const d of [s.text, ...(s.details ?? [])]) expect(d, s.id).not.toMatch(/\]\(|<a |\*\*|\\|\s{2}|\(\d+[–-]\d+%\)/);
+    }
+  });
+
+  it("Microsoft packs keep the study guides' wording and say how the weights were worked out", () => {
+    const az104 = loadPack("ms-az-104") as CertPack;
+    expect(az104.domains[0].name).toBe("Manage Azure identities and governance");
+    expect(az104.subtopics[0]).toEqual({
+      id: "1.1", domainId: "1", text: "Manage Microsoft Entra users and groups",
+      details: ["Create users and groups", "Manage user and group properties", "Manage licenses in Microsoft Entra ID", "Manage external users", "Configure self-service password reset (SSPR)"],
+    });
+    expect(az104.note).toBe("Skills measured as of April 17, 2026. Microsoft gives each domain a percentage range (20–25%, 15–20%, 20–25%, 15–20%, 10–15%); the weights here are each range's midpoint, scaled so they sum to 100.");
+    expect((loadPack("ms-az-400") as CertPack).note).toMatch(/retires this certification and exam on February 1, 2027\.$/);
+    expect((loadPack("ms-az-401") as CertPack).note).toMatch(/beta/);
+    // A pack's note survives import, and must be text.
+    expect((readPackFile(JSON.stringify({ ...az104, id: "my-az-104" }), []).pack as CertPack).note).toBe(az104.note);
+    expect(validatePack({ ...az104, note: 5 as never })).toContain("note must be text");
+  });
+
+  it("AWS packs keep the guides' wording: knowledge and skills where the guide splits them", () => {
+    const dop = loadPack("aws-dop-c02").subtopics.find((s) => s.id === "1.1")!;
+    expect(dop.text).toBe("Implement CI/CD pipelines.");
+    expect(dop.details?.[0]).toBe("Knowledge of: Software development lifecycle (SDLC) concepts, phases, and models");
+    expect(dop.details).toContain("Skills in: Configuring code, image, and artifact repositories");
+    expect(loadPack("aws-dva-c03").subtopics[0].details?.[0]).toBe(
+      "Skills in: Identify tightly coupled and loosely coupled systems, and use AWS services to decouple system components.",
+    );
+    // The AI Practitioner guide lists plain objectives.
+    expect(loadPack("aws-aif-c01").subtopics[0].details?.[0]).toMatch(/^Define basic AI terms /);
   });
 
   // Palo Alto Networks datasheets (paloaltonetworks.com/services/education/certification, 2026-12-12).
@@ -313,6 +433,47 @@ describe("packs", () => {
     expect(p.officialUrl).toContain("350-701-SCOR-v2.0.pdf");
     expect(p.domains.map((d) => d.weight)).toEqual([20, 25, 15, 10, 15, 15]);
     for (const s of p.subtopics) expect(s.details, s.id).toBeUndefined();
+  });
+
+  // Cisco's exam-topics PDFs for the CCNP Enterprise concentrations (Cisco's CCNP Enterprise page, read 2026-12-13).
+  it.each([
+    ["enarsi-300-410", "1.1", "300-410-ENARSI-v1.1.pdf", [35, 20, 20, 25], [11, 3, 4, 7], ["1.9", "1.10", "1.11", "2.3", "3.2", "4.1"],
+      ["1.7", "Configure and verify VRF-Lite"]],
+    ["ensdwi-300-415", "1.2", "300-415-ENSDWI-v1.2.pdf", [20, 15, 20, 20, 15, 10], [3, 4, 7, 5, 5, 4],
+      ["1.1", "1.3", "2.2", "3.1", "3.2", "3.5", "4.3", "5.2", "5.3", "5.4", "5.5"], ["3.4", "Configure TLOCs"]],
+    ["ensld-300-420", "1.1", "300-420-ENSLD-v1.1.pdf", [25, 25, 20, 20, 10], [6, 5, 5, 5, 6],
+      ["1.5", "1.6", "2.1", "2.2", "2.3", "3.1", "3.2", "3.3", "4.2", "4.3", "5.3"], ["5.4", "Describe GRPC and GNMI"]],
+    ["enauto-300-435", "2.0", "300-435-ENAUTO_v2.0.pdf", [10, 25, 30, 20, 15], [5, 7, 6, 6, 4], [],
+      ["5.4", "Construct an MCP server to provide network information to an AI agent using Python FastMCP"]],
+    ["encc-300-440", "1.0", "300-440-ENCC-v1.0.pdf", [15, 15, 25, 25, 20], [3, 4, 3, 3, 4], ["1.1", "1.2", "1.3", "4.3", "5.4"],
+      ["5.4", "Diagnose Cisco SD-WAN policy issues (north/south and east/west)"]],
+    ["enna-300-445", "1.0", "300-445-ENNA-v1.0.pdf", [20, 25, 30, 25], [8, 6, 4, 5], ["2.3"], ["3.1", undefined]],
+  ] as const)("bundled %s pack matches Cisco's v%s exam topics", (id, version, pdf, weights, perDomain, withDetails, [topicId, topicText]) => {
+    const p = loadPack(id) as CertPack;
+    expect(validatePack(p)).toEqual([]);
+    expect(p).toMatchObject({ vendor: "Cisco", level: "professional", examCode: id.split("-").slice(1).join("-"), blueprintVersion: version, scoreScale: 1000 });
+    expect(p.passingScore).toBeUndefined();
+    expect(p.officialUrl).toBe("https://learningcontent.cisco.com/documents/marketing/exam-topics/" + pdf);
+    expect(p.domains.map((d) => d.weight)).toEqual(weights);
+    expect(p.domains.map((d) => p.subtopics.filter((s) => s.domainId === d.id).length)).toEqual(perDomain);
+    expect(p.subtopics.filter((s) => s.details).map((s) => s.id)).toEqual(withDetails);
+    if (topicText) expect(p.subtopics.find((s) => s.id === topicId)?.text).toBe(topicText);
+    else expect(p.subtopics.some((s) => s.id === topicId)).toBe(true);
+    for (const s of p.subtopics) for (const d of [s.text, ...(s.details ?? [])]) expect(d, s.id).not.toMatch(/Cisco (Public|Confidential)|Page \d|\d\.\d+\.[a-z]\b/);
+  });
+
+  it("ENARSI folds the PDF's third-level items into their lettered parent; misnumbered PDF rows keep Cisco's order", () => {
+    expect(loadPack("enarsi-300-410").subtopics.find((s) => s.id === "1.10")?.details?.[2]).toBe(
+      "Network types, area types, and router types: Point-to-point, multipoint, broadcast, nonbroadcast; " +
+        "Area type: backbone, normal, transit, stub, NSSA, totally stub; Internal router, backbone router, ABR, ASBR; Virtual link",
+    );
+    // ENSDWI prints 3.5's number apart from its text; ENSLD numbers telemetry's bullets 5.4.a/b under 5.3.
+    expect(loadPack("ensdwi-300-415").subtopics.find((s) => s.id === "3.5")).toMatchObject({
+      text: "Configure CLI and vManage feature configuration templates", details: ["VRRP", "OSPF", "BGP", "EIGRP"],
+    });
+    expect(loadPack("ensld-300-420").subtopics.find((s) => s.id === "5.3")).toMatchObject({
+      text: "Describe the impact of model-driven telemetry on the network", details: ["Periodic publication", "On-change publication"],
+    });
   });
 
   // Modules from each cert's HTB Academy page, sections from each module's page (read 2026-12-12).

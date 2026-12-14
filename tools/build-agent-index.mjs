@@ -86,9 +86,9 @@ let packsMd = "# Cert packs\n\nGenerated. Recipe for a new pack: `.claude/skills
 for (const p of packs.filter((p) => p.kind !== "course" && p.kind !== "degree")) {
   packsMd += `| \`${p.id}\` | ${p.name} ${p.examCode} | v${p.blueprintVersion} | ${p.domains.length} | ${p.subtopics.length} |\n`;
 }
-packsMd += "\n# Course packs\n\n| Pack id | Course | Skills | Path | Parts | Chapters | Retrieved |\n|---|---|---|---|---|---|---|\n";
+packsMd += "\n# Course packs\n\n| Pack id | Course | Skills | Paths | Parts | Chapters | Retrieved |\n|---|---|---|---|---|---|---|\n";
 for (const p of packs.filter((p) => p.kind === "course")) {
-  packsMd += `| \`${p.id}\` | ${p.name} | ${p.skills.join(", ")} | ${p.path ? `${p.path.name} ${p.path.order}` : "-"} | ${p.domains.length} | ${p.subtopics.length} | ${p.retrieved} |\n`;
+  packsMd += `| \`${p.id}\` | ${p.name} | ${p.skills.join(", ")} | ${p.paths?.length ? p.paths.map((at) => `${at.name} ${at.order}`).join("; ") : "-"} | ${p.domains.length} | ${p.subtopics.length} | ${p.retrieved} |\n`;
 }
 
 packsMd += "\n# Degree packs\n\nBuilt by `tools/wgu-degrees.mjs` from WGU's catalog and program guides.\n\n| Pack id | Program | Code | Catalog | Courses | Total CUs | Courses with a cert | Retrieved |\n|---|---|---|---|---|---|---|---|\n";

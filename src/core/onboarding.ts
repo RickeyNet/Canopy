@@ -2,7 +2,7 @@
  * First-run onboarding: which steps show and what "Start studying" dispatches. Nothing is picked by default:
  * the bundled packs are a library to choose from.
  */
-import { ticksUpTo } from "./courses";
+import { chapterLessons, isOptionalLesson, clampStep, coursePaths, ticksUpTo } from "./courses";
 import { defaultData, newId, reducer, type Action } from "./data";
 import { isDone } from "./degree";
 import { degreeLevel, isBundledDegree, listDegrees } from "./packs/degrees";
@@ -37,12 +37,22 @@ export interface OnboardingPlan {
   studying: string[];
   /** Exam day per studied cert ("" or missing is none). */
   examDates: Record<string, Day | "">;
-  /** Courses being taken -> "Done up to" chapter id ("" is none). */
+  /** Courses in progress -> "Done up to" (last finished) chapter id ("" is none). */
   taking: Record<string, string>;
+  /** Courses already completed. Never also in `taking`. Missing in plans from before it was asked. */
+  completed?: string[];
+  /** Course pack id -> the chapter the user is on: it stays open and every earlier one counts done. Over `taking`. */
+  chapterOn?: Record<string, string>;
+  /** Course platform -> the path the user says they follow. */
+  paths?: Partial<Record<CoursePlatform, string>>;
   /** Cert pack id -> what was entered on the progress step. */
   progress: Record<string, CertProgress>;
   /** Course pack id -> chapter ids ticked one by one, beside "Done up to". */
   ticked: Record<string, string[]>;
+  /** Course pack id -> lessons ticked in the chapter the user is on (courses that list lessons). */
+  lessonsTicked?: Record<string, string[]>;
+  /** Course pack id -> the step reached in the lesson in progress. */
+  lessonAt?: Record<string, { id: string; step: number }>;
   /** The degree program picked (its school is in `pursuing`) and the courses already passed, transferred or in progress. */
   degree?: { packId: string; courses: Record<string, DegreeCourseState> };
   /** Certs a passed degree course is aligned with that the user chose to mark earned -> day ("" is none). */
@@ -115,6 +125,116 @@ export function courseOptions(packs: Pack[], plan: OnboardingPlan): CoursePack[]
   return packs.filter(isCoursePack).filter((p) => plan.pursuing.includes(p.platform));
 }
 
+export type CourseState = "not-started" | "completed" | "in-progress";
+
+export function courseState(plan: OnboardingPlan, packId: string): CourseState {
+  if (plan.completed?.includes(packId)) return "completed";
+  return packId in plan.taking ? "in-progress" : "not-started";
+}
+
+/** Set one course's state. The chapters entered for it are kept, in case it goes back to in progress. */
+export function setCourseState(plan: OnboardingPlan, packId: string, state: CourseState): OnboardingPlan {
+  const { [packId]: upTo, ...taking } = plan.taking;
+  const completed = (plan.completed ?? []).filter((id) => id !== packId);
+  if (state === "completed") completed.push(packId);
+  return { ...plan, completed, taking: state === "in-progress" ? { ...taking, [packId]: upTo ?? "" } : taking };
+}
+
+/**
+ * The courses step, one group per platform with a course: how many are completed and in progress, the platform's paths,
+ * the followed path's courses in path order, and every other course (all of them when no path is followed).
+ */
+export function courseGroups(courses: CoursePack[], plan: OnboardingPlan) {
+  return COURSE_PLATFORMS.map((platform) => {
+    const all = courses.filter((c) => c.platform === platform);
+    const paths = coursePaths(all);
+    const path = paths.find((p) => p.id === plan.paths?.[platform]);
+    return {
+      platform,
+      courses: all,
+      completed: all.filter((c) => courseState(plan, c.id) === "completed").length,
+      inProgress: all.filter((c) => courseState(plan, c.id) === "in-progress").length,
+      paths,
+      path,
+      singles: path ? all.filter((c) => !path.courses.includes(c)) : all,
+    };
+  }).filter((g) => g.courses.length);
+}
+
+/** Follow a path on a platform ("" is none). Course states stay as they are. */
+export function followPath(plan: OnboardingPlan, platform: CoursePlatform, pathId: string): OnboardingPlan {
+  const { [platform]: _old, ...rest } = plan.paths ?? {};
+  return { ...plan, paths: pathId ? { ...rest, [platform]: pathId } : rest };
+}
+
+/**
+ * The courses before this one in the path (`ordered`) not marked completed yet: what "mark earlier completed" would
+ * mark. None unless this course is itself in progress or completed.
+ */
+export function earlierToComplete(plan: OnboardingPlan, ordered: CoursePack[], packId: string): CoursePack[] {
+  if (courseState(plan, packId) === "not-started") return [];
+  const at = ordered.findIndex((c) => c.id === packId);
+  return ordered.slice(0, Math.max(at, 0)).filter((c) => courseState(plan, c.id) !== "completed");
+}
+
+export function completeEarlier(plan: OnboardingPlan, ordered: CoursePack[], packId: string): OnboardingPlan {
+  return earlierToComplete(plan, ordered, packId).reduce((p, c) => setCourseState(p, c.id, "completed"), plan);
+}
+
+/** The last finished chapter of a course in progress: the one before the chapter the user is on, else `taking`. */
+export function doneUpTo(pack: CoursePack, plan: OnboardingPlan): string | undefined {
+  const at = pack.subtopics.findIndex((s) => s.id === plan.chapterOn?.[pack.id]);
+  return (at < 0 ? plan.taking[pack.id] : pack.subtopics[at - 1]?.id) || undefined;
+}
+
+/** The chapter the user is on ("" when not said). A plan holding only "Done up to" is on the chapter after it. */
+export function currentChapter(pack: CoursePack, plan: OnboardingPlan): string {
+  const said = plan.chapterOn?.[pack.id];
+  if (said && pack.subtopics.some((s) => s.id === said)) return said;
+  const upTo = pack.subtopics.findIndex((s) => s.id === plan.taking[pack.id]);
+  return upTo < 0 ? "" : pack.subtopics[upTo + 1]?.id ?? "";
+}
+
+/** Say which chapter the user is on ("" clears it). It is left open, even if it was ticked by hand before. */
+export function setCurrentChapter(plan: OnboardingPlan, packId: string, chapterId: string): OnboardingPlan {
+  const { [packId]: _old, ...chapterOn } = plan.chapterOn ?? {};
+  return {
+    ...plan,
+    taking: { ...plan.taking, [packId]: "" },
+    chapterOn: chapterId ? { ...chapterOn, [packId]: chapterId } : chapterOn,
+    ticked: { ...plan.ticked, [packId]: (plan.ticked[packId] ?? []).filter((id) => id !== chapterId) },
+  };
+}
+
+/**
+ * The chapter the user is on and its lessons, for a course that lists them: which are ticked, the lesson in progress
+ * (the first required one not ticked) and the step reached in it (0 when not said). Undefined without a chapter or lessons.
+ */
+export function planLessons(pack: CoursePack, plan: OnboardingPlan) {
+  const chapter = pack.subtopics.find((s) => s.id === currentChapter(pack, plan));
+  const lessons = chapterLessons(chapter);
+  if (!chapter || !lessons.length) return undefined;
+  const said = new Set(plan.lessonsTicked?.[pack.id] ?? []);
+  const ticked = new Set(lessons.filter((l) => said.has(l.id)).map((l) => l.id));
+  const current = lessons.find((l) => !ticked.has(l.id) && !isOptionalLesson(l));
+  const at = plan.lessonAt?.[pack.id];
+  const step = current && at?.id === current.id ? clampStep(current, at.step) : 0;
+  return { chapter, lessons, ticked, current, step };
+}
+
+/** Tick or untick a lesson of the chapter the user is on. */
+export function tickPlanLesson(plan: OnboardingPlan, packId: string, lessonId: string, on: boolean): OnboardingPlan {
+  const list = (plan.lessonsTicked?.[packId] ?? []).filter((id) => id !== lessonId);
+  return { ...plan, lessonsTicked: { ...plan.lessonsTicked, [packId]: on ? [...list, lessonId] : list } };
+}
+
+/** The step reached in the lesson in progress; 0 clears it. */
+export function setPlanLessonStep(plan: OnboardingPlan, packId: string, lessonId: string, step: number): OnboardingPlan {
+  const { [packId]: _old, ...rest } = plan.lessonAt ?? {};
+  const n = Number.isFinite(step) ? Math.max(0, Math.floor(step)) : 0;
+  return { ...plan, lessonAt: n ? { ...rest, [packId]: { id: lessonId, step: n } } : rest };
+}
+
 /** The steps to show: a step with nothing to choose from is skipped. */
 export function onboardingSteps(packs: Pack[], plan: OnboardingPlan, degrees: DegreePack[] = listDegrees()): OnboardingStep[] {
   const steps: OnboardingStep[] = ["pursue"];
@@ -145,19 +265,24 @@ export function planChoices(packs: Pack[], plan: OnboardingPlan) {
   const studying = plan.studying
     .filter((id, i) => open.has(id) && plan.studying.indexOf(id) === i)
     .map((id) => ({ packId: id, ...(plan.examDates[id] ? { examDate: plan.examDates[id] } : {}) }));
-  const courses = courseOptions(packs, plan)
-    .filter((c) => c.id in plan.taking)
-    .map((c) => ({ packId: c.id, ...(plan.taking[c.id] ? { doneUpTo: plan.taking[c.id] } : {}) }));
-  return { earned, studying, courses };
+  const offered = courseOptions(packs, plan);
+  const courses = offered
+    .filter((c) => courseState(plan, c.id) === "in-progress")
+    .map((c) => {
+      const upTo = doneUpTo(c, plan);
+      return { packId: c.id, ...(upTo ? { doneUpTo: upTo } : {}) };
+    });
+  const completed = offered.filter((c) => courseState(plan, c.id) === "completed").map((c) => c.id);
+  return { earned, studying, courses, completed };
 }
 
-/** Start needs at least one cert or course to study, or a degree program. */
+/** Start needs a cert to study, a course in progress or a degree program; completed courses alone aren't enough. */
 export function canStart(packs: Pack[], plan: OnboardingPlan, degrees: DegreePack[] = listDegrees()): boolean {
   const { studying, courses } = planChoices(packs, plan);
   return studying.length + courses.length > 0 || !!chosenDegree(plan, degrees);
 }
 
-/** The picked certs, then courses, that the progress step walks through one at a time. */
+/** The picked certs, then courses in progress, that the progress step walks through one at a time. */
 export function progressPacks(packs: Pack[], plan: OnboardingPlan): Pack[] {
   const { studying, courses } = planChoices(packs, plan);
   return [...studying, ...courses].map((c) => packs.find((p) => p.id === c.packId)!);
@@ -187,7 +312,10 @@ export function skipProgress(plan: OnboardingPlan, packId: string): OnboardingPl
   const { [packId]: _t, ...ticked } = plan.ticked;
   const { [packId]: _e, ...examDates } = plan.examDates;
   const taking = packId in plan.taking ? { ...plan.taking, [packId]: "" } : plan.taking;
-  return { ...plan, progress, ticked, examDates, taking };
+  const { [packId]: _c, ...chapterOn } = plan.chapterOn ?? {};
+  const { [packId]: _l, ...lessonsTicked } = plan.lessonsTicked ?? {};
+  const { [packId]: _a, ...lessonAt } = plan.lessonAt ?? {};
+  return { ...plan, progress, ticked, examDates, taking, chapterOn, lessonsTicked, lessonAt };
 }
 
 /** Why the practice-exam fields can't be saved, or null when they are all empty or all good. */
@@ -202,9 +330,13 @@ export function scoreProblem(pack: CertPack, progress: CertProgress, today: Day)
   return null;
 }
 
-/** The chapters the plan ticks on a course: "Done up to" plus the ones ticked one by one. */
+/**
+ * The chapters the plan ticks on a course: all of a completed one; else those before the chapter the user is on plus the
+ * ones ticked one by one.
+ */
 export function plannedTicks(pack: CoursePack, plan: OnboardingPlan): Set<string> {
-  const upTo = ticksUpTo(pack, {}, plan.taking[pack.id] || undefined, "-");
+  if (courseState(plan, pack.id) === "completed") return new Set(pack.subtopics.map((s) => s.id));
+  const upTo = ticksUpTo(pack, {}, doneUpTo(pack, plan), "-");
   return new Set(pack.subtopics.filter((s) => upTo[s.id] !== undefined || plan.ticked[pack.id]?.includes(s.id)).map((s) => s.id));
 }
 
@@ -248,13 +380,14 @@ export function startActions(
   degrees: DegreePack[] = listDegrees(data.customDegrees),
 ): Action[] {
   if (!canStart(packs, plan, degrees)) return [];
-  const { earned, studying, courses } = planChoices(packs, plan);
+  const { earned, studying, courses, completed } = planChoices(packs, plan);
   const out: Action[] = [];
   for (const p of packs.filter(isCertPack)) {
     const e = earned.find((x) => x.packId === p.id);
     out.push({ t: "setEarned", packId: p.id, earned: !!e, ...(e?.on ? { on: e.on } : {}) });
   }
   studying.forEach((s, i) => out.push(i === 0 ? { t: "setActiveGoal", ...s } : { t: "startCert", ...s }));
+  for (const packId of completed) out.push({ t: "finishCourse", packId, on: today });
   for (const c of courses) out.push({ t: "startCourse", ...c, on: today });
   const degree = chosenDegree(plan, degrees);
   if (degree) out.push({ t: "startDegree", packId: degree.id, courses: plan.degree!.courses });
@@ -265,6 +398,10 @@ export function startActions(
     if (!track) continue;
     if (isCoursePack(pack)) {
       for (const chapterId of plan.ticked[pack.id] ?? []) out.push({ t: "tickChapter", trackId: track.id, chapterId, done: true, on: today });
+      // Lessons entered here were done before: ticked without `live`, so they pay no XP.
+      const lessons = planLessons(pack, plan);
+      for (const lessonId of lessons?.ticked ?? []) out.push({ t: "tickLesson", trackId: track.id, lessonId, done: true, on: today });
+      if (lessons?.current && lessons.step) out.push({ t: "setLessonStep", trackId: track.id, lessonId: lessons.current.id, step: lessons.step });
     } else if (plan.progress[pack.id]) {
       out.push(...certProgressActions(started, pack, track.id, plan.progress[pack.id], today, now));
     }

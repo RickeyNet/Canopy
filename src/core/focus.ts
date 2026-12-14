@@ -276,7 +276,7 @@ export function plannedNotices(d: AppData, now: string, settings: Settings): Not
       id: `back-${state.endsAt}`,
       at: state.endsAt,
       title: `Back to it: round ${state.done + 1}`,
-      body: "Break's over. Start the next round in Skilltree when you're ready.",
+      body: "Break's over. Start the next round in Canopy when you're ready.",
     });
   }
   return out.filter((n) => Date.parse(n.at) > Date.parse(now));

@@ -1,0 +1,192 @@
+{
+  "kind": "course",
+  "id": "cbtn-netplus-n10-009",
+  "name": "CBT Nuggets: CompTIA Network+ (N10-009)",
+  "platform": "CBT Nuggets",
+  "skills": [
+    "networking"
+  ],
+  "officialUrl": "https://www.cbtnuggets.com/it-training/comptia/network-plus",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "CompTIA Network+ (N10-009)",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Using Reference Models"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Describe Services, Protocols, and Ports"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Describe Network Appliances"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Describe Network Media and Connectors"
+    },
+    {
+      "id": "5",
+      "domainId": "1",
+      "text": "Compare Network Topologies"
+    },
+    {
+      "id": "6",
+      "domainId": "1",
+      "text": "Understand IPv4 Addressing"
+    },
+    {
+      "id": "7",
+      "domainId": "1",
+      "text": "Understand IPv4 Subnetting"
+    },
+    {
+      "id": "8",
+      "domainId": "1",
+      "text": "Describe IPv6 Addressing"
+    },
+    {
+      "id": "9",
+      "domainId": "1",
+      "text": "Describe L3 Routing Options"
+    },
+    {
+      "id": "10",
+      "domainId": "1",
+      "text": "Describe L3 Route Selection"
+    },
+    {
+      "id": "11",
+      "domainId": "1",
+      "text": "Describe FHRPs"
+    },
+    {
+      "id": "12",
+      "domainId": "1",
+      "text": "Describe Address Translation"
+    },
+    {
+      "id": "13",
+      "domainId": "1",
+      "text": "Configure L2 VLANs"
+    },
+    {
+      "id": "14",
+      "domainId": "1",
+      "text": "Use 802.1Q Trunking and LACP"
+    },
+    {
+      "id": "15",
+      "domainId": "1",
+      "text": "Understand Spanning Tree"
+    },
+    {
+      "id": "16",
+      "domainId": "1",
+      "text": "Use Wireless LAN Technologies"
+    },
+    {
+      "id": "17",
+      "domainId": "1",
+      "text": "Use Dynamic IP Addressing"
+    },
+    {
+      "id": "18",
+      "domainId": "1",
+      "text": "Implement DNS Services"
+    },
+    {
+      "id": "19",
+      "domainId": "1",
+      "text": "Compare Network Access Methods"
+    },
+    {
+      "id": "20",
+      "domainId": "1",
+      "text": "Explain Security Concepts"
+    },
+    {
+      "id": "21",
+      "domainId": "1",
+      "text": "Summarize Network Attacks"
+    },
+    {
+      "id": "22",
+      "domainId": "1",
+      "text": "Apply Network Defenses"
+    },
+    {
+      "id": "23",
+      "domainId": "1",
+      "text": "Explain Troubleshooting Methodologies"
+    },
+    {
+      "id": "24",
+      "domainId": "1",
+      "text": "Troubleshoot Layer 1 Issues"
+    },
+    {
+      "id": "25",
+      "domainId": "1",
+      "text": "Troubleshoot Network Services"
+    },
+    {
+      "id": "26",
+      "domainId": "1",
+      "text": "Troubleshoot Performance Issues"
+    },
+    {
+      "id": "27",
+      "domainId": "1",
+      "text": "Use Tools for Troubleshooting"
+    },
+    {
+      "id": "28",
+      "domainId": "1",
+      "text": "Use Cloud Services"
+    },
+    {
+      "id": "29",
+      "domainId": "1",
+      "text": "Understand Physical Installations"
+    },
+    {
+      "id": "30",
+      "domainId": "1",
+      "text": "Understand Modern Networks"
+    },
+    {
+      "id": "31",
+      "domainId": "1",
+      "text": "Use Processes and Procedures"
+    },
+    {
+      "id": "32",
+      "domainId": "1",
+      "text": "Use Network Monitoring"
+    },
+    {
+      "id": "33",
+      "domainId": "1",
+      "text": "Understand DR Concepts"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "CBT Nuggets CompTIA Network+ (N10-009)",
+      "kind": "course",
+      "url": "https://www.cbtnuggets.com/it-training/comptia/network-plus"
+    }
+  ]
+}

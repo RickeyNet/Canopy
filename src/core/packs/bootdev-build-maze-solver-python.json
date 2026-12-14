@@ -1,0 +1,47 @@
+{
+  "kind": "course",
+  "id": "bootdev-build-maze-solver-python",
+  "name": "boot.dev: Build a Maze Solver in Python",
+  "platform": "boot.dev",
+  "skills": [
+    "python"
+  ],
+  "officialUrl": "https://www.boot.dev/courses/build-maze-solver-python",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "Build a Maze Solver in Python",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "Tkinter"
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "Cells"
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Maze"
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Solve"
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "boot.dev Build a Maze Solver in Python",
+      "kind": "course",
+      "url": "https://www.boot.dev/courses/build-maze-solver-python"
+    }
+  ]
+}

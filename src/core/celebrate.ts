@@ -4,7 +4,7 @@ import { questDone } from "./quests";
 import type { AppData } from "./types";
 
 export type Celebration =
-  | "step" | "chapter" | "exercise" | "session" | "round" | "task" | "quest" | "procedure" | "project" | "passed";
+  | "step" | "chapter" | "exercise" | "session" | "round" | "task" | "quest" | "procedure" | "project" | "achievement" | "passed";
 
 export interface Show {
   /** Rockets launched from the bottom edge. A bigger show replaces a smaller one that is still running. */
@@ -23,6 +23,7 @@ export const SHOWS: Record<Celebration, Show> = {
   quest: { bursts: 9, sparks: 70, ms: 2100 },
   procedure: { bursts: 10, sparks: 70, ms: 2200 },
   project: { bursts: 10, sparks: 70, ms: 2200 },
+  achievement: { bursts: 12, sparks: 80, ms: 2400 },
   passed: { bursts: 14, sparks: 90, ms: 2500 },
 };
 
@@ -33,9 +34,24 @@ export const biggest = (xs: Celebration[]): Celebration | null =>
 function completion(before: AppData, a: Action, after: AppData, since: string): Celebration | null {
   switch (a.t) {
     case "addEntry":
+    case "finishTest":
       return "session";
     case "tickChapter":
       return a.done ? "chapter" : null;
+    case "tickLesson": {
+      // Only a lesson being ticked (the track changes): unticking, or ticking one already done, isn't.
+      const was = before.tracks.find((t) => t.id === a.trackId);
+      const now = after.tracks.find((t) => t.id === a.trackId);
+      if (!a.done || !was || !now || was === now) return null;
+      // Ticking a chapter's last lesson finishes the chapter.
+      const chapters = (t: typeof now) => Object.keys(t.chaptersDone ?? {}).length;
+      return chapters(now) > chapters(was) ? "chapter" : "step";
+    }
+    case "setEarned": {
+      // A cert ticked as earned on Profile; changing its day is an edit.
+      const had = before.profile.earned.some((e) => e.packId === a.packId);
+      return a.earned && !had && after.profile.earned.some((e) => e.packId === a.packId) ? "passed" : null;
+    }
     case "markGoalPassed":
       return "passed";
     case "setDegreeCourse": {
@@ -49,6 +65,11 @@ function completion(before: AppData, a: Action, after: AppData, since: string): 
       if (!a.checked) return null;
       const steps = after.procedures.find((p) => p.id === a.id)?.steps;
       return !steps ? null : steps.every((s) => s.checkedAt) ? "procedure" : "step";
+    }
+    case "upsertTodo": {
+      // Only a to-do being checked off: not a new one, an edit of a done one, or unchecking.
+      const was = before.todos.find((t) => t.id === a.todo.id);
+      return was && !was.done && a.todo.done ? "task" : null;
     }
     case "upsertTask": {
       // Only a task moving to done: not a new one, and not an edit of a done one.

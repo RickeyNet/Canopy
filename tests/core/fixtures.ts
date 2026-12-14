@@ -24,6 +24,8 @@ export function mkData(over: Partial<AppData> = {}): AppData {
     procedures: [],
     degrees: [],
     customDegrees: [],
+    testHistory: [],
+    recentStems: {},
     focusRun: { state: { phase: "idle", done: 0 }, prompt: [] },
     settings: defaultData().settings,
     ...over,

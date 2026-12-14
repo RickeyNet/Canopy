@@ -1,0 +1,181 @@
+{
+  "kind": "course",
+  "id": "mimo-learn-typescript",
+  "name": "Mimo: TypeScript",
+  "platform": "Mimo",
+  "skills": [
+    "typescript"
+  ],
+  "officialUrl": "https://mimo.org/courses/learn-typescript",
+  "retrieved": "2026-12-13",
+  "domains": [
+    {
+      "id": "1",
+      "name": "TypeScript",
+      "weight": 100
+    }
+  ],
+  "subtopics": [
+    {
+      "id": "1",
+      "domainId": "1",
+      "text": "TypeScript Basics",
+      "details": [
+        "Create your first types and learn about union types"
+      ],
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "Static Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.2",
+          "title": "Type Annotations",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.3",
+          "title": "Union Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.4",
+          "title": "Arrays",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.5",
+          "title": "Objects",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "1.6",
+          "title": "Intro to TypeScript",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "domainId": "1",
+      "text": "More Types",
+      "details": [
+        "Dive deeper into types and learn about interfaces"
+      ],
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "Type Aliases",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.2",
+          "title": "Intersection Types",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.3",
+          "title": "Interfaces",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.4",
+          "title": "Special Properties",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "2.5",
+          "title": "Intermediate TypeScript",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "domainId": "1",
+      "text": "Functions, Classes, & Enums",
+      "details": [
+        "Use functions, classes, and enums in TypeScript"
+      ],
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Functions",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.2",
+          "title": "Function Types & Signatures",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.3",
+          "title": "Optional Parameters",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.4",
+          "title": "Classes",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.5",
+          "title": "Enums",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "3.6",
+          "title": "Functions, Classes, & Enums",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "domainId": "1",
+      "text": "Generics",
+      "details": [
+        "Understand and use generics"
+      ],
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "Intro to Generics",
+          "kind": "learn",
+          "steps": 1
+        },
+        {
+          "id": "4.2",
+          "title": "Generics",
+          "kind": "practice",
+          "steps": 1
+        }
+      ]
+    }
+  ],
+  "suggestedSources": [
+    {
+      "name": "Mimo TypeScript",
+      "kind": "course",
+      "url": "https://mimo.org/web/228/section/0"
+    }
+  ]
+}

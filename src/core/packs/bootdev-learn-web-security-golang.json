@@ -6,11 +6,18 @@
   "skills": [
     "go"
   ],
-  "path": {
-    "id": "bootdev-backend-python-golang",
-    "name": "boot.dev Back-end Developer",
-    "order": 20
-  },
+  "paths": [
+    {
+      "id": "bootdev-backend-python-golang",
+      "name": "boot.dev Backend (Go)",
+      "order": 20
+    },
+    {
+      "id": "bootdev-devops-python-golang",
+      "name": "boot.dev DevOps",
+      "order": 17
+    }
+  ],
   "officialUrl": "https://www.boot.dev/courses/learn-web-security-golang",
   "retrieved": "2026-12-12",
   "domains": [
