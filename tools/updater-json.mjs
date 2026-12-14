@@ -14,6 +14,9 @@ const BUNDLE = { "installer.exe": "nsis", "installer.msi": "msi", "update.app.ta
 // Which bundle answers for "<os>-<arch>" when the app doesn't say how it was installed.
 const PREFERRED = ["nsis", "msi", "app", "appimage", "deb", "rpm"];
 
+/** Escapes every character that has a meaning in a regular expression. */
+const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
 /**
  * The updater manifest. `signatures` maps each .sig file name to its contents; files of another
  * app or version are ignored. Platform keys are "<os>-<arch>-<bundle>", plus "<os>-<arch>" for
@@ -21,7 +24,7 @@ const PREFERRED = ["nsis", "msi", "app", "appimage", "deb", "rpm"];
  */
 export function updaterManifest({ app, version, signatures, baseUrl, notes = "", pubDate }) {
   const pattern = new RegExp(
-    `^${app.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}-${version.replace(/\./g, "\\.")}-(windows|macos|linux)-(x64|arm64|x86)-(${Object.keys(BUNDLE).map((b) => b.replace(/\./g, "\\.")).join("|")})\\.sig$`,
+    `^${escapeRegExp(app)}-${escapeRegExp(version)}-(windows|macos|linux)-(x64|arm64|x86)-(${Object.keys(BUNDLE).map(escapeRegExp).join("|")})\\.sig$`,
   );
   const found = [];
   for (const [file, signature] of Object.entries(signatures)) {

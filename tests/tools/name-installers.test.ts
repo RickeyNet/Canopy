@@ -141,6 +141,15 @@ describe("updater manifest", () => {
   it("fails when no signature belongs to this version", () => {
     expect(() => manifest({ "Canopy-0.0.9-linux-x64-installer.deb.sig": "OLD" })).toThrow("No updater signatures");
   });
+
+  it("reads the version literally, so a build suffix only matches itself", () => {
+    const signatures = {
+      "Canopy-1.0.0+b1-linux-x64-installer.deb.sig": "MINE",
+      "Canopy-1.0.00b1-linux-x64-installer.deb.sig": "OTHER",
+    };
+    const m = updaterManifest({ app: "Canopy", version: "1.0.0+b1", signatures, baseUrl: base, pubDate: "" });
+    expect(Object.values(m.platforms).map((p) => p.signature)).toEqual(["MINE", "MINE"]);
+  });
 });
 
 describe("release tag", () => {

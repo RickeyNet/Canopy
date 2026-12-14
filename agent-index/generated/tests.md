@@ -908,6 +908,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 - **updater manifest**
   - lists each platform and bundle, preferring the setup program on Windows
   - fails when no signature belongs to this version
+  - reads the version literally, so a build suffix only matches itself
 - **release tag**
   - accepts the project's version, with or without a suffix
   - names the files that differ and rejects other shapes
