@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { matchReport, parseReportReply, parseReportText, type ScoreReport } from "../../src/core/scoreReport";
 import { pack } from "./fixtures";
 
-const file = readFileSync(new URL("../../docs/sources/boson-scor-category-breakdown.txt", import.meta.url), "utf8").replace(/\r/g, "");
+const file = readFileSync(new URL("../fixtures/boson-scor-category-breakdown.txt", import.meta.url), "utf8").replace(/\r/g, "");
 /** The screen's text, without the transcriber's header. */
 const sample = file.slice(file.indexOf("\n----\n") + 6);
 

@@ -1,0 +1,27 @@
+Transcribed by hand from docs/sources/boson-scor-category-breakdown.png (a screenshot of
+Boson ExSim's "Category Breakdown" tab for SCOR 350-701, supplied by the user on 2026-12-12).
+It is NOT copied text: how Boson lays out copied text is unknown. The screenshot shows no
+overall score; the user sent the same screenshot twice. Everything below this block is the
+screen's text, top to bottom, one line per visual line.
+----
+Question Review
+Category Breakdown
+References
+1. Security Concepts
+71%
+31 Questions
+2. Network Security
+76.2%
+21 Questions
+3. Securing the Cloud
+70%
+10 Questions
+4. Content Security
+68.2%
+22 Questions
+5. Endpoint Protection and Detection
+70%
+10 Questions
+6. Secure Network Access, Visibility, and Enforcement
+72.7%
+11 Questions
