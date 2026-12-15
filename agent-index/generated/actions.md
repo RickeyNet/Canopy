@@ -40,8 +40,8 @@ Generated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:
 | `setFocus` | `src/ui/screens/Settings.tsx` |
 | `setExercise` | `src/ui/screens/Settings.tsx` |
 | `setAiModel` | `src/ui/screens/Settings.tsx` |
-| `focusTimer` | `src/ui/focusRunner.ts`, `src/ui/screens/Focus.tsx` |
-| `answerPrompt` | `src/ui/screens/Focus.tsx` |
+| `focusTimer` | `src/ui/components/FocusMini.tsx`, `src/ui/focusRunner.ts`, `src/ui/screens/Focus.tsx` |
+| `answerPrompt` | `src/ui/components/FocusMini.tsx`, `src/ui/screens/Focus.tsx` |
 | `addPack` | `src/ui/components/CertPacksCard.tsx` |
 | `updateCourse` | (core only) |
 | `deletePack` | `src/ui/components/CertPacksCard.tsx` |

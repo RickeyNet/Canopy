@@ -12,6 +12,8 @@ Before starting, say what the round is for:
 
 **Space** starts, pauses and resumes. **Skip to break** and **Stop timer** end a round early; an unfinished round logs nothing. Canopy shows a notification when a round or break ends, so you can minimise it.
 
+**During a practice test** the timer sits under the test's title: start a round there, or pause, skip or stop the one already running, without leaving the test. A round started from a test is for **Nothing in particular**, since the test logs its own study minutes when you submit it.
+
 ## Break prompts
 
 Breaks take turns asking for pushups, dips or pullups, and add a glass of water on long breaks or after an hour of focus without one. Press **Did it** or **Skip**. Turn exercises off or change the reps in **Settings > Focus timer**.

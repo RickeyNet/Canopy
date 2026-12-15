@@ -8,6 +8,7 @@ import { loadPack } from "../../core/packs";
 import { isCoursePack, type AppData, type FocusKind, type FocusTarget } from "../../core/types";
 import { ensureNotifyPermission, notifyAllowed } from "../../platform/notify";
 import { TodayTotalsCard } from "../components/TodayTotalsCard";
+import { clock } from "../components/FocusMini";
 import { Select } from "../components/Select";
 import { topicName, topicOptions } from "../components/TopicOptions";
 import { setTestRounds, testRoundsOn, timerFocus } from "../focusRunner";
@@ -31,11 +32,6 @@ function targetText(data: AppData, t: FocusTarget): string {
   if (!sub) return topicName(pack, t.subtopicId);
   return isCoursePack(pack) ? `${sub.text} (${pack.name})` : `${sub.id} ${sub.text}`;
 }
-
-const clock = (ms: number) => {
-  const sec = Math.max(0, Math.ceil(ms / 1000));
-  return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
-};
 
 /**
  * `taskId`: a work task to open with already chosen ("Start focus" on a task). `study`: a track's topic or chapter,

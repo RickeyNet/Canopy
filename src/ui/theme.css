@@ -541,6 +541,10 @@ button.answer:hover { border-color: var(--accent); }
 .pill.focus { color: var(--accent); }
 .focus-target { margin: 0; }
 .focus-target label:not(.check-label), .focus-target .field { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s2); }
+.focus-mini { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding-bottom: var(--s3); border-bottom: 1px solid var(--border); }
+.focus-mini .pill { margin-left: 0; }
+.focus-mini .num { font-size: 16px; font-variant-numeric: tabular-nums; }
+.focus-mini-prompt { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .break-prompt { display: flex; flex-direction: column; gap: var(--s2); margin-top: var(--s3); border-top: 1px solid var(--border); padding-top: var(--s3); }
 .grid.focus-totals { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 

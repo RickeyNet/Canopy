@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Focus timer in practice tests**: the timer now sits under a practice test's title, so you can start, pause, skip or stop a round without leaving the test.
 - **New name**: Skilltree is now **Canopy**. Your data, settings and saved API key carry over as they are.
 - **Exam focus**: when a cert's exam is two weeks away or less, every daily quest is for it until the exam, with longer study and lab targets (60 and 30 minutes, then 90 and 45 in the final week). Setting the date re-plans the same day.
 - **Resume practice tests**: a test is saved as you take it. Leave it or close the app, then resume it later from Quiz me or a topic's Quiz; time away isn't counted as study.

@@ -2,6 +2,7 @@
  * The practice-test screen: an exam-style runner over core/testSession.ts. The AI only writes the questions
  * (prompt from core/aiContext.ts) and, on request, explains one more; the app checks, runs and scores them.
  * Opened from Today's coach card (a mixed test), a Blueprint topic (one topic) and History (a past test's review).
+ * It covers the Focus screen, so it carries the focus timer (FocusMini) under its title.
  * A test in progress is saved after every answer, flag and move (`openTests`), so leaving it or closing the app keeps it
  * for resuming from the setup screen.
  */
@@ -19,6 +20,7 @@ import { aiChoice, CoachError, complete } from "../../platform/ai";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
 import { ConfirmDialog } from "./ConfirmDialog";
+import { FocusMini } from "./FocusMini";
 import { Select } from "./Select";
 import { topicOptions } from "./TopicOptions";
 
@@ -178,6 +180,8 @@ export function QuizPanel({ pack, track, start, onClose }: { pack: Pack; track: 
           <span className="test-timer mono" aria-live="off" />
           <button className="btn" disabled={phase === "loading"} onClick={close}>{phase === "test" ? "Leave test" : "Close test"}</button>
         </div>
+        {/* The dialog covers the Focus screen, so its timer is here too. */}
+        <FocusMini />
 
         {(phase === "setup" || phase === "loading") && (
           <Setup pack={pack} start={start} plan={plan} size={size} setSize={setSize} topicId={topicId} setTopicId={setTopicId}
