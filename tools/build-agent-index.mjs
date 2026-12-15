@@ -6,6 +6,9 @@ import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, existsSy
 import { join, relative, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
+/** Reads a text file with Windows line endings (CRLF) turned into "\n", so a checkout with either gives the same index. */
+const read = (f) => readFileSync(f, "utf8").replace(/\r\n/g, "\n");
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "agent-index", "generated");
 const rel = (p) => relative(root, p).replaceAll("\\", "/");
@@ -53,7 +56,7 @@ for (const f of files) groups.set(area(f), [...(groups.get(area(f)) ?? []), f]);
 for (const [g, fs] of groups) {
   filesMd += `\n## ${g}\n\n`;
   for (const f of fs) {
-    const src = readFileSync(f, "utf8");
+    const src = read(f);
     const lines = src.split("\n").length;
     const large = lines > 250 ? " **[large]**" : "";
     const doc = f.endsWith(".json") ? (JSON.parse(src).name ?? "") : firstDoc(src);
@@ -63,19 +66,19 @@ for (const [g, fs] of groups) {
 }
 
 // Reducer actions: what each Action does and who dispatches it.
-const dataSrc = readFileSync(join(root, "src/core/data.ts"), "utf8");
+const dataSrc = read(join(root, "src/core/data.ts"));
 const actions = [...dataSrc.matchAll(/\{ t: "([a-zA-Z]+)";/g)].map((m) => m[1]);
 const uiFiles = walk(join(root, "src/ui"), [".tsx", ".ts"]);
 let actionsMd = "# Reducer actions\n\nGenerated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:\n\n| Action | Dispatched in |\n|---|---|\n";
 for (const a of actions) {
-  const users = uiFiles.filter((f) => readFileSync(f, "utf8").includes(`t: "${a}"`)).map(rel);
+  const users = uiFiles.filter((f) => read(f).includes(`t: "${a}"`)).map(rel);
   actionsMd += `| \`${a}\` | ${users.map((u) => `\`${u}\``).join(", ") || "(core only)"} |\n`;
 }
 
 // Tests: file -> describe/it names.
 let testsMd = "# Tests\n\nGenerated. Run all: `npm test`. One file: `npx vitest run <path>`.\n";
 for (const f of walk(join(root, "tests"), [".test.ts"])) {
-  const src = readFileSync(f, "utf8");
+  const src = read(f);
   testsMd += `\n## \`${rel(f)}\`\n\n`;
   for (const m of src.matchAll(/^\s*(describe|it)\("([^"]+)"/gm)) testsMd += `${m[1] === "describe" ? "- **" + m[2] + "**" : "  - " + m[2]}\n`;
 }
@@ -98,7 +101,7 @@ for (const p of packs.filter((p) => p.kind === "degree")) {
 
 const outputs = { "files.md": filesMd, "actions.md": actionsMd, "tests.md": testsMd, "packs.md": packsMd };
 if (process.argv.includes("--check")) {
-  const stale = Object.entries(outputs).filter(([n, t]) => !existsSync(join(out, n)) || readFileSync(join(out, n), "utf8") !== t);
+  const stale = Object.entries(outputs).filter(([n, t]) => !existsSync(join(out, n)) || read(join(out, n)) !== t);
   if (stale.length) {
     console.error(`agent index stale: ${stale.map(([n]) => n).join(", ")}. Run: npm run index`);
     process.exit(1);
