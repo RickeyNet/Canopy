@@ -25,15 +25,17 @@ function isNewer(version, tag) {
 }
 
 /**
- * The version to release: the one asked for, or the current one with its patch raised. It must be
- * newer than every published release; tags that are not versions are ignored.
+ * The version to release: the one asked for; with none, the current one if it is newer than every
+ * published release, else the current one with its patch raised. It must be newer than every
+ * published release; tags that are not versions are ignored.
  */
 export function chooseVersion(input, current, publishedTags) {
   let version = input.trim().replace(/^v/, "");
   if (!version) {
     const m = current.match(VERSION);
     if (!m) throw new Error(`The current version "${current}" is not like 1.2.3, so enter a version`);
-    version = `${m[1]}.${m[2]}.${Number(m[3]) + 1}`;
+    const published = publishedTags.some((tag) => TAG.test(tag) && !isNewer(current, tag));
+    version = published ? `${m[1]}.${m[2]}.${Number(m[3]) + 1}` : current;
   }
   if (!VERSION.test(version)) throw new Error(`"${version}" is not a version like 1.2.3`);
   const blocking = publishedTags.find((tag) => TAG.test(tag) && !isNewer(version, tag));

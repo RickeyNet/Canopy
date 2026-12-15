@@ -69,8 +69,8 @@ render**, never stored. Data: `%APPDATA%\com.skilltree.app\data.json`.
 | Import a practice-exam score report (text or screenshot) | `src/core/scoreReport.ts`, `src/ui/components/ScoreReportImport.tsx` | - |
 | Boson / CBT Nuggets / other study sources | `src/core/sources.ts`, `src/ui/screens/Sources.tsx` | - |
 | Run the app and see a change working | - | [run-canopy](../.claude/skills/run-canopy/SKILL.md) |
-| CI, releases, installer names, signing | `.github/workflows/{ci,release}.yml`, `tools/{release,name-installers,check-version}.mjs`, README "Building and releasing" | - |
-| In-app updates (GitHub Releases, latest.json, updater key) | `src/core/update.ts` (state, version compare), `src/platform/updater.ts`, `tools/updater-json.mjs`, `src-tauri/tauri.updater.conf.json`, README "In-app updates" | - |
+| CI, releases, installer names, signing | `.github/workflows/{ci,release}.yml`, `tools/{release,name-installers,check-version}.mjs`, `DEVELOPMENT.md` "Building and releasing" | - |
+| In-app updates (GitHub Releases, latest.json, updater key) | `src/core/update.ts` (state, version compare), `src/platform/updater.ts`, `tools/updater-json.mjs`, `src-tauri/tauri.updater.conf.json`, `DEVELOPMENT.md` "In-app updates" | - |
 | Help screen, release notes, in-app wiki (`docs/wiki/`), issue forms | `src/ui/screens/Help.tsx`, `src/ui/useUpdates.ts`, `src/core/{wiki,releases}.ts`, `src/platform/releases.ts`, `CHANGELOG.md`, `tests/core/help.test.ts` | [add-screen](../.claude/skills/add-screen/SKILL.md) |
 | Design intent, goals, non-goals | `docs/specs/design.md` (local only, gitignored) | - |
 

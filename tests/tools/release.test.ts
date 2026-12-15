@@ -5,9 +5,12 @@ import { afterEach, describe, expect, it } from "vitest";
 import { chooseVersion, prepareRelease, releaseChangelog } from "../../tools/release.mjs";
 
 describe("release version", () => {
-  it("raises the patch of the current version when none is asked for", () => {
+  it("with none asked for, releases the current version if it is unpublished, else raises its patch", () => {
     expect(chooseVersion("", "0.1.9", ["v0.1.9"])).toBe("0.1.10");
-    expect(chooseVersion("  ", "1.2.3", [])).toBe("1.2.4");
+    expect(chooseVersion("  ", "1.2.3", [])).toBe("1.2.3");
+    expect(chooseVersion("", "0.2.0", ["v0.1.9"])).toBe("0.2.0");
+    expect(chooseVersion("", "0.2.0", ["v0.2.0-test"])).toBe("0.2.0");
+    expect(() => chooseVersion("", "0.1.0", ["v0.1.0", "v0.3.0"])).toThrow("published release v0.3.0");
   });
 
   it("takes the version asked for", () => {

@@ -1,95 +1,90 @@
-# Tauri + React + Typescript
+# Canopy
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+Canopy is a desktop app that turns studying for IT certifications, coding courses and a college degree into a game.
+Log your study time, earn XP, keep a streak, and see what to study next.
 
-## Building and releasing
+It runs on Windows, macOS and Linux. Your data stays on your computer, and there is no account.
 
-Build installers for the system you are on, then give them their release names:
+![The Today screen: level, streak, daily quests and a CCNA card with days to the exam and a readiness estimate](docs/images/today.png)
 
-```sh
-npm ci
-npm run tauri build
-npm run name-installers
-```
+## What it does
 
-Names are `<App>-<version>-<os>-<arch>-installer.<ext>`, from `productName` and `version` in
-`src-tauri/tauri.conf.json`, for example `Canopy-0.1.0-windows-x64-installer.exe` (also `.msi`),
-`Canopy-0.1.0-macos-arm64-installer.dmg`, `Canopy-0.1.0-macos-x64-installer.dmg` and
-`Canopy-0.1.0-linux-x64-installer.AppImage` (also `.deb` and `.rpm`). The files are renamed in place under
-`src-tauri/target/`. Installers of another version or app name are left alone; any other unknown file there stops
-the script.
+### Shows you what to study next
 
-### Releasing on GitHub
+**Today** has a card for everything you're studying, three daily quests, and the topics most worth your time. Each cert
+gets an [exam readiness](docs/wiki/Exam-readiness.md) estimate, worked out from your topic ratings, quiz results and
+practice exams, along with the three topics holding it back.
 
-`.github/workflows/ci.yml` tests every pull request and push to `main`; it never releases. A release happens only
-when you start it: **Actions > Release > Run workflow**, pick the branch, then
+### Maps your certs and courses
 
-- **version**: for example `0.2.0`, newer than the last published release. Empty raises the patch of the current
-  version.
-- **publish**: unticked (the default) leaves a **draft** for you to check and publish on the Releases page; ticked
-  publishes it as soon as every platform has built.
+The skill tree shows what you've earned, what you're studying and what could come next.
 
-Write what changed under **Unreleased** in `CHANGELOG.md` first: the workflow stops if it is empty. It sets the
-version in `package.json`, `package-lock.json`, `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` and `Cargo.lock`,
-moves the changelog section under the version with today's date (UTC), commits that as `Release vX.Y.Z`, pushes it
-with the tag to the branch (it fails if the branch has moved), then builds Windows, macOS and Linux into a draft
-release with that section as its notes. Pull the branch afterwards.
+- **Certs:** more than 90 exam blueprints from CompTIA, Cisco, AWS, Microsoft, Palo Alto Networks, HPE Aruba Networking
+  and Hack The Box. Canopy also tracks when the certs you hold expire.
+- **Courses:** boot.dev, freeCodeCamp, Mimo and CBT Nuggets, or your own from a pasted chapter list.
+- **Degrees:** WGU's School of Technology programs, or a custom degree from any school.
 
-Secrets (repository **Settings > Secrets and variables > Actions**): `TAURI_SIGNING_PRIVATE_KEY` is required, and
-`TAURI_SIGNING_PRIVATE_KEY_PASSWORD` too if the key has a password (see below). The code-signing secrets listed in
-`release.yml` are optional. The workflow pushes with its own `GITHUB_TOKEN`, so a branch protection rule must let
-it push.
+![The skill tree: CompTIA Network+ earned, suggested next certs, and Cisco CCNA in progress](docs/images/skill-tree.png)
 
-**Drafts are invisible to the updater:** installed copies see a release only once it is published.
+### Tests you like the real exam
 
-If a run fails, nothing is published, but the release commit and tag may already be pushed. Use **Re-run failed
-jobs** for a passing fault. After fixing something, run the workflow again with the same version typed in: it
-replaces the draft and moves the tag.
+Take a practice test on one topic or across your weakest ones. Flag questions, jump around with the question map, then
+review why each wrong answer is wrong. You can leave a test and resume it later.
 
-### In-app updates
+Practice tests are written by the optional [AI coach](docs/wiki/AI-coach-setup.md), which needs your own Anthropic,
+OpenAI or xAI key, or a Claude subscription through Claude Code. Everything else works without it.
 
-Installed copies update themselves from this repository's Releases: the app reads
-`https://github.com/RickeyNet/Canopy/releases/latest/download/latest.json`, which `release.yml` attaches to each
-release together with a signature (`.sig`) for every installer and a `<App>-<version>-macos-<arch>-update.app.tar.gz` for macOS.
+![A practice test question with four choices, a question map and the focus timer running](docs/images/practice-test.png)
 
-- **A draft is invisible to the app.** `releases/latest` only points at published releases, so an update reaches
-  users once the release is published, never while it is a draft. Pre-releases are skipped too.
-- The release notes shown in the app are the version's changelog section, as it was when the workflow ran.
-- Updates are signed. The public key is `plugins.updater.pubkey` in `src-tauri/tauri.conf.json`; the private key
-  lives outside the repository (made with `npx tauri signer generate -w ~/.tauri/skilltree.key`). Put the contents
-  of the private key file in the repository secret `TAURI_SIGNING_PRIVATE_KEY` (and its password, if it has one, in
-  `TAURI_SIGNING_PRIVATE_KEY_PASSWORD`); the Release workflow stops without the key.
-- **Back the private key up.** If it is lost, installed copies can never update again: a new key means everyone
-  reinstalls by hand.
-- A local `npm run tauri build` makes no update files and needs no key. CI adds them with
-  `--config src-tauri/tauri.updater.conf.json`.
+### Times your focus
 
-### Help, changelog and wiki
+Work in rounds with breaks between them, with optional exercise and water prompts. A finished study round is logged for
+you and earns XP. You can also time work tasks, or run the timer during a practice test.
 
-The app's Help screen (F1) shows the pages in `docs/wiki/` (bundled at build time) and, when GitHub can't be reached
-or nothing is published, `CHANGELOG.md`. Add user-facing changes to the changelog.
+![The Focus screen with a study round running](docs/images/focus.png)
 
-The GitHub wiki is a separate repository. Turn the wiki on in the repository settings and save one page there once,
-then copy the files over:
+### Keeps your history
 
-```sh
-git clone https://github.com/RickeyNet/Canopy.wiki.git ../canopy.wiki
-cp docs/wiki/*.md ../canopy.wiki/
-cd ../canopy.wiki && git add -A && git commit -m "Update the wiki" && git push
-```
+See a year of study at a glance, look back at every session, and review your recent practice tests.
 
-### Unsigned builds
+![The History screen: an activity calendar, study streaks and past sessions](docs/images/history.png)
 
-The Windows and macOS installers are not code signed yet (the signing steps in `release.yml` stay off until their
-certificate secrets exist), so the first launch is blocked:
+### And the rest of your day
 
-- **Windows:** SmartScreen shows "Windows protected your PC". Choose **More info**, then **Run anyway**.
-- **macOS:** it says Canopy is damaged, or that Apple could not verify it. Drag the app to Applications, then run
-  `xattr -cr /Applications/Canopy.app` in Terminal and open it again.
-- **Linux:** no warning. Make the AppImage executable (`chmod +x`) before running it.
+The **Work** tab holds project tasks, step-by-step procedures and personal to-dos. There are also trophies, achievements
+and nine color themes.
 
-On Linux, saved API keys last only until the computer restarts (they are kept in the kernel keyring).
+*The screenshots use made-up data.*
 
-## Recommended IDE Setup
+## Install
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+Download the installer for your computer from the [Releases page](https://github.com/RickeyNet/Canopy/releases):
+
+| Your computer | File to download |
+| --- | --- |
+| Windows | `windows-x64-installer.exe` |
+| Mac with Apple silicon (M1 or newer) | `macos-arm64-installer.dmg` |
+| Mac with an Intel processor | `macos-x64-installer.dmg` |
+| Linux | `linux-x64-installer.AppImage`, `.deb` or `.rpm` |
+
+The installers aren't code signed yet, so your system may warn you the first time:
+
+- **Windows:** if you see "Windows protected your PC", choose **More info**, then **Run anyway**.
+- **Mac:** if it says Canopy is damaged or can't be verified, drag it to Applications, run
+  `xattr -cr /Applications/Canopy.app` in Terminal, then open it again.
+- **Linux:** make the AppImage executable (`chmod +x`) before running it.
+
+Canopy can check for new versions and install them when you say so.
+
+## Your data and privacy
+
+Your progress is saved in a file on your computer, with daily backups, and you can export it at any time. API keys are
+kept in your system's keychain (on Linux, only until the computer restarts). Your study progress leaves your computer only when you use the AI coach, which sends it
+to the provider you chose. Session notes are sent only if you turn that on.
+
+## Learn more
+
+- [Getting started](docs/wiki/Getting-started.md)
+- [All help pages](docs/wiki/Home.md), also in the app under **Help** (F1)
+- [What's new](CHANGELOG.md)
+- [Building and developing Canopy](DEVELOPMENT.md)

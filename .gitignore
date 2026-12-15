@@ -23,9 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
-# Internal design docs and plans (local only). The wiki is the exception: the app bundles it.
+# Internal design docs and plans (local only). Exceptions: the wiki (the app bundles it) and the README's images.
 docs/*
 !docs/wiki/
+!docs/images/
 
 # Rust build output
 src-tauri/target/

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: "Version, e.g. 0.2.0 (empty: raise the patch of the current one)"
+        description: "Version, e.g. 0.2.0 (empty: the current one if unpublished, else its patch raised)"
         type: string
         default: ""
       publish:
@@ -37,7 +37,7 @@ jobs:
           HAS_UPDATER_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY != '' }}
         run: |
           if [ "$HAS_UPDATER_KEY" != true ]; then
-            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See the README."
+            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See DEVELOPMENT.md."
             exit 1
           fi
           if [ "$GITHUB_REF_TYPE" != branch ]; then
@@ -82,13 +82,19 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ steps.release.outputs.tag }}
+          # The download guide explains the first-launch warning only where the installer isn't signed.
+          WINDOWS_SIGNED: ${{ secrets.WINDOWS_CERTIFICATE != '' }}
+          MACOS_SIGNED: ${{ secrets.APPLE_CERTIFICATE != '' }}
         run: |
           # A draft of this version left by an earlier run is replaced, with its files.
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release delete "$TAG" --yes
           fi
           app="$(node -p "require('./src-tauri/tauri.conf.json').productName")"
-          gh release create "$TAG" --draft --verify-tag --title "$app $TAG" --notes-file "$RUNNER_TEMP/notes.md"
+          # The body: which installer to download, then the changelog section.
+          node tools/download-guide.mjs write "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$TAG" \
+            "$RUNNER_TEMP/notes.md" "$RUNNER_TEMP/body.md"
+          gh release create "$TAG" --draft --verify-tag --title "$app $TAG" --notes-file "$RUNNER_TEMP/body.md"
 
   build:
     needs: draft
@@ -205,7 +211,7 @@ jobs:
         shell: bash
         run: |
           if [ "$HAS_UPDATER_KEY" != true ]; then
-            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See the README."
+            echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See DEVELOPMENT.md."
             exit 1
           fi
           echo "UPDATER_ARGS=--config ${GITHUB_WORKSPACE//\\//}/src-tauri/tauri.updater.conf.json" >> "$GITHUB_ENV"
@@ -253,7 +259,9 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/sigs"
           gh release download "$TAG" --pattern '*.sig' --dir "$RUNNER_TEMP/sigs"
-          gh release view "$TAG" --json body --jq .body > "$RUNNER_TEMP/notes.md"
+          # The app shows only the changelog section, without the download guide.
+          gh release view "$TAG" --json body --jq .body > "$RUNNER_TEMP/body.md"
+          node tools/download-guide.mjs strip "$RUNNER_TEMP/body.md" "$RUNNER_TEMP/notes.md"
           node tools/updater-json.mjs "$RUNNER_TEMP/sigs" \
             "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/download/$TAG" latest.json "$RUNNER_TEMP/notes.md"
           gh release upload "$TAG" latest.json --clobber

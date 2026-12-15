@@ -893,6 +893,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - keeps a copy of a v1 file before migrating it, so the upgrade can be undone
   - keeps a copy of a v2 file before migrating it to v3
 
+## `tests/tools/download-guide.test.ts`
+
+- **release download guide**
+  - links one installer for each kind of computer
+  - links the names tools/name-installers.mjs gives the installers
+  - explains the first-launch warning only for platforms that aren't code signed
+  - gives the in-app updater back only the changelog notes
+
 ## `tests/tools/name-installers.test.ts`
 
 - **installer names**
@@ -917,7 +925,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 ## `tests/tools/release.test.ts`
 
 - **release version**
-  - raises the patch of the current version when none is asked for
+  - with none asked for, releases the current version if it is unpublished, else raises its patch
   - takes the version asked for
   - must be newer than every published release
   - refuses anything that is not a plain version
