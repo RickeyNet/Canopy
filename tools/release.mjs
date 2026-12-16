@@ -63,6 +63,9 @@ export function releaseChangelog(text, version, date) {
     );
   }
 
+  // A second dispatch builds the reviewed commit, even if the release PR merged on a later day.
+  if (!added && earlier >= 0) return { changelog: text, notes };
+
   const released = `## ${version} - ${date}\n\n${notes}\n`;
   const rest = sections.filter((_, i) => i !== unreleased && i !== earlier);
   const all = [`## Unreleased\n`, released, ...rest.map((s) => `${s.trimEnd()}\n`)];

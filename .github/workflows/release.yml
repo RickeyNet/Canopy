@@ -1,8 +1,8 @@
 name: Release
 
-# Run by hand only: Actions > Release > Run workflow. It raises the version, commits and tags it on the
-# branch it ran on, builds the installers into a draft release with the updater's signatures and
-# latest.json, and publishes that draft only when "publish" is ticked and every platform built.
+# Manual only. On the default branch, open a release PR if the version or notes need changes.
+# After review and merge, dispatch again to tag the reviewed commit and build the signed draft.
+# Only the build run's publish input applies.
 # Installed copies only see a release (releases/latest) once it is published.
 on:
   workflow_dispatch:
@@ -12,36 +12,39 @@ on:
         type: string
         default: ""
       publish:
-        description: "Publish when every platform has built (unticked: leave a draft)"
+        description: "Publish after all builds pass (ignored on PR-only runs; otherwise leave a draft)"
         type: boolean
         default: false
 
 permissions:
   contents: write
 
-# One release at a time, whichever branch it runs on.
+# One release at a time.
 concurrency:
   group: release
 
 jobs:
-  # One job commits the version and creates the draft, so the build jobs all build the same commit.
   draft:
+    name: Open release PR or prepare draft
     runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+      pull-requests: write
     outputs:
       tag: ${{ steps.release.outputs.tag }}
       sha: ${{ steps.release.outputs.sha }}
     steps:
-      # Before anything is committed: without the key the builds could not sign their updates.
-      - name: Check the signing secret
+      - name: Check the branch and signing secret
         env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
           HAS_UPDATER_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY != '' }}
         run: |
           if [ "$HAS_UPDATER_KEY" != true ]; then
             echo "::error::The TAURI_SIGNING_PRIVATE_KEY secret is missing, so updates can't be signed. See DEVELOPMENT.md."
             exit 1
           fi
-          if [ "$GITHUB_REF_TYPE" != branch ]; then
-            echo "::error::Run the Release workflow on a branch, not on a tag."
+          if [ "$GITHUB_REF_TYPE" != branch ] || [ "$GITHUB_REF_NAME" != "$DEFAULT_BRANCH" ]; then
+            echo "::error::Run Release from $DEFAULT_BRANCH, not a release branch or tag."
             exit 1
           fi
 
@@ -51,7 +54,7 @@ jobs:
         with:
           node-version: 24
 
-      - name: Set the version, then commit, tag and push it
+      - name: Prepare the version and check for unreviewed changes
         id: release
         shell: bash
         env:
@@ -63,21 +66,51 @@ jobs:
           tag="v$version"
           node tools/check-version.mjs "$tag"
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add package.json package-lock.json src-tauri/tauri.conf.json src-tauri/Cargo.toml src-tauri/Cargo.lock CHANGELOG.md
-          # Nothing to commit when an unpublished version is run again unchanged.
-          git diff --cached --quiet || git commit -m "Release $tag"
-          git tag "$tag"
-          # Both or neither. The + moves a tag left by an earlier, unpublished run of this version.
-          if ! git push --atomic origin "HEAD:refs/heads/$GITHUB_REF_NAME" "+refs/tags/$tag"; then
-            echo "::error::Could not push $tag to $GITHUB_REF_NAME. The branch moved since this run started (start a new run), or the repository refused the push (see above). Nothing was released."
-            exit 1
-          fi
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
-          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          git add package.json package-lock.json src-tauri/tauri.conf.json src-tauri/Cargo.toml src-tauri/Cargo.lock CHANGELOG.md
+          if git diff --cached --quiet; then
+            echo "sha=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+          fi
 
-      - name: Create the draft release
+      - name: Open the release PR and stop before tagging
+        if: steps.release.outputs.sha == ''
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          branch="release/$TAG"
+          url="$(gh pr list --base "$GITHUB_REF_NAME" --head "$branch" --state open \
+            --json url,isCrossRepository --jq 'map(select(.isCrossRepository == false))[0].url // empty')"
+          if [ -z "$url" ]; then
+            # Recover if the branch was pushed but creating the PR failed. Never overwrite someone else's work.
+            if [ -n "$(git ls-remote --heads origin "refs/heads/$branch")" ]; then
+              git fetch --depth=1 origin "refs/heads/$branch"
+              if ! git diff --cached --quiet FETCH_HEAD; then
+                echo "::error::Existing $branch differs from the prepared release. Review or remove it before trying again."
+                exit 1
+              fi
+            else
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git commit -m "Release $TAG"
+              git push origin "HEAD:refs/heads/$branch"
+            fi
+            url="$(gh pr create --base "$GITHUB_REF_NAME" --head "$branch" --title "Release $TAG" \
+              --body "Review these release files and merge after checks pass. Then start a new Release run on $GITHUB_REF_NAME for $TAG. Choose whether to publish on that run.")" || {
+              echo "::error::Could not open the release PR. Check Settings > Actions > General > Allow GitHub Actions to create and approve pull requests."
+              exit 1
+            }
+          fi
+          {
+            echo "### [Review the release PR for $TAG]($url)"
+            echo 'Approve workflow runs if prompted, wait for CodeQL and CI, then merge the PR.'
+            echo "Start a **new** Release run on **$GITHUB_REF_NAME** for **$TAG** and choose whether to publish."
+            echo 'No tag or draft was created by this run.'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Tag the reviewed commit and create the draft release
+        if: steps.release.outputs.sha != ''
         shell: bash
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -86,9 +119,24 @@ jobs:
           WINDOWS_SIGNED: ${{ secrets.WINDOWS_CERTIFICATE != '' }}
           MACOS_SIGNED: ${{ secrets.APPLE_CERTIFICATE != '' }}
         run: |
-          # A draft of this version left by an earlier run is replaced, with its files.
-          if gh release view "$TAG" >/dev/null 2>&1; then
+          head="$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)"
+          if [ "$head" != "$GITHUB_SHA" ]; then
+            echo "::error::$GITHUB_REF_NAME moved. Start a new Release run on the latest commit."
+            exit 1
+          fi
+          # Retry an unpublished draft, never delete a published release or push to the protected branch.
+          draft="$(gh release view "$TAG" --json isDraft --jq .isDraft 2>/dev/null || true)"
+          if [ "$draft" = false ]; then
+            echo "::error::$TAG is already published."
+            exit 1
+          fi
+          if [ "$draft" = true ]; then
+            # Only an existing draft can move its tag. Don't overwrite a concurrent tag change.
+            old="$(git ls-remote origin "refs/tags/$TAG" | cut -f1)"
+            git push --force-with-lease="refs/tags/$TAG:$old" origin "$GITHUB_SHA:refs/tags/$TAG"
             gh release delete "$TAG" --yes
+          else
+            git push origin "$GITHUB_SHA:refs/tags/$TAG"
           fi
           app="$(node -p "require('./src-tauri/tauri.conf.json').productName")"
           # The body: which installer to download, then the changelog section.
@@ -98,6 +146,7 @@ jobs:
 
   build:
     needs: draft
+    if: needs.draft.outputs.sha != ''
     strategy:
       fail-fast: false
       matrix:

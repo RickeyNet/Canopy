@@ -949,6 +949,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - refuses an empty or missing Unreleased section
 - **preparing a release**
   - writes the version to all the project's files and nothing else
+  - builds from the merged version and notes without changing any reviewed file
   - writes nothing when the version is refused
 
 ## `tests/ui/achievementSprites.test.ts`

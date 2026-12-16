@@ -37,33 +37,37 @@ the script.
 
 ### Releasing on GitHub
 
-`.github/workflows/ci.yml` tests every pull request and push to `main`; it never releases. A release happens only
-when you start it: **Actions > Release > Run workflow**, pick the branch, then
+`.github/workflows/ci.yml` tests pull requests and pushes to `main`; it never releases. Release runs only by hand
+from the default branch (`main`). It never pushes commits directly to `main` or merges its own PR.
 
-- **version**: for example `0.2.0`, newer than the last published release. Empty releases the version in the files
-  if it hasn't been published yet, and otherwise raises its patch (0.1.0 becomes 0.1.1).
-- **publish**: unticked (the default) leaves a **draft** for you to check and publish on the Releases page; ticked
-  publishes it as soon as every platform has built.
+**One-time setup:** in **Settings > Actions > General > Workflow permissions**, enable **Allow GitHub Actions to
+create and approve pull requests**. The workflow uses `GITHUB_TOKEN` to create PRs, not approve them. Leave the
+required reviews and CodeQL rules enabled. Allow the workflow to push `release/*` branches and version tags.
 
-Write what changed under **Unreleased** in `CHANGELOG.md` first: the workflow stops if it is empty. It sets the
-version in `package.json`, `package-lock.json`, `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml` and `Cargo.lock`,
-moves the changelog section under the version with today's date (UTC), commits that as `Release vX.Y.Z`, pushes it
-with the tag to the branch (it fails if the branch has moved), then builds Windows, macOS and Linux into a draft
-release with that section as its notes. Pull the branch afterwards.
+1. Write the release notes under **Unreleased** in `CHANGELOG.md`. Choose **Actions > Release > Run workflow** on
+   `main`. Enter a **version** like `0.2.0`, newer than the published releases. Blank uses the version in the files
+   if unpublished, or raises its patch (0.1.0 becomes 0.1.1).
+2. If any version file or the changelog needs updating, the workflow opens a PR from `release/vX.Y.Z` and stops.
+   The run summary links to the PR (or the existing open PR for that version). No tag, build or draft is made.
+   Select **Approve workflows to run** on the PR if GitHub prompts, wait for CI and CodeQL, then review and merge.
+3. Start a **new** Release run on `main` with the same version, not a re-run of the old commit. With no file
+   changes needed, the workflow tags the reviewed commit and builds the Windows, macOS and Linux installers.
+   Only this run's **publish** choice matters: unticked leaves a draft; ticked publishes after all builds and the
+   updater succeed. If the version and notes were already prepared by a merged PR, only this run is needed.
 
 Secrets (repository **Settings > Secrets and variables > Actions**): `TAURI_SIGNING_PRIVATE_KEY` is required, and
 `TAURI_SIGNING_PRIVATE_KEY_PASSWORD` too if the key has a password (see below). The code-signing secrets listed in
-`release.yml` are optional. The workflow pushes with its own `GITHUB_TOKEN`, so a branch protection rule must let
-it push.
+`release.yml` are optional.
 
 The release page opens with a **Download** table (`tools/download-guide.mjs`) linking the one installer each kind of
 computer needs, then the changelog section under "What's new".
 
 **Drafts are invisible to the updater:** installed copies see a release only once it is published.
 
-If a run fails, nothing is published, but the release commit and tag may already be pushed. Use **Re-run failed
-jobs** for a passing fault. After fixing something, run the workflow again with the same version typed in: it
-replaces the draft and moves the tag.
+If PR creation fails after pushing the branch, fix the permissions and try again. The workflow reuses an identical
+branch but won't overwrite different work. For a transient build failure use **Re-run failed jobs**. After merging
+a fix, start a new run with the same unpublished version. If there are new notes, merge the new release PR first.
+When rebuilding a draft, the workflow replaces it and moves its tag. It won't replace a published release.
 
 ### In-app updates
 

@@ -91,8 +91,9 @@
   pre-releases are invisible). `release.yml` signs with the `TAURI_SIGNING_PRIVATE_KEY` secret and writes `latest.json`
   itself (`tools/updater-json.mjs`) from the renamed `.sig` files; local builds make no update files. Never commit the
   private key; changing `plugins.updater.pubkey` strands every installed copy.
-- Releases are manual only (`release.yml`, Run workflow). `tools/release.mjs` picks the version, writes it to all
-  five files and moves the changelog's `## Unreleased` section; keep that heading. CI never builds a release.
+- Releases are manual only (`release.yml`, Run workflow on the default branch). `tools/release.mjs` prepares all
+  five version files and moves the changelog's `## Unreleased` section; keep that heading. Changes open a release PR.
+  Merge it after checks, then start a new run to tag and build the reviewed commit. CI never builds a release.
 - API keys never touch `AppData`, exports or logs. They live in the OS keychain, one entry per provider
   (`<provider>-api-key`, `src-tauri/src/lib.rs`).
 - AI calls go through `complete` in `src/platform/ai.ts`, never a provider module directly. A new provider adds a

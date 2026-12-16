@@ -45,6 +45,8 @@ describe("release changelog", () => {
   it("can retry a version that was never published", () => {
     const once = releaseChangelog(log, "0.2.0", "2026-02-03").changelog;
     expect(releaseChangelog(once, "0.2.0", "2026-02-03").changelog).toBe(once);
+    // A review that spans midnight must not generate a second release PR.
+    expect(releaseChangelog(once, "0.2.0", "2026-02-04")).toEqual({ changelog: once, notes: "- New thing." });
     const fixed = once.replace("## Unreleased\n", "## Unreleased\n\n- A fix.\n");
     expect(releaseChangelog(fixed, "0.2.0", "2026-02-04").notes).toBe("- A fix.\n- New thing.");
   });
@@ -88,6 +90,14 @@ describe("preparing a release", () => {
     ]);
     expect(read("src-tauri/Cargo.lock")).toContain('name = "canopy"\nversion = "99.0.0"');
     expect(read("CHANGELOG.md")).toContain("## 99.0.0 - 2026-02-03");
+  });
+
+  it("builds from the merged version and notes without changing any reviewed file", () => {
+    copy();
+    const first = prepareRelease({ dir, input: "99.0.0", publishedTags: [], date: "2026-02-03" });
+    const reviewed = [...files, "CHANGELOG.md"].map(read);
+    expect(prepareRelease({ dir, input: "", publishedTags: [], date: "2026-02-09" })).toEqual(first);
+    expect([...files, "CHANGELOG.md"].map(read)).toEqual(reviewed);
   });
 
   it("writes nothing when the version is refused", () => {
