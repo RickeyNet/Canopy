@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.2.0 - 2026-12-16
+
 - **Windows media controls**: choose Spotify or another open player in Focus, see the current track, play, pause or skip, and optionally follow the timer. Save Spotify playlist shortcuts without connecting your account.
 - **Focus music**: Lo-fi and Classical stations each shuffle 12 offline tracks. Pick a song, skip tracks or adjust the volume under the timer. Music follows your focus rounds across tabs and pauses for breaks.
 - **Focus timer in practice tests**: the timer now sits under a practice test's title, so you can start, pause, skip or stop a round without leaving the test.
