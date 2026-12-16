@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Sidebar music**: play Lo-fi or Classical on any tab, even without a goal or a focus round. Open Music below Settings to choose tracks, adjust volume or follow the Focus timer. Windows player controls and Spotify shortcuts are here too.
+
 ## 0.2.1 - 2026-12-16
 
 - **Procedure folders**: import an Obsidian vault or another folder under Work > Procedures. Browse Markdown and Word files in their original folders, read notes and run detected procedures as checklists.

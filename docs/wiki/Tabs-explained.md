@@ -1,6 +1,6 @@
 # Tabs explained
 
-The sidebar has six tabs. The **?** button at its bottom (or F1) opens Help.
+The sidebar has six tabs. Open **Music** below **Settings** to [play music](Focus-timer-and-work) on any tab, even without a goal or a timer. The **?** button at the bottom (or F1) opens Help.
 
 ## Today
 

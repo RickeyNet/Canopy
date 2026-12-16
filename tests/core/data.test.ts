@@ -339,7 +339,7 @@ describe("schema v3", () => {
     expect(m.settings).toEqual({
       aiIncludeNotes: true, lastEntryType: "lab", lastMinutes: 60, backgroundAnimation: false, celebrate: true, showTips: true, checkUpdatesOnStart: true,
       focus: { focusMin: 25, shortBreakMin: 5, longBreakMin: 15, roundsPerLong: 4 },
-      focusMusic: "off", focusVolume: 30, spotifyPlaylists: [],
+      focusMusic: "off", focusVolume: 30, musicFollowsTimer: false, spotifyPlaylists: [],
       exercises: { pushups: { reps: 15, enabled: true }, dips: { reps: 10, enabled: true }, pullups: { reps: 5, enabled: true } },
       theme: "phosphor",
       windowFrame: "retro",
@@ -396,6 +396,16 @@ describe("schema v3", () => {
     expect(migrate({ ...d, settings: { focusMusic: "unknown", focusVolume: "loud" } }).settings)
       .toMatchObject({ focusMusic: "off", focusVolume: 30 });
     expect(reducer(d, { t: "setSettings", s: { focusVolume: -1 } }).settings.focusVolume).toBe(0);
+  });
+
+  it("keeps timer following opt-in and remembers the choice without saving playback", () => {
+    const d = defaultData();
+    expect(d.settings.musicFollowsTimer).toBe(false);
+    expect(migrate({ ...d, settings: { focusMusic: "lofi", focusVolume: 42 } }).settings)
+      .toMatchObject({ focusMusic: "lofi", focusVolume: 42, musicFollowsTimer: false });
+    const enabled = reducer(d, { t: "setSettings", s: { musicFollowsTimer: true } });
+    expect(migrate(enabled).settings.musicFollowsTimer).toBe(true);
+    expect(migrate({ ...d, settings: { musicFollowsTimer: "yes" } }).settings.musicFollowsTimer).toBe(false);
   });
 
   it("remembers Windows media and only keeps valid, unique Spotify playlist shortcuts", () => {

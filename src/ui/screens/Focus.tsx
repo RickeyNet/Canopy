@@ -5,13 +5,10 @@ import { nextChapter } from "../../core/courses";
 import { lastUsedTrack } from "../../core/data";
 import { rankSubtopics } from "../../core/nextSteps";
 import { loadPack } from "../../core/packs";
-import { FOCUS_MUSIC, isCoursePack, type AppData, type FocusKind, type FocusMusic, type FocusTarget } from "../../core/types";
+import { isCoursePack, type AppData, type FocusKind, type FocusTarget } from "../../core/types";
 import { ensureNotifyPermission, notifyAllowed } from "../../platform/notify";
 import { TodayTotalsCard } from "../components/TodayTotalsCard";
 import { FocusClock } from "../components/FocusClock";
-import type { FocusStation } from "../components/FocusMusicPlayer";
-import { WindowsMediaControls, type WindowsPlayer } from "../components/WindowsMediaControls";
-import { onWindows } from "../../platform/windowsMedia";
 import { Select } from "../components/Select";
 import { topicName, topicOptions } from "../components/TopicOptions";
 import { setTestRounds, testRoundsOn, timerFocus } from "../focusRunner";
@@ -19,9 +16,6 @@ import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
 import { Tip } from "../components/Tip";
 
-const MUSIC_LABEL: Record<FocusMusic, string> = {
-  off: "Off", lofi: "Lo-fi", classical: "Classical", windows: "Windows media · Spotify & other players",
-};
 const KIND_LABEL: Record<FocusKind, string> = { study: "Study topic", work: "Work task", free: "Nothing in particular" };
 
 /** Tasks a round can be for: not done, in a project that isn't archived. */
@@ -43,13 +37,13 @@ function targetText(data: AppData, t: FocusTarget): string {
  * `taskId`: a work task to open with already chosen ("Start focus" on a task). `study`: a track's topic or chapter,
  * from "Start focus" on its card.
  */
-export function Focus({ taskId: picked, study, station, remote }: {
-  taskId?: string; study?: { trackId: string; subtopicId: string }; station: FocusStation; remote: WindowsPlayer;
+export function Focus({ taskId: picked, study }: {
+  taskId?: string; study?: { trackId: string; subtopicId: string };
 }) {
-  const { data, goal, active, today, dispatch } = useApp();
+  const { data, goal, active, today } = useApp();
   const run = useCelebrate();
   const { state, prompt } = data.focusRun;
-  const { focus, focusMusic, focusVolume } = data.settings;
+  const { focus } = data.settings;
   const tasks = openTasks(data);
 
   const [kind, setKind] = useState<FocusKind>(picked ? "work" : goal ? "study" : tasks.length ? "work" : "free");
@@ -94,7 +88,7 @@ export function Focus({ taskId: picked, study, station, remote }: {
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== " " || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
       const t = e.target as HTMLElement;
-      if (t.closest("input, textarea, button, a, summary, [contenteditable]")) return;
+      if (e.defaultPrevented || t.closest("input, textarea, button, a, summary, [contenteditable], .sidebar")) return;
       if (document.querySelector("[role=dialog], [role=alertdialog]")) return;
       e.preventDefault();
       toggle();
@@ -146,29 +140,6 @@ export function Focus({ taskId: picked, study, station, remote }: {
               <button className="btn small" onClick={() => start(true)} disabled={!chosen}>Start 1-min test round</button>
             )}
           </div>
-          <div className="form-row focus-music">
-            <Select label="Music station" value={focusMusic}
-              options={FOCUS_MUSIC.filter((v) => v !== "windows" || onWindows || v === focusMusic)
-                .map((value) => ({ value, label: MUSIC_LABEL[value] }))}
-              onChange={(value) => dispatch({ t: "setSettings", s: { focusMusic: value } })} />
-            {focusMusic !== "windows" && (
-              <label>
-                <span className="label">Volume · {focusVolume}%</span>
-                <input type="range" min={0} max={100} value={focusVolume} disabled={focusMusic === "off"}
-                  aria-valuetext={`${focusVolume}%`}
-                  onChange={(e) => dispatch({ t: "setSettings", s: { focusVolume: e.target.valueAsNumber } })} />
-              </label>
-            )}
-          </div>
-          {focusMusic === "windows" && <WindowsMediaControls remote={remote} />}
-          {station && (
-            <div className="form-row">
-              <Select label={`Track · ${station.tracks.length} on shuffle`} value={station.current.id}
-                options={station.tracks.map(({ id, title, artist }) => ({ value: id, label: `${title} · ${artist}` }))}
-                onChange={station.pick} />
-              <button className="btn" onClick={station.next}>Skip track</button>
-            </div>
-          )}
         </div>
 
         <div className="card">

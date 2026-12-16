@@ -28,7 +28,7 @@ const DEFAULT_SETTINGS: Settings = {
   aiIncludeNotes: false, lastEntryType: "read", lastMinutes: 30, backgroundAnimation: true, celebrate: true, showTips: true,
   checkUpdatesOnStart: true,
   focus: { focusMin: 25, shortBreakMin: 5, longBreakMin: 15, roundsPerLong: 4 },
-  focusMusic: "off", focusVolume: 30, spotifyPlaylists: [],
+  focusMusic: "off", focusVolume: 30, musicFollowsTimer: false, spotifyPlaylists: [],
   exercises: { pushups: { reps: 15, enabled: true }, dips: { reps: 10, enabled: true }, pullups: { reps: 5, enabled: true } },
   theme: "phosphor",
   windowFrame: "retro",
@@ -259,6 +259,7 @@ function settingsOf(v: unknown): Settings {
   if (obj(v) && v.focusMusic === "mozart") s.focusMusic = "classical";
   if (!FOCUS_MUSIC.includes(s.focusMusic)) s.focusMusic = DEFAULT_SETTINGS.focusMusic;
   s.focusVolume = clampInt(raw.focusVolume, 0, 100, DEFAULT_SETTINGS.focusVolume);
+  if (typeof s.musicFollowsTimer !== "boolean") s.musicFollowsTimer = DEFAULT_SETTINGS.musicFollowsTimer;
   s.spotifyPlaylists = [];
   for (const link of Array.isArray(raw.spotifyPlaylists) ? raw.spotifyPlaylists : []) {
     if (!obj(link) || !nonBlank(link.name)) continue;

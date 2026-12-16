@@ -1,6 +1,19 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { playlistUrl, STATIONS, tuneStation } from "../../src/core/focusMusic";
+import { focusMusicUntil, playlistUrl, STATIONS, tuneStation } from "../../src/core/focusMusic";
+
+describe("music following the timer", () => {
+  const endsAt = "2026-12-16T14:25:00Z";
+  const focus = { phase: "focus", done: 0, id: "round", target: { kind: "free" }, startedAt: "2026-12-16T14:00:00Z", endsAt } as const;
+
+  it("only supplies a playback deadline for a running focus round", () => {
+    expect(focusMusicUntil({ phase: "idle", done: 0 })).toBeNull();
+    expect(focusMusicUntil(focus)).toBe(Date.parse(endsAt));
+    expect(focusMusicUntil({ ...focus, pausedAt: focus.startedAt })).toBeNull();
+    expect(focusMusicUntil({ phase: "break", done: 1, long: false, endsAt })).toBeNull();
+    expect(focusMusicUntil({ phase: "break", done: 4, long: true, endsAt })).toBeNull();
+  });
+});
 
 describe("Spotify playlist shortcuts", () => {
   const id = "37i9dQZF1DX8NTLI2TtZa6";

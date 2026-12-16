@@ -1,5 +1,10 @@
 /** Offline focus stations. Song ids name the bundled files in public/music. */
-import type { FocusMusic } from "./types";
+import type { FocusMusic, RoundState } from "./types";
+
+/** Both offline stations and the Windows remote follow only unpaused focus rounds. */
+export function focusMusicUntil(state: RoundState): number | null {
+  return state.phase === "focus" && !state.pausedAt ? Date.parse(state.endsAt) : null;
+}
 
 /** Keep only a canonical playlist link, never the sharing token or an arbitrary opener URL. */
 export function playlistUrl(input: unknown): string | null {

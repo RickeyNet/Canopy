@@ -1,5 +1,6 @@
 /** Follow the timer from the shell; only poll for track titles while the controls are visible. */
 import { useEffect, useState } from "react";
+import { focusMusicUntil } from "../../core/focusMusic";
 import { onWindows, windowsMedia, type MediaAction, type MediaPlayer } from "../../platform/windowsMedia";
 import { useApp } from "../state";
 import { Select } from "./Select";
@@ -12,8 +13,7 @@ export function useWindowsPlayer() {
   const [syncError, setSyncError] = useState(false);
   const enabled = data.settings.focusMusic === "windows" && onWindows;
   const target = enabled && follow ? player : null;
-  const { state } = data.focusRun;
-  const until = state.phase === "focus" && !state.pausedAt ? Date.parse(state.endsAt) : null;
+  const until = focusMusicUntil(data.focusRun.state);
 
   useEffect(() => { if (!enabled) select(null); }, [enabled]);
   useEffect(() => {
@@ -100,11 +100,12 @@ export function WindowsMediaControls({ remote }: { remote: WindowsPlayer }) {
             <span className="label">{current.playing ? "Now playing" : "Not playing"}</span>
             {[current.title, current.artist].filter(Boolean).join(" · ") || appName(current.app)}
           </div>
-          <div className="row">
-            <button className="btn small" disabled={busy || !current.canPrevious} onClick={() => send("previous")}>Previous track</button>
-            <button className="btn small" disabled={busy || !(current.playing ? current.canPause : current.canPlay)}
-              onClick={() => send(current.playing ? "pause" : "play")}>{current.playing ? "Pause music" : "Play music"}</button>
-            <button className="btn small" disabled={busy || !current.canNext} onClick={() => send("next")}>Skip track</button>
+          <div className="music-buttons">
+            <button className="btn small" aria-label="Previous track" disabled={busy || !current.canPrevious} onClick={() => send("previous")}>Prev</button>
+            <button className="btn small" aria-label={current.playing ? "Pause music" : "Play music"}
+              disabled={busy || !(current.playing ? current.canPause : current.canPlay)}
+              onClick={() => send(current.playing ? "pause" : "play")}>{current.playing ? "Pause" : "Play"}</button>
+            <button className="btn small" aria-label="Skip track" disabled={busy || !current.canNext} onClick={() => send("next")}>Skip</button>
           </div>
           <label className="check-label">
             <input type="checkbox" checked={remote.follow} onChange={(e) => remote.setFollow(e.target.checked)} />

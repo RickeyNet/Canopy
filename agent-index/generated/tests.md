@@ -229,6 +229,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - an unknown theme or provider falls back to the default, on load and on change
   - a file from before the window frame setting gets the retro frame; a chosen or bad value is handled
   - remembers focus music and volume, defaulting to silence for unknown tracks
+  - keeps timer following opt-in and remembers the choice without saving playback
   - remembers Windows media and only keeps valid, unique Spotify playlist shortcuts
   - repairs bad focus, exercise and model settings
   - drops unusable work records and repairs the rest
@@ -356,6 +357,8 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 
 ## `tests/core/focusMusic.test.ts`
 
+- **music following the timer**
+  - only supplies a playback deadline for a running focus round
 - **Spotify playlist shortcuts**
   - strips tracking parameters and locale prefixes
 - **focus music stations**

@@ -416,6 +416,8 @@ export const FOCUS_MUSIC: FocusMusic[] = ["off", "lofi", "classical", "windows"]
 export interface Settings {
   focus: FocusSettings;
   focusMusic: FocusMusic;
+  /** Offline stations can follow Focus. Playback itself is never saved. */
+  musicFollowsTimer: boolean;
   /** Music volume in percent; does not affect notifications. */
   focusVolume: number;
   /** Local shortcuts only. Never save Windows media session ids or playing track metadata. */

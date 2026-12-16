@@ -1,7 +1,7 @@
 /** The short how-to under each tab's and sub-tab's title. All the wording is here; "Hide tips" turns it off. */
 export const TIPS = {
   today: "See what to study next and check off today's quests. Press Log session when you finish studying.",
-  focus: "Time your study or work in rounds with breaks between. Pick what you are working on, then start the timer.",
+  focus: "Pick what you're working on, then start the timer. Open Music below Settings to listen anytime or follow the timer.",
   learn: "Everything about what you are studying. Pick a cert or course in Viewing, then use the sub-tabs.",
   /** Learn before anything is being studied: there is no Viewing list and only the skill tree. */
   learnStart: "Everything about what you are studying. Open Start something, or click a cert in the skill tree, to begin.",

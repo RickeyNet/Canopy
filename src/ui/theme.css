@@ -157,7 +157,7 @@ body { margin: 0; }
 html, body { height: 100%; overflow: hidden; }
 /* Every scroll container is a containing block, so absolutely positioned children (.sr-only labels)
    stay inside it instead of stretching the page past the window (the double scrollbar in onboarding). */
-.frame-body, .main, .dialog, .matches, .table-wrap, .heat-scroll, .heat-table, .degree-courses, .plan-review { position: relative; }
+.frame-body, .main, .music-options, .dialog, .matches, .table-wrap, .heat-scroll, .heat-table, .degree-courses, .plan-review { position: relative; }
 h1, h2, h3 { font-family: var(--font-mono); font-weight: 600; line-height: 1.25; letter-spacing: 0; }
 h1 { font-size: 22px; margin: 0; }
 h2 { font-size: 16px; margin: 0 0 var(--s3); }
@@ -212,7 +212,7 @@ b, strong { font-weight: 600; } /* weights stay 400 / 500 / 600 */
 .frame.retro ::-webkit-scrollbar-button:vertical:end:increment { background: linear-gradient(to top right, transparent 50%, var(--text) 50%) calc(50% - 2px) 50% / 4px 5px no-repeat, linear-gradient(to top left, transparent 50%, var(--text) 50%) calc(50% + 2px) 50% / 4px 5px no-repeat, var(--frame); }
 .frame.retro ::-webkit-scrollbar-button:horizontal:start:decrement { background: linear-gradient(to bottom right, transparent 50%, var(--text) 50%) 50% calc(50% - 2px) / 5px 4px no-repeat, linear-gradient(to top right, transparent 50%, var(--text) 50%) 50% calc(50% + 2px) / 5px 4px no-repeat, var(--frame); }
 .frame.retro ::-webkit-scrollbar-button:horizontal:end:increment { background: linear-gradient(to bottom left, transparent 50%, var(--text) 50%) 50% calc(50% - 2px) / 5px 4px no-repeat, linear-gradient(to top left, transparent 50%, var(--text) 50%) 50% calc(50% + 2px) / 5px 4px no-repeat, var(--frame); }
-.sidebar { background: var(--surface); border-right: 1px solid var(--border); padding: var(--s4); display: flex; flex-direction: column; gap: var(--s1); }
+.sidebar { min-height: 0; min-width: 0; background: var(--surface); border-right: 1px solid var(--border); padding: var(--s4); display: flex; flex-direction: column; gap: var(--s1); }
 .brand { font-family: var(--font-mono); font-weight: 600; font-size: 16px; color: var(--accent); }
 .side-stats { display: flex; flex-direction: column; color: var(--muted); font-family: var(--font-mono); font-size: 12px; font-variant-numeric: tabular-nums; margin: var(--s1) 0 var(--s4); }
 .nav { text-align: left; background: none; border: 0; color: var(--muted); padding: var(--s2) var(--s3); border-radius: var(--radius); cursor: pointer; font-family: var(--font-mono); font-size: 14px; }
@@ -223,6 +223,33 @@ b, strong { font-weight: 600; } /* weights stay 400 / 500 / 600 */
 .nav.active::after { content: "_" / ""; color: var(--accent); margin-left: 2px; }
 .anim .nav.active::after { animation: blink 1s steps(1, end) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
+/* Music stays below Settings. Only the expanded fields scroll, never the transport or footer. */
+.music { display: flex; flex-direction: column; min-height: 0; margin-top: var(--s2); padding-top: var(--s1); border-top: 1px solid var(--border); gap: var(--s1); }
+.music-toggle { display: flex; align-items: center; gap: var(--s2); background: none; color: var(--text); border: 0; padding: var(--s1) 0; font: 600 14px var(--font-mono); cursor: pointer; }
+.music-toggle:hover { color: var(--link); }
+.music-toggle .mono { margin-left: auto; font-weight: 400; }
+.music-song { position: relative; }
+.music-song > div { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.music-buttons { display: flex; gap: var(--s1); }
+.music-buttons .btn { flex: 1; padding-inline: var(--s1); }
+.music-options { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); overflow: auto; padding: var(--s1); margin-inline: calc(-1 * var(--s1)); }
+.music-options .select-btn { padding-block: var(--s1); min-height: 28px; }
+.music-options input[type="range"] { display: block; margin: 0; padding: 0; min-height: 20px; accent-color: var(--accent); }
+.music-options .label { margin-bottom: 0; }
+.media-track, .playlist-shortcuts { overflow-wrap: anywhere; }
+.playlist-shortcuts summary { cursor: pointer; color: var(--link); font-family: var(--font-mono); }
+.playlist-shortcuts > :not(summary) { margin-top: var(--s2); }
+.playlist-shortcuts .form-row > label { min-width: 100%; }
+@media (max-height: 720px) {
+  .sidebar { padding-block: var(--s2); }
+  .frame.retro .brand { display: none; } /* already in the title bar */
+  .side-stats { margin-block: 0 var(--s1); }
+  .sidebar .nav { padding-block: var(--s1); }
+  .sidebar .rain { margin-block: 0; }
+  .music { margin-top: var(--s1); }
+  .music-options { gap: var(--s1); }
+  .music-station, .music-volume { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s2); align-items: center; }
+}
 /* Decorative matrix rain in the sidebar's empty space, below the nav and away from any text. */
 .rain { flex: 1; min-height: 0; position: relative; margin: var(--s2) calc(-1 * var(--s4)); overflow: hidden; }
 .rain canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: var(--rain-opacity); }
@@ -539,11 +566,6 @@ button.answer:hover { border-color: var(--accent); }
 .focus-timer { display: flex; flex-direction: column; gap: var(--s3); }
 .countdown { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 64px; font-weight: 600; line-height: 1; color: var(--text); }
 .pill.focus { color: var(--accent); }
-.focus-music { margin-top: auto; border-top: 1px solid var(--border); padding-top: var(--s3); }
-.focus-music input { display: block; margin: 0; padding: 0; accent-color: var(--accent); }
-.media-track, .playlist-shortcuts .link { overflow-wrap: anywhere; }
-.playlist-shortcuts summary { cursor: pointer; color: var(--link); font-family: var(--font-mono); }
-.playlist-shortcuts > :not(summary) { margin-top: var(--s2); }
 .focus-target { margin: 0; }
 .focus-target label:not(.check-label), .focus-target .field { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s2); }
 .focus-mini { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding-bottom: var(--s3); border-bottom: 1px solid var(--border); }

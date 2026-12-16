@@ -12,7 +12,7 @@ Generated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:
 | `upsertSource` | `src/ui/screens/Sources.tsx` |
 | `deleteSource` | `src/ui/screens/Sources.tsx` |
 | `setTrack` | `src/ui/screens/Settings.tsx` |
-| `setSettings` | `src/ui/components/SpotifyShortcuts.tsx`, `src/ui/screens/Focus.tsx`, `src/ui/screens/Help.tsx`, `src/ui/screens/Settings.tsx`, `src/ui/useUpdates.ts` |
+| `setSettings` | `src/ui/components/FocusMusicPlayer.tsx`, `src/ui/components/SpotifyShortcuts.tsx`, `src/ui/screens/Help.tsx`, `src/ui/screens/Settings.tsx`, `src/ui/useUpdates.ts` |
 | `ensureQuests` | `src/ui/state.tsx` |
 | `setEarned` | `src/ui/components/DegreeParts.tsx`, `src/ui/screens/Profile.tsx` |
 | `markRenewed` | `src/ui/components/CertRenewal.tsx` |

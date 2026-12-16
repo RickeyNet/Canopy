@@ -14,17 +14,19 @@ Before starting, say what the round is for:
 
 **During a practice test** the timer sits under the test's title: start a round there, or pause, skip or stop the one already running, without leaving the test. A round started from a test is for **Nothing in particular**, since the test logs its own study minutes when you submit it.
 
-## Focus music
+## Sidebar music
 
-Under the **Focus** timer, set **Music station** to **Lo-fi** or **Classical**. Each station shuffles 12 offline tracks and plays them all before repeating. Lo-fi alternates artists whenever the remaining tracks allow it. Pick a song from **Track**, or press **Skip track** for another. You can do either before or during a round.
+Open **Music** below **Settings** on any screen, choose **Lo-fi** or **Classical** and press **Play**. You don't need a goal or a running timer. Collapse **Music** to keep the song, artist, **Play** or **Pause**, and **Skip** in view. Expand it to pick a **Track**, switch stations or change the **Volume**.
 
-Music plays while you focus, even on another tab. It pauses with the timer and during breaks. Choose **Off** to stop the music without stopping the timer. Music is off by default. Canopy remembers your station and volume for future rounds, including practice tests. Each station keeps its own queue until you close the app.
+Each station shuffles 12 offline tracks and keeps its own queue until you close the app. Lo-fi alternates artists when possible. Changing tabs won't interrupt a song, and **Pause** keeps your place. Choose **Off** to stop playback.
+
+By default music plays through breaks. Check **Follow Focus timer** to start or resume music with a focus round, including during practice tests, and pause it when you pause, stop or take a break. You can still use **Play** and **Pause** yourself. Canopy remembers your station, volume and timer preference, but won't start music when you reopen it with the timer idle.
 
 ### Spotify and other Windows players
 
 1. Start playback in Spotify for Windows or another app that supports Windows media controls.
-2. In **Focus > Music station**, choose **Windows media · Spotify & other players**, then select your **Player**. If you restart the player or Canopy, choose the player again.
-3. Use **Pause music**, **Play music**, **Previous track** and **Skip track** when the player supports them. Adjust volume in the player.
+2. In **Music** below **Settings**, choose **Windows media** under **Station**, then select your **Player**. If you restart the player or Canopy, choose the player again.
+3. Use **Prev**, **Play** or **Pause**, and **Skip** when the player supports them. Adjust volume in the player. Collapsing **Music** stops refreshing the player list but keeps your selection.
 
 **Pause and resume music with the timer** pauses the selected player when you pause, stop or finish a focus round, including when you skip to a break. Canopy only resumes a track it paused, when you resume or start another round. Uncheck the option for manual controls only. Choosing **Off** disconnects the player without stopping it.
 
