@@ -584,6 +584,10 @@ button.answer:hover { border-color: var(--accent); }
 
 /* Procedures: the runner's steps. A checked step is one crossed-out line until it is opened again. */
 .procedure-list { margin: 0; }
+.procedure-list .grow { flex-basis: 240px; overflow-wrap: anywhere; }
+.procedure-list .link, .procedure-path .link { margin: 0; text-align: left; overflow-wrap: anywhere; }
+.procedure-path { overflow-wrap: anywhere; }
+nav.procedure-path { border-bottom: 1px solid var(--border); padding-bottom: var(--s3); margin-bottom: var(--s3); }
 .back { align-self: flex-start; margin: 0; }
 .run-status { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; padding: var(--s2) var(--s4); }
 .run-status .bar { min-width: 120px; margin: 0; }

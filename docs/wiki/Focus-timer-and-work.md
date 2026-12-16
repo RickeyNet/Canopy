@@ -16,7 +16,7 @@ Before starting, say what the round is for:
 
 ## Focus music
 
-Under the **Focus** timer, set **Music station** to **Lo-fi** or **Classical**. Each station shuffles 12 offline tracks and plays them all before repeating. Pick a song from **Track**, or press **Skip track** for another. You can do either before or during a round.
+Under the **Focus** timer, set **Music station** to **Lo-fi** or **Classical**. Each station shuffles 12 offline tracks and plays them all before repeating. Lo-fi alternates artists whenever the remaining tracks allow it. Pick a song from **Track**, or press **Skip track** for another. You can do either before or during a round.
 
 Music plays while you focus, even on another tab. It pauses with the timer and during breaks. Choose **Off** to stop the music without stopping the timer. Music is off by default. Canopy remembers your station and volume for future rounds, including practice tests. Each station keeps its own queue until you close the app.
 
@@ -46,13 +46,26 @@ On **Work > Tasks**, add a project, then tasks with an optional due date and not
 
 ## Music credits
 
-**Lo-fi** features original instrumentals made for Canopy.
+**Lo-fi** uses instrumentals from Free Music Archive. Canopy adjusted playback levels and converted the recordings to Ogg Opus for offline listening. The following tracks are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 
-**Classical** features piano arrangements with new timing, dynamics, articulation and reverb. These use pitch-shifted [Salamander Grand Piano samples](https://github.com/Tonejs/audio/tree/master/salamander) by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Purrple Cat: [Exploration](https://freemusicarchive.org/music/purrple-cat/city-nights-2/exploration-1/), [The Midnight Diner](https://freemusicarchive.org/music/purrple-cat/city-nights-2/the-midnight-diner/), [Twilight Market](https://freemusicarchive.org/music/purrple-cat/city-nights-2/twilight-market/).
+- 1000 Handz ([1000Handz.com](https://1000handz.com/)): [Lucid Sky](https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/lucid-sky/), [Midnight In C Minor](https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/midnight-in-c-minor/).
+- A. Cooper: [Track Two](https://freemusicarchive.org/music/a-cooper/playlist-3/track-two/), [Track Five](https://freemusicarchive.org/music/a-cooper/playlist-3/track-five/).
+- L'Esprit d'Sfign: [Auprès des Nuages](https://freemusicarchive.org/music/lesprit-dsfign/aupres-des-nuages/aupres-des-nuages/), [Nights in Begium](https://freemusicarchive.org/music/lesprit-dsfign/nights-in-belgium/nights-in-begium/).
 
-Scores are from the [Mutopia Project](https://www.mutopiaproject.org/). Two editions and their corresponding Canopy recordings are licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/):
+HoliznaCC0 released [Washed Up](https://freemusicarchive.org/music/holiznacc0/ocean-memory-lo-fi-chill/washed-up/), [Roof Tops](https://freemusicarchive.org/music/holiznacc0/summer-air-lo-fi/roof-tops/) and [One Night In France (Lofi, Nostalgic, Chill)](https://freemusicarchive.org/music/holiznacc0/public-domain-lofi/one-night-in-france-lofi-nostalgic-chill/) under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
-- Chopin, [Nocturne Op. 9 No. 2](https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/), Renato Biolcati Rinaldi (2014).
-- Mozart, [Sonata Facile – Second movement, K. 545](https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-2/), Alejandro Sierra (2007).
+**Classical** features recorded performances from Wikimedia Commons. Canopy adjusted playback levels and converted the complete tracks to Ogg Opus. The recordings, including the converted versions, retain the terms below.
 
-Public-domain editions: Bach (Tobias Erbsland), Beethoven (Chris Sawer), Brahms (Aron Fay and Brian D. Rude), Chopin’s Prelude (Magnus Lewis-Smith), Debussy (Keith OHara), Fauré (Mike Blackstock), Mozart’s K. 331 (Stelios Samelis) and Schumann (Ying-Chun Liu).
+- Bach, [Goldberg Variations: Aria](https://commons.wikimedia.org/wiki/File:Goldberg_Variations_01_Aria.ogg) — Kimiko Ishizaka, piano. Open Goldberg Variations (2012). [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- Bach, [Brandenburg Concerto No. 2: Andante](https://commons.wikimedia.org/wiki/File:IMSLP83567_-_Brandenburg_Concerto_No.2_in_F_major,_BWV_1047_(Bach,_Johann_Sebastian)_-_2._Andante.ogg) — Lexington Bach Choir Orchestra, Vince DiMartino, Arnold, Rennick and Saunders. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Chopin, [Nocturne Op. 9 No. 2](https://commons.wikimedia.org/wiki/File:Frederic_Chopin_-_Nocturne_Eb_major_Opus_9,_number_2.ogg) — Martha Goldstein, piano. Al Goldstein collection, Pandora Music at ibiblio.org. [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- Debussy, [Clair de lune](https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg) — Laurens Goedhart, piano (2011). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Dvořák, [American Quartet: Lento](https://commons.wikimedia.org/wiki/File:Dvorak_American_Quartet_2nd_Movement_Seraphina.ogg) — Seraphina Quartet: Caeli Smith, Sabrina Tabby, Madeline Smith and Genevieve Tabby (2007). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Grieg, [Morning Mood](https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_I._Morning_Mood_(Musopen_Symphony).flac) — Czech National Symphony Orchestra, credited as Musopen Symphony. Public domain via Musopen.
+- Mendelssohn, [Violin Concerto in E minor: Andante](https://commons.wikimedia.org/wiki/File:Hankyung_Arte_Philharmonic_-_Mendelssohn's_Violin_Concerto_in_E_minor,_Op._64,_MWV_O_14_-_II._Andante.ogg) — Hankyung Arte Philharmonic (2023). [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- Ravel, [Pavane pour une infante défunte](https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Pavane_pour_une_infante_d%C3%A9funte_-_David_Hernando_Vitores_-_Kayoko_Morimoto_(Wasei_Duo).oga) — Wasei Dúo: David Hernando Vitores, saxophone, and Kayoko Morimoto, piano (Madrid, 2015). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Saint-Saëns, [The Swan](https://commons.wikimedia.org/wiki/File:JOHN_MICHEL_CELLO-SAINT_SAENS_CARNIVAL_OF_ANIMALS_THE_SWAN.ogg) — John Michel, cello. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Satie, [Gymnopédie No. 1](https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg) — Robin Alciatore, piano. Public domain via Musopen.
+- Tárrega, [Recuerdos de la Alhambra](https://commons.wikimedia.org/wiki/File:Recuerdos_de_la_Alhambra.ogg) — Carlo Alberto Boni, guitar (2011). [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Vivaldi, [Spring: Largo](https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_2_Largo_-_John_Harrison_violin.oga) — recording © John Harrison (JohnHarrisonViolin.com), violin, with Robert Turizziani conducting the Wichita State University Chamber Players (2000). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

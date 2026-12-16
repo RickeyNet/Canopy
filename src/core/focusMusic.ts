@@ -9,37 +9,37 @@ export function playlistUrl(input: unknown): string | null {
 }
 
 type Station = Exclude<FocusMusic, "off" | "windows">;
-interface Song { id: string; title: string }
+interface Song { id: string; title: string; artist: string }
 interface Queue { current: Song; remaining: Song[] }
 
 export const STATIONS: Record<Station, Song[]> = {
   lofi: [
-    { id: "lofi", title: "Window Seat" },
-    { id: "afterglow", title: "Afterglow" },
-    { id: "rain", title: "Rain on Cedar" },
-    { id: "lanterns", title: "Paper Lanterns" },
-    { id: "night-bus", title: "Night Bus" },
-    { id: "terrace", title: "Roof Terrace" },
-    { id: "moon", title: "Half Moon" },
-    { id: "drift", title: "Driftwood" },
-    { id: "press", title: "French Press" },
-    { id: "sunrise", title: "Slow Sunrise" },
-    { id: "tape", title: "Mixtape in Blue" },
-    { id: "garden", title: "Pocket Garden" },
+    { id: "exploration", title: "Exploration", artist: "Purrple Cat" },
+    { id: "washed-up", title: "Washed Up", artist: "HoliznaCC0" },
+    { id: "lucid-sky", title: "Lucid Sky", artist: "1000 Handz" },
+    { id: "track-two", title: "Track Two", artist: "A. Cooper" },
+    { id: "aupres-des-nuages", title: "Auprès des Nuages", artist: "L'Esprit d'Sfign" },
+    { id: "midnight-diner", title: "The Midnight Diner", artist: "Purrple Cat" },
+    { id: "roof-tops", title: "Roof Tops", artist: "HoliznaCC0" },
+    { id: "midnight-in-c-minor", title: "Midnight In C Minor", artist: "1000 Handz" },
+    { id: "track-five", title: "Track Five", artist: "A. Cooper" },
+    { id: "nights-in-belgium", title: "Nights in Begium", artist: "L'Esprit d'Sfign" },
+    { id: "twilight-market", title: "Twilight Market", artist: "Purrple Cat" },
+    { id: "one-night-in-france", title: "One Night In France", artist: "HoliznaCC0" },
   ],
   classical: [
-    { id: "well-tempered", title: "Bach · Prelude in C major" },
-    { id: "pathetique", title: "Beethoven · Pathétique, Adagio" },
-    { id: "intermezzo", title: "Brahms · Intermezzo in A major" },
-    { id: "waltz", title: "Brahms · Waltz No. 15" },
-    { id: "e-minor", title: "Chopin · Prelude in E minor" },
-    { id: "nocturne", title: "Chopin · Nocturne Op. 9 No. 2" },
-    { id: "arabesque", title: "Debussy · Arabesque No. 1" },
-    { id: "clair", title: "Debussy · Clair de lune" },
-    { id: "berceuse", title: "Fauré · Berceuse" },
-    { id: "mozart", title: "Mozart · Andante, K. 545" },
-    { id: "tema", title: "Mozart · Theme, K. 331" },
-    { id: "dreaming", title: "Schumann · Träumerei" },
+    { id: "goldberg-aria", title: "Bach · Goldberg Variations, Aria", artist: "Kimiko Ishizaka" },
+    { id: "brandenburg-andante", title: "Bach · Brandenburg Concerto No. 2, Andante", artist: "Lexington Bach Choir Orchestra" },
+    { id: "goldstein-nocturne", title: "Chopin · Nocturne Op. 9 No. 2", artist: "Martha Goldstein" },
+    { id: "goedhart-clair", title: "Debussy · Clair de lune", artist: "Laurens Goedhart" },
+    { id: "american-lento", title: "Dvořák · American Quartet, Lento", artist: "Seraphina Quartet" },
+    { id: "morning-mood", title: "Grieg · Morning Mood", artist: "Czech National Symphony Orchestra" },
+    { id: "violin-andante", title: "Mendelssohn · Violin Concerto, Andante", artist: "Hankyung Arte Philharmonic" },
+    { id: "wasei-pavane", title: "Ravel · Pavane pour une infante défunte", artist: "Wasei Dúo" },
+    { id: "the-swan", title: "Saint-Saëns · The Swan", artist: "John Michel" },
+    { id: "gymnopedie", title: "Satie · Gymnopédie No. 1", artist: "Robin Alciatore" },
+    { id: "alhambra", title: "Tárrega · Recuerdos de la Alhambra", artist: "Carlo Alberto Boni" },
+    { id: "spring-largo", title: "Vivaldi · Spring, Largo", artist: "John Harrison" },
   ],
 };
 
@@ -48,7 +48,9 @@ export function tuneStation(station: Station, previous?: Queue, pick?: string, r
   const songs = STATIONS[station];
   const remaining = previous?.remaining.length ? previous.remaining : songs;
   // At the start of a new cycle the previous song is eligible again, but not as the first draw.
-  const choices = remaining.filter((song) => song !== previous?.current);
+  const eligible = remaining.filter((song) => song !== previous?.current);
+  const different = eligible.filter((song) => song.artist !== previous?.current.artist);
+  const choices = different.length ? different : eligible;
   const current = songs.find((song) => song.id === pick) ?? choices[Math.floor(random() * choices.length)];
   return { current, remaining: remaining.filter((song) => song !== current) };
 }

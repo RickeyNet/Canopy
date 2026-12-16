@@ -525,9 +525,13 @@ export type ProcedureSource =
   | { kind: "md"; text: string }
   | { kind: "docx"; document: string; styles?: string; numbering?: string; rels?: string };
 
-/** An imported work procedure and its current run (core/procedures.ts). Earns no XP. */
+/** An imported work procedure or a note from a folder. Earns no XP. */
 export interface Procedure {
   id: string;
+  /** Folder imports only: root/subfolder/file.ext, never an absolute filesystem path. */
+  path?: string;
+  /** Open as a note. Parsed steps, if any, keep their progress when switching views. */
+  asNote?: true;
   name: string;
   importedAt: string;
   source: ProcedureSource;
@@ -605,7 +609,7 @@ export interface AppData {
   settings: Settings;
   /** Imported cert packs and custom courses ("Custom"). They travel with backups and data export. Older files have none. */
   customPacks: Pack[];
-  /** Imported procedures. Work material: never goes into AI prompts. Older files have none. */
+  /** Imported procedures and notes. Work material: never goes into AI prompts. Older files have none. */
   procedures: Procedure[];
   /** Degree tracks, the pursued one first or not (`profile.degreeId` says which). Never deleted. Older files have none. */
   degrees: DegreeTrack[];

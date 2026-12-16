@@ -3,6 +3,7 @@
  * Procedure contents are work material: never send them to an AI provider, never log them, never execute them.
  */
 import type { Procedure, ProcedureSource, ProcedureStep } from "./types";
+import { folderPath } from "./procedureFolder";
 
 export interface ParsedProcedure {
   name: string;
@@ -12,7 +13,7 @@ export interface ParsedProcedure {
 }
 
 const FENCE_OPEN = /^\s*(?:(?:[-*+]|\d{1,9}[.)])\s+)?(`{3,}|~{3,})/;
-const ITEM = /^( {0,3})(\d{1,9}[.)])( +|$)(.*)$/;
+const ITEM = /^( {0,3})(\d{1,9}[.)]|[-*+](?= +\[[ xX]\] +))( +|$)(.*)$/;
 const HEADING = /^( {0,3})(#{1,6})\s+(.*?)(?:\s+#+)?\s*$/;
 /** A line that starts a block of its own, so it isn't the wrapped rest of a step title. */
 const BLOCK_START = /^\s*(?:[-*+]\s|\d{1,9}[.)]\s|`{3}|~{3}|\||>|#{1,6}\s|<|[-=*_]{3,}\s*$)/;
@@ -39,14 +40,25 @@ const dedent = (line: string, by: number) => line.slice(Math.min(by, indentOf(li
 const block = (lines: string[]) => lines.join("\n").replace(/^(?:[ \t]*\n)+/, "").trimEnd();
 
 /**
- * Top-level numbered list items are the steps; a file with none uses each ## / ### heading instead.
+ * Top-level numbered items and checklist tasks are steps; a file with none uses each ## / ### heading instead.
  * Everything under a step belongs to it. The first # heading is the name. Null when there are no steps.
  */
 export function parseMarkdown(text: string, fallbackName: string): ParsedProcedure | null {
+  const { parsed } = parseDocument(text, fallbackName);
+  return parsed.steps.length ? parsed : null;
+}
+
+function parseDocument(text: string, fallbackName: string) {
   let lines = text.replace(/^﻿/, "").split(/\r\n?|\n/).map((l) => l.replace(/^\t+/, (t) => "    ".repeat(t.length)));
+  let type: string | undefined;
   if (lines[0] === "---") {
     const end = lines.indexOf("---", 1);
-    if (end > 0) lines = lines.slice(end + 1);
+    if (end > 0) {
+      // Read just a simple top-level Obsidian property, not arbitrary YAML.
+      const frontMatter = lines.slice(1, end).join("\n");
+      type = /^type:[ \t]*["']?(procedure|runbook|sop|note)["']?[ \t]*$/im.exec(frontMatter)?.[1].toLowerCase();
+      lines = lines.slice(end + 1);
+    }
   }
   let code = fencedLines(lines);
   let name = fallbackName;
@@ -58,9 +70,10 @@ export function parseMarkdown(text: string, fallbackName: string): ParsedProcedu
   }
   const items = lines.map((l, i) => (code[i] ? null : ITEM.exec(l)));
   // Deeper than the outermost numbered item (bar " 9." lining up with "10.") means a sub-list.
-  const outer = Math.min(...items.flatMap((m) => (m ? [m[1].length] : [])));
-  const parsed = items.some(Boolean) ? numberedSteps(lines, code, items, outer) : headingSteps(lines, code);
-  return parsed.steps.length ? { name, ...parsed } : null;
+  const outer = items.reduce((min, m) => m ? Math.min(min, m[1].length) : min, Infinity);
+  const listed = outer !== Infinity;
+  const steps = listed ? numberedSteps(lines, code, items, outer) : headingSteps(lines, code);
+  return { type, listed, parsed: { name, ...steps } };
 }
 
 function numberedSteps(lines: string[], code: boolean[], items: (RegExpExecArray | null)[], outer: number) {
@@ -411,8 +424,23 @@ export function docxToMarkdown(parts: DocxParts): string {
   return out;
 }
 
+export const sourceMarkdown = (source: ProcedureSource) => source.kind === "md" ? source.text : docxToMarkdown(source);
+
 export function parseSource(source: ProcedureSource, fallbackName: string): ParsedProcedure | null {
-  return parseMarkdown(source.kind === "md" ? source.text : docxToMarkdown(source), fallbackName);
+  return parseMarkdown(sourceMarkdown(source), fallbackName);
+}
+
+/** Ordinary notes often have section headings. Require a runbook cue to default those to the runner. */
+export function parseFolderFile(source: ProcedureSource, path: string) {
+  const fallback = path.split("/").pop()!.replace(/\.[^.]+$/, "");
+  const { type, listed, parsed } = parseDocument(sourceMarkdown(source), fallback);
+  const runbook = type ? type !== "note" : listed
+    || /\b(?:procedures?|runbooks?|sops?|how[ -]to|checklists?)\b/i.test(`${path} ${parsed.name}`)
+    || parsed.steps.some((s) => /^step\s+\d/i.test(plainText(s.title)));
+  // A plain note needs just its source, not a second copy of the text in intro.
+  if (!parsed.steps.length) parsed.intro = "";
+  const asNote = !parsed.steps.length || !runbook;
+  return { source, path, ...parsed, ...(asNote ? { asNote: true as const } : {}) };
 }
 
 // ---- Runs ----
@@ -464,16 +492,20 @@ function sourceOf(v: unknown): ProcedureSource {
   return { kind: "md", text: isObj(v) ? str(v.text) : "" };
 }
 
-/** Saved procedures from any input. A record needs an id and a step; anything else is repaired. */
+/** Standalone procedures need steps. Folder notes may have only their source. */
 export function proceduresOf(v: unknown): Procedure[] {
   const seen = new Set<string>();
   return (Array.isArray(v) ? v : []).flatMap((p): Procedure[] => {
     if (!isObj(p) || typeof p.id !== "string" || seen.has(p.id) || !Array.isArray(p.steps)) return [];
     const steps = p.steps.filter(isObj).map((s, i) => ({ title: str(s.title) || `Step ${i + 1}`, body: str(s.body), ...time("checkedAt", s.checkedAt) }));
-    if (!steps.length) return [];
+    const path = str(p.path);
+    const inFolder = folderPath(path);
+    if (!steps.length && !(inFolder && p.asNote === true && isObj(p.source))) return [];
     seen.add(p.id);
     return [{
       id: p.id,
+      ...(inFolder ? { path } : {}),
+      ...(inFolder && p.asNote === true ? { asNote: true } : {}),
       name: str(p.name).trim() || "Untitled procedure",
       importedAt: str(p.importedAt),
       source: sourceOf(p.source),

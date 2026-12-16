@@ -196,6 +196,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
 ## `tests/core/data.test.ts`
 
 - **data**
+  - imports a folder once, keeps note and run state on reload, and removes only the chosen subtree
   - defaults: no goal, no tracks, no sources
   - migrates a v1 file to the current version with SCOR as the active goal and nothing earned
   - v1 file with missing fields still gets the SCOR track and its seeded sources
@@ -359,6 +360,7 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - strips tracking parameters and locale prefixes
 - **focus music stations**
   - ships each track as a distinct local audio file
+  - avoids consecutive artists when another is available
   - lets a listener pick a track without putting already played songs back in the queue
 
 ## `tests/core/help.test.ts`
@@ -575,6 +577,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - adds, edits, ticks and deletes, for no XP
   - lists open ones by due day, undated last, and done ones latest first
   - loads older files with none, and repairs a bad date
+
+## `tests/core/procedureFolder.test.ts`
+
+- **procedure folders**
+  - only accepts visible, relative Markdown and Word paths with a root folder
+  - recognizes Obsidian tasks, not front matter, nested tasks or code, and starts a fresh run
+  - keeps ordinary notes readable, including headings, but recognizes runbook headings and numbered steps
+  - reads a mixed selection without losing good files to a failed read or importing duplicate paths
 
 ## `tests/core/procedures.test.ts`
 

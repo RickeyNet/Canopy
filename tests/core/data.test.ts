@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { activePack, activeTrack, defaultData, migrate, reducer } from "../../src/core/data";
 import { EARNED_CERT_XP, totalXp } from "../../src/core/xp";
+import { parseFolderFile } from "../../src/core/procedures";
 import type { AppData, BreakEvent, FocusSession, Project, Theme, WindowFrame, WorkTask } from "../../src/core/types";
 import { TRACK, conf, entry, mkData } from "./fixtures";
 
@@ -16,6 +17,23 @@ const V1_FILE = {
 };
 
 describe("data", () => {
+  it("imports a folder once, keeps note and run state on reload, and removes only the chosen subtree", () => {
+    const at = "2026-12-10T10:00:00Z";
+    const item = (id: string, path: string, text: string) => ({ id, importedAt: at, ...parseFolderFile({ kind: "md", text }, path) });
+    const files = [item("a", "Vault/IT/Run.md", "1. Go"), item("b", "Vault/IT/Info.md", "Info"), item("c", "Vault/IT2/Info.md", "More")];
+    let d = reducer(defaultData(), { t: "addProcedureFolder", files });
+    d = reducer(d, { t: "checkStep", id: "a", index: 0, checked: true, at });
+    d = reducer(d, { t: "toggleProcedureView", id: "a" });
+    d = reducer(d, { t: "addProcedureFolder", files: [item("d", files[0].path, "new")] });
+    expect(d.procedures).toHaveLength(3);
+    expect(d.procedures[0]).toMatchObject({ asNote: true, steps: [{ checkedAt: at }] });
+    expect(migrate(JSON.parse(JSON.stringify(d))).procedures).toEqual(d.procedures);
+    expect(reducer(d, { t: "deleteProcedureFolder", path: "Vault/IT" }).procedures).toEqual([files[2]]);
+    const repaired = migrate({ ...d, procedures: files.map((p) => ({ ...p, path: "../unsafe.md" })) });
+    expect(repaired.procedures).toHaveLength(1);
+    expect(repaired.procedures[0].path).toBeUndefined();
+  });
+
   it("defaults: no goal, no tracks, no sources", () => {
     const d = defaultData();
     expect(d.schemaVersion).toBe(4);

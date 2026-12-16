@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.2.1 - 2026-12-16
+
+- **Procedure folders**: import an Obsidian vault or another folder under Work > Procedures. Browse Markdown and Word files in their original folders, read notes and run detected procedures as checklists.
+- **Focus music**: Lo-fi and Classical each shuffle 12 offline tracks. Lo-fi mixes five artists and avoids playing the same artist twice in a row when possible. Classical features recorded performances ranging from solo guitar and piano to full orchestras. Pick a song, skip tracks or adjust the volume under the timer. Music follows your focus rounds across tabs and pauses for breaks.
+- **Focus performance**: only the countdown redraws each second. Offline playback loads one track at a time and reuses it on resume.
+
 ## 0.2.0 - 2026-12-16
 
 - **Windows media controls**: choose Spotify or another open player in Focus, see the current track, play, pause or skip, and optionally follow the timer. Save Spotify playlist shortcuts without connecting your account.

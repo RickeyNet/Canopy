@@ -36,21 +36,45 @@ export function FocusMusicPlayer({ station }: { station: FocusStation }) {
 
   useEffect(() => {
     const player = audio.current;
-    setFailed(false);
-    // A saved round may have expired before the first timer tick after launch.
-    if (!player || until <= Date.now()) return;
-    let active = true;
-    player.play().catch(() => { if (active) setFailed(true); });
+    if (!player) return;
+    // Release the old decoder and its single compressed track on skip, retry or switch-off.
     return () => {
-      active = false;
-      player.pause(); // Pause between rounds too. A track change replaces the element.
+      player.pause();
+      if (player.src) URL.revokeObjectURL(player.src);
+      player.removeAttribute("src");
+      player.load();
+    };
+  }, [src, attempt]);
+
+  useEffect(() => {
+    const player = audio.current;
+    setFailed(false);
+    if (!player || !src || until <= Date.now()) return;
+    const controller = new AbortController();
+    const { signal } = controller;
+    const play = async () => {
+      // Tauri's embedded asset handler returns the entire file even for range requests.
+      // Fetch once and let the browser seek in the blob, including after a pause.
+      if (!player.src) {
+        const response = await fetch(src, { signal });
+        if (!response.ok) throw new Error("Music unavailable");
+        const track = await response.blob();
+        if (signal.aborted || until <= Date.now()) return;
+        player.src = URL.createObjectURL(track);
+      }
+      await player.play();
+    };
+    play().catch(() => { if (!signal.aborted) setFailed(true); });
+    return () => {
+      controller.abort();
+      player.pause();
     };
   }, [src, until, attempt]);
 
   if (!station) return null;
   return (
     <>
-      <audio key={`${src}:${attempt}`} ref={audio} src={src} preload="none" onEnded={station.next} />
+      <audio key={`${src}:${attempt}`} ref={audio} preload="none" onEnded={station.next} />
       {failed && <div className="banner" role="status">
         Focus music couldn’t play. The timer is still running.{" "}
         <button className="link" onClick={() => setAttempt((n) => n + 1)}>Retry music</button>

@@ -571,6 +571,9 @@ export type Action =
   /** A custom degree program (`buildCustomDegree`); ignored unless it passes `validatePack` with a free id. */
   | { t: "addDegreePack"; pack: DegreePack }
   | { t: "addProcedure"; procedure: Procedure }
+  | { t: "addProcedureFolder"; files: Procedure[] }
+  | { t: "deleteProcedureFolder"; path: string }
+  | { t: "toggleProcedureView"; id: string }
   | { t: "renameProcedure"; id: string; name: string }
   | { t: "deleteProcedure"; id: string }
   | { t: "checkStep"; id: string; index: number; checked: boolean; at: string }
@@ -800,6 +803,24 @@ export function reducer(d: AppData, a: Action): AppData {
       return { ...d, customDegrees: [...d.customDegrees, cleanDegree(a.pack)] };
     case "addProcedure":
       return a.procedure.steps.length ? { ...d, procedures: upsert(d.procedures, a.procedure) } : d;
+    case "addProcedureFolder": {
+      // Re-import adds missing files only. Never overwrite a run, even if two imports overlap.
+      const paths = new Set(d.procedures.map((p) => p.path));
+      const added = a.files.filter((p) => {
+        if (!p.path || paths.has(p.path)) return false;
+        paths.add(p.path);
+        return true;
+      });
+      return added.length ? { ...d, procedures: [...d.procedures, ...added] } : d;
+    }
+    case "deleteProcedureFolder":
+      return { ...d, procedures: d.procedures.filter((p) => !p.path?.startsWith(`${a.path}/`)) };
+    case "toggleProcedureView":
+      return withProcedure(d, a.id, (p) => {
+        if (!p.path || !p.steps.length) return p;
+        const { asNote, ...rest } = p;
+        return asNote ? rest : { ...p, asNote: true };
+      });
     case "renameProcedure":
       return nonBlank(a.name) ? withProcedure(d, a.id, (p) => ({ ...p, name: a.name.trim() })) : d;
     case "deleteProcedure":

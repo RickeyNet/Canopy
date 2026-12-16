@@ -87,6 +87,7 @@ export function ProcedureRunner({ procedure: p, onBack }: { procedure: Procedure
       <header className="page-head">
         <button className="link back" onClick={onBack}>Back to procedures</button>
         <h1>{p.name}</h1>
+        {p.path && <span className="muted small procedure-path">{p.path}</span>}
       </header>
       <div className="run-status card">
         <span className="num" role="status">{finished ? `All ${total} steps done` : `Step ${next + 1} of ${total}`}</span>
@@ -94,6 +95,7 @@ export function ProcedureRunner({ procedure: p, onBack }: { procedure: Procedure
           <span style={{ width: `${(100 * done) / total}%` }} />
         </span>
         <span className="muted small">Space checks · J/K moves</span>
+        {p.path && <button className="btn small" onClick={() => dispatch({ t: "toggleProcedureView", id: p.id })}>View as note</button>}
         <button className="btn small" disabled={!done} onClick={() => setResetting(true)}>Reset run</button>
       </div>
       {p.intro && <section className="card"><Markdown text={p.intro} /></section>}

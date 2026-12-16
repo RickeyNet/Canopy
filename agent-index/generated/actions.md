@@ -54,6 +54,9 @@ Generated. Defined in `src/core/data.ts` (`reducer`). Dispatched from:
 | `setActiveDegree` | `src/ui/components/DegreeProfileCard.tsx` |
 | `addDegreePack` | `src/ui/components/CertPacksCard.tsx`, `src/ui/components/CustomDegreeDialog.tsx`, `src/ui/components/DegreePlanImport.tsx` |
 | `addProcedure` | `src/ui/screens/Procedures.tsx` |
+| `addProcedureFolder` | `src/ui/screens/Procedures.tsx` |
+| `deleteProcedureFolder` | `src/ui/screens/Procedures.tsx` |
+| `toggleProcedureView` | `src/ui/components/ProcedureRunner.tsx`, `src/ui/screens/Procedures.tsx` |
 | `renameProcedure` | `src/ui/screens/Procedures.tsx` |
 | `deleteProcedure` | `src/ui/screens/Procedures.tsx` |
 | `checkStep` | `src/ui/components/ProcedureRunner.tsx` |

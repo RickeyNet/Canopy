@@ -39,6 +39,34 @@ describe("focus music stations", () => {
     }
   });
 
+  it.each(["lofi", "classical"] as const)("credits all 12 %s recordings in the files and the guide", (station) => {
+    const songs = STATIONS[station];
+    expect(songs).toHaveLength(12);
+    expect(new Set(songs.map((s) => s.artist)).size).toBeGreaterThanOrEqual(station === "classical" ? 12 : 5);
+    const credits = readFileSync("docs/wiki/Focus-timer-and-work.md", "utf8");
+    for (const song of songs) {
+      expect(song.artist).toBeTruthy();
+      expect(credits).toContain(song.artist);
+      const tags = readFileSync(`public/music/${song.id}.ogg`).subarray(0, 1024).toString();
+      expect(tags).toContain(song.artist);
+      expect(tags).toContain("https://creativecommons.org/");
+      const source = station === "classical"
+        ? tags.match(/https:\/\/commons\.wikimedia\.org\/wiki\/File:[^\s]+?\.(?:ogg|oga|flac)/)?.[0]
+        : tags.match(/https:\/\/freemusicarchive\.org\/music\/(?:[a-z0-9-]+\/){3}/)?.[0];
+      expect(source).toBeDefined();
+      expect(credits).toContain(source);
+    }
+  });
+
+  it("avoids consecutive artists when another is available", () => {
+    const [first, same] = STATIONS.lofi.filter((s) => s.artist === STATIONS.lofi[0].artist);
+    const other = STATIONS.lofi.find((s) => s.artist !== first.artist)!;
+    const queue = { current: first, remaining: [same, other] };
+    expect(tuneStation("lofi", queue, undefined, () => 0).current).toBe(other);
+    expect(tuneStation("lofi", queue, same.id).current).toBe(same);
+    expect(tuneStation("lofi", { current: first, remaining: [same] }).current).toBe(same);
+  });
+
   it("lets a listener pick a track without putting already played songs back in the queue", () => {
     const [a, b, c] = STATIONS.lofi;
     let queue = tuneStation("lofi", undefined, a.id);

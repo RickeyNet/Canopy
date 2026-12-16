@@ -15,7 +15,7 @@ export const TIPS = {
   history: "Look back at your study time and past sessions. Edit or delete a session you logged by mistake.",
   work: "Keep job tasks, written procedures and home to-dos here. Pick a sub-tab.",
   tasks: "Group your job tasks into projects. Add a task, then press Start focus to time it.",
-  procedures: "Follow a written procedure one step at a time. Import a text or Word file, then open it.",
+  procedures: "Import one procedure or a folder of notes. Open a runbook to follow it step by step.",
   personal: "Keep a list of things to do at home. Add one, then tick it when it is done.",
   profile: "See your level and trophies. Add, switch or stop the certs, courses and degree you study.",
   help: "Get updates, read what changed, report a problem or look something up. Press F1 to open Help from anywhere.",

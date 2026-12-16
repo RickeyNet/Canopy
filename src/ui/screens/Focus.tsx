@@ -8,7 +8,7 @@ import { loadPack } from "../../core/packs";
 import { FOCUS_MUSIC, isCoursePack, type AppData, type FocusKind, type FocusMusic, type FocusTarget } from "../../core/types";
 import { ensureNotifyPermission, notifyAllowed } from "../../platform/notify";
 import { TodayTotalsCard } from "../components/TodayTotalsCard";
-import { clock } from "../components/FocusMini";
+import { FocusClock } from "../components/FocusClock";
 import type { FocusStation } from "../components/FocusMusicPlayer";
 import { WindowsMediaControls, type WindowsPlayer } from "../components/WindowsMediaControls";
 import { onWindows } from "../../platform/windowsMedia";
@@ -51,12 +51,6 @@ export function Focus({ taskId: picked, study, station, remote }: {
   const { state, prompt } = data.focusRun;
   const { focus, focusMusic, focusVolume } = data.settings;
   const tasks = openTasks(data);
-
-  const [now, setNow] = useState(() => Date.now());
-  useEffect(() => {
-    const id = window.setInterval(() => setNow(Date.now()), 250);
-    return () => window.clearInterval(id);
-  }, []);
 
   const [kind, setKind] = useState<FocusKind>(picked ? "work" : goal ? "study" : tasks.length ? "work" : "free");
   const [pickedTrack, setPickedTrack] = useState(study?.trackId ?? lastUsedTrack(data)?.id);
@@ -109,7 +103,6 @@ export function Focus({ taskId: picked, study, station, remote }: {
     return () => window.removeEventListener("keydown", onKey);
   });
 
-  const left = state.phase === "idle" ? focus.focusMin * 60_000 : Date.parse(state.endsAt) - (state.pausedAt ? Date.parse(state.pausedAt) : now);
   const phaseText =
     state.phase === "idle" ? "Ready" : state.phase === "focus" ? "Focus" : state.long ? "Long break" : "Short break";
   const roundText =
@@ -137,7 +130,7 @@ export function Focus({ taskId: picked, study, station, remote }: {
             <span className="label grow">{roundText}</span>
             <span className={`pill ${state.phase}`}>{paused ? "Paused" : phaseText}</span>
           </div>
-          <div className="countdown" role="timer" aria-label={`${phaseText}, ${clock(left)} left`}>{clock(left)}</div>
+          <FocusClock label={phaseText} />
           {state.phase === "focus" && <p className="muted">For: {targetText(data, state.target)}</p>}
           <div className="row">
             {state.phase === "idle" ? (
@@ -171,7 +164,7 @@ export function Focus({ taskId: picked, study, station, remote }: {
           {station && (
             <div className="form-row">
               <Select label={`Track · ${station.tracks.length} on shuffle`} value={station.current.id}
-                options={station.tracks.map(({ id, title }) => ({ value: id, label: title }))}
+                options={station.tracks.map(({ id, title, artist }) => ({ value: id, label: `${title} · ${artist}` }))}
                 onChange={station.pick} />
               <button className="btn" onClick={station.next}>Skip track</button>
             </div>

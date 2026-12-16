@@ -23,11 +23,15 @@ const timerSettings = (s: Settings): Settings => (testLengths ? { ...s, focus: t
 export function useFocusRunner() {
   const { data } = useApp();
   const run = useCelebrate();
-  const phase = data.focusRun.state.phase;
+  const { state } = data.focusRun;
+  const deadline = state.phase === "idle" || state.pausedAt ? 0 : Date.parse(state.endsAt);
 
   useEffect(() => {
-    if (phase === "idle") return;
-    const tick = () => run({ t: "focusTimer", cmd: { do: "tick" }, now: new Date().toISOString(), focus: timerFocus() });
+    if (!deadline) return;
+    const tick = () => {
+      // A tick before the deadline can't advance anything. Don't wake the app reducer for it.
+      if (Date.now() >= deadline) run({ t: "focusTimer", cmd: { do: "tick" }, now: new Date().toISOString(), focus: timerFocus() });
+    };
     tick();
     const id = window.setInterval(tick, 1000);
     document.addEventListener("visibilitychange", tick);
@@ -35,7 +39,7 @@ export function useFocusRunner() {
       window.clearInterval(id);
       document.removeEventListener("visibilitychange", tick);
     };
-  }, [phase, run]);
+  }, [deadline, run]);
 
   const plan = useMemo(() => plannedNotices(data, new Date().toISOString(), timerSettings(data.settings)), [data]);
   const key = JSON.stringify(plan);

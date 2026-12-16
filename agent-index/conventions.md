@@ -2,7 +2,7 @@
 
 ## Rules
 
-- **Never `git commit` or push.** The user commits. End a report with a suggested commit message.
+- **Commit only when the user explicitly asks for a commit. Push only when the user explicitly asks for a push.** If changes remain uncommitted, end the report with a suggested commit message.
 - `src/core/**` is pure: no `@tauri-apps/*`, no `src/platform/**`, no React. It is what ports to mobile.
 - Game state is derived. Never store XP, level, streak or quest completion; compute it from
   `entries`, `confidence` and `quests` so edits and deletes stay consistent.

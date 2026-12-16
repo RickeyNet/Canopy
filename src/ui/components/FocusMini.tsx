@@ -1,16 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { promptText, type FocusCommand } from "../../core/focus";
 import { newId } from "../../core/data";
 import { ensureNotifyPermission } from "../../platform/notify";
 import { timerFocus } from "../focusRunner";
 import { useApp } from "../state";
 import { useCelebrate } from "../useCelebrate";
-
-/** Minutes and seconds left, as 05:00. */
-export const clock = (ms: number) => {
-  const sec = Math.max(0, Math.ceil(ms / 1000));
-  return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
-};
+import { FocusClock } from "./FocusClock";
 
 /**
  * The focus timer in one line, for places that cover the Focus screen (the practice test). It drives the same
@@ -23,13 +18,6 @@ export function FocusMini() {
   const run = useCelebrate();
   const { state, prompt } = data.focusRun;
   const focus = data.settings.focus;
-
-  const [now, setNow] = useState(() => Date.now());
-  useEffect(() => {
-    if (state.phase === "idle") return;
-    const id = window.setInterval(() => setNow(Date.now()), 250);
-    return () => window.clearInterval(id);
-  }, [state.phase]);
 
   // A clicked button that goes away (Start becomes Pause, a break prompt is answered) would leave the keyboard
   // outside the dialog, where the test's keys don't reach: keep it on the timer.
@@ -57,12 +45,11 @@ export function FocusMini() {
     );
   }
 
-  const left = Date.parse(state.endsAt) - (state.pausedAt ? Date.parse(state.pausedAt) : now);
   const phaseText = state.phase === "focus" ? "Focus" : state.long ? "Long break" : "Short break";
   return (
     <div className="focus-mini" role="group" aria-label="Focus timer" ref={box}>
       <span className={`pill ${state.phase}`}>{paused ? "Paused" : phaseText}</span>
-      <span className="mono num" role="timer" aria-label={`${phaseText}, ${clock(left)} left`}>{clock(left)}</span>
+      <FocusClock label={phaseText} compact />
       <button className="btn small" onClick={() => send({ do: paused ? "resume" : "pause" })}>{paused ? "Resume" : "Pause"}</button>
       <button className="btn small" onClick={() => send({ do: "skip" })}>{state.phase === "focus" ? "Skip to break" : "Skip break"}</button>
       <button className="btn small" onClick={() => send({ do: "stop" })}>Stop timer</button>
