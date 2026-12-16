@@ -227,6 +227,8 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - a v3 file round-trips with its projects, tasks, sessions and breaks
   - an unknown theme or provider falls back to the default, on load and on change
   - a file from before the window frame setting gets the retro frame; a chosen or bad value is handled
+  - remembers focus music and volume, defaulting to silence for unknown tracks
+  - remembers Windows media and only keeps valid, unique Spotify playlist shortcuts
   - repairs bad focus, exercise and model settings
   - drops unusable work records and repairs the rest
   - upsertProject adds, renames and archives; a blank name is ignored
@@ -350,6 +352,14 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - plans the break notification at endsAt and 'Back to it' when the break ends
   - plans nothing while idle or paused; the long-break notice asks for water too
   - writes prompts the way the notification shows them
+
+## `tests/core/focusMusic.test.ts`
+
+- **Spotify playlist shortcuts**
+  - strips tracking parameters and locale prefixes
+- **focus music stations**
+  - ships each track as a distinct local audio file
+  - lets a listener pick a track without putting already played songs back in the queue
 
 ## `tests/core/help.test.ts`
 
@@ -892,6 +902,10 @@ Generated. Run all: `npm test`. One file: `npx vitest run <path>`.
   - export/import round-trip with no API key in output
   - keeps a copy of a v1 file before migrating it, so the upgrade can be undone
   - keeps a copy of a v2 file before migrating it to v3
+
+## `tests/platform/windowsMedia.test.ts`
+
+  - sends controls only to the chosen session and serializes timer changes even after a failure
 
 ## `tests/tools/download-guide.test.ts`
 

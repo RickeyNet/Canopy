@@ -410,8 +410,16 @@ export const WINDOW_FRAMES: WindowFrame[] = ["retro", "standard"];
 export type AiProvider = "anthropic" | "claude-code" | "openai" | "xai";
 export const AI_PROVIDERS: AiProvider[] = ["anthropic", "claude-code", "openai", "xai"];
 
+export type FocusMusic = "off" | "lofi" | "classical" | "windows";
+export const FOCUS_MUSIC: FocusMusic[] = ["off", "lofi", "classical", "windows"];
+
 export interface Settings {
   focus: FocusSettings;
+  focusMusic: FocusMusic;
+  /** Music volume in percent; does not affect notifications. */
+  focusVolume: number;
+  /** Local shortcuts only. Never save Windows media session ids or playing track metadata. */
+  spotifyPlaylists: { name: string; url: string }[];
   exercises: ExerciseSettings;
   theme: Theme;
   windowFrame: WindowFrame;

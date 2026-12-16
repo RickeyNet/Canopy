@@ -539,6 +539,11 @@ button.answer:hover { border-color: var(--accent); }
 .focus-timer { display: flex; flex-direction: column; gap: var(--s3); }
 .countdown { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 64px; font-weight: 600; line-height: 1; color: var(--text); }
 .pill.focus { color: var(--accent); }
+.focus-music { margin-top: auto; border-top: 1px solid var(--border); padding-top: var(--s3); }
+.focus-music input { display: block; margin: 0; padding: 0; accent-color: var(--accent); }
+.media-track, .playlist-shortcuts .link { overflow-wrap: anywhere; }
+.playlist-shortcuts summary { cursor: pointer; color: var(--link); font-family: var(--font-mono); }
+.playlist-shortcuts > :not(summary) { margin-top: var(--s2); }
 .focus-target { margin: 0; }
 .focus-target label:not(.check-label), .focus-target .field { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s2); }
 .focus-mini { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding-bottom: var(--s3); border-bottom: 1px solid var(--border); }

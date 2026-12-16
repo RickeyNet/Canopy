@@ -321,6 +321,7 @@ describe("schema v3", () => {
     expect(m.settings).toEqual({
       aiIncludeNotes: true, lastEntryType: "lab", lastMinutes: 60, backgroundAnimation: false, celebrate: true, showTips: true, checkUpdatesOnStart: true,
       focus: { focusMin: 25, shortBreakMin: 5, longBreakMin: 15, roundsPerLong: 4 },
+      focusMusic: "off", focusVolume: 30, spotifyPlaylists: [],
       exercises: { pushups: { reps: 15, enabled: true }, dips: { reps: 10, enabled: true }, pullups: { reps: 5, enabled: true } },
       theme: "phosphor",
       windowFrame: "retro",
@@ -365,6 +366,28 @@ describe("schema v3", () => {
     const d = reducer(mkData(), { t: "setSettings", s: { windowFrame: "standard" } });
     expect(d.settings.windowFrame).toBe("standard");
     expect(reducer(d, { t: "setSettings", s: { windowFrame: "x" as WindowFrame } }).settings.windowFrame).toBe("retro");
+  });
+
+  it("remembers focus music and volume, defaulting to silence for unknown tracks", () => {
+    const d = reducer(defaultData(), { t: "setSettings", s: { focusMusic: "lofi", focusVolume: 42 } });
+    expect(migrate(d).settings).toMatchObject({ focusMusic: "lofi", focusVolume: 42 });
+    expect(reducer(d, { t: "setSettings", s: { focusMusic: "classical", focusVolume: 110 } }).settings)
+      .toMatchObject({ focusMusic: "classical", focusVolume: 100 });
+    expect(migrate({ ...d, settings: { ...d.settings, focusMusic: "mozart" } }).settings)
+      .toMatchObject({ focusMusic: "classical", focusVolume: 42 });
+    expect(migrate({ ...d, settings: { focusMusic: "unknown", focusVolume: "loud" } }).settings)
+      .toMatchObject({ focusMusic: "off", focusVolume: 30 });
+    expect(reducer(d, { t: "setSettings", s: { focusVolume: -1 } }).settings.focusVolume).toBe(0);
+  });
+
+  it("remembers Windows media and only keeps valid, unique Spotify playlist shortcuts", () => {
+    const link = { name: "Study", url: "https://open.spotify.com/playlist/37i9dQZF1DX8NTLI2TtZa6" };
+    const d = reducer(defaultData(), { t: "setSettings", s: {
+      focusMusic: "windows", spotifyPlaylists: [{ ...link, url: `${link.url}?si=private` }, link],
+    } });
+    expect(migrate(d).settings).toMatchObject({ focusMusic: "windows", spotifyPlaylists: [link] });
+    expect(migrate({ ...d, settings: { spotifyPlaylists: [null, {}, { ...link, url: "file:///music" }, link] } })
+      .settings.spotifyPlaylists).toEqual([link]);
   });
 
   it("repairs bad focus, exercise and model settings", () => {

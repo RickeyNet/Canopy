@@ -1,9 +1,11 @@
 //! Canopy native shell. App logic lives in TypeScript (src/core); this file
-//! only registers plugins, stores the AI API keys in the OS keychain, runs the
-//! `claude` CLI (claude_code.rs) and runs the focus timer's notification clock. Updates come from
+//! registers plugins, stores AI API keys, runs the `claude` CLI, and handles the focus timer's
+//! notifications and optional Windows media controls (windows_media.rs). Updates come from
 //! GitHub Releases through the updater plugin (src/platform/updater.ts).
 
 mod claude_code;
+#[cfg(windows)]
+mod windows_media;
 
 use std::sync::Mutex;
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
@@ -184,6 +186,8 @@ pub fn run() {
             delete_api_key,
             schedule_notices,
             set_square_corners,
+            #[cfg(windows)]
+            windows_media::windows_media,
             claude_code::claude_code_complete
         ])
         .run(tauri::generate_context!())

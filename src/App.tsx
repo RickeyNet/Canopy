@@ -16,6 +16,8 @@ import { Start } from "./ui/screens/Start";
 import { Degree } from "./ui/screens/Degree";
 import { Help, type HelpSection } from "./ui/screens/Help";
 import { useFocusRunner } from "./ui/focusRunner";
+import { FocusMusicPlayer, useFocusStation } from "./ui/components/FocusMusicPlayer";
+import { useWindowsPlayer } from "./ui/components/WindowsMediaControls";
 import { useUpdates } from "./ui/useUpdates";
 import { useWindowFrame, WindowFrame } from "./ui/components/WindowFrame";
 import { AchievementUnlocked } from "./ui/components/AchievementUnlocked";
@@ -78,6 +80,8 @@ function Shell() {
     go(t === "learn" ? (learnTabs.some(([id]) => id === learnTab) ? learnTab : "skills") : t === "work" ? workTab : t);
   };
   useFocusRunner();
+  const station = useFocusStation();
+  const remote = useWindowsPlayer();
   const updates = useUpdates();
   useWindowFrame(data.settings.windowFrame);
   // A layout effect, so the tokens are in place before the screen paints and before MatrixRain reads them.
@@ -147,6 +151,7 @@ function Shell() {
         </div>
       </nav>
       <main className="main">
+        <FocusMusicPlayer station={station} />
         {saveError && <div className="banner error" role="alert">{saveError}</div>}
         {updates.update.kind === "available" && screen !== "help" && (
           <div className="banner" role="status">
@@ -156,7 +161,7 @@ function Shell() {
         )}
         {showSetup && <Setup />}
         {pursuing && screen === "today" && <Today go={go} startFocus={startFocus} startStudy={startStudy} />}
-        {screen === "focus" && <Focus taskId={focusTask} study={focusStudy} />}
+        {screen === "focus" && <Focus taskId={focusTask} study={focusStudy} station={station} remote={remote} />}
         {tab === "learn" && !showSetup && (
           <>
             <div className="subnav">

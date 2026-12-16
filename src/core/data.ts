@@ -1,4 +1,5 @@
 import { IDLE, answerPrompt, runCommand, type FocusCommand } from "./focus";
+import { playlistUrl } from "./focusMusic";
 import { firstUnfinishedInPath, pathCourses, pathOrder, setLessonStep, tickChapter, tickLesson, ticksUpTo } from "./courses";
 import {
   degreeTracksOf, deleteTerm, setActiveDegree, setCourseState, setTargetDate, startDegree, switchDegree, upsertTerm,
@@ -10,7 +11,7 @@ import { latestCheck, MAX_OFFSET } from "./readiness";
 import { addStems, MAX_OPEN_TESTS, MAX_TEST_HISTORY, openTestsOf, recentStemsOf, testHistoryOf } from "./testSession";
 import { generateQuests, planDay } from "./quests";
 import {
-  AI_PROVIDERS, BREAK_KINDS, ENTRY_TYPES, EXERCISES, FOCUS_KINDS, TASK_STATUSES, THEMES, WINDOW_FRAMES, isCertPack, isCoursePack,
+  AI_PROVIDERS, BREAK_KINDS, ENTRY_TYPES, EXERCISES, FOCUS_KINDS, FOCUS_MUSIC, TASK_STATUSES, THEMES, WINDOW_FRAMES, isCertPack, isCoursePack,
   type AiProvider, type AppData, type BreakEvent, type CeCredit, type CertTrack, type ConfidenceEvent, type CoursePack, type Day,
   type DegreeCourseState, type DegreePack, type DegreeTerm, type EarnedCert,
   type EntryType, type Exercise, type ExerciseSettings, type FocusRun, type FocusSession, type FocusSettings, type FocusTarget,
@@ -27,6 +28,7 @@ const DEFAULT_SETTINGS: Settings = {
   aiIncludeNotes: false, lastEntryType: "read", lastMinutes: 30, backgroundAnimation: true, celebrate: true, showTips: true,
   checkUpdatesOnStart: true,
   focus: { focusMin: 25, shortBreakMin: 5, longBreakMin: 15, roundsPerLong: 4 },
+  focusMusic: "off", focusVolume: 30, spotifyPlaylists: [],
   exercises: { pushups: { reps: 15, enabled: true }, dips: { reps: 10, enabled: true }, pullups: { reps: 5, enabled: true } },
   theme: "phosphor",
   windowFrame: "retro",
@@ -254,6 +256,17 @@ function settingsOf(v: unknown): Settings {
   if (!WINDOW_FRAMES.includes(s.windowFrame)) s.windowFrame = DEFAULT_SETTINGS.windowFrame;
   if (!AI_PROVIDERS.includes(s.aiProvider)) s.aiProvider = DEFAULT_SETTINGS.aiProvider;
   s.focus = focusOf(raw.focus, DEFAULT_SETTINGS.focus);
+  if (obj(v) && v.focusMusic === "mozart") s.focusMusic = "classical";
+  if (!FOCUS_MUSIC.includes(s.focusMusic)) s.focusMusic = DEFAULT_SETTINGS.focusMusic;
+  s.focusVolume = clampInt(raw.focusVolume, 0, 100, DEFAULT_SETTINGS.focusVolume);
+  s.spotifyPlaylists = [];
+  for (const link of Array.isArray(raw.spotifyPlaylists) ? raw.spotifyPlaylists : []) {
+    if (!obj(link) || !nonBlank(link.name)) continue;
+    const url = playlistUrl(link.url);
+    if (url && !s.spotifyPlaylists.some((p) => p.url === url)) {
+      s.spotifyPlaylists.push({ name: link.name.trim().slice(0, 80), url });
+    }
+  }
   s.exercises = exercisesOf(raw.exercises);
   const models: Record<string, unknown> = obj(raw.aiModels) ? raw.aiModels : { anthropic: aiModel };
   s.aiModels = Object.fromEntries(
